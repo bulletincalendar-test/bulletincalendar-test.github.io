@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Matthew\, Ravenswood (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-53-eve647ebc-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Caroling at St. Matthew
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Caroling before Christmas Eve Mass.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2
+ 026\, page 7. https://stmatthewswv.org/download/december-20th-2026-fourt
+ h-sunday-of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit5ed39d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Matthew
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 4. ht
+ tps://stmatthewswv.org/download/december-20th-2026-fourth-sunday-of-adve
+ nt-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-fel701e0b-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Reception at St. Matthew
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:All welcome\; bring a snack to share.\nNo time printed.\nSour
+ ce: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. https://stmatt
+ hewswv.org/download/december-20th-2026-fourth-sunday-of-advent-b/?wpdmdl
+ =1286&refresh=6b25579ab21a01797609370\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit2f60a7-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Morning Mass at St. Matthew
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Christmas Morning Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 4
+ . https://stmatthewswv.org/download/december-20th-2026-fourth-sunday-of-
+ advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-lit515f55-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Mary Mother of God at St. Matthew
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God vigil.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 2
+ 0\, 2026\, page 4. https://stmatthewswv.org/download/december-20th-2026-
+ fourth-sunday-of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-litd57294-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Matthew
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:New Year's morning Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 
+ 4. https://stmatthewswv.org/download/december-20th-2026-fourth-sunday-of
+ -advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-eve0f6b47-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:January Knights' Session
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. Matthew Family of Parishes
+DESCRIPTION:Knights of Columbus session.\nNo time printed.\nSource: St. M
+ atthew family bulletin\, Dec 20\, 2026\, page 5. https://stmatthewswv.or
+ g/download/december-20th-2026-fourth-sunday-of-advent-b/?wpdmdl=1286&ref
+ resh=6b25579ab21a01797609370\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-you3d221f-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Faith Formation at St. Matthew
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Held after 9:00AM Mass\; none in December.\nNo time printed.\
+ nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 5. https://s
+ tmatthewswv.org/download/december-20th-2026-fourth-sunday-of-advent-b/?w
+ pdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-youb1a854-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Teen Youth Meeting at St. Matthew
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T190000
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270323T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Usually third Sunday\; none in December.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 2
+ 0\, 2026\, page 5. https://stmatthewswv.org/download/december-20th-2026-
+ fourth-sunday-of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-eve79ff8e-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Sessions at St. Matthew
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:Parish Hall\, St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Year-round OCIA after 9:00AM Mass.\nNo time printed.\nSource:
+  St. Matthew family bulletin\, Dec 20\, 2026\, page 5. https://stmatthew
+ swv.org/download/december-20th-2026-fourth-sunday-of-advent-b/?wpdmdl=12
+ 86&refresh=6b25579ab21a01797609370\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-evea2ca0c-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at St. Matthew
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Knights and Ladies Guild\; all welcome.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20
+ \, 2026\, page 7. https://stmatthewswv.org/download/december-20th-2026-f
+ ourth-sunday-of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-cone0a401-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Matthew
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T171500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: St. Matthew family bull
+ etin\, Dec 20\, 2026\, page 3. https://stmatthewswv.org/download/decembe
+ r-20th-2026-fourth-sunday-of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a0
+ 1797609370\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-adofadd84-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Matthew
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:Friday morning adoration.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page
+  3. https://stmatthewswv.org/download/december-20th-2026-fourth-sunday-o
+ f-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-53-adocb4127-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Friday Benediction at St. Matthew
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Ravenswood\, OH
+DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://stmatthewswv.org/download/december-20th-2026-fourth-sunday-
+ of-advent-b/?wpdmdl=1286&refresh=6b25579ab21a01797609370\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Immaculate Heart of Mary (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-59-lit4e3f22-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Heart of Mar
+ y
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-lit59edad-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Heart of Mar
+ y
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-deadd5c25-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pacers Ticket Purchase Deadline
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T171500
+LOCATION:Immaculate Heart of Mary Family of Parishes
+DESCRIPTION:Tickets start at $30.\nSource: Immaculate Heart of Mary famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://ihmindy.org/wp-content/uplo
+ ads/2026/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-eve400fcb-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Day of School for 2027 at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270105T075000
+DTEND;TZID=America/New_York:20270105T085000
+LOCATION:IHM School\, Immaculate Heart of Mary\, Immaculate Heart of Mary
+ \, Indianapolis\, OH
+DESCRIPTION:Welcome back to school.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Immaculate Heart of Mary family bulletin\, Dec 27\, 
+ 2026\, page 4. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-1
+ 2-27_WEB1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-eve202865-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blood Drive at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270117T080000
+DTEND;TZID=America/New_York:20270117T130000
+LOCATION:IHM Activity Center\, Immaculate Heart of Mary\, Immaculate Hear
+ t of Mary\, Indianapolis\, OH
+DESCRIPTION:Appointments preferred\; walk-ins welcome.\nSource: Immaculat
+ e Heart of Mary family bulletin\, Dec 27\, 2026\, page 5. https://ihmind
+ y.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-dea65d900-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parish Directory Form and Photo Upload Deadline at Immaculate Hea
+ rt of Mary
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Submit Google Form after uploading photo.\nNo time printed.\n
+ Source: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, page 
+ 6. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-fel2987de-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Spirit of IHM Dinner at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270123T183000
+DTEND;TZID=America/New_York:20270123T193000
+LOCATION:Activity Center\, Immaculate Heart of Mary\, Immaculate Heart of
+  Mary\, Indianapolis\, OH
+DESCRIPTION:Celebrate after 5:30 pm Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Immaculate Heart of Mary family bulletin\, Dec
+  27\, 2026\, page 3. https://ihmindy.org/wp-content/uploads/2026/12/0228
+ -IHM-12-27_WEB1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-eve64bab4-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Indiana Pacers vs. Chicago Bulls Night
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+LOCATION:Immaculate Heart of Mary Family of Parishes
+DESCRIPTION:IHM community outing\; doors open 6 PM.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Immaculate Heart of Mary family bull
+ etin\, Dec 27\, 2026\, page 3. https://ihmindy.org/wp-content/uploads/20
+ 26/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-evea8859c-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Trivia Night at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270129T183000
+DTEND;TZID=America/New_York:20270129T193000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Gym opens 5:30 pm.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\
+ , page 4. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_
+ WEB1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-fel9b6c2f-20270131@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Welcome Home IHM School Grads at Immaculate Heart of Mary
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Graduates gathering\; sign-up form available.\nNo time printe
+ d.\nSource: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, p
+ age 4. https://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB
+ 1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-eveda0bb1-20270201@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Preparation Class at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270201T193000
+DTEND;TZID=America/New_York:20270201T210000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Required for first-time parents.\nSource: Immaculate Heart of
+  Mary family bulletin\, Dec 27\, 2026\, page 2. https://ihmindy.org/wp-c
+ ontent/uploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-eve88a0c7-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:2027 Legacy Gala
+DTSTART;TZID=America/New_York:20270205T173000
+DTEND;TZID=America/New_York:20270205T183000
+LOCATION:Immaculate Heart of Mary Family of Parishes
+DESCRIPTION:White River Ballroom\, JW Marriott Indianapolis.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Immaculate Heart of Mary fa
+ mily bulletin\, Dec 27\, 2026\, page 5. https://ihmindy.org/wp-content/u
+ ploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-con9a9b99-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Immaculate Heart of Mary
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270322
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:After daily Mass\, Monday–Thursday.\nNo time printed.\nSource
+ : Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-ado8824e4-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Immaculate Heart of Mary
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Also offered after the 5:30 pm Mass.\nNo time printed.\nSourc
+ e: Immaculate Heart of Mary family bulletin\, Dec 27\, 2026\, page 2. ht
+ tps://ihmindy.org/wp-content/uploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-ado153910-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270105T063000
+DTEND;TZID=America/New_York:20270105T093000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270323T045959Z
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
+ is\, OH
+DESCRIPTION:Sign up as an adoration attendant.\nSource: Immaculate Heart 
+ of Mary family bulletin\, Dec 27\, 2026\, page 2. https://ihmindy.org/wp
+ -content/uploads/2026/12/0228-IHM-12-27_WEB1.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-59-fel8afe55-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Moms Group at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270202T045959Z
+LOCATION:Bosco Center\, Immaculate Heart of Mary\, Immaculate Heart of Ma
+ ry\, Indianapolis\, OH
+DESCRIPTION:Fellowship\, prayer\, and reflection.\nListed on this weekday
+  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Immaculate Heart of Mary family bulletin\, De
+ c 27\, 2026\, page 5. https://ihmindy.org/wp-content/uploads/2026/12/022
+ 8-IHM-12-27_WEB1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

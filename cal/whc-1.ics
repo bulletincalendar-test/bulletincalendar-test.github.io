@@ -1,0 +1,395 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Agnes (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-1-lit77a175-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Advent Daily Mass (NOT a Christmas Mass) at St. Agnes
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T130000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Advent daily Mass\, not a Christmas Mass.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20
+ \, 2026\, page 3. https://stagnescharlestonwv.org/download/december-20-2
+ 026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-con909334-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Agnes
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Extra confession before Christmas Eve Mass.\nEnd time not pri
+ nted\, so it is set to 30 minutes.\nSource: St. Agnes family bulletin\, 
+ Dec 20\, 2026\, page 3. https://stagnescharlestonwv.org/download/decembe
+ r-20-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit3437b9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Vigil Mass at St. Agnes
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Vigil Mass\, one hour earlier than previous years.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin
+ \, Dec 20\, 2026\, page 3. https://stagnescharlestonwv.org/download/dece
+ mber-20-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit47d97f-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Misa en Español at St. Agnes
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Spanish-language Christmas Eve Mass.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 20
+ 26\, page 3. https://stagnescharlestonwv.org/download/december-20-2026/?
+ wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit21ed7a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Carols & Midnight Mass at St. Agnes
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Caroling from 11:30PM\; Mass begins 12:00AM.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec
+  20\, 2026\, page 3. https://stagnescharlestonwv.org/download/december-2
+ 0-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit7a5907-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Agnes
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Dec 20\, 2026\, page 3. https://stagnescharleston
+ wv.org/download/december-20-2026/?wpdmdl=4517&refresh=6b255770a0ee017976
+ 09328\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lita3448d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at St. Agnes
+DTSTART;TZID=America/New_York:20261226T113000
+DTEND;TZID=America/New_York:20261226T123000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Rosary before Solemn Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 
+ 3. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=451
+ 7&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit5fb971-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemn Mass St. Stephen at St. Agnes
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T130000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Solemn Mass\, Feast of St. Stephen.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 202
+ 6\, page 3. https://stagnescharlestonwv.org/download/december-20-2026/?w
+ pdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-feld7598d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Night at St. Agnes
+DTSTART;TZID=America/New_York:20261226T183000
+DTEND;TZID=America/New_York:20261226T193000
+LOCATION:Parish Office\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Monthly gathering for men 21 and older.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\,
+  2026\, page 3. https://stagnescharlestonwv.org/download/december-20-202
+ 6/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-fele6baa0-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Night at St. Agnes
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T190000
+LOCATION:Rectory\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Monthly gathering for women 21 and older.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20
+ \, 2026\, page 3. https://stagnescharlestonwv.org/download/december-20-2
+ 026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-litc0e137-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemn Mass Mary Mother of God at St. Agnes
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=4
+ 517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit211afa-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemn Mass Mary Mother of God at St. Agnes
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=4
+ 517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit375957-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemn Mass Mary Mother of God at St. Agnes
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=4
+ 517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-ado6d5306-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Adoration at St. Agnes
+DTSTART;TZID=America/New_York:20270102T103000
+DTEND;TZID=America/New_York:20270102T110000
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:First Saturday\; directed to youngest members.\nSource: St. A
+ gnes family bulletin\, Dec 20\, 2026\, page 7. https://stagnescharleston
+ wv.org/download/december-20-2026/?wpdmdl=4517&refresh=6b255770a0ee017976
+ 09328\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-felf4f15d-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ladies' Guild
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T190000
+LOCATION:IHOP\, Kanawha City
+DESCRIPTION:Optional game\; bring $5-$10 wrapped gift.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 2
+ 0\, 2026\, page 7. https://stagnescharlestonwv.org/download/december-20-
+ 2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-eve145ae5-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Snow Tubing
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T100000
+LOCATION:Winterplace
+DESCRIPTION:Parish snow tubing outing.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 
+ 3. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=451
+ 7&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit6f3304-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Agnes Feast Day Solemn Mass at St. Agnes
+DTSTART;TZID=America/New_York:20270121T170000
+DTEND;TZID=America/New_York:20270121T180000
+LOCATION:St. Agnes Campus\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Patronal feast with procession of St. Agnes statue.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Agnes family bulleti
+ n\, Dec 20\, 2026\, page 5. https://stagnescharlestonwv.org/download/dec
+ ember-20-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-felf372af-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Agnes Feast Day Party at St. Agnes
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+LOCATION:St. Agnes Campus\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Dinner\, theatrical depiction\, St. Agnes Sword Challenge.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Agnes family 
+ bulletin\, Dec 20\, 2026\, page 5. https://stagnescharlestonwv.org/downl
+ oad/december-20-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-conc05ef2-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Agnes
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Before weekday Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ St. Agnes family bulletin\, Dec 20\, 2026\, page 3. https://stagnescharl
+ estonwv.org/download/december-20-2026/?wpdmdl=4517&refresh=6b255770a0ee0
+ 1797609328\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-evefbd223-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parish Bible Study at St. Agnes
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Parish Office\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Bible study for all ages\; bring your Bible.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec
+  20\, 2026\, page 7. https://stagnescharlestonwv.org/download/december-2
+ 0-2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-con2d4828-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Agnes
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T164500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Agnes family bulletin\, Dec 2
+ 0\, 2026\, page 1. https://stagnescharlestonwv.org/download/december-20-
+ 2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-adof6cea4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. Agnes
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Weekly adoration.\nSource: St. Agnes family bulletin\, Dec 20
+ \, 2026\, page 1. https://stagnescharlestonwv.org/download/december-20-2
+ 026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-youb2ef7f-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Young Adult Bible Study at St. Agnes
+DTSTART;TZID=America/New_York:20261224T184500
+DTEND;TZID=America/New_York:20261224T194500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Agnes Office\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:For young adults in their 20s and 30s.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 
+ 2026\, page 7. https://stagnescharlestonwv.org/download/december-20-2026
+ /?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-con426e9b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Agnes
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Friday morning confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, p
+ age 3. https://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl
+ =4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-lit9fc10c-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at St. Agnes
+DTSTART;TZID=America/New_York:20261225T150000
+DTEND;TZID=America/New_York:20261225T160000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:Main Body of Church\, St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Reverential silence before and after.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2
+ 026\, page 7. https://stagnescharlestonwv.org/download/december-20-2026/
+ ?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-con0071e6-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Agnes
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Agnes family bulletin\, Dec 2
+ 0\, 2026\, page 1. https://stagnescharlestonwv.org/download/december-20-
+ 2026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-ado0af32f-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. Agnes
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Weekly adoration.\nSource: St. Agnes family bulletin\, Dec 20
+ \, 2026\, page 1. https://stagnescharlestonwv.org/download/december-20-2
+ 026/?wpdmdl=4517&refresh=6b255770a0ee01797609328\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-1-felf46c3d-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Community Breakfast at St. Agnes
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T130000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Charleston\, OH
+DESCRIPTION:Sunday community breakfast.\nListed on this weekday in more t
+ han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 3. htt
+ ps://stagnescharlestonwv.org/download/december-20-2026/?wpdmdl=4517&refr
+ esh=6b255770a0ee01797609328\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+END:VCALENDAR

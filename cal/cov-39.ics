@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Patrick (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-39-eve17c867-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Concert at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
+ Taylor Mill\, OH
+DESCRIPTION:Concert begins before Children's Mass.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\
+ , 2026\, page 3. https://stpat.church/Portals/0/SiteFiles/News/Bulletins
+ /Bulletin_12202026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit3f2492-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Children's Christmas Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Children's Choir sings.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3
+ . https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202
+ 026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lita5bfd7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Late Night Christmas Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Music begins 8:30 PM.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-litffbe5e-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202026.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lite334e3-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Feast of Holy Family Vigil Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T173000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Feast of Holy Family.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit5dc4bc-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Feast of Holy Family Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T093000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Feast of Holy Family.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit0cf1ff-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Feast of Holy Family Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T120000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Feast of Holy Family.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit2427d6-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of Mary\, Holy Mother of God at St. Patrick Church and Shri
+ ne
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3
+ . https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202
+ 026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-litef4970-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Holy Mother of God Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3
+ . https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202
+ 026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-litd47d34-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Epiphany Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit5dd7b9-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany of the Lord Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit5780c8-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany of the Lord Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 3. 
+ https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1220202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-you58501f-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:CCD First Class of 2027 at St. Patrick Church and Shrine
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
+ Taylor Mill\, OH
+DESCRIPTION:First class for the new year.\nNo time printed.\nSource: St. 
+ Patrick family bulletin\, Dec 20\, 2026\, page 1. https://stpat.church/P
+ ortals/0/SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-eve59bfbd-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sons of St. Joseph Men's Group Join Us at St. Patrick Church and 
+ Shrine
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
+ Taylor Mill\, OH
+DESCRIPTION:Men of the parish invited to join.\nNo time printed.\nSource:
+  St. Patrick family bulletin\, Dec 20\, 2026\, page 2. https://stpat.chu
+ rch/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-you485dd3-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation Retreat at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T130000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Confirmation retreat.\nSource: St. Patrick family bulletin\, 
+ Dec 20\, 2026\, page 1. https://stpat.church/Portals/0/SiteFiles/News/Bu
+ lletins/Bulletin_12202026.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-lit3308c1-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:5Th Grade Hosts Mass at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T093000
+LOCATION:Church\, St. Patrick Church and Shrine\, St. Patrick Church and 
+ Shrine\, Taylor Mill\, OH
+DESCRIPTION:Fifth grade hosts 8:30 AM Mass.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\
+ , page 1. https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bullet
+ in_12202026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-youb13845-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:High School Youth Group at St. Patrick Church and Shrine
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:House Behind Father's House\, St. Patrick Church and Shrine\, St
+ . Patrick Church and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Meets during CCD time\; grades 9-12.\nNo time printed.\nSourc
+ e: St. Patrick family bulletin\, Dec 20\, 2026\, page 1. https://stpat.c
+ hurch/Portals/0/SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-cona989b9-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation/Confession at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T130000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church Cry Room\, St. Patrick Church and Shrine\, St. Patrick Ch
+ urch and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Also available by appointment with Fr. Jeff.\nSource: St. Pat
+ rick family bulletin\, Dec 20\, 2026\, page 1. https://stpat.church/Port
+ als/0/SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-evefc6a37-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Preparation Class at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T110000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
+ Taylor Mill\, OH
+DESCRIPTION:Contact parish office for baptism date.\nSource: St. Patrick 
+ family bulletin\, Dec 20\, 2026\, page 1. https://stpat.church/Portals/0
+ /SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-eve1b6e65-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Grief Support Group at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270323T045959Z
+LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
+  Church and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Sessions explore mourning through scripture and prayer.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Patrick family b
+ ulletin\, Dec 20\, 2026\, page 2. https://stpat.church/Portals/0/SiteFil
+ es/News/Bulletins/Bulletin_12202026.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-evea7b402-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ladies Altar Society at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270323T045959Z
+LOCATION:Parish Hall\, St. Patrick Church and Shrine\, St. Patrick Church
+  and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Care for altar\, vestments\, linens\, candles.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Patrick family bulletin\,
+  Dec 20\, 2026\, page 2. https://stpat.church/Portals/0/SiteFiles/News/B
+ ulletins/Bulletin_12202026.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-eve845f14-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Prayer Group at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270323T045959Z
+LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
+  Church and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Sons of St. Joseph\; Rise and Act.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 20
+ 26\, page 2. https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bul
+ letin_12202026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-youb2e67b-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Young Adult Group at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261230T194500
+DTEND;TZID=America/New_York:20261230T204500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
+  Church and Shrine\, Taylor Mill\, OH
+DESCRIPTION:Weekly young adult meeting.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://stpat.church/Portals/0/SiteFiles/News/Bulletins/Bulletin_1
+ 2202026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-39-fel9979d1-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee and Donuts at St. Patrick Church and Shrine
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270322
+LOCATION:Church Hall\, St. Patrick Church and Shrine\, St. Patrick Church
+  and Shrine\, Taylor Mill\, OH
+DESCRIPTION:After 11:00 Mass\, usually.\nNo time printed.\nSource: St. Pa
+ trick family bulletin\, Dec 20\, 2026\, page 2. https://stpat.church/Por
+ tals/0/SiteFiles/News/Bulletins/Bulletin_12202026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

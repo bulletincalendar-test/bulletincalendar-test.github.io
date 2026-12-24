@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Rosary\, St. Marys (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-2-lit332c01-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Mother of God Vigil Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Vigil Mass\, Holy Mother of God Solemnity.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec
+  27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/1
+ 085/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-lit7e6f6e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Mother of God Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 27\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1085/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-litc93414-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Friday Vigil Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:First Friday vigil Mass by Fr. Prashanth.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 
+ 27\, 2026\, page 5. https://container.parishesonline.com/bulletins/14/10
+ 85/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-con2ee397-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Friday Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T193000
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Confession before First Friday vigil Mass.\nEnd time not prin
+ ted\, so it is set to 30 minutes.\nSource: St. Isidore family bulletin\,
+  Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulletins/
+ 14/1085/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-adoa54750-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Friday Adoration at Holy Rosary
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270101T220000
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Overnight adoration until 7:45AM Jan 2\; Runs past midnight\,
+  until 07:45 the next day.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\, page 5. https:
+ //container.parishesonline.com/bulletins/14/1085/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-evee577f2-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Fellowship Lectio Divina at Holy Rosary
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Lectio Divina after Saturday 8AM Mass.\nNo time printed.\nSou
+ rce: St. Isidore family bulletin\, Dec 27\, 2026\, page 5. https://conta
+ iner.parishesonline.com/bulletins/14/1085/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eve1c7cbb-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Fellowship Lectio Divina at Holy Rosary
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Lectio Divina after Saturday 8AM Mass.\nNo time printed.\nSou
+ rce: St. Isidore family bulletin\, Dec 27\, 2026\, page 5. https://conta
+ iner.parishesonline.com/bulletins/14/1085/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eveeae028-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Diaper Drive
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Isidore Family of Parishes
+DESCRIPTION:Diapers for Choosing Life and Agape\; through Jan 24.\nNo tim
+ e printed.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\, page 4
+ . https://container.parishesonline.com/bulletins/14/1085/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eve4db523-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reverse Raffle Final Drawing at Holy Rosary
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Last three tickets drawn.\nNo time printed.\nSource: St. Isid
+ ore family bulletin\, Dec 27\, 2026\, page 5. https://container.parishes
+ online.com/bulletins/14/1085/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eveae295c-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary Walk
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:Mercer County Courthouse\, South Side
+DESCRIPTION:Prayer walk every first Friday.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\
+ , page 5. https://container.parishesonline.com/bulletins/14/1085/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eve9c8418-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Patriotic Rosary at Holy Rosary
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
+LOCATION:Holy Rosary Church\, Holy Rosary\, 511 E Spring St\, St Marys\, 
+ OH 45885
+DESCRIPTION:Patriotic Rosary\, 1st and 3rd Mondays.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 27
+ \, 2026\, page 5. https://container.parishesonline.com/bulletins/14/1085
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-2-eve91f46e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Disciples Radiate Christ at Holy Rosary
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T140000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270129T045959Z
+LOCATION:Holy Rosary\, 511 E Spring St\, St Marys\, OH 45885
+DESCRIPTION:Disciples Radiate Christ session.\nListed on this weekday in 
+ more than one week\, so shown weekly.\nSource: St. Isidore family bullet
+ in\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bullet
+ ins/14/1085/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

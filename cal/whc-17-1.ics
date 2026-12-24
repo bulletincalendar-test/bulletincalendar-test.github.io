@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Catherine of Siena\, Ronceverte (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-17-litf4783e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass of the Nativity at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
+ H
+DESCRIPTION:Christmas Eve Mass\; holy day of obligation.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bul
+ letin\, Dec 20\, 2026\, page 4. http://stcharlesborromeowv.org/download/
+ bulletin-12-20-26/?wpdmdl=561&refresh=6b2302ff12d881797456639\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-lit922e5e-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
+ H
+DESCRIPTION:New Year's Eve Mass\; holy day of obligation.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bu
+ lletin\, Dec 20\, 2026\, page 4. http://stcharlesborromeowv.org/download
+ /bulletin-12-20-26/?wpdmdl=561&refresh=6b2302ff12d881797456639\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-eve3e5e2d-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saint Catherine Finance Council Meeting at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270121T184500
+DTEND;TZID=America/New_York:20270121T194500
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Dec 20\, 2026\, page 2. http://stcharl
+ esborromeowv.org/download/bulletin-12-20-26/?wpdmdl=561&refresh=6b2302ff
+ 12d881797456639\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-eve467bb9-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saint Catherine Pastoral Council Meeting at St. Catherine of Sien
+ a
+DTSTART;TZID=America/New_York:20270121T184500
+DTEND;TZID=America/New_York:20270121T194500
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Dec 20\, 2026\, page 2. http://stcharl
+ esborromeowv.org/download/bulletin-12-20-26/?wpdmdl=561&refresh=6b2302ff
+ 12d881797456639\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-con48c49b-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261227T121500
+DTEND;TZID=America/New_York:20261227T124500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
+ H
+DESCRIPTION:Sunday confessions before 11am Mass.\nListed on this weekday 
+ in more than one week\, so shown weekly.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: St. Charles Borromeo family bulletin\, Dec
+  20\, 2026\, page 3. http://stcharlesborromeowv.org/download/bulletin-12
+ -20-26/?wpdmdl=561&refresh=6b2302ff12d881797456639\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-17-eve128dc6-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Officers Meeting
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T160000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Next officers meeting.\nListed on this weekday in more than o
+ ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, page 
+ 2. http://stcharlesborromeowv.org/download/bulletin-12-20-26/?wpdmdl=561
+ &refresh=6b2302ff12d881797456639\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+END:VCALENDAR

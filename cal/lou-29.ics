@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guardian Angels (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-29-con33ae65-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Guardian Angels
+DTSTART;TZID=America/New_York:20261224T113000
+DTEND;TZID=America/New_York:20261224T115000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270323T045959Z
+LOCATION:Guardian Angels\, Guardian Angels\, Louisville\, OH
+DESCRIPTION:Regular weekly confession times.\nSource: Guardian Angels fam
+ ily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=%2B3ectq7dpUfOT899Fa%2F190WGUM8Qf0aPx3XjarxpbeMl
+ W9%2BE85W3J9jL1EJ5WGWgztQvx6NUUFP0NNxjdBVfGlrqU8KLFhT9kKu%2FYy8nJxY%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-29-con674bef-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Guardian Angels
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T175000
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270323T045959Z
+LOCATION:Guardian Angels\, Guardian Angels\, Louisville\, OH
+DESCRIPTION:Regular weekly confession times.\nSource: Guardian Angels fam
+ ily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.co
+ m/download.php?bulletin=%2B3ectq7dpUfOT899Fa%2F190WGUM8Qf0aPx3XjarxpbeMl
+ W9%2BE85W3J9jL1EJ5WGWgztQvx6NUUFP0NNxjdBVfGlrqU8KLFhT9kKu%2FYy8nJxY%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-29-con4a963d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Guardian Angels
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T082000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Guardian Angels\, Guardian Angels\, Louisville\, OH
+DESCRIPTION:Regular Saturday confession times.\nSource: Guardian Angels f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=%2B3ectq7dpUfOT899Fa%2F190WGUM8Qf0aPx3Xjarxpbe
+ MlW9%2BE85W3J9jL1EJ5WGWgztQvx6NUUFP0NNxjdBVfGlrqU8KLFhT9kKu%2FYy8nJxY%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-29-conc645a5-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Guardian Angels
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Guardian Angels\, Guardian Angels\, Louisville\, OH
+DESCRIPTION:Regular Saturday confession times.\nSource: Guardian Angels f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=%2B3ectq7dpUfOT899Fa%2F190WGUM8Qf0aPx3Xjarxpbe
+ MlW9%2BE85W3J9jL1EJ5WGWgztQvx6NUUFP0NNxjdBVfGlrqU8KLFhT9kKu%2FYy8nJxY%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Immaculate Heart of Mary\, Cuyahoga Falls (Bulletin to Calen
+ dar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-23-lit6e8206-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Children's Mass (Christmas Eve) at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06u
+ 9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-lit0589b3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06u
+ 9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-lite35efa-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06u
+ 9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-litbf2074-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06u
+ 9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-lit8889e9-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bulletin\, D
+ ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06u9QLUo
+ azBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-evefcb2f9-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Retirement Mass for Jeff Mills at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20270117T100000
+DTEND;TZID=America/New_York:20270117T110000
+LOCATION:PCC\, Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuya
+ hoga Falls\, OH
+DESCRIPTION:Reception to follow in the PCC.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls fa
+ mily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.c
+ om/download.php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhI
+ NL6ACuehp06u9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-deaff4707-20270215@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Acme Fresh Market Receipts Deadline at Immaculate Heart of Mary
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Save receipts dated Aug 1\, 2026 to Feb 15\, 2027.\nNo time p
+ rinted.\nSource: Immaculate Heart of Mary\, Cuyahoga Falls family bullet
+ in\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download
+ .php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY19MRrhOQXOxhCxrglo9WhINL6ACuehp06
+ u9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJKWwpyAsTlKU%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-cona8a594-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation (Confession) at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: Immaculate Heart of Mar
+ y\, Cuyahoga Falls family bulletin\, Dec 20\, 2026\, page 1. https://bul
+ letins.discovermass.com/download.php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY1
+ 9MRrhOQXOxhCxrglo9WhINL6ACuehp06u9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJ
+ KWwpyAsTlKU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-23-adocbdaed-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration of the Blessed Sacrament at Immaculate Heart of Mary
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
+ alls\, OH
+DESCRIPTION:Regular Wednesday adoration.\nSource: Immaculate Heart of Mar
+ y\, Cuyahoga Falls family bulletin\, Dec 20\, 2026\, page 1. https://bul
+ letins.discovermass.com/download.php?bulletin=gizOEWeZ5WJJeOMKLygumYTLY1
+ 9MRrhOQXOxhCxrglo9WhINL6ACuehp06u9QLUoazBLFSqjUZ6OdJixm58v%2BPRlhBYXYrxJ
+ KWwpyAsTlKU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

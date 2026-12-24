@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Charles Borromeo (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-43-lit09166b-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass – Children's Choir at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Prelude starts 3:40 pm.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026
+ \, page 4. https://bulletins.discovermass.com/download.php?bulletin=qCLS
+ NsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H
+ 4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-litf24785-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass – Candlelight at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Prelude starts 6:30 pm.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026
+ \, page 4. https://bulletins.discovermass.com/download.php?bulletin=qCLS
+ NsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H
+ 4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-lit7584e7-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Prelude starts 10:00 am.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 202
+ 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=qCL
+ SNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2
+ H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-lit2898d3-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass in Kreyòl at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261225T150000
+DTEND;TZID=America/New_York:20261225T160000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ harles Borromeo family bulletin\, Dec 20\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=qCLSNsegwThUMSdtYABjd8Z11kCAm
+ sJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF
+ 3bVeKAn1uI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-con0ef2f5-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Before Saturday evening Mass.\nStart time worked out from the
+  Mass time printed.\nSource: St. Charles Borromeo family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=qCLSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDO
+ L7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-lit08201f-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 202
+ 6\, page 5. https://bulletins.discovermass.com/download.php?bulletin=qCL
+ SNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2
+ H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-deacd7af7-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Visitation Campaign Deadline at St. Charles Borromeo
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Goal $100\,000\; $3\,530.41 remaining.\nNo time printed.\nSou
+ rce: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, page 9. http
+ s://bulletins.discovermass.com/download.php?bulletin=qCLSNsegwThUMSdtYAB
+ jd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2F
+ jdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-lite09916-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
+DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 202
+ 6\, page 5. https://bulletins.discovermass.com/download.php?bulletin=qCL
+ SNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2
+ H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:SEEK (Jan 1-5\, 2027)
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Charles Borromeo Family of Parishes
+DESCRIPTION:Register via QR code or seek.focus.org.\nNo time printed.\nSo
+ urce: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, page 5. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=qCLSNsegwThUMSdtYA
+ Bjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2
+ FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-eve3efb7a-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Walking with Purpose Bible Study at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Charles Church Basement\, St. Charles Borromeo\, St. Charles
+  Borromeo\, Lima\, OH
+DESCRIPTION:Fearless and Free study\, video "Chosen".\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bullet
+ in\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/download
+ .php?bulletin=qCLSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8AD
+ LYHVZplDOL7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-43-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men of Ohio Catholic Men's Retreat
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Spiritual Center at Maria Stein\, 2365 St. John's Rd.\, Maria St
+ ein\, OH 45860
+DESCRIPTION:Jan 22-24\; leader Deacon Art Miller\; register online.\nNo t
+ ime printed.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 20
+ 26\, page 9. https://bulletins.discovermass.com/download.php?bulletin=qC
+ LSNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP
+ 2H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+END:VCALENDAR

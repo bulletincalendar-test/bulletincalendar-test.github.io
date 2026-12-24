@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Helen (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-103-liteac6f8-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Helen
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Children's Mass with Gospel play.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026\
+ , page 2. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-litc570f6-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Helen
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:10:00 p.m. Christmas Eve Mass.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026\, p
+ age 2. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-lite2596f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Helen
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:No evening Mass on Christmas Day.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026\
+ , page 2. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-lit21fe5f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Helen
+DTSTART;TZID=America/New_York:20261225T111500
+DTEND;TZID=America/New_York:20261225T121500
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:No evening Mass on Christmas Day.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026\
+ , page 2. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-felb15f42-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee & Donuts at St. Helen
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:After all morning Masses.\nNo time printed.\nSource: St. Hele
+ n family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/
+ 40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-you4fd059-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Girls & Guys Night at St. Helen
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T210000
+LOCATION:GYM/LTC\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Girls and guys night.\nSource: St. Helen family bulletin\, De
+ c 20\, 2026\, page 3. https://files.ecatholic.com/40500/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-dea96ddac-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Year-End Donation Deadline at St. Helen
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Church Office\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:2026-dated checks due by noon.\nNo time printed.\nSource: St.
+  Helen family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic
+ .com/40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-lit482413-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass at St. Helen
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026\, page 4. htt
+ ps://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-lit65bafa-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass at St. Helen
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:No evening Mass on New Year's Day.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026
+ \, page 4. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-lite77b3d-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass at St. Helen
+DTSTART;TZID=America/New_York:20270101T111500
+DTEND;TZID=America/New_York:20270101T121500
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:No evening Mass on New Year's Day.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Helen family bulletin\, Dec 20\, 2026
+ \, page 4. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-eve65eb8f-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Praise & Worship at St. Helen
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T203000
+LOCATION:St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Praise\, worship\, and Eucharistic Adoration.\nSource: St. He
+ len family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.co
+ m/40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-dea3fe49a-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parish Library Advent Program Deadline at St. Helen
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Parish Library\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Return calendar after 11:15 a.m. Mass.\nNo time printed.\nSou
+ rce: St. Helen family bulletin\, Dec 20\, 2026\, page 5. https://files.e
+ catholic.com/40500/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-you1d964b-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Middle School Youth Conference
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Center for Pastoral Leadership
+DESCRIPTION:6th-8th graders\, $30 per student.\nNo time printed.\nSource:
+  St. Helen family bulletin\, Dec 20\, 2026\, page 5. https://files.ecath
+ olic.com/40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-evef7c45f-20270213@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Retreat
+DTSTART;TZID=America/New_York:20270213T080000
+DTEND;TZID=America/New_York:20270213T143000
+LOCATION:St. Mary\, Chardon
+DESCRIPTION:One-day men's retreat\, freewill offering $15.\nSource: St. H
+ elen family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.c
+ om/40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-eve260fc1-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Bible Study at St. Helen
+DTSTART;TZID=America/New_York:20261228T173000
+DTEND;TZID=America/New_York:20261228T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Bride's Room\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:All women welcome.\nSource: St. Helen family bulletin\, Dec 2
+ 0\, 2026\, page 3. https://files.ecatholic.com/40500/bulletins/20261220.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-eve6f241a-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Bible Study at St. Helen
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Bride's Room\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:All men welcome.\nSource: St. Helen family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/40500/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-con5db2d4-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Helen
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:CH\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Also Sundays before Mass by request.\nSource: St. Helen famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/40500/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-ado23349c-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Helen
+DTSTART;TZID=America/New_York:20261229T073000
+DTEND;TZID=America/New_York:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270204T045959Z
+LOCATION:Adoration Chapel\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Advent/Winter Adoration campaign through Feb 3.\nSource: St. 
+ Helen family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.
+ com/40500/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-evedb350a-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cross Training at St. Helen
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:5Th GR CLRM\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Cross training for friends and families.\nSource: St. Helen f
+ amily bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/405
+ 00/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-youb1c9de-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Dance Ministry at St. Helen
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+LOCATION:LTC\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Dance ministry.\nListed on this weekday in more than one week
+ \, so shown weekly.\nSource: St. Helen family bulletin\, Dec 20\, 2026\,
+  page 3. https://files.ecatholic.com/40500/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-103-eve715fed-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Collective Grace at St. Helen
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:CH\, St. Helen\, St. Helen\, Newbury\, OH
+DESCRIPTION:Collective Grace gathering.\nListed on this weekday in more t
+ han one week\, so shown weekly.\nSource: St. Helen family bulletin\, Dec
+  20\, 2026\, page 3. https://files.ecatholic.com/40500/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Cecilia (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-13-litb34809-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Cecilia
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR5%2F
+ xrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYh
+ LmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-litb13990-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Cecilia
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR5%2F
+ xrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYh
+ LmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-lit5de9c8-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Cecilia
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR5%2F
+ xrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYh
+ LmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-litd2763e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Cecilia
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR
+ 5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7m
+ lAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-lit29a1e6-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Cecilia
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR
+ 5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7m
+ lAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-evedb077a-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Night at the Races at St. Cecilia
+DTSTART;TZID=America/New_York:20270123T180000
+DTEND;TZID=America/New_York:20270123T190000
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Must be 21+. Tickets at Nie's Pharmacy\; first race 7:00 PM.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia fam
+ ily bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.co
+ m/download.php?bulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz
+ 8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-ado108b92-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Cecilia
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:After daily Mass until Benediction.\nNo time printed.\nSource
+ : St. Cecilia family bulletin\, Dec 20\, 2026\, page 1. https://bulletin
+ s.discovermass.com/download.php?bulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfY
+ beVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoept
+ DjkhYo%2FE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-cona4449d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at St. Cecilia
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Saturday confession.\nSource: St. Cecilia family bulletin\, D
+ ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
+ ulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2Fqq
+ feVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-con67cd4d-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Tuesday confession.\nSource: St. Cecilia family bulletin\, De
+ c 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bu
+ lletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2Fqqf
+ eVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-con89ddbe-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at St. Cecilia
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:30 minutes before Sunday Masses.\nNo time printed.\nSource: S
+ t. Cecilia family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.d
+ iscovermass.com/download.php?bulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeV
+ vIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjk
+ hYo%2FE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-lit624156-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Healing Services at St. Cecilia
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Healing service.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 1. https
+ ://bulletins.discovermass.com/download.php?bulletin=a4KY7effgUgwR5%2Fxrs
+ xI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJ
+ waRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-adob93f5c-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Face Devotion at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Weekly prayer for Church leaders and country.\nSource: St. Ce
+ cilia family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discov
+ ermass.com/download.php?bulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh6
+ 0FYMPpGVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2
+ FE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-youbab0ba-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacramental Preparation at St. Cecilia
+DTSTART;TZID=America/New_York:20270110T094500
+DTEND;TZID=America/New_York:20270110T104500
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323T045959Z
+LOCATION:School\, St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:2nd and 8th grade\; parent must attend.\nSource: St. Cecilia 
+ family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass
+ .com/download.php?bulletin=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPp
+ GVz8XxeDtAlawb%2FqqfeVgyUgQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-13-youef8568-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Faith Formation Class at St. Cecilia
+DTSTART;TZID=America/New_York:20270111T174500
+DTEND;TZID=America/New_York:20270111T184500
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270323T045959Z
+LOCATION:Undercroft\, St. Cecilia\, St. Cecilia\, Independence\, OH
+DESCRIPTION:Dinner and time together\, then class.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\
+ , 2026\, page 3. https://bulletins.discovermass.com/download.php?bulleti
+ n=a4KY7effgUgwR5%2FxrsxI5bcb1mGfYbeVvIvh60FYMPpGVz8XxeDtAlawb%2FqqfeVgyU
+ gQ1Ycwpe14A1P7mlAYhLmJwaRuaAPoeptDjkhYo%2FE%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+END:VCALENDAR

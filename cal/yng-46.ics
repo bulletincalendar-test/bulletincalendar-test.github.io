@@ -1,0 +1,353 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph Parish (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-46-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Louis
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\
+ , page 6. https://bulletins.discovermass.com/download.php?bulletin=jHNn%
+ 2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2B
+ qfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-litb61450-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Joseph Maximo
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\
+ , page 6. https://bulletins.discovermass.com/download.php?bulletin=jHNn%
+ 2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2B
+ qfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-lit079d63-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Joseph Parish
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Joseph Parish\, St. Joseph Parish\, Alliance\, OH
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\
+ , page 6. https://bulletins.discovermass.com/download.php?bulletin=jHNn%
+ 2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2B
+ qfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-litc84d5a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+LOCATION:Regina Coeli
+DESCRIPTION:Christmas Eve Vigil Mass\, time changed.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Joseph Parish family bulletin\,
+  Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0
+ BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-lite01a84-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Ann Sebring
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, 
+ page 6. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2B
+ J4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqf
+ z8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-litf62377-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Sacred Heart of Mary
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, 
+ page 6. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2B
+ J4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqf
+ z8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-lit9fbc01-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Vigil Mass
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Regina Coeli
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, 
+ page 9. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2B
+ J4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqf
+ z8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Louis
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, 
+ page 9. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2B
+ J4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqf
+ z8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-eve4f6731-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Altar & Rosary Meeting
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Joseph Maximo
+DESCRIPTION:Cancelled for today.\nNo time printed.\nSource: St. Joseph Pa
+ rish family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discove
+ rmass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2
+ FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO
+ 0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-eve1bb04c-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany Make and Take at St. Joseph Parish
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph Parish\, St. Joseph Parish\, Alliance\, OH
+DESCRIPTION:Epiphany make and take activity.\nNo time printed.\nSource: S
+ t. Joseph Parish family bulletin\, Dec 20\, 2026\, page 9. https://bulle
+ tins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdI
+ aj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9H
+ zAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-deab50bc5-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pastoral Council Member Contact Deadline
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph Maximo Parish Office
+DESCRIPTION:Contact parish office or current council members.\nNo time pr
+ inted.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, page
+  8. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX
+ %2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pY
+ B935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-lit91182b-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Prayer Service for Vocations
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:St. Joseph Maximo
+DESCRIPTION:Prayer service for vocations.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2
+ 026\, page 9. https://bulletins.discovermass.com/download.php?bulletin=j
+ HNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvU
+ D%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-fel0ebf51-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pasta Dinner and Magic Show
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+LOCATION:Regina Coeli
+DESCRIPTION:Supports Catholic Community School.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 
+ 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bull
+ etin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2
+ BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-youf720f4-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth & Young Adult Gathering
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T160000
+LOCATION:Saint Michael Parish Center\, Canfield
+DESCRIPTION:Lunch provided\; Mass at 4:00 pm that day.\nSource: St. Josep
+ h Parish family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.dis
+ covermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYd
+ zT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzd
+ HcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-fel333ffb-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Euchre Resumes
+DTSTART;TZID=America/New_York:20270129T163000
+DTEND;TZID=America/New_York:20270129T173000
+LOCATION:St. Isidore at Sacred Heart of Mary Hall
+DESCRIPTION:Doors open 4:30\; no euchre in December.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Joseph Parish family bulletin\,
+  Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.php
+ ?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0
+ BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-felda4f9c-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Chili Cook-Off
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T190000
+LOCATION:Regina Coeli
+DESCRIPTION:Annual chili cook-off\; recipes needed.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Joseph Parish family bulletin\, 
+ Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?
+ bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0B
+ YU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-eve465f75-20270207@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Altar & Rosary Meeting
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Joseph Maximo
+DESCRIPTION:Held after Mass.\nNo time printed.\nSource: St. Joseph Parish
+  family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discovermas
+ s.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2Frem
+ QjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2
+ BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-ado718255-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Joseph Parish
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270323T045959Z
+LOCATION:Dominic Chapel\, St. Joseph Parish\, St. Joseph Parish\, Allianc
+ e\, OH
+DESCRIPTION:Monday 9am through Thursday midnight\; Runs past midnight\, u
+ ntil 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, page 1. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%
+ 2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg
+ 7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-adob5281e-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20261229T073000
+DTEND;TZID=America/New_York:20261229T163000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Louis
+DESCRIPTION:Tuesdays 7:30 am to 4:30 pm.\nSource: St. Joseph Parish famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/
+ download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B
+ 1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtc
+ hMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-ado3f86f8-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:St. Joseph Maximo
+DESCRIPTION:First Fridays.\nSource: St. Joseph Parish family bulletin\, D
+ ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
+ ulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BY
+ U%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-adoc46e7d-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:St. Ann Sebring
+DESCRIPTION:First Fridays.\nSource: St. Joseph Parish family bulletin\, D
+ ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
+ ulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BY
+ U%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-eve0984e6-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bible Study Group at St. Joseph Parish
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Schwartz Center\, St. Joseph Parish\, St. Joseph Parish\, Allian
+ ce\, OH
+DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 20
+ 26\, page 4. https://bulletins.discovermass.com/download.php?bulletin=jH
+ Nn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD
+ %2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-46-fel3702e0-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:December Fellowship Wednesday at St. Joseph Parish
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270128T045959Z
+LOCATION:Schwartz Center\, St. Joseph Parish\, St. Joseph Parish\, Allian
+ ce\, OH
+DESCRIPTION:Bring a snack to share.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph Parish family bulletin\, Dec 20\, 2026\, page 5.
+  https://bulletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2F
+ WQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB93
+ 5bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,425 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SS. Peter and Paul (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-21-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Mary Church
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBY
+ ZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJB
+ EMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit2277ca-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass (Spanish)
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Mary Church
+DESCRIPTION:Mass in Spanish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, page 4
+ . https://bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBYZVK
+ W%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMn
+ VkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit784235-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Mary Church
+DESCRIPTION:Midnight Mass\, Christmas Eve.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\,
+  2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin
+ =gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jd
+ o%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit1bff41-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBY
+ ZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJB
+ EMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit19066e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Late Christmas Eve Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\
+ , page 4. https://bulletins.discovermass.com/download.php?bulletin=gRGbV
+ oVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRL
+ u8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit509fef-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Christmas Day Mass\, incense used.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXs
+ y6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-litf62377-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Mary Church
+DESCRIPTION:Christmas Day Mass\, incense used.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 
+ 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXs
+ y6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit9fbc01-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Vigil Mass
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary Church
+DESCRIPTION:Vigil Mass\, Solemnity of Mary.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\
+ , 2026\, page 4. https://bulletins.discovermass.com/download.php?bulleti
+ n=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6J
+ do%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit927c6a-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Vigil Mass at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Vigil Mass\, Solemnity of Mary.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\
+ , 2026\, page 4. https://bulletins.discovermass.com/download.php?bulleti
+ n=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6J
+ do%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-ado70b2c8-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Holy Hour before New Year's celebration.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\
+ , Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download.ph
+ p?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qR
+ EGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-eve3c64f0-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Celebration
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:Fr. Rieder Auditorium
+DESCRIPTION:Food\, games\, dancing\; families and friends welcome.\nSourc
+ e: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, page 4. https://
+ bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBYZVKW%2FOknG8d
+ USQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZi
+ w8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary Church
+DESCRIPTION:Holy Day Mass\, incense used.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 
+ 2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin=
+ gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo
+ %2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit9718b7-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass (Spanish)
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Mary Church
+DESCRIPTION:Mass in Spanish.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, page 4
+ . https://bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBYZVK
+ W%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMn
+ VkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-eve50983d-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exemplification Degree (Knights of Columbus)
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Council 1014 Hall\, 2817 Theater Ave
+DESCRIPTION:Initiation degree\; practicing Catholic men 18+ welcome.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: SS. Peter and Paul 
+ family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass
+ .com/download.php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VX
+ Yf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-you7f27ec-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Council 1014 Youth Competition
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T143000
+LOCATION:St. Mary Gym
+DESCRIPTION:Ages 9-14\; register by 1pm with birth certificate.\nSource: 
+ SS. Peter and Paul family bulletin\, Dec 20\, 2026\, page 7. https://bul
+ letins.discovermass.com/download.php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQ
+ Iu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8e
+ ELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-ado758bd7-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic Holy Hour
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:St. Francis Convent
+DESCRIPTION:Vocations event before game.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2
+ 026\, page 7. https://bulletins.discovermass.com/download.php?bulletin=g
+ RGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%
+ 2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-lit801ab4-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic Mass for Vocations
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T170000
+LOCATION:St. Francis Convent
+DESCRIPTION:Vocations Mass before game.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 20
+ 26\, page 7. https://bulletins.discovermass.com/download.php?bulletin=gR
+ GbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2
+ BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-you46a41f-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic Game Tip-Off
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Saint Joseph High School\, South Bend
+DESCRIPTION:Priests and seminarians basketball game.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: SS. Peter and Paul family bulletin\
+ , Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qR
+ EGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:March for Life Northeast Indiana
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:Grand Wayne Center
+DESCRIPTION:Pro-life march\; details at ichooselife.org.\nNo time printed
+ .\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 2026\, page 5. 
+ https://bulletins.discovermass.com/download.php?bulletin=gRGbVoVkBYZVKW%
+ 2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVk
+ GlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-you01b12b-20270212@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Emmaus Youth Conference
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:SS. Peter and Paul Family of Parishes
+DESCRIPTION:High schoolers\; Feb 12-14\; Mass\, adoration\, confession.\n
+ No time printed.\nSource: SS. Peter and Paul family bulletin\, Dec 20\, 
+ 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
+ gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw8qREGWiXsy6Jdo
+ %2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-ado3b2413-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T091000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Blessed Sacrament exposed.\nSource: SS. Peter and Paul family
+  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA
+ 9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-adoadda05-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Mary Church
+DESCRIPTION:Blessed Sacrament exposed.\nSource: SS. Peter and Paul family
+  bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA
+ 9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-con875a19-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Mary Church
+DESCRIPTION:Weekly confessions.\nSource: SS. Peter and Paul family bullet
+ in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw
+ 8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-con98d79b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261225T170000
+DTEND;TZID=America/New_York:20261225T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Mary Church
+DESCRIPTION:Weekly confessions.\nSource: SS. Peter and Paul family bullet
+ in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw
+ 8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-con15c3ae-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Mary Church
+DESCRIPTION:Weekly confessions.\nSource: SS. Peter and Paul family bullet
+ in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw
+ 8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-con3029db-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T091500
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Weekly confessions.\nSource: SS. Peter and Paul family bullet
+ in\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw
+ 8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-con3f14ed-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Weekly confessions.\nSource: SS. Peter and Paul family bullet
+ in\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VXYf44LA9OaQCVw
+ 8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-21-confc317c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration and Confession at SS. Peter and Paul
+DTSTART;TZID=America/New_York:20261226T071500
+DTEND;TZID=America/New_York:20261226T074500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:SSPP Church\, SS. Peter and Paul\, SS. Peter and Paul\, Huntingt
+ on\, OH
+DESCRIPTION:Weekly adoration and confession.\nSource: SS. Peter and Paul 
+ family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass
+ .com/download.php?bulletin=gRGbVoVkBYZVKW%2FOknG8dUSQIu84GWm4QAztaowY3VX
+ Yf44LA9OaQCVw8qREGWiXsy6Jdo%2BRLu8yJBEMnVkGlkXCoZiw8eELABHA6Eu%2B4qo%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

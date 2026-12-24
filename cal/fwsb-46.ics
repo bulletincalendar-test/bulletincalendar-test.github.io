@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph\, Roanoke (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-46-lit6a3719-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Christmas Eve Mass at St. Joseph.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, Dec
+  20\, 2026\, page 2. https://irp.cdn-website.com/e866c4b2/files/uploaded
+ /Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-litd6f282-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Catherine
+DESCRIPTION:Christmas Eve Mass at St. Catherine.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, 
+ Dec 20\, 2026\, page 2. https://irp.cdn-website.com/e866c4b2/files/uploa
+ ded/Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-lit9ae8ab-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Christmas Eve Mass at St. Joseph.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, Dec
+  20\, 2026\, page 2. https://irp.cdn-website.com/e866c4b2/files/uploaded
+ /Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-litd43ad5-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 20\, 2026\, p
+ age 2. https://irp.cdn-website.com/e866c4b2/files/uploaded/Buletin+12-20
+ -26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Catherine
+DESCRIPTION:New Year's Eve Mass at St. Catherine.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\,
+  Dec 20\, 2026\, page 4. https://irp.cdn-website.com/e866c4b2/files/uplo
+ aded/Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-lit984399-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 20\, 2026\, 
+ page 4. https://irp.cdn-website.com/e866c4b2/files/uploaded/Buletin+12-2
+ 0-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-eveb72c9d-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Rosary meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 20\, 2026\, page 
+ 4. https://irp.cdn-website.com/e866c4b2/files/uploaded/Buletin+12-20-26.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-fel2090ca-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany Dinner at St. Joseph
+DTSTART;TZID=America/New_York:20270110T163000
+DTEND;TZID=America/New_York:20270110T173000
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Arrive 4:30pm\; dinner served 5pm.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, De
+ c 20\, 2026\, page 4. https://irp.cdn-website.com/e866c4b2/files/uploade
+ d/Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-ado17b708-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:After 8am Mass until 6pm.\nNo time printed.\nSource: St. Jose
+ ph\, Roanoke family bulletin\, Dec 20\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/e866c4b2/files/uploaded/Buletin+12-20-26.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-conb040f9-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 20\, 202
+ 6\, page 1. https://irp.cdn-website.com/e866c4b2/files/uploaded/Buletin+
+ 12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-ado448b8d-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration of the Blessed Sacrament at St. Joseph
+DTSTART;TZID=America/New_York:20270126T083000
+DTEND;TZID=America/New_York:20270126T180000
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270323T045959Z
+LOCATION:St. Joseph\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Fourth Tuesday of the month.\nSource: St. Joseph\, Roanoke fa
+ mily bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/e866
+ c4b2/files/uploaded/Buletin+12-20-26.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-evee818c6-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knit Chicks
+DTSTART;TZID=America/New_York:20261229T130000
+DTEND;TZID=America/New_York:20261229T150000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
+LOCATION:St. Joseph\, Roanoke Family of Parishes
+DESCRIPTION:Knitting session.\nListed on this weekday in more than one we
+ ek\, so shown weekly.\nSource: St. Joseph\, Roanoke family bulletin\, De
+ c 20\, 2026\, page 4. https://irp.cdn-website.com/e866c4b2/files/uploade
+ d/Buletin+12-20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-46-eve4d4b44-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
+LOCATION:St. Joseph Basement\, St. Joseph\, St. Joseph\, Roanoke\, OH
+DESCRIPTION:Knights of Columbus meeting.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Joseph\, Roanoke family bulletin\, Dec 20\, 2026\,
+  page 4. https://irp.cdn-website.com/e866c4b2/files/uploaded/Buletin+12-
+ 20-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

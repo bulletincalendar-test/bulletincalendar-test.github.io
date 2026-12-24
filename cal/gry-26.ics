@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Bridget (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-26-lit9b3ff9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Bridget
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=NPK0P4nJJTR
+ A%2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZYtkZ4W%2Bi8EXbNXNhMzAEV5c0vJi
+ IjgZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-lit82bb32-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass at St. Bridget
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Lectors in attendance by 11:15pm.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=NPK
+ 0P4nJJTRA%2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZYtkZ4W%2Bi8EXbNXNhMzA
+ EV5c0vJiIjgZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-lit15459c-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Bridget
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Christmas morning Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=NPK0P4nJJTRA%
+ 2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZYtkZ4W%2Bi8EXbNXNhMzAEV5c0vJiIj
+ gZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-cone7bd09-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Bridget
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T173000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Regular Monday confessions.\nSource: St. Bridget family bulle
+ tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=NPK0P4nJJTRA%2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZYtk
+ Z4W%2Bi8EXbNXNhMzAEV5c0vJiIjgZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-ado213c18-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Bridget
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
+LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Follows noon Mass\; this week ends 4:30pm.\nNo time printed.\
+ nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 1. https://b
+ ulletins.discovermass.com/download.php?bulletin=NPK0P4nJJTRA%2BUqUD0pF91
+ VafrnsQx10nWywUVXWBpbnceYEPTiZYtkZ4W%2Bi8EXbNXNhMzAEV5c0vJiIjgZPEc3CSwyv
+ lv4RFWQOi0S4a8g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-ado964d69-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Bridget
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270322
+LOCATION:School Chapel\, St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Follows 7:30am Mass\; ends 9:00am this week.\nNo time printed
+ .\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=NPK0P4nJJTRA%2BUqUD0pF
+ 91VafrnsQx10nWywUVXWBpbnceYEPTiZYtkZ4W%2Bi8EXbNXNhMzAEV5c0vJiIjgZPEc3CSw
+ yvlv4RFWQOi0S4a8g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-conecbd8f-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Bridget
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Saturday morning confessions.\nSource: St. Bridget family bul
+ letin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=NPK0P4nJJTRA%2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZY
+ tkZ4W%2Bi8EXbNXNhMzAEV5c0vJiIjgZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-26-ado08f51b-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Bridget
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Bridget\, St. Bridget\, Hobart\, OH
+DESCRIPTION:Saturday morning adoration.\nSource: St. Bridget family bulle
+ tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=NPK0P4nJJTRA%2BUqUD0pF91VafrnsQx10nWywUVXWBpbnceYEPTiZYtk
+ Z4W%2Bi8EXbNXNhMzAEV5c0vJiIjgZPEc3CSwyvlv4RFWQOi0S4a8g%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

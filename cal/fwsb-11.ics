@@ -1,0 +1,247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady of Good Hope (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-11-eve33f8fb-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Divine Mercy Prayers at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T093000
+DTEND;TZID=America/New_York:20261224T103000
+LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
+ yne\, OH
+DESCRIPTION:Prayers in church.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Our Lady of Good Hope family bulletin\, Dec 20\, 2026\, p
+ age 4. https://files.ecatholic.com/38464/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-litbafb54-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Nativity Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Children's Choir\; carols 30 minutes before.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Our Lady of Good Hope family bu
+ lletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38464/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-lit3d4598-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Nativity Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Combined choirs\; carols 30 minutes before.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Our Lady of Good Hope family bul
+ letin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38464/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-lit6ebcd3-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Candlelight Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Gregorian chant with schola\; some carols.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Our Lady of Good Hope family bull
+ etin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38464/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-lit05023b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Nativity of the Lord Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Incense-free\; organ and cantor.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Our Lady of Good Hope family bulletin\, Dec
+  20\, 2026\, page 3. https://files.ecatholic.com/38464/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-eve88ee76-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic 2026
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Saint Joseph High School\, South Bend
+DESCRIPTION:Fort Wayne vs South Bend priests and seminarians basketball.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of Goo
+ d Hope family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic
+ .com/38464/bulletins/20261220.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-litde87d6-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of Mary\, Mother of God Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:With Brass Quintet\; church closes after Mass.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Our Lady of Good Hope family 
+ bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/38464/bul
+ letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-litd4c940-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Incense-free.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Our Lady of Good Hope family bulletin\, Dec 20\, 2026\, page 4
+ . https://files.ecatholic.com/38464/bulletins/20261220.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-eve388fd1-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany Concert at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T190000
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Children's choir\, adult choir\, Mystic Rose Consort.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Our Lady of Good Hope 
+ family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38
+ 464/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-you4a324b-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Girls Grades 6-12 Kickoff
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Elizabeth Ann Seton Parish
+DESCRIPTION:Temporary meeting site\; carpooling provided.\nNo time printe
+ d.\nSource: Our Lady of Good Hope family bulletin\, Dec 20\, 2026\, page
+  10. https://files.ecatholic.com/38464/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-you3c2181-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Fraternus at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Parish Gym\, Our Lady of Good Hope\, Our Lady of Good Hope\, For
+ t Wayne\, OH
+DESCRIPTION:Boys grades 6-12\; kickoff January 14.\nSource: Our Lady of G
+ ood Hope family bulletin\, Dec 20\, 2026\, page 9. https://files.ecathol
+ ic.com/38464/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-eve23cde9-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Church\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
+ yne\, OH
+DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Good Hope family bulletin\, Dec 20\, 2026\, page 4. https://files
+ .ecatholic.com/38464/bulletins/20261220.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-adoe02d5b-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T213000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wayne\, OH
+DESCRIPTION:Tuesday adoration hours.\nSource: Our Lady of Good Hope famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/38464/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-fel522e40-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mahjong at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:Gathering Space\, Our Lady of Good Hope\, Our Lady of Good Hope\
+ , Fort Wayne\, OH
+DESCRIPTION:Open play.\nListed on this weekday in more than one week\, so
+  shown weekly.\nSource: Our Lady of Good Hope family bulletin\, Dec 20\,
+  2026\, page 4. https://files.ecatholic.com/38464/bulletins/20261220.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-eve07e86a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:KoC Bible Timeline at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:Rm 201\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort Wa
+ yne\, OH
+DESCRIPTION:Knights of Columbus Bible study.\nListed on this weekday in m
+ ore than one week\, so shown weekly.\nSource: Our Lady of Good Hope fami
+ ly bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/38464/
+ bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-felcb363f-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Social at Our Lady of Good Hope
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270122T045959Z
+LOCATION:Room 202\, Our Lady of Good Hope\, Our Lady of Good Hope\, Fort 
+ Wayne\, OH
+DESCRIPTION:Council 12417 social.\nListed on this weekday in more than on
+ e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Good Hope family bulletin\, Dec 20\, 2026\, page 
+ 5. https://files.ecatholic.com/38464/bulletins/20261220.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-11-eve73ac93-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Beholding Your King Open House
+DTSTART;TZID=America/New_York:20261230T101500
+DTEND;TZID=America/New_York:20261230T121500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270128T045959Z
+LOCATION:Facilitator's Home
+DESCRIPTION:Women's Bible study open house\; no obligation.\nListed on th
+ is weekday in more than one week\, so shown weekly.\nSource: Our Lady of
+  Good Hope family bulletin\, Dec 20\, 2026\, page 5. https://files.ecath
+ olic.com/38464/bulletins/20261220.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+END:VCALENDAR

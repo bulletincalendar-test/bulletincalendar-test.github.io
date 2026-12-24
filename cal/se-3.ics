@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacred Heart (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-3-lit9fb6c6-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-litb0e9c7-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. Angela Merici
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-lit5fa3e7-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. Michael
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-lit33acdb-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. Michael
+DTSTART;TZID=America/New_York:20270101T091500
+DTEND;TZID=America/New_York:20270101T101500
+LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-litc53573-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. Angela Merici
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-lit43c924-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary Mother of God Mass at St. George
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7x
+ e3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYu
+ x5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve107a02-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Winter Clothing Drive at St. Mary
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T180000
+LOCATION:St. Mary Hall\, St. Mary\, 6647 Van Buren St\, Georgetown\, OH 4
+ 5121
+DESCRIPTION:Donations accepted January 2–17.\nSource: Sacred Heart family
+  bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=MRFQmn%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB
+ 7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:A Knight to Remember
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:The Willow\, Winchester\, Ohio
+DESCRIPTION:St. Michael School gala: dinner\, auction\, dancing.\nNo time
+  printed.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 6
+ . https://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1
+ dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2
+ FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve41367e-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Fasching Dinner
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Sacred Heart Family of Parishes
+DESCRIPTION:Save the date.\nNo time printed.\nSource: Sacred Heart family
+  bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=MRFQmn%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB
+ 7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con41e2d6-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-conba082f-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261229T194500
+DTEND;TZID=America/New_York:20261229T201500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Michael\, 16 N 4th St\, Ripley\, OH 45167
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con96c968-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261230T113000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve16e504-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bingo at St. Angela Merici
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Patrick Daly Hall\, St. Angela Merici\, 130 Stone Alley\, Fa
+ yetteville\, OH 45118
+DESCRIPTION:Weekly bingo.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7xe
+ 3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNYux
+ 5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-felb8e358-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:AFG Meeting
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Martin Hall
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7
+ xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNY
+ ux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-fel63b039-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:N.A. Meeting at St. Michael
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7
+ xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNY
+ ux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-fel6a353c-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:A.A. Meeting at St. Michael
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Mt. Orab Hall\, St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7
+ xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNY
+ ux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-fel2ba025-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Brown Cty. Seniors
+DTSTART;TZID=America/New_York:20261224T100000
+DTEND;TZID=America/New_York:20261224T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Martin Hall
+DESCRIPTION:Weekly seniors group.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1d
+ xP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2F
+ JFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-fel5db1cc-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:A.A. Meeting at St. Michael
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Mt. Orab Hall\, St. Michael\, 220 S High St\, Mt Orab\, OH 45154
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
+ ://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP43b7
+ xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJFKoNY
+ ux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-eve942725-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's S-3 Project at St. George
+DTSTART;TZID=America/New_York:20261226T073000
+DTEND;TZID=America/New_York:20261226T083000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. George\, 509 E State St\, Georgetown\, OH 45121
+DESCRIPTION:Weekly men's group.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=MRFQmn%2Fu4E1dxP
+ 43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT2pCsG2%2FJF
+ KoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con0716ea-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Angela Merici
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con0466a4-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, 6647 Van Buren St\, Georgetown\, OH 45121
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-3-con4ef544-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Angela Merici
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=MRFQm
+ n%2Fu4E1dxP43b7xe3CZqk%2F7yeXDN9BldB2vTvJBrQLB7Exj4PT398JXJuHFVKAY1GbEIT
+ 2pCsG2%2FJFKoNYux5U9w6vuPFciGCVVd6yw%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+END:VCALENDAR

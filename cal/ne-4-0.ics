@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Incarnation\, Centerville (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-4-lite4743a-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at Incarnation
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Vigil Mass celebrated by Fr. Callan.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Our Lady of Light family bulletin\, Dec
+  27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Z
+ v7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lita0c4a6-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Incarnation
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
+ %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
+ aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit5836ed-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Incarnation
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
+ %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
+ aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-fel7730cb-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Fellowship Sunday at Incarnation
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Activity Center\, Incarnation\, 7415 Far Hills Avenue\, C
+ enterville\, OH 45459
+DESCRIPTION:Breakfast snacks after morning Masses.\nNo time printed.\nSou
+ rce: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H7
+ 3q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0
+ sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-conff69d2-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Incarnation
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T123000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Tuesday confession time.\nEnd time not printed\, so it is set
+  to 30 minutes.\nSource: Our Lady of Light family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=3s
+ 2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94A
+ Cy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-conb5a0f9-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Incarnation
+DTSTART;TZID=America/New_York:20270106T123000
+DTEND;TZID=America/New_York:20270106T130000
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Wednesday confession time.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Our Lady of Light family bulletin\, Dec 27\, 
+ 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
+ 3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ9
+ 4ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Hallow Eucharistic Novena
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Family-wide prayer challenge for Christ's peace.\nNo time pri
+ nted.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 
+ 1. https://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGN
+ YVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8
+ ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-dea4c8cec-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bulletin Submission Deadline
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T121500
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Copy-ready emails to bulletin@olldayton.org by noon.\nSource:
+  Our Lady of Light family bulletin\, Dec 27\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1J
+ spYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD
+ 5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OLL Men's Retreat: Rebuild My Church
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Maria Stein Retreat House
+DESCRIPTION:Franciscan spirituality retreat\; commuter registration open.
+ \nNo time printed.\nSource: Our Lady of Light family bulletin\, Dec 27\,
+  2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin
+ =3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ
+ 94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve8bf8cb-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Young Adult Epiphany Ball
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T230000
+LOCATION:Ries Center at St. Peter's
+DESCRIPTION:Dayton Catholic Young Adults\; tickets $20 online.\nSource: O
+ ur Lady of Light family bulletin\, Dec 27\, 2026\, page 8. https://bulle
+ tins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1Jsp
+ Yp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5b
+ P8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evecd7e27-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Alpha Marriage Course
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:7-week course\; $10 per couple.\nNo time printed.\nSource: Ou
+ r Lady of Light family bulletin\, Dec 27\, 2026\, page 7. https://bullet
+ ins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspY
+ p7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP
+ 8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve231c1d-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pre-Summit Dinner with Catching Foxes Hosts
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Dinner and live podcast episode with Q&A.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Our Lady of Light family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6ot
+ HeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Evangelization & Leadership Summit
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Annual summit\; register at olldayton.org.\nNo time printed.\
+ nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2
+ B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaG
+ EFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evefbeb02-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Called & Gifted
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Holy Spirit and gifts session\; $35 materials\; register onli
+ ne.\nNo time printed.\nSource: Our Lady of Light family bulletin\, Dec 2
+ 7\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bulle
+ tin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7
+ oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve42b8fc-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Winter Open House at Incarnation
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Preschool through second grade\; pizza dinner.\nNo time print
+ ed.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 5.
+  https://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYV
+ GT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8Sh
+ WsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve4186ed-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic in Recovery
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Mary of the Assumption
+DESCRIPTION:Addiction support\; contact cirdayton@gmail.com.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Our Lady of Light family bu
+ lletin\, Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/down
+ load.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLn
+ eGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-con928c46-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Incarnation
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Incarnation\, 7415 Far Hills Avenue\, Centerville\, OH 45459
+DESCRIPTION:Saturday confession time.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF
+ 9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qz
+ M8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+END:VCALENDAR

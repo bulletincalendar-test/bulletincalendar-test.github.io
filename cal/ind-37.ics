@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Paul the Apostle (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-37-lit706c94-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Divine Mercy Chaplet at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T160000
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:This Sunday only.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=l6LjES%2Bs
+ qoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEpV20ROgegsp
+ IqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-eve1a6c81-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Choose Life Meeting at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Parish Choose Life meeting.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 
+ 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
+ l6LjES%2BsqoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEp
+ V20ROgegspIqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-lit1aef74-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass (Solemnity of Mary\, Mother of God) at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=l6LjES%2BsqoL
+ 20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEpV20ROgegspIqZ
+ KhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-litda558c-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=l6LjES%2BsqoL
+ 20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEpV20ROgegspIqZ
+ KhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-dea2d0e8f-20270118@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Scholarship Application Deadline at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270118T170000
+DTEND;TZID=America/New_York:20270118T171500
+LOCATION:Pcfoundation.org (Online Only)\, St. Paul the Apostle\, St. Paul
+  the Apostle\, Greencastle\, OH
+DESCRIPTION:Knights of Columbus and Ladies Guild scholarships.\nSource: S
+ t. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=l6LjES%2BsqoL20gVrzvmtMBM
+ tfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEpV20ROgegspIqZKhrjT9nUJ0tD
+ FepV7nQjouvfnY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-con4eae18-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261226T181500
+DTEND;TZID=America/New_York:20261226T184500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Paul the Apostle family bulletin\, Dec 
+ 27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
+ etin=l6LjES%2BsqoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3
+ sCyEpV20ROgegspIqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-con76de91-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T123000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Paul the Apostle family bulletin\, Dec 27
+ \, 2026\, page 1. https://bulletins.discovermass.com/download.php?bullet
+ in=l6LjES%2BsqoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sC
+ yEpV20ROgegspIqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-youa536c2-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Group at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T190000
+RRULE:FREQ=MONTHLY;BYDAY=2SU,3SU;UNTIL=20270323T045959Z
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:Middle and high school.\nSource: St. Paul the Apostle family 
+ bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=l6LjES%2BsqoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HN
+ HpJY1XBex00Wur3sCyEpV20ROgegspIqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-37-evec87489-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA at St. Paul the Apostle
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+EXDATE;TZID=America/New_York:20261224T183000
+EXDATE;TZID=America/New_York:20261231T183000
+LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
+DESCRIPTION:No class Dec 24 and 31.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=l6Lj
+ ES%2BsqoL20gVrzvmtMBMtfWoxjZ0us%2BglEegMrMPZd5HNHpJY1XBex00Wur3sCyEpV20R
+ OgegspIqZKhrjT9nUJ0tDFepV7nQjouvfnY%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+END:VCALENDAR

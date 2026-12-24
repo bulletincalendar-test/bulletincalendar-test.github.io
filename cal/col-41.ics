@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Leo the Great Oratory (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-41-lit86355b-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Nativity Low Mass at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261224T080000
+DTEND;TZID=America/New_York:20261224T090000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Does not fulfill Christmas obligation.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Leo the Great Oratory family bull
+ etin\, Dec 20\, 2026\, page 2. https://www.institute-christ-king.org/ima
+ ges/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-conb33f50-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261224T230000
+DTEND;TZID=America/New_York:20261224T233000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Before Midnight Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
+  St. Leo the Great Oratory family bulletin\, Dec 20\, 2026\, page 3. htt
+ ps://www.institute-christ-king.org/images/columbus/bulletins/2026-12-20.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-evea3ce81-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Carols at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Precedes Midnight Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\,
+  2026\, page 3. https://www.institute-christ-king.org/images/columbus/bu
+ lletins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lite83724-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Preceded by carols at 11:30pm.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Leo the Great Oratory family bulletin\, D
+ ec 20\, 2026\, page 3. https://www.institute-christ-king.org/images/colu
+ mbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lit184606-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Mass of Christmas (Dominus Dicit) at St. Leo the Great Orat
+ ory
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Mass at Dawn.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Leo the Great Oratory family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://www.institute-christ-king.org/images/columbus/bulletins/20
+ 26-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lita64549-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Second Mass of Christmas (Lux Fulgebit) at St. Leo the Great Orat
+ ory
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Mass of the Day.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\, 2026\,
+  page 3. https://www.institute-christ-king.org/images/columbus/bulletins
+ /2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lit916f63-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Third Mass of Christmas (Puer Natus Est) at St. Leo the Great Ora
+ tory
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:No time printed.\nSource: St. Leo the Great Oratory family bu
+ lletin\, Dec 20\, 2026\, page 3. https://www.institute-christ-king.org/i
+ mages/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lit8e20b3-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessing of Wine at St. Leo the Great Oratory
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:After both Masses\; bring your wine.\nNo time printed.\nSourc
+ e: St. Leo the Great Oratory family bulletin\, Dec 20\, 2026\, page 3. h
+ ttps://www.institute-christ-king.org/images/columbus/bulletins/2026-12-2
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-ado474f30-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour & Te Deum at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261231T174500
+DTEND;TZID=America/New_York:20261231T184500
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Plenary indulgence by attending Te Deum.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Leo the Great Oratory family bu
+ lletin\, Dec 20\, 2026\, page 3. https://www.institute-christ-king.org/i
+ mages/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-litf64c9e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Low Mass\, Octave of Christmas at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\,
+  2026\, page 3. https://www.institute-christ-king.org/images/columbus/bu
+ lletins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-litb72462-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:High Mass\, Octave of Christmas at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Veni Creator hymn\; plenary indulgence available.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Leo the Great Oratory 
+ family bulletin\, Dec 20\, 2026\, page 3. https://www.institute-christ-k
+ ing.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-fel416e15-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee & Donut Social at St. Leo the Great Oratory
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:After both Masses\; visitors from SEEK conference.\nNo time p
+ rinted.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\, 20
+ 26\, page 3. https://www.institute-christ-king.org/images/columbus/bulle
+ tins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lit4be92e-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessing of Epiphany Water at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:No Children's Catechism or Choir that day.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Leo the Great Oratory family 
+ bulletin\, Dec 20\, 2026\, page 3. https://www.institute-christ-king.org
+ /images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-litccb52c-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Low Mass\, Epiphany at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270106T070000
+DTEND;TZID=America/New_York:20270106T080000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ eo the Great Oratory family bulletin\, Dec 20\, 2026\, page 3. https://w
+ ww.institute-christ-king.org/images/columbus/bulletins/2026-12-20.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-lit97da04-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:High Mass\, Epiphany at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T130000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ eo the Great Oratory family bulletin\, Dec 20\, 2026\, page 3. https://w
+ ww.institute-christ-king.org/images/columbus/bulletins/2026-12-20.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-felcb05f7-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:CCM Christmas Social at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Confraternity of Christian Mothers.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Leo the Great Oratory family bulleti
+ n\, Dec 20\, 2026\, page 3. https://www.institute-christ-king.org/images
+ /columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-adob4f1e7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261224T174500
+DTEND;TZID=America/New_York:20261224T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular Thursday adoration.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Leo the Great Oratory family bulletin\, Dec 
+ 20\, 2026\, page 1. https://www.institute-christ-king.org/images/columbu
+ s/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-adobcc963-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour of Reparation at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270101T174500
+DTEND;TZID=America/New_York:20270101T184500
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:First Friday adoration.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\,
+  2026\, page 1. https://www.institute-christ-king.org/images/columbus/bu
+ lletins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-ado5ce71d-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exposition & Devotions at St. Leo the Great Oratory
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270322
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Leo the Great Orat
+ ory family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-chri
+ st-king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con28ed7a-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261228T074500
+DTEND;TZID=America/New_York:20261228T081500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con8b5a4d-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T185500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con2cd036-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261230T074500
+DTEND;TZID=America/New_York:20261230T081500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-concae41a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261224T175000
+DTEND;TZID=America/New_York:20261224T184000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con02030b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T115500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con52d3ab-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T085500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con6ccef8-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20270101T175000
+DTEND;TZID=America/New_York:20270101T183000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Additional first Friday confession.\nSource: St. Leo the Grea
+ t Oratory family bulletin\, Dec 20\, 2026\, page 1. https://www.institut
+ e-christ-king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-con6fbde6-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261227T071500
+DTEND;TZID=America/New_York:20261227T075500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular Sunday confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-cond924d0-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T102500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Regular Sunday confession.\nSource: St. Leo the Great Oratory
+  family bulletin\, Dec 20\, 2026\, page 1. https://www.institute-christ-
+ king.org/images/columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-eve66194b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Convert Class at St. Leo the Great Oratory
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270109T045959Z
+LOCATION:Former Convent\, St. Leo the Great Oratory\, St. Leo the Great O
+ ratory\, Columbus\, OH
+DESCRIPTION:For those interested in becoming Catholic.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Leo the Great Oratory family bulleti
+ n\, Dec 20\, 2026\, page 3. https://www.institute-christ-king.org/images
+ /columbus/bulletins/2026-12-20.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-41-evefe7458-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Name Society Holy Hour\, Dinner & Meeting at St. Leo the Gre
+ at Oratory
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:St. Leo the Great Oratory\, St. Leo the Great Oratory\, Columbus
+ \, OH
+DESCRIPTION:Men's confraternity meeting.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Leo the Great Oratory family bulletin\, Dec 20\, 2
+ 026\, page 3. https://www.institute-christ-king.org/images/columbus/bull
+ etins/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

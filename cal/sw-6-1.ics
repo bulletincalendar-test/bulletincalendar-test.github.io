@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. John the Baptist\, Dry Ridge (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-6-lit28ef53-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\, page 4
+ . https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%
+ 20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit96c356-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\, page 4
+ . https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%
+ 20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit64314d-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\, page 4
+ . https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%
+ 20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit17ac51-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\, page 4
+ . https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%
+ 20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit4fcbf2-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at St. John the Baptist
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 202
+ 6\, page 4. https://files.ecatholic.com/34556/documents/2026/12/Blessed%
+ 20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit749293-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Solemnity of Mary at St. John the Baptist
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trin
+ ity%20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel1160f3-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Dine to Donate
+DTSTART;TZID=America/New_York:20270111T110000
+DTEND;TZID=America/New_York:20270111T210000
+LOCATION:Pebble Creek Restaurant
+DESCRIPTION:Mention SJB PTO\; percent of sales donated.\nSource: Blessed 
+ Trinity family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholi
+ c.com/34556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-
+ %20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve07950a-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Preschool and Kindergarten Information Night at St. John the Bapt
+ ist
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Priority registration opens that evening.\nSource: Blessed Tr
+ inity family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.
+ com/34556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-%2
+ 0CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-evebe1042-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:3-Day Silent Retreat for Women (Through Jan. 24\, 1Pm)
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T180000
+LOCATION:Our Lady of the Holy Spirit Center
+DESCRIPTION:Check-in opens 5pm Friday.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 2026\,
+  page 10. https://files.ecatholic.com/34556/documents/2026/12/Blessed%20
+ Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve0f7530-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saturday-Only Silent Retreat Session
+DTSTART;TZID=America/New_York:20270123T080000
+DTEND;TZID=America/New_York:20270123T180000
+LOCATION:Our Lady of the Holy Spirit Center
+DESCRIPTION:Saturday-only session\; $65.\nSource: Blessed Trinity family 
+ bulletin\, Dec 20\, 2026\, page 10. https://files.ecatholic.com/34556/do
+ cuments/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve416993-20270209@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Well: An Evening of Eucharistic Revival at St. John the Bapti
+ st
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T200000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Dr. Christopher West and Mike Mangione.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Blessed Trinity family bulletin\, De
+ c 20\, 2026\, page 7. https://files.ecatholic.com/34556/documents/2026/1
+ 2/Blessed%20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con656f9a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Regular weekly reconciliation.\nSource: Blessed Trinity famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/34556/d
+ ocuments/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con127d9e-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. John the Baptist
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Regular weekly reconciliation.\nSource: Blessed Trinity famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/34556/d
+ ocuments/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel73895c-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:That Man Is You Men's Program at St. John the Baptist
+DTSTART;TZID=America/New_York:20270116T061500
+DTEND;TZID=America/New_York:20270116T074500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Gathering Space\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cin
+ cinnati\, OH 45252
+DESCRIPTION:Breakfast\; starts Jan. 16\; register online.\nSource: Blesse
+ d Trinity family bulletin\, Dec 20\, 2026\, page 9. https://files.ecatho
+ lic.com/34556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%2
+ 0-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eveedd096-20270119@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:She Shall Be Called Woman at St. John the Baptist
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Gathering Space\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cin
+ cinnati\, OH 45252
+DESCRIPTION:Nine weeks\; starts Jan. 19.\nSource: Blessed Trinity family 
+ bulletin\, Dec 20\, 2026\, page 9. https://files.ecatholic.com/34556/doc
+ uments/2026/12/Blessed%20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve9b4694-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Bible Study at St. John the Baptist
+DTSTART;TZID=America/New_York:20261230T091500
+DTEND;TZID=America/New_York:20261230T101500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:SJB Office\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinna
+ ti\, OH 45252
+DESCRIPTION:Wednesday session listed in calendar.\nListed on this weekday
+  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 20\, 20
+ 26\, page 3. https://files.ecatholic.com/34556/documents/2026/12/Blessed
+ %20Trinity%20Cincinnati%2012-20%20-%20CC.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+END:VCALENDAR

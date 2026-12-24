@@ -1,0 +1,401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Francis of Assisi\, Centerville (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-4-lit94748c-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
+ %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
+ aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-litf8160e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT
+ %2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWs
+ aGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-con0d84a9-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
+DESCRIPTION:Wednesday confession time.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Our Lady of Light family bulletin\, Dec 27\, 
+ 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
+ 3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ9
+ 4ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Hallow Eucharistic Novena
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Family-wide prayer challenge for Christ's peace.\nNo time pri
+ nted.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 
+ 1. https://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGN
+ YVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8
+ ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-dea4c8cec-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bulletin Submission Deadline
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T121500
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Copy-ready emails to bulletin@olldayton.org by noon.\nSource:
+  Our Lady of Light family bulletin\, Dec 27\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1J
+ spYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD
+ 5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve7ab6b6-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OLL Prayer Shawl Ministry at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270106T130000
+DTEND;TZID=America/New_York:20270106T143000
+LOCATION:Classroom 2\, St. Francis of Assisi\, 6245 Wilmington Pike\, Day
+ ton\, OH 45459
+DESCRIPTION:Knitters and crocheters welcome\; yarn costs reimbursed.\nSou
+ rce: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H7
+ 3q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0
+ sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve03cc20-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Foundations: What Do Catholics Believe? at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:St. Francis Campus\, St. Francis of Assisi\, 6245 Wilmington Pik
+ e\, Dayton\, OH 45459
+DESCRIPTION:10-week course\; $10 materials\; childcare available.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Our Lady of Light fami
+ ly bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com
+ /download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%
+ 2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OLL Men's Retreat: Rebuild My Church
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Maria Stein Retreat House
+DESCRIPTION:Franciscan spirituality retreat\; commuter registration open.
+ \nNo time printed.\nSource: Our Lady of Light family bulletin\, Dec 27\,
+  2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin
+ =3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ
+ 94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evee57bbd-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:GriefShare: Loss of a Spouse at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+LOCATION:All Saints Room\, St. Francis of Assisi\, 6245 Wilmington Pike\,
+  Dayton\, OH 45459
+DESCRIPTION:$5 donation\; registration required.\nSource: Our Lady of Lig
+ ht family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9
+ RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve8bf8cb-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Young Adult Epiphany Ball
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T230000
+LOCATION:Ries Center at St. Peter's
+DESCRIPTION:Dayton Catholic Young Adults\; tickets $20 online.\nSource: O
+ ur Lady of Light family bulletin\, Dec 27\, 2026\, page 8. https://bulle
+ tins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1Jsp
+ Yp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5b
+ P8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve23e244-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blood Drive at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270111T130000
+DTEND;TZID=America/New_York:20270111T190000
+LOCATION:Friendship Hall\, St. Francis of Assisi\, 6245 Wilmington Pike\,
+  Dayton\, OH 45459
+DESCRIPTION:Register at donorme.com with sponsor code 1379.\nSource: Our 
+ Lady of Light family bulletin\, Dec 27\, 2026\, page 8. https://bulletin
+ s.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7
+ rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8W
+ gbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evecd7e27-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Alpha Marriage Course
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:7-week course\; $10 per couple.\nNo time printed.\nSource: Ou
+ r Lady of Light family bulletin\, Dec 27\, 2026\, page 7. https://bullet
+ ins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspY
+ p7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP
+ 8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-lit0e6388-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Evening Worship in Community at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:Church\, St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\,
+  OH 45459
+DESCRIPTION:Reflective\, spiritually focused\; no 8:30 am Mass that day.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of Lig
+ ht family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discoverm
+ ass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9
+ RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve231c1d-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pre-Summit Dinner with Catching Foxes Hosts
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Dinner and live podcast episode with Q&A.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Our Lady of Light family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6ot
+ HeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Evangelization & Leadership Summit
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Annual summit\; register at olldayton.org.\nNo time printed.\
+ nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2
+ B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaG
+ EFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-fel1b5dc3-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Fellowship Sunday at St. Francis of Assisi
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Friendship Hall\, St. Francis of Assisi\, 6245 Wilmington Pike\,
+  Dayton\, OH 45459
+DESCRIPTION:Donuts and breakfast\; donations support seminarian fund.\nNo
+  time printed.\nSource: Our Lady of Light family bulletin\, Dec 27\, 202
+ 6\, page 8. https://bulletins.discovermass.com/download.php?bulletin=3s2
+ dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94AC
+ y28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-fel256461-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Parishioner Meet & Greet at St. Francis of Assisi
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:All Saints Room\, St. Francis of Assisi\, 6245 Wilmington Pike\,
+  Dayton\, OH 45459
+DESCRIPTION:Coffee and donuts after 11:30 am Mass.\nNo time printed.\nSou
+ rce: Our Lady of Light family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H7
+ 3q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0
+ sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-evefbeb02-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Called & Gifted
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:Our Lady of Light Family of Parishes
+DESCRIPTION:Holy Spirit and gifts session\; $35 materials\; register onli
+ ne.\nNo time printed.\nSource: Our Lady of Light family bulletin\, Dec 2
+ 7\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bulle
+ tin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7
+ oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-ado26a4bd-20270217@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270217T090000
+DTEND;TZID=America/New_York:20270217T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Eucharistic Prayer Room\, St. Francis of Assisi\, 6245 Wilmingto
+ n Pike\, Dayton\, OH 45459
+DESCRIPTION:Begins Feb 17\; at least two adorers per shift.\nSource: Our 
+ Lady of Light family bulletin\, Dec 27\, 2026\, page 9. https://bulletin
+ s.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7
+ rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8W
+ gbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve095c3a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Wild Goose Series on the Holy Spirit at St. Francis of Assisi
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+LOCATION:St. Francis Campus\, St. Francis of Assisi\, 6245 Wilmington Pik
+ e\, Dayton\, OH 45459
+DESCRIPTION:14-week Holy Spirit study with videos and small groups.\nNo t
+ ime printed.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\
+ , page 7. https://bulletins.discovermass.com/download.php?bulletin=3s2dJ
+ GbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy2
+ 8qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve61ae70-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Francis Campus\, St. Francis of Assisi\, 6245 Wilmington Pik
+ e\, Dayton\, OH 45459
+DESCRIPTION:Process for joining the Catholic faith.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Our Lady of Light family bulletin\, 
+ Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.php?
+ bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHe
+ Z3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eveb2c6f4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Divorce Care & Support at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Francis of Assisi Campus\, St. Francis of Assisi\, 6245 Wilm
+ ington Pike\, Dayton\, OH 45459
+DESCRIPTION:Jan 7 to Apr 8\; contact Traci Oxley 937-212-8838.\nSource: O
+ ur Lady of Light family bulletin\, Dec 27\, 2026\, page 4. https://bulle
+ tins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1Jsp
+ Yp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5b
+ P8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve4186ed-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic in Recovery
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Mary of the Assumption
+DESCRIPTION:Addiction support\; contact cirdayton@gmail.com.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Our Lady of Light family bu
+ lletin\, Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/down
+ load.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLn
+ eGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve7932e5-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:GriefShare Grief Recovery Series at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Clare Room\, St. Francis of Assisi\, 6245 Wilmington Pike\, 
+ Dayton\, OH 45459
+DESCRIPTION:13 weeks starting Jan 12\; registration required.\nSource: Ou
+ r Lady of Light family bulletin\, Dec 27\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1JspY
+ p7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5bP
+ 8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-con51ef83-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\, OH 45459
+DESCRIPTION:Saturday confession time.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Our Lady of Light family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=3s2dJGbF
+ 9OGNYVGT%2B9H73q1JspYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qz
+ M8Y8ShWsaGEFa0sVFD5bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-4-eve61b12e-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OLL Book Club: The Calamity Club at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270126T045959Z
+LOCATION:Room 2\, St. Francis of Assisi\, 6245 Wilmington Pike\, Dayton\,
+  OH 45459
+DESCRIPTION:Book discussion\; contact Sharon Poppenhouse 937-694-8955.\nL
+ isted on this weekday in more than one week\, so shown weekly.\nSource: 
+ Our Lady of Light family bulletin\, Dec 27\, 2026\, page 9. https://bull
+ etins.discovermass.com/download.php?bulletin=3s2dJGbF9OGNYVGT%2B9H73q1Js
+ pYp7rWLH70ojPC9RzcuZ3%2FkLneGFR6otHeZ3Zv7oyJ94ACy28qzM8Y8ShWsaGEFa0sVFD5
+ bP8WgbcJgtRM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

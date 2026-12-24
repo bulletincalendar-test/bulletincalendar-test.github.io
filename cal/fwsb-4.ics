@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corpus Christi (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-4-coned81d4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Confessions at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T093000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Extra Christmas confession time.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZ
+ Nav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-con7c5b42-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Confessions at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T153000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Extra Christmas confession time.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZ
+ Nav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit04f8b9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass (Deceased Members of CC) at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=yFgZy5oH
+ 5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHN
+ KyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-eve45413a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Program of Christmas Music at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T203000
+DTEND;TZID=America/New_York:20261224T213000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Precedes 9:00 PM Christmas Eve Mass.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, Dec 20
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZ
+ Nav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit52ca04-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass During the Night at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Christmas Eve Mass\; members of CC.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Corpus Christi family bulletin\, Dec 20\
+ , 2026\, page 2. https://bulletins.discovermass.com/download.php?bulleti
+ n=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZN
+ av56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit8a6c96-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at Dawn at Corpus Christi
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Christmas Day Mass\; deceased priests and religious.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Corpus Christi family b
+ ulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5Nm
+ ACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit23bbcc-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass During the Day at Corpus Christi
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Christmas Day Mass\; special intention.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, Dec
+  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoO
+ hmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-con3ad4b5-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Confessions at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Extra confession time.\nEnd time not printed\, so it is set t
+ o 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=yFgZy5o
+ H5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbH
+ NKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-cona37641-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Confessions at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Extra confession time.\nEnd time not printed\, so it is set t
+ o 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=yFgZy5o
+ H5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbH
+ NKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit5b9f88-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessing of Families at Corpus Christi
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:During Mass\, Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:During Vigil Mass for Feast of Holy Family.\nNo time printed.
+ \nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=yFgZy5oH5A2grK5AkItz
+ jPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uI
+ Hl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit6dc2fb-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessing of Families at Corpus Christi
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:During Mass\, Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:During both Masses for Feast of Holy Family.\nNo time printed
+ .\nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, page 2. http
+ s://bulletins.discovermass.com/download.php?bulletin=yFgZy5oH5A2grK5AkIt
+ zjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3u
+ IHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-deae5bc0e-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:2026 Contribution Deadline at Corpus Christi
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Last day for contributions recorded for 2026.\nNo time printe
+ d.\nSource: Corpus Christi family bulletin\, Dec 20\, 2026\, page 2. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=yFgZy5oH5A2grK5AkI
+ tzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3
+ uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-adob8c317-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Chapel Adoration at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T080000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323T045959Z
+EXDATE;TZID=America/New_York:20261225T080000
+LOCATION:Eucharistic Chapel\, Corpus Christi\, Corpus Christi\, South Ben
+ d\, OH
+DESCRIPTION:Closed Christmas Day\; regular hours resume Saturday.\nSource
+ : Corpus Christi family bulletin\, Dec 20\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpA
+ fnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1O
+ z%2Fqnyu0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-cond37e40-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T173000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270323T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Regular confessions\; others by request.\nEnd time not printe
+ d\, so it is set to 30 minutes.\nSource: Corpus Christi family bulletin\
+ , Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrX
+ aynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-con9e5b2d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 
+ 2026\, page 1. https://bulletins.discovermass.com/download.php?bulletin=
+ yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav
+ 56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-conf3a4b6-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 
+ 2026\, page 1. https://bulletins.discovermass.com/download.php?bulletin=
+ yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav
+ 56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-lit1365a4-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saint Anthony Novena at Corpus Christi
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Held after Tuesday Mass.\nNo time printed.\nSource: Corpus Ch
+ risti family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discov
+ ermass.com/download.php?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo
+ 8z7jzaL1JDi5NmACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-4-eve2d5288-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Sessions at Corpus Christi
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
+DESCRIPTION:Resume Jan 7 for those learning about the faith.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Corpus Christi family bulle
+ tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZ
+ SRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Family\, Ashland (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-8-lit743376-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Holy Family
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfchu
+ rchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-2
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-eve891ec9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Cantata at Holy Family
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Cantata before the 8:00 pm Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Family\, Ashland family bulletin\, Dec
+  13\, 2026\, page 6. https://hfchurchashland.weebly.com/uploads/5/3/5/3/
+ 5353064/hf_church_bulletin_12-13-26.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-lit1eafca-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Holy Family
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfchu
+ rchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-2
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-lita0b217-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass at Holy Family
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Family\, Ashland family bulletin\, Dec 13\, 2026\, page 
+ 6. https://hfchurchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_
+ bulletin_12-13-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-lit998ab9-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Lawrence Mission
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:St. Lawrence Mission\, St. Lawrence Mission\, Greenup\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfchu
+ rchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-2
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-lit1659cf-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Holy Family
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Time not printed in bulletin.\nNo time printed.\nSource: Holy
+  Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfch
+ urchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-
+ 26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-ado9ac142-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration of the Blessed Sacrament at Holy Family
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church\, Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Tuesdays 9:00 am to 4:00 pm.\nSource: Holy Family\, Ashland f
+ amily bulletin\, Dec 13\, 2026\, page 1. https://hfchurchashland.weebly.
+ com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-26.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-con1987de-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Saturdays 3:00 to 3:45 p.m.\nSource: Holy Family\, Ashland fa
+ mily bulletin\, Dec 13\, 2026\, page 1. https://hfchurchashland.weebly.c
+ om/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-26.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-eveeb07e8-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:COR Men's Prayer and Bible Study Group at Holy Family
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270323T045959Z
+LOCATION:Rectory Basement\, Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Prayer\, Bible readings\, video\, fellowship for men.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Holy Family\, Ashland 
+ family bulletin\, Dec 13\, 2026\, page 5. https://hfchurchashland.weebly
+ .com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-26.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-feld85ac5-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Monthly Meeting at Holy Family
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T193000
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270323T045959Z
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Holy Family\, Ashland family bulletin\, Dec 13\, 2026\, pag
+ e 7. https://hfchurchashland.weebly.com/uploads/5/3/5/3/5353064/hf_churc
+ h_bulletin_12-13-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-8-fel128605-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Social Meeting at Holy Family
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T190000
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270323T045959Z
+LOCATION:Holy Family\, Holy Family\, Ashland\, OH
+DESCRIPTION:Social meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Holy Family\, Ashland family bulletin\, Dec 13\, 2026\, page
+  7. https://hfchurchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church
+ _bulletin_12-13-26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

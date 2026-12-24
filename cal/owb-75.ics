@@ -1,0 +1,334 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Spirit (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-75-lit22eb8c-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass of Christmas Eve at Holy Spirit
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Music of the season before Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026
+ \, page 2. https://bulletins.discovermass.com/download.php?bulletin=eP%2
+ BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85
+ f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-lite8e5d2-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass of Christmas Eve at Holy Spirit
+DTSTART;TZID=America/New_York:20261224T223000
+DTEND;TZID=America/New_York:20261224T233000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Music of the season before Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026
+ \, page 2. https://bulletins.discovermass.com/download.php?bulletin=eP%2
+ BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85
+ f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-con537705-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Private Confession with a Priest at Holy Spirit
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Prepare heart for Christmas through confession.\nNo time prin
+ ted.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8Am
+ nECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrc
+ FMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-litd79d79-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass of Christmas Day (English) at Holy Spirit
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-lit50c20b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass of Christmas Day (Burmese) at Holy Spirit
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T123000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve9f86f6-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Burmese Celebration at Holy Spirit
+DTSTART;TZID=America/New_York:20261225T130000
+DTEND;TZID=America/New_York:20261225T140000
+LOCATION:Spirit Hall\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-fel243412-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saturday Al-Anon at Holy Spirit
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T110000
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-lit47d4b1-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pray the Rosary at Holy Spirit
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T093000
+LOCATION:Chapel\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve08a5fe-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:At His Feet Bible Study at Holy Spirit
+DTSTART;TZID=America/New_York:20261227T101500
+DTEND;TZID=America/New_York:20261227T111500
+LOCATION:Chapel\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve809f03-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Choir Sing at Holy Family Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261227T102000
+DTEND;TZID=America/New_York:20261227T112000
+LOCATION:St. Cecilia\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Meet 10:20 AM\; all welcome to sing 11:30 Mass.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Holy Spirit family bulletin\
+ , Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.ph
+ p?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9R
+ dwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve443ca1-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Swahili Celebration at Holy Spirit
+DTSTART;TZID=America/New_York:20261227T153000
+DTEND;TZID=America/New_York:20261227T163000
+LOCATION:Spirit Hall\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-evee87008-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Micronesia Prayer Service at Holy Spirit
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T190000
+LOCATION:Chapel\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-lit14aba7-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-litadc0c4-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass (English) at Holy Spirit
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-litb8404c-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass (Burmese) at Holy Spirit
+DTSTART;TZID=America/New_York:20270101T113000
+DTEND;TZID=America/New_York:20270101T123000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Spirit family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0
+ Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5
+ s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve5d3384-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Business Meeting
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:St. Joseph Catholic Church
+DESCRIPTION:Rosary 5:45 PM\; dinner 6:30 PM.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026
+ \, page 9. https://bulletins.discovermass.com/download.php?bulletin=eP%2
+ BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85
+ f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-eve30b0c3-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Koinonia #31 Retreat at Holy Spirit
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Retreat Feb 5-7\; watch for details.\nNo time printed.\nSourc
+ e: Holy Spirit family bulletin\, Dec 20\, 2026\, page 8. https://bulleti
+ ns.discovermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBy
+ e2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp
+ 43vjq6J5s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-dea71d821-20270214@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baby Bottle Drive Return Deadline at Holy Spirit
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Narthex\, Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Return filled bottles to narthex.\nNo time printed.\nSource: 
+ Holy Spirit family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.
+ discovermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2T
+ iDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43v
+ jq6J5s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-fel30e28e-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Men's Breakfast
+DTSTART;TZID=America/New_York:20261230T060000
+DTEND;TZID=America/New_York:20261230T070000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Teresa's Restaurant\, 509 Gordon Ave
+DESCRIPTION:Reading\, discussion\, prayer\; no RSVP.\nSource: Holy Spirit
+  family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8
+ EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-conc62be9-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Holy Spirit
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270322
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:After 12:05 PM Mass.\nNo time printed.\nSource: Holy Spirit f
+ amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8Et
+ M7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-con7df299-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Holy Spirit
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Saturday confession.\nSource: Holy Spirit family bulletin\, D
+ ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
+ ulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9Rdwv
+ LwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-adoac8d01-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Holy Spirit
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270322
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Following noon Mass.\nNo time printed.\nSource: Holy Spirit f
+ amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=eP%2BBWpSt%2Br6Q8AmnECY2B8ZMBye2TiDkU0Ly5pB8Et
+ M7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLrcFMxTSRrLWkp43vjq6J5s%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-75-adoca9bb8-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Burmese Eucharistic Adoration at Holy Spirit
+DTSTART;TZID=America/New_York:20270103T153000
+DTEND;TZID=America/New_York:20270103T163000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
+LOCATION:Holy Spirit\, Holy Spirit\, Bowling Green\, OH
+DESCRIPTION:Burmese adoration.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, page 1. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=eP%2BBWpSt%2Br6Q8A
+ mnECY2B8ZMBye2TiDkU0Ly5pB8EtM7VP5rahNqabE9RdwvLwQjYIt3ZN85f9QkYDiZlfmfLr
+ cFMxTSRrLWkp43vjq6J5s%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

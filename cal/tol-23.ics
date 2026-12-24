@@ -1,0 +1,325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady of Lourdes and St. Boniface (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-23-lit7f5227-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Holy Day Vigil Mass at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Church\, Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface fami
+ ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com
+ /download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMx
+ koXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-lit53b342-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Holy Day Mass at St. Boniface
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
+ letin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbf
+ Iy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-fel715af2-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee and Donuts at St. Boniface
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:St. Boniface Gym\, St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Sunday fellowship after Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bu
+ lletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/down
+ load.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBb
+ fIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-feldb1877-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee Klatch at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270103T113000
+DTEND;TZID=America/New_York:20270103T123000
+LOCATION:OLL Hall\, Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, O
+ H
+DESCRIPTION:Sunday fellowship.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Our Lady of Lourdes and St. Boniface family bulletin\, De
+ c 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bu
+ lletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB
+ %2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-ado238766-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly All-Day Adoration at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T183000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:First Thursday all-day adoration.\nSource: Our Lady of Lourde
+ s and St. Boniface family bulletin\, Dec 27\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u
+ 9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7Q
+ AmFcPjHp486lbhE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-ado15c42c-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly All-Day Adoration at St. Boniface
+DTSTART;TZID=America/New_York:20270108T093000
+DTEND;TZID=America/New_York:20270108T190000
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:First Friday all-day adoration.\nSource: Our Lady of Lourdes 
+ and St. Boniface family bulletin\, Dec 27\, 2026\, page 2. https://bulle
+ tins.discovermass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9r
+ frC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAm
+ FcPjHp486lbhE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-dea7f9962-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:RSVP Deadline: Nourish Body and Soul at St. Boniface
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Text Sarah at 419-707-1781.\nNo time printed.\nSource: Our La
+ dy of Lourdes and St. Boniface family bulletin\, Dec 27\, 2026\, page 4.
+  https://bulletins.discovermass.com/download.php?bulletin=H632Dq0ErHgqUc
+ M869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL
+ 285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-eveab5a83-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Nourish Body and Soul Family Adoration at St. Boniface
+DTSTART;TZID=America/New_York:20270108T150000
+DTEND;TZID=America/New_York:20270108T160000
+LOCATION:Gym\, Church\, Undercroft\, St. Boniface\, St. Boniface\, Oak Ha
+ rbor\, OH
+DESCRIPTION:Families adore\, then assemble take-home pizzas.\nSource: Our
+  Lady of Lourdes and St. Boniface family bulletin\, Dec 27\, 2026\, page
+  4. https://bulletins.discovermass.com/download.php?bulletin=H632Dq0ErHg
+ qUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2B
+ VKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-fel3adced-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Word of the Year Crafting Get-Together at Our Lady of Lourdes
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:OLL Hall\, Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, O
+ H
+DESCRIPTION:Free for moms\, women\, girls 10+.\nNo time printed.\nSource:
+  Our Lady of Lourdes and St. Boniface family bulletin\, Dec 27\, 2026\, 
+ page 4. https://bulletins.discovermass.com/download.php?bulletin=H632Dq0
+ ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4A
+ K%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-fel3485c5-20270113@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Moms' Morning at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270113T093000
+DTEND;TZID=America/New_York:20270113T113000
+LOCATION:OLL Hall\, Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, O
+ H
+DESCRIPTION:Free childcare\; all women welcome.\nSource: Our Lady of Lour
+ des and St. Boniface family bulletin\, Dec 27\, 2026\, page 4. https://b
+ ulletins.discovermass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP
+ 5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut
+ 7QAmFcPjHp486lbhE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-con49adf8-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Boniface
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
+ ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
+ mass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWU
+ vHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-con27d68e-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Boniface
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T085000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
+ ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
+ mass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWU
+ vHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-con9478ab-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
+ ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
+ mass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWU
+ vHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-cond40e2a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261224T083000
+DTEND;TZID=America/New_York:20261224T090000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
+ ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
+ mass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWU
+ vHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-ado8517bd-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Boniface
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Weekly adoration.\nSource: Our Lady of Lourdes and St. Bonifa
+ ce family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverm
+ ass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUv
+ HD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-ado46c3cb-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Weekly adoration.\nSource: Our Lady of Lourdes and St. Bonifa
+ ce family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverm
+ ass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUv
+ HD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-evecd7e7d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary for Vocations at St. Boniface
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbf
+ Iy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-evefc70fd-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary for Vocations at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T190000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbf
+ Iy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-eve682a01-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary for Vocations at St. Boniface
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbf
+ Iy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-evee269d6-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary for Vocations at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Genoa\, OH
+DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rfrC%2BDzWnjWUvHD4VQMxkoXBbf
+ Iy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmFcPjHp486lbhE%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-23-fel941222-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Fellowship at St. Boniface
+DTSTART;TZID=America/New_York:20261225T063000
+DTEND;TZID=America/New_York:20261225T073000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
+DESCRIPTION:Prayer and reflection for men.\nSource: Our Lady of Lourdes a
+ nd St. Boniface family bulletin\, Dec 27\, 2026\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=H632Dq0ErHgqUcM869mBpxKP5u9rf
+ rC%2BDzWnjWUvHD4VQMxkoXBbfIy9kR9ZUwB%2F7f84LeDkD4AK%2BVKL285RNTeNut7QAmF
+ cPjHp486lbhE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

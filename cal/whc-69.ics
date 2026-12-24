@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacred Heart (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-69-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Immaculate Conception
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
+ fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-evec171e8-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Children's Christmas Eve Play at Sacred Heart
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
+DESCRIPTION:Children's Christmas Eve play.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\
+ , page 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpd
+ mdl=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit92907a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
+ fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit015b9d-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:Immaculate Conception
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
+ fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit9c92d5-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=1094&re
+ fresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-eve3f20c0-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Divine Mercy Cenacle Meeting at Sacred Heart
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+LOCATION:Sacred Heart Library\, Sacred Heart\, Sacred Heart\, Chester\, O
+ H
+DESCRIPTION:Divine Mercy Cenacle meeting in library.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 
+ 20\, 2026\, page 2. https://sacredheartchester.org/download/bulletin-12-
+ 20-26/?wpdmdl=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit9fbc01-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Immaculate Conception
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, 
+ page 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpdmd
+ l=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit3d45d1-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, 
+ page 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpdmd
+ l=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit0e644b-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Immaculate Conception
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, 
+ page 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpdmd
+ l=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-lit25b0e3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, 
+ page 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpdmd
+ l=1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-69-evea813b8-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exodus-90 Men's Renewal at Sacred Heart
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+LOCATION:Sacred Heart Library\, Sacred Heart\, Sacred Heart\, Chester\, O
+ H
+DESCRIPTION:Men's renewal meeting in library.\nListed on this weekday in 
+ more than one week\, so shown weekly.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://sacredheartchester.org/download/bulletin-12-20-26/?wpdmdl=
+ 1094&refresh=6b29abf145d8b1797893105\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+END:VCALENDAR

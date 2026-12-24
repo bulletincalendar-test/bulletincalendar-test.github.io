@@ -1,0 +1,245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cathedral Basilica of St. Peter in Chains (Bulletin to Calen
+ dar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-5-lit700fad-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pray the Rosary at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261227T092000
+DTEND;TZID=America/New_York:20261227T102000
+LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
+ ains\, 325 W 8th St\, Cincinnati\, OH 45202
+DESCRIPTION:Sunday Rosary before weekend Masses.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Cathedral Basilica of St. Peter in Chai
+ ns family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discover
+ mass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YPKmj1
+ luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-fel49d4cb-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donut Sunday at Cathedral Basilica of St. Peter in Chains
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:After the 10:00 AM Mass.\nNo time printed.\nSource: Cathedral
+  Basilica of St. Peter in Chains family bulletin\, Dec 27\, 2026\, page 
+ 10. https://bulletins.discovermass.com/download.php?bulletin=ChbqPuiN7Bn
+ yGkaUAROUTvzhizbh7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZV
+ tGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-litac1e64-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Vigil Mass: Solemnity of Mary\, Mother of God at Cathedr
+ al Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261231T171500
+DTEND;TZID=America/New_York:20261231T181500
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Cathedral Basilica of St. Peter in Chains fami
+ ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com
+ /download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YPKmj1luDKCvux
+ Gy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-lit9b13db-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Cathedral Basilica of S
+ t. Peter in Chains
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Cathedral Basilica of St. Peter in 
+ Chains family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YPK
+ mj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVz
+ AnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-eve2f5225-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Tour of the Cathedral at Cathedral Basilica of St. Peter 
+ in Chains
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Following the 10:00 AM Mass.\nNo time printed.\nSource: Cathe
+ dral Basilica of St. Peter in Chains family bulletin\, Dec 27\, 2026\, p
+ age 10. https://bulletins.discovermass.com/download.php?bulletin=ChbqPui
+ N7BnyGkaUAROUTvzhizbh7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXORO
+ C8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-eve3fd9ed-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Meeting at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+LOCATION:Synod Hall\, Cathedral Basilica of St. Peter in Chains\, 325 W 8
+ th St\, Cincinnati\, OH 45202
+DESCRIPTION:Topic: Virtue and Sin\; Heaven and Hell.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Cathedral Basilica of St. Peter in 
+ Chains family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.disc
+ overmass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YP
+ Kmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnV
+ zAnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-lit3200a7-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pray the Rosary at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20270124T092000
+DTEND;TZID=America/New_York:20270124T102000
+LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
+ ains\, 325 W 8th St\, Cincinnati\, OH 45202
+DESCRIPTION:Sunday Rosary before weekend Masses.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Cathedral Basilica of St. Peter in Chai
+ ns family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discover
+ mass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YPKmj1
+ luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-fel065fd1-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donut Sunday at Cathedral Basilica of St. Peter in Chains
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:After the 10:00 AM Mass.\nNo time printed.\nSource: Cathedral
+  Basilica of St. Peter in Chains family bulletin\, Dec 27\, 2026\, page 
+ 10. https://bulletins.discovermass.com/download.php?bulletin=ChbqPuiN7Bn
+ yGkaUAROUTvzhizbh7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZV
+ tGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-ado0fc7ef-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at Cathedral Basilica of St. Peter in Chai
+ ns
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
+ ains\, 325 W 8th St\, Cincinnati\, OH 45202
+DESCRIPTION:Ends with Benediction\; Divine Mercy Chaplet 3:00 PM.\nSource
+ : Cathedral Basilica of St. Peter in Chains family bulletin\, Dec 27\, 2
+ 026\, page 7. https://bulletins.discovermass.com/download.php?bulletin=C
+ hbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr
+ 8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-con9b7352-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270322
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:After the 7:00 AM Mass.\nNo time printed.\nSource: Cathedral 
+ Basilica of St. Peter in Chains family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=ChbqPuiN7BnyG
+ kaUAROUTvzhizbh7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtG
+ gOQcyJ4lP7y%2FCOrRGx6YnVzAnE%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-cona686da-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T123000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Midday confession.\nSource: Cathedral Basilica of St. Peter i
+ n Chains family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.dis
+ covermass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1Y
+ PKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6Yn
+ VzAnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-condf59ed-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Late afternoon confession.\nSource: Cathedral Basilica of St.
+  Peter in Chains family bulletin\, Dec 27\, 2026\, page 2. https://bulle
+ tins.discovermass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh
+ 7V43lj1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FC
+ OrRGx6YnVzAnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-conc76d51-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T140000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
+ nnati\, OH 45202
+DESCRIPTION:Saturday confession.\nSource: Cathedral Basilica of St. Peter
+  in Chains family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.d
+ iscovermass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj
+ 1YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6
+ YnVzAnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-5-eve71f094-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Serra Club Meeting at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270119T045959Z
+LOCATION:Undercroft South\, Cathedral Basilica of St. Peter in Chains\, 3
+ 25 W 8th St\, Cincinnati\, OH 45202
+DESCRIPTION:Martin Luther King Day\; Cathedral office closed.\nListed on 
+ this weekday in more than one week\, so shown weekly.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Cathedral Basilica of St. Peter i
+ n Chains family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.di
+ scovermass.com/download.php?bulletin=ChbqPuiN7BnyGkaUAROUTvzhizbh7V43lj1
+ YPKmj1luDKCvuxGy5bW%2F7%2FqlkP57YV9AYr8vXOROC8ZVtGgOQcyJ4lP7y%2FCOrRGx6Y
+ nVzAnE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

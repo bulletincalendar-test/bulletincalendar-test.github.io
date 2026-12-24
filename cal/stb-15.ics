@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Peter Steubenville (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:STB-15-fel17df71-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Sunday Family Potluck at St. Peter
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Hall\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Theme: Chili\; bring a side dish.\nNo time printed.\nSource: 
+ St. Peter Steubenville family bulletin\, Dec 13\, 2026\, page 5. https:/
+ /www.stpetersteub.com/wp-content/uploads/2026/12/December-13-2026-9-comp
+ ressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado323326-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel Reopens at St. Peter
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Reopens after 8 am Mass.\nNo time printed.\nSource: St. Peter
+  Steubenville family bulletin\, Dec 13\, 2026\, page 4. https://www.stpe
+ tersteub.com/wp-content/uploads/2026/12/December-13-2026-9-compressed.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve627100-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confraternity of Saint Peter
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T193000
+LOCATION:Contact Juan for Meeting Location
+DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Peter Steubenville family bulletin\, Dec 13\, 2026\, pa
+ ge 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/December-1
+ 3-2026-9-compressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-feldddeb2-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Charity Breakfast at St. Peter
+DTSTART;TZID=America/New_York:20270124T090000
+DTEND;TZID=America/New_York:20270124T120000
+LOCATION:St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:For Seminarian John Paul Gan\; $8 adults\, $5 kids\, $35 fami
+ lies.\nSource: St. Peter Steubenville family bulletin\, Dec 13\, 2026\, 
+ page 5. https://www.stpetersteub.com/wp-content/uploads/2026/12/December
+ -13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-evea6c340-20270127@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Chesterton Academy Information Night
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T210000
+LOCATION:Catholic Central High School (CCHS)
+DESCRIPTION:Steubenville Catholic Schools information night.\nSource: St.
+  Peter Steubenville family bulletin\, Dec 13\, 2026\, page 7. https://ww
+ w.stpetersteub.com/wp-content/uploads/2026/12/December-13-2026-9-compres
+ sed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-lit36b87d-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at St. Peter
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Recited every Sunday.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\, 2026
+ \, page 3. https://www.stpetersteub.com/wp-content/uploads/2026/12/Decem
+ ber-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-litf83c6a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Saint Nicholas Litany at St. Peter
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+LOCATION:Church\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Prayed Wednesday mornings after the rosary.\nNo time printed.
+ \nSource: St. Peter Steubenville family bulletin\, Dec 13\, 2026\, page 
+ 3. https://www.stpetersteub.com/wp-content/uploads/2026/12/December-13-2
+ 026-9-compressed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado652096-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261227T020000
+DTEND;TZID=America/New_York:20261227T030000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-adob36866-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261227T030000
+DTEND;TZID=America/New_York:20261227T040000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-adod7ded9-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-adoe2fb6d-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261228T030000
+DTEND;TZID=America/New_York:20261228T040000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado0849b5-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-adoecc556-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261230T000000
+DTEND;TZID=America/New_York:20261230T010000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado40cb10-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado11d7ef-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261224T050000
+DTEND;TZID=America/New_York:20261224T060000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-ado34c395-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Peter
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Open hour needing adorers.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter Steubenville family bulletin\, Dec 13\,
+  2026\, page 4. https://www.stpetersteub.com/wp-content/uploads/2026/12/
+ December-13-2026-9-compressed.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-evefd2f72-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Arise Small Group for Women Experiencing Infertility
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270323T045959Z
+LOCATION:Marian Room\; Triumph of the Cross\, 200 Rosemont Ave\, Steubenv
+ ille
+DESCRIPTION:Through March 2027\; infertility support group.\nSource: St. 
+ Peter Steubenville family bulletin\, Dec 13\, 2026\, page 5. https://www
+ .stpetersteub.com/wp-content/uploads/2026/12/December-13-2026-9-compress
+ ed.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eveaee913-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Legion of Mary
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Upper Sargus at Blessed Sacrament
+DESCRIPTION:Striving for holiness\; call Bob Turk.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Peter Steubenville family bulleti
+ n\, Dec 13\, 2026\, page 6. https://www.stpetersteub.com/wp-content/uplo
+ ads/2026/12/December-13-2026-9-compressed.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-15-eve5432d0-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Meetings at St. Peter
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church Hall\, St. Peter\, St. Peter\, Steubenville\, OH
+DESCRIPTION:Adult faith formation for becoming Catholic.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Peter Steubenville family b
+ ulletin\, Dec 13\, 2026\, page 7. https://www.stpetersteub.com/wp-conten
+ t/uploads/2026/12/December-13-2026-9-compressed.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+END:VCALENDAR

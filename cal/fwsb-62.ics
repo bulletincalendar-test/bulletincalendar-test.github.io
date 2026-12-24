@@ -1,0 +1,390 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Monica (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-62-eved80567-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Play at St. Monica
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Before 4:30pm Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. M
+ onica family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi
+ 6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-litc0aff7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Monica
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z
+ 8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0Y
+ zR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve4d5694-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Prelude Music at St. Monica
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Before 10:00pm Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
+ Monica family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwb
+ i6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2F
+ c%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit270fca-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Monica
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z
+ 8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0Y
+ zR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit67fbd7-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Monica
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z
+ 8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0Y
+ zR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit512c43-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Monica
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z
+ 8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0Y
+ zR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-ado758bd7-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:St. Francis Convent\, Mishawaka
+DESCRIPTION:Cupertino Classic.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. http
+ s://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlH
+ Xz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr
+ 4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit801ab4-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T170000
+LOCATION:St. Francis Convent\, Mishawaka
+DESCRIPTION:Cupertino Classic.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. http
+ s://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlH
+ Xz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr
+ 4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve88ee76-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic Basketball Game
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:St. Joseph High School\, South Bend
+DESCRIPTION:Priests and seminarians\; Fort Wayne vs South Bend.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Monica family bullet
+ in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2B
+ xwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit7c2b7d-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass at St. Monica
+DTSTART;TZID=America/New_York:20270101T081500
+DTEND;TZID=America/New_York:20270101T091500
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp
+ 4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOct
+ VCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit7552e0-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass at St. Monica
+DTSTART;TZID=America/New_York:20270101T120500
+DTEND;TZID=America/New_York:20270101T130500
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp
+ 4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOct
+ VCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-lit029f50-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass at St. Monica
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp
+ 4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOct
+ VCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-evecce8c6-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Prep Class
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:St. Monica Family of Parishes
+DESCRIPTION:Register with Jackie Moody at parish office.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Monica family bulletin\, De
+ c 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3
+ RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve885845-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Prep Class
+DTSTART;TZID=America/New_York:20270116T110000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:St. Monica Family of Parishes
+DESCRIPTION:Register with Jackie Moody at parish office.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Monica family bulletin\, De
+ c 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3
+ RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-dea765529-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ablaze Retreat Registration Deadline
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Online at Ablazemission.org/retreat
+DESCRIPTION:Registration required\; space is limited.\nNo time printed.\n
+ Source: St. Monica family bulletin\, Dec 20\, 2026\, page 5. https://bul
+ letins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0
+ aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0
+ tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ablaze Retreat for Young Adults
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Lindenwood Retreat Center
+DESCRIPTION:Jan 22-24\; ages 18-30\; Bishop Rhoades closing Mass.\nNo tim
+ e printed.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 5.
+  https://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp
+ 4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOct
+ VCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve6f6b8d-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Las Vegas Night
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T230000
+LOCATION:Marian High School BCAC Gymnasium\, Mishawaka
+DESCRIPTION:Supports Mishawaka Catholic Athletics.\nSource: St. Monica fa
+ mily bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.c
+ om/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfh
+ mjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-adoa5d1fa-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Chapel at St. Monica
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, Church Lower Level\, St. Monica\, St. Monica\
+ , Mishawaka\, OH
+DESCRIPTION:Sign up for an hour\; enter through Antioch Room.\nSource: St
+ . Monica family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.dis
+ covermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBF
+ wbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%
+ 2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-con051056-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration & Confession at St. Monica
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Adoration and confession before Mass.\nEnd time not printed\,
+  so it is set to 30 minutes.\nSource: St. Monica family bulletin\, Dec 2
+ 0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
+ tin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3Rvj
+ gNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve96d8ec-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Meal Drop-Off at St. Monica
+DTSTART;TZID=America/New_York:20261229T181500
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Columbus Hall\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Dinner for 12\; sign up via QR code.\nSource: St. Monica fami
+ ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmj
+ ym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-evebd70c3-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Class at St. Monica
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Columbus Hall\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Weekly OCIA class.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2. http
+ s://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4jhlH
+ Xz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVCFXr
+ 4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-con0488c9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Monica
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:During Thursday Holy Hour.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, 
+ page 6. https://bulletins.discovermass.com/download.php?bulletin=zX35vVv
+ M4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvl
+ g4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-con8d9986-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration & Confession at St. Monica
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Saturday Holy Hour.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp
+ 4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOct
+ VCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-fel1f3771-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Moms' Group Book Club at St. Monica
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
+LOCATION:Antioch Room\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Discussion at 7:30pm.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Monica family bulletin\, Dec 20\, 2026\, page 4. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=zX35vVvM4NeOGp4j
+ hlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo4xvlg4uAOctVC
+ FXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-fel3ef6ef-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Moms' Group Rosary at St. Monica
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323T045959Z
+LOCATION:Columbus Hall\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Fellowship\, snacks\, and drinks at 7:30pm.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Monica family bulletin\, Dec
+  20\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bul
+ letin=zX35vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3R
+ vjgNia4Mo4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-62-eve95c72b-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Church Cleaning at St. Monica
+DTSTART;TZID=America/New_York:20261228T091500
+DTEND;TZID=America/New_York:20261228T101500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+LOCATION:Church\, St. Monica\, St. Monica\, Mishawaka\, OH
+DESCRIPTION:Volunteers always needed and appreciated.\nListed on this wee
+ kday in more than one week\, so shown weekly.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Monica family bulletin\, Dec 20\, 202
+ 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=zX3
+ 5vVvM4NeOGp4jhlHXz2z8b0aoHwMb8wBFwbi6gv80lfhmjym7bto%2Bxwao1r3RvjgNia4Mo
+ 4xvlg4uAOctVCFXr4f0YzR0tcofrRk7W%2Fc%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+END:VCALENDAR

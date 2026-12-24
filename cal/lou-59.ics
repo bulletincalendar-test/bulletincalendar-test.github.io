@@ -1,0 +1,465 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Rita (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-59-litb6c4ea-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Luke Catholic Church
+DESCRIPTION:English Mass at St. Luke.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIl
+ qGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDx
+ VZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lit5dd8a7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Rita
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlA
+ J2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8W
+ uBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lit552734-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass (Spanish) at St. Rita
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlA
+ J2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8W
+ uBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lit09d733-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Rita
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlA
+ J2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8W
+ uBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-litfcaff1-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Rita
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. https
+ ://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C
+ 9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5
+ jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lit208aae-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Luke Catholic Church
+DESCRIPTION:Christmas Day Mass at St. Luke.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=28y%2BEu
+ AUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSO
+ K1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-evee3c870-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Charities Annual Collection at St. Rita
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Annual parish collection for Catholic Charities.\nNo time pri
+ nted.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 5. https:
+ //bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9
+ UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5j
+ keF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lit39312e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Rita
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 6. https://bul
+ letins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlA
+ J2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8W
+ uBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-litfb6e66-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God (Spanish) at St. Rita
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 6. https://bul
+ letins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlA
+ J2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8W
+ uBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-dea132666-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:RSVP Deadline for Baptism Preparation Class at St. Rita
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Parish Office\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Call 502/969-4579 to register.\nNo time printed.\nSource: St.
+  Rita family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRs
+ WFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve2d9242-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Preparation Class
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:St. Luke Catholic Church
+DESCRIPTION:Required for parents\; RSVP by January 2.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\
+ , 2026\, page 2. https://bulletins.discovermass.com/download.php?bulleti
+ n=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN
+ 4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-litd8810a-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:English Baptism
+DTSTART;TZID=America/New_York:20270110T120000
+DTEND;TZID=America/New_York:20270110T130000
+LOCATION:St. Luke Catholic Church
+DESCRIPTION:Arrive 15 minutes early.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlq
+ GSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxV
+ ZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve1490b2-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Chicken Dinner
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T140000
+LOCATION:St. Luke Catholic Church\, 4211 Jim Hawkins Dr
+DESCRIPTION:St. Luke chicken dinner.\nSource: St. Rita family bulletin\, 
+ Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXw
+ Vrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-evef086ae-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Red Cross Blood Drive at St. Rita
+DTSTART;TZID=America/New_York:20270120T100000
+DTEND;TZID=America/New_York:20270120T150000
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Register at redcrossblood.org with code stritalouky.\nSource:
+  St. Rita family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.di
+ scovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDznto
+ EsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZL
+ HDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-lita18552-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism (Spanish)
+DTSTART;TZID=America/New_York:20270123T140000
+DTEND;TZID=America/New_York:20270123T150000
+LOCATION:St. Rita Family of Parishes
+DESCRIPTION:Spanish baptisms.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 6. https:/
+ /bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9U
+ ZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jk
+ eF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve16293a-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:El Sabor de St. Rita at St. Rita
+DTSTART;TZID=America/New_York:20270123T180000
+DTEND;TZID=America/New_York:20270123T230000
+LOCATION:Parish Gym\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Adults-only food and drink fundraiser\; tickets coming soon.\
+ nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 7. https://bull
+ etins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ
+ 2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8Wu
+ BzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-ado112c62-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Chapel Open for Prayer at St. Rita
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+EXDATE;TZID=America/New_York:20261224T090000
+EXDATE;TZID=America/New_York:20261225T090000
+EXDATE;TZID=America/New_York:20261226T090000
+EXDATE;TZID=America/New_York:20261227T090000
+EXDATE;TZID=America/New_York:20261228T090000
+EXDATE;TZID=America/New_York:20261229T090000
+EXDATE;TZID=America/New_York:20261230T090000
+EXDATE;TZID=America/New_York:20261231T090000
+EXDATE;TZID=America/New_York:20270101T090000
+LOCATION:Eucharistic Chapel\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Closed Dec 24 through Jan 1.\nSource: St. Rita family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRU
+ fzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-con68e66c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Rita
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Saturday confessions.\nSource: St. Rita family bulletin\, Dec
+  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrw
+ g0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-cond38bc5-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Rita
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:After 1:00 pm Spanish Mass.\nNo time printed.\nSource: St. Ri
+ ta family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discoverm
+ ass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFa
+ w4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-ado0f019a-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exposition of the Blessed Sacrament at St. Rita
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:First Friday exposition.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 7. 
+ https://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlq
+ GSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxV
+ ZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve9e0f70-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary and Prayer Group at St. Rita
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T203000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,3SA,4SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Rosary in the church.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM
+ 7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDP
+ D5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve6e928b-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Bible Study at St. Rita
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Centro Santa Rita\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Weekly men's Bible study.\nSource: St. Rita family bulletin\,
+  Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzX
+ wVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eveef1578-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Bible Study at St. Rita
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Centro Santa Rita\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 
+ 7. https://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUTh
+ IlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qx
+ DxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-you29dc35-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Group at St. Rita
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Gym\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Last Wednesday parents stay for meeting.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\,
+  2026\, page 7. https://bulletins.discovermass.com/download.php?bulletin
+ =28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4
+ SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-you70b331-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Armada Blanca at St. Rita
+DTSTART;TZID=America/New_York:20261225T190000
+DTEND;TZID=America/New_York:20261225T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:Trailer\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Ages 4-12 learn the Rosary\; parents attend.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Rita family bulletin\, Dec 
+ 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bull
+ etin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg
+ 0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve83e6ad-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Virgen Peregrina Rosary at St. Rita
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Rosary at family homes\; call to request visit.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Rita family bulletin\, D
+ ec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?b
+ ulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwV
+ rwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eved1c94c-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Al-Anon at St. Rita
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:Casper Center\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. https://b
+ ulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZM
+ lAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF
+ 8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve8aa2d6-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Quilting Circle at St. Rita
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T100000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:Weekly quilting circle.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqG
+ SM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZ
+ DPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eveda075f-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Rosary at St. Rita
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:Casper Center\, St. Rita\, St. Rita\, Louisville\, OH
+DESCRIPTION:After 9:30 am Mass.\nNo time printed.\nSource: St. Rita famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/
+ download.php?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxf
+ mTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eveb89634-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Alcoholics Anonymous
+DTSTART;TZID=America/New_York:20261225T200000
+DTEND;TZID=America/New_York:20261225T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR,SA,SU;UNTIL=20270323T045959Z
+LOCATION:6501 Shepherdsville Rd\, Suite 127
+DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Rita family bulletin\,
+  Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php
+ ?bulletin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzX
+ wVrwg0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-59-eve285570-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Preparation Class (Spanish)
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
+LOCATION:St. Rita Family of Parishes
+DESCRIPTION:Spanish prebaptismal class.\nListed on this weekday in more t
+ han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Rita family bulletin\, Dec 20\, 2026\, page 6. http
+ s://bulletins.discovermass.com/download.php?bulletin=28y%2BEuAUThIlqGSM7
+ C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLSOK1qxDxVZDPD
+ 5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

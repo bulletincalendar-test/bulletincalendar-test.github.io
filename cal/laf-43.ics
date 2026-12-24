@@ -1,0 +1,359 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Maria Goretti (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-43-litf051e6-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Main Church\, St. Maria Goretti\, St. Maria Goretti\, Westfield\
+ , OH
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit973706-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Parish Hall\, St. Maria Goretti\, St. Maria Goretti\, Westfield\
+ , OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ aria Goretti family bulletin\, Dec 20\, 2026\, page 3. https://files.eca
+ tholic.com/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit602edc-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-eve485cf7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass Men's Chorus Rehearsal at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261224T224500
+DTEND;TZID=America/New_York:20261224T234500
+LOCATION:Church\, St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Rehearsal\; no experience needed to join.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Maria Goretti family bulletin\
+ , Dec 20\, 2026\, page 6. https://files.ecatholic.com/29104/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit0a506a-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-litf91161-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit0b2861-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessing of Religious Objects at St. Maria Goretti
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:Pews During Mass\, St. Maria Goretti\, St. Maria Goretti\, Westf
+ ield\, OH
+DESCRIPTION:Bring religious items to Mass Dec 26 & 27.\nNo time printed.\
+ nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-litd094d7-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Holy day of obligation\; with incense.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Maria Goretti family bulletin\, D
+ ec 20\, 2026\, page 6. https://files.ecatholic.com/29104/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit7a61c8-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, 
+ page 6. https://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-lit69093f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Holy day of obligation\; with incense.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Maria Goretti family bulletin\, D
+ ec 20\, 2026\, page 6. https://files.ecatholic.com/29104/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-dea30d7b1-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Commitment Cards Due at St. Maria Goretti
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Come Build God's Kingdom\; mail\, drop at Mass\, or online.\n
+ No time printed.\nSource: St. Maria Goretti family bulletin\, Dec 20\, 2
+ 026\, page 7. https://files.ecatholic.com/29104/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-eve812d96-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Luciana Marie's Baby Shower at St. Maria Goretti
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Details to come\; Respect Life logo contest displayed.\nNo ti
+ me printed.\nSource: St. Maria Goretti family bulletin\, Dec 20\, 2026\,
+  page 13. https://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-fel92655d-20270128@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Moms Night in at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T220000
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Casual hangout\; optional BYO craft or knitting.\nSource: St.
+  Maria Goretti family bulletin\, Dec 20\, 2026\, page 5. https://files.e
+ catholic.com/29104/bulletins/20261220.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-fel0b1ea3-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Silver Angels at St. Maria Goretti
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
+ ti\, Westfield\, OH
+DESCRIPTION:Monthly 55+ gathering after school Mass.\nNo time printed.\nS
+ ource: St. Maria Goretti family bulletin\, Dec 20\, 2026\, page 5. https
+ ://files.ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-ado2fa7dd-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261224T070000
+DTEND;TZID=America/New_York:20261224T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:Holy Spirit Chapel\, St. Maria Goretti\, St. Maria Goretti\, Wes
+ tfield\, OH
+DESCRIPTION:Drop-in or scheduled hours\; no key card needed.\nSource: St.
+  Maria Goretti family bulletin\, Dec 20\, 2026\, page 13. https://files.
+ ecatholic.com/29104/bulletins/20261220.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-con7b3f0a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
+ Westfield\, OH
+DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
+ letin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/29104/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-con722e4d-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
+ Westfield\, OH
+DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
+ letin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/29104/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-con91892c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
+ Westfield\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: St. Maria Goretti famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/29104/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-evec90769-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Faith Formation at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270105T060000
+DTEND;TZID=America/New_York:20270105T070000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Parish Narthex\, St. Maria Goretti\, St. Maria Goretti\, Westfie
+ ld\, OH
+DESCRIPTION:Starts Jan 5\; Adult Catechism study.\nSource: St. Maria Gore
+ tti family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.co
+ m/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-evee63e1b-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adult Bible Study at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Tuesday session option.\nSource: St. Maria Goretti family bul
+ letin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/29104/bullet
+ ins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-you034885-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Bible Study at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Parish Office Lobby (Door #6)\, St. Maria Goretti\, St. Maria Go
+ retti\, Westfield\, OH
+DESCRIPTION:High schoolers\; next gathering Jan 5.\nSource: St. Maria Gor
+ etti family bulletin\, Dec 20\, 2026\, page 10. https://files.ecatholic.
+ com/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-felbaa592-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parents Play Group at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Quaker Park\, St. Maria Goretti\, St. Maria Goretti\, Westfield\
+ , OH
+DESCRIPTION:Snacks provided\; Church Nursery in winter.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Maria Goretti family bulleti
+ n\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/29104/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-fela8a4c5-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blessed Among Women at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T143000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
+ ti\, Westfield\, OH
+DESCRIPTION:Women gathering for faith and fellowship.\nSource: St. Maria 
+ Goretti family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
+ c.com/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-evedfb435-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adult Bible Study at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
+DESCRIPTION:Wednesday session option.\nSource: St. Maria Goretti family b
+ ulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/29104/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-eve8a97a2-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Faith Formation at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
+ ti\, Westfield\, OH
+DESCRIPTION:Starts Jan 7\; Adult Catechism study.\nSource: St. Maria Gore
+ tti family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.co
+ m/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-43-fele2b868-20270118@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Grand(parent) Connection at St. Maria Goretti
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270323T045959Z
+LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
+ ti\, Westfield\, OH
+DESCRIPTION:Community and spiritual growth gathering.\nSource: St. Maria 
+ Goretti family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholi
+ c.com/29104/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+END:VCALENDAR

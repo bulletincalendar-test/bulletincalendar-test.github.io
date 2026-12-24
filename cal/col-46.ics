@@ -1,0 +1,371 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Brigid of Kildare (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-46-lit15eb1d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Children's Choir\; fills up quickly.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\,
+  Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.php
+ ?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf
+ 1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-litda6626-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Overflow seating and live video feed.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\
+ , Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.ph
+ p?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcF
+ f1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-lit07bc12-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Easier parking and more seating.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec
+  20\, 2026\, page 9. https://bulletins.discovermass.com/download.php?bul
+ letin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nle
+ WDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-lit51b67f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Incense will be used.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec 20\, 2026\
+ , page 9. https://bulletins.discovermass.com/download.php?bulletin=lQ0j8
+ BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFL
+ fseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-lit534c19-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Christmas morning Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec 20\, 202
+ 6\, page 9. https://bulletins.discovermass.com/download.php?bulletin=lQ0
+ j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIO
+ FLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-lit9a2e18-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Tamil Mass & Reception at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+LOCATION:Church\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\
+ , OH
+DESCRIPTION:Followed by reception.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec 20\, 2026
+ \, page 9. https://bulletins.discovermass.com/download.php?bulletin=lQ0j
+ 8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOF
+ LfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-eve94205b-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Clergy Who Cook
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T200000
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:Fundraiser for seminarians at St. Charles Preparatory School.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Brigid of 
+ Kildare family bulletin\, Dec 20\, 2026\, page 10. https://bulletins.dis
+ covermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5k
+ dyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0
+ g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cornerstone Men's Retreat
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:Heart\, Mind\, Hands\; Jan 29-31\; Bergamo Center.\nNo time p
+ rinted.\nSource: St. Brigid of Kildare family bulletin\, Dec 20\, 2026\,
+  page 13. https://bulletins.discovermass.com/download.php?bulletin=lQ0j8
+ BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFL
+ fseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-lit5e35e6-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Wedding: Lyssa Lewis and Fletcher Skelton at St. Brigid of Kildar
+ e
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Banns of marriage announced.\nNo time printed.\nSource: St. B
+ rigid of Kildare family bulletin\, Dec 20\, 2026\, page 13. https://bull
+ etins.discovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsV
+ hJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXj
+ i9E44Ons0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-deaa175e7-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Student Application On-Time Deadline
+DTSTART;TZID=America/New_York:20270122T000000
+DTEND;TZID=America/New_York:20270122T001500
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:For 2027-28 school year\, at midnight.\nSource: St. Brigid of
+  Kildare family bulletin\, Dec 20\, 2026\, page 13. https://bulletins.di
+ scovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5
+ kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons
+ 0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-felf75220-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:55 Plus Ladies Brunch
+DTSTART;TZID=America/New_York:20270108T103000
+DTEND;TZID=America/New_York:20270108T113000
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:RSVP Maureen Barcheski by Jan 6.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec
+  20\, 2026\, page 12. https://bulletins.discovermass.com/download.php?bu
+ lletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nl
+ eWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-fel6b6666-20270119@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:55 Plus Men's Breakfast
+DTSTART;TZID=America/New_York:20270119T083000
+DTEND;TZID=America/New_York:20270119T093000
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:Hella's\, Shawnee Hills\; RSVP Bill Campbell.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Brigid of Kildare family b
+ ulletin\, Dec 20\, 2026\, page 12. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMP
+ YmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-fel994f80-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:55 Plus Game Day at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20270120T133000
+DTEND;TZID=America/New_York:20270120T143000
+LOCATION:Hendricks Hall\, St. Brigid of Kildare\, St. Brigid of Kildare\,
+  Dublin\, OH
+DESCRIPTION:RSVP Pat Kolton.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Brigid of Kildare family bulletin\, Dec 20\, 2026\, pag
+ e 12. https://bulletins.discovermass.com/download.php?bulletin=lQ0j8BH5U
+ J9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseA
+ d8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-fele51816-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:55 Plus Early-Bird Dinner
+DTSTART;TZID=America/New_York:20270126T170000
+DTEND;TZID=America/New_York:20270126T180000
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:Fadó Pub & Kitchen\; RSVP by Jan 19.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\,
+  Dec 20\, 2026\, page 12. https://bulletins.discovermass.com/download.ph
+ p?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcF
+ f1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-eve1b814f-20270127@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pre-Plan Funeral Q&A with Fr. Black at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T203000
+LOCATION:Berry Room\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dub
+ lin\, OH
+DESCRIPTION:Register at stbrigidofkildare.org/signups.\nSource: St. Brigi
+ d of Kildare family bulletin\, Dec 20\, 2026\, page 15. https://bulletin
+ s.discovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPa
+ zrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E4
+ 4Ons0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-evede2c76-20270128@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pre-Plan Funeral Q&A with Fr. Black at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20270128T100000
+DTEND;TZID=America/New_York:20270128T113000
+LOCATION:Berry Room\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dub
+ lin\, OH
+DESCRIPTION:Refreshments provided.\nSource: St. Brigid of Kildare family 
+ bulletin\, Dec 20\, 2026\, page 15. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFM
+ PYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-you90a0fa-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Communion Retreat at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20270130T100000
+DTEND;TZID=America/New_York:20270130T120000
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Sacrament preparation.\nSource: St. Brigid of Kildare family 
+ bulletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFM
+ PYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-youfc1865-20270207@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation Class 1 at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20270207T180000
+DTEND;TZID=America/New_York:20270207T193000
+LOCATION:Enke Hall\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dubl
+ in\, OH
+DESCRIPTION:Sacrament preparation in the school.\nSource: St. Brigid of K
+ ildare family bulletin\, Dec 20\, 2026\, page 14. https://bulletins.disc
+ overmass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kd
+ yZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-ado2720ca-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Chapel\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\
+ , OH
+DESCRIPTION:Wednesday evening adoration.\nSource: St. Brigid of Kildare f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR
+ 8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-con525a52-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Penance at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\, OH
+DESCRIPTION:Weekly Saturday confession.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Brigid of Kildare family bulletin\, Dec 
+ 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
+ etin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleW
+ DthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-adocce2e2-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brigid of Kildare
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322
+LOCATION:Church\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dublin\
+ , OH
+DESCRIPTION:After 9:00 AM Mass until 4:00 PM.\nNo time printed.\nSource: 
+ St. Brigid of Kildare family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAqth
+ OWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2Bkp
+ noXji9E44Ons0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-evef2ff2e-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Sessions at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Berry Room\, St. Brigid of Kildare\, St. Brigid of Kildare\, Dub
+ lin\, OH
+DESCRIPTION:Inquiry into Catholic faith\; contact Kim VanHuffel.\nSource:
+  St. Brigid of Kildare family bulletin\, Dec 20\, 2026\, page 12. https:
+ //bulletins.discovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7MMrUVAq
+ thOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woSRdKV%2B
+ kpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-eve175389-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Playgroup
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270120T045959Z
+LOCATION:St. Brigid of Kildare Family of Parishes
+DESCRIPTION:Powell Rec Outlet.\nListed on this weekday in more than one w
+ eek\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Brigid of Kildare family bulletin\, Dec 20\, 2026\, page 12.
+  https://bulletins.discovermass.com/download.php?bulletin=lQ0j8BH5UJ9Uf7
+ MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleWDthZaAIOFLfseAd8woS
+ RdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-46-fele785be-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:55 Plus General Meeting at St. Brigid of Kildare
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+LOCATION:Hendricks Hall\, St. Brigid of Kildare\, St. Brigid of Kildare\,
+  Dublin\, OH
+DESCRIPTION:Speaker Paul Melcher on sacred music.\nListed on this weekday
+  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Brigid of Kildare family bulletin\, Dec 2
+ 0\, 2026\, page 12. https://bulletins.discovermass.com/download.php?bull
+ etin=lQ0j8BH5UJ9Uf7MMrUVAqthOWsVhJPazrH5kdyZEcdm5JR8hKFMPYmegxNOcFf1nleW
+ DthZaAIOFLfseAd8woSRdKV%2BkpnoXji9E44Ons0g%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,538 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Brendan the Navigator (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-45-litacfe79-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Vigil Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Also 4 PM Mass in School Gym.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, De
+ c 20\, 2026\, page 1. https://stbrendans.net/wp-content/uploads/2026/12/
+ Brendan-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit27b758-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Vigil Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:School Gym\, St. Brendan the Navigator\, St. Brendan the Navigat
+ or\, Hilliard\, OH
+DESCRIPTION:Overflow 4 PM Mass\; church also at 4 PM.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Brendan the Navigator family b
+ ulletin\, Dec 20\, 2026\, page 1. https://stbrendans.net/wp-content/uplo
+ ads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit2bd22d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page
+  1. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-litec97cf-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page
+  1. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit956340-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261225T071500
+DTEND;TZID=America/New_York:20261225T081500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Solemnity of the Nativity\; Parish Office closed.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Brendan the Navigator 
+ family bulletin\, Dec 20\, 2026\, page 1. https://stbrendans.net/wp-cont
+ ent/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit052205-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261225T084500
+DTEND;TZID=America/New_York:20261225T094500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Solemnity of the Nativity\; Parish Office closed.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Brendan the Navigator 
+ family bulletin\, Dec 20\, 2026\, page 1. https://stbrendans.net/wp-cont
+ ent/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-litc5aec3-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261225T104500
+DTEND;TZID=America/New_York:20261225T114500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Solemnity of the Nativity\; Parish Office closed.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Brendan the Navigator 
+ family bulletin\, Dec 20\, 2026\, page 1. https://stbrendans.net/wp-cont
+ ent/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-litd41209-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20261231T063000
+DTEND;TZID=America/New_York:20261231T073000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, p
+ age 10. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit63f6e9-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, p
+ age 10. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit7823a0-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Vigil for Jan. 1 Holy Day.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, Dec 2
+ 0\, 2026\, page 10. https://stbrendans.net/wp-content/uploads/2026/12/Br
+ endan-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit3daac3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20270101T071500
+DTEND;TZID=America/New_York:20270101T081500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, Dec 20\,
+  2026\, page 10. https://stbrendans.net/wp-content/uploads/2026/12/Brend
+ an-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit780599-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20270101T084500
+DTEND;TZID=America/New_York:20270101T094500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, Dec 20\,
+  2026\, page 10. https://stbrendans.net/wp-content/uploads/2026/12/Brend
+ an-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit1daaf6-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20270101T104500
+DTEND;TZID=America/New_York:20270101T114500
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, Dec 20\,
+  2026\, page 10. https://stbrendans.net/wp-content/uploads/2026/12/Brend
+ an-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-lit2fb867-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Brendan the Navigator family bulletin\, Dec 20\,
+  2026\, page 10. https://stbrendans.net/wp-content/uploads/2026/12/Brend
+ an-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-evebdcd33-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Dominican Sisters New Year's Evening Prayer
+DTSTART;TZID=America/New_York:20261231T184500
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Motherhouse Chapel
+DESCRIPTION:Pray for 2027\; register online.\nSource: St. Brendan the Nav
+ igator family bulletin\, Dec 20\, 2026\, page 21. https://stbrendans.net
+ /wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Nominations Due
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Brendan the Navigator Family of Parishes
+DESCRIPTION:Winner honored Feb 5\, 2027 at St. Patrick.\nNo time printed.
+ \nSource: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, pa
+ ge 21. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-evefaf351-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Free Throw Championship at St. Brendan the Na
+ vigator
+DTSTART;TZID=America/New_York:20270103T140000
+DTEND;TZID=America/New_York:20270103T150000
+LOCATION:School Gym\, St. Brendan the Navigator\, St. Brendan the Navigat
+ or\, Hilliard\, OH
+DESCRIPTION:Ages 9-14\; parent signature form required.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Brendan the Navigator family
+  bulletin\, Dec 20\, 2026\, page 21. https://stbrendans.net/wp-content/u
+ ploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-fel4e3ddd-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Seniors NOW First Friday Mass and Breakfast
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Bob Evans\, 5160 Tuttle Crossing Blvd.\, Columbus
+DESCRIPTION:Breakfast follows 8 AM First Friday Mass.\nNo time printed.\n
+ Source: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page
+  9. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-you139957-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation Family Session at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20270110T184500
+DTEND;TZID=America/New_York:20270110T201500
+LOCATION:St. Brendan the Navigator\, St. Brendan the Navigator\, Hilliard
+ \, OH
+DESCRIPTION:Submit saint names and sponsor letters ASAP.\nSource: St. Bre
+ ndan the Navigator family bulletin\, Dec 20\, 2026\, page 21. https://st
+ brendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-youe172fb-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Communion Family Session at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20270110T094500
+DTEND;TZID=America/New_York:20270110T111500
+LOCATION:St. Brendan the Navigator\, St. Brendan the Navigator\, Hilliard
+ \, OH
+DESCRIPTION:At-church family session.\nSource: St. Brendan the Navigator 
+ family bulletin\, Dec 20\, 2026\, page 21. https://stbrendans.net/wp-con
+ tent/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-fel8730be-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Seniors NOW Lunch
+DTSTART;TZID=America/New_York:20270111T120000
+DTEND;TZID=America/New_York:20270111T130000
+LOCATION:Carraraba's Italian Grill\, 3949 Trueman Blvd.\, Hilliard
+DESCRIPTION:RSVP Jerry: pricej62@gmail.com\, 614-805-6792.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Brendan the Navigator fam
+ ily bulletin\, Dec 20\, 2026\, page 9. https://stbrendans.net/wp-content
+ /uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve2dd01c-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ties & Tiaras Dance at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20270123T183000
+DTEND;TZID=America/New_York:20270123T200000
+LOCATION:School Gym\, St. Brendan the Navigator\, St. Brendan the Navigat
+ or\, Hilliard\, OH
+DESCRIPTION:Girls bring dad or loved one\; $30/couple\, $5/extra sibling.
+ \nSource: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, pa
+ ge 21. https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve3b67fc-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Columbus Catholic Women's Conference Volunteer Training at St. Br
+ endan the Navigator
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T130000
+LOCATION:Davidson Rooms\, St. Brendan the Navigator\, St. Brendan the Nav
+ igator\, Hilliard\, OH
+DESCRIPTION:Volunteer training\; T-shirt and transportation provided.\nSo
+ urce: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page 9
+ . https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-deaeefc83-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Conference Early Bird Ticket Deadline at St. Brendan the 
+ Navigator
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Brendan the Navigator\, St. Brendan the Navigator\, Hilliard
+ \, OH
+DESCRIPTION:$10 off Early Bird ticket\; conference Feb 20\, 2027.\nNo tim
+ e printed.\nSource: St. Brendan the Navigator family bulletin\, Dec 20\,
+  2026\, page 9. https://stbrendans.net/wp-content/uploads/2026/12/Brenda
+ n-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-adof8a75e-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+EXDATE;TZID=America/New_York:20261224T180000
+EXDATE;TZID=America/New_York:20261225T180000
+EXDATE;TZID=America/New_York:20261226T180000
+EXDATE;TZID=America/New_York:20261231T180000
+EXDATE;TZID=America/New_York:20270101T180000
+EXDATE;TZID=America/New_York:20270102T180000
+LOCATION:Adoration Chapel\, St. Brendan the Navigator\, St. Brendan the N
+ avigator\, Hilliard\, OH
+DESCRIPTION:Not held Dec 24-26 or Dec 31-Jan 2.\nSource: St. Brendan the 
+ Navigator family bulletin\, Dec 20\, 2026\, page 7. https://stbrendans.n
+ et/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-ado84989d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261224T083000
+DTEND;TZID=America/New_York:20261224T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH,FR;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Brendan the Navigator\, St. Brendan the N
+ avigator\, Hilliard\, OH
+DESCRIPTION:1st Fridays through Sat 1 PM\; not Dec 24-26\, 31-Jan 2.\nSou
+ rce: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page 7.
+  https://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-adob65a38-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261230T070000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Brendan the Navigator\, St. Brendan the N
+ avigator\, Hilliard\, OH
+DESCRIPTION:Holy Hour 6-7 PM with Confession.\nSource: St. Brendan the Na
+ vigator family bulletin\, Dec 20\, 2026\, page 7. https://stbrendans.net
+ /wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-ado4b1c01-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T130000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Brendan the Navigator\, St. Brendan the N
+ avigator\, Hilliard\, OH
+DESCRIPTION:Regular weekly adoration hours.\nSource: St. Brendan the Navi
+ gator family bulletin\, Dec 20\, 2026\, page 7. https://stbrendans.net/w
+ p-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-ado0b224c-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261227T183000
+DTEND;TZID=America/New_York:20261227T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Adoration Chapel\, St. Brendan the Navigator\, St. Brendan the N
+ avigator\, Hilliard\, OH
+DESCRIPTION:Regular weekly adoration hours.\nSource: St. Brendan the Navi
+ gator family bulletin\, Dec 20\, 2026\, page 7. https://stbrendans.net/w
+ p-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-con5c6756-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Brendan the Navigator\, St. Brendan the Navigator\,
+  Hilliard\, OH
+DESCRIPTION:During Adoration.\nSource: St. Brendan the Navigator family b
+ ulletin\, Dec 20\, 2026\, page 1. https://stbrendans.net/wp-content/uplo
+ ads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-con777614-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Brendan the Navigator
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
+LOCATION:Confessional\, St. Brendan the Navigator\, St. Brendan the Navig
+ ator\, Hilliard\, OH
+DESCRIPTION:After 8 AM Mass\; or by appointment.\nNo time printed.\nSourc
+ e: St. Brendan the Navigator family bulletin\, Dec 20\, 2026\, page 1. h
+ ttps://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-you5b830d-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:VINE for Highschoolers (Grades 9-12) at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261227T183000
+DTEND;TZID=America/New_York:20261227T203000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Brendan the Navigator\, St. Brendan the Navigator\, Hilliard
+ \, OH
+DESCRIPTION:Questions: Kara\, kshand@stbrendans.net.\nSource: St. Brendan
+  the Navigator family bulletin\, Dec 20\, 2026\, page 21. https://stbren
+ dans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve0d7c77-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catechist Level I Formation Course at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Wellnitz Hall\, St. Brendan the Navigator\, St. Brendan the Navi
+ gator\, Hilliard\, OH
+DESCRIPTION:Jan 4-May 10\; full scholarship for parishioners.\nSource: St
+ . Brendan the Navigator family bulletin\, Dec 20\, 2026\, page 20. https
+ ://stbrendans.net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve4444db-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Grief Support Study at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=MONTHLY;BYDAY=1SU,4SU;UNTIL=20270323T045959Z
+LOCATION:Wellnitz\, Room 1\, St. Brendan the Navigator\, St. Brendan the 
+ Navigator\, Hilliard\, OH
+DESCRIPTION:Learn grief care\; questions to Nell.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Brendan the Navigator family bulle
+ tin\, Dec 20\, 2026\, page 9. https://stbrendans.net/wp-content/uploads/
+ 2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve3f47ed-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Esto Vir Men's Group at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261226T063000
+DTEND;TZID=America/New_York:20261226T073000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Brendan the Navigator\, St. Brendan the Navigator\, Hilliard
+ \, OH
+DESCRIPTION:Jesus: The Way\; The Chosen season 5.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Brendan the Navigator family bulle
+ tin\, Dec 20\, 2026\, page 9. https://stbrendans.net/wp-content/uploads/
+ 2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve3dc1ab-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Tuesday Study at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20261229T063000
+DTEND;TZID=America/New_York:20261229T073000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Davidson Rooms\, St. Brendan the Navigator\, St. Brendan the Nav
+ igator\, Hilliard\, OH
+DESCRIPTION:Series on Scripture\, Church Fathers\, lives of saints.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Brendan the Navi
+ gator family bulletin\, Dec 20\, 2026\, page 9. https://stbrendans.net/w
+ p-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-45-eve06d06a-20270113@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Young Adults Group (Ages 20S-30s) at St. Brendan the Navigator
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T210000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+LOCATION:Wellnitz Room 1 (Men)\; Women Off-Campus\, St. Brendan the Navig
+ ator\, St. Brendan the Navigator\, Hilliard\, OH
+DESCRIPTION:Email Jordan: jfreydesigns@gmail.com.\nSource: St. Brendan th
+ e Navigator family bulletin\, Dec 20\, 2026\, page 9. https://stbrendans
+ .net/wp-content/uploads/2026/12/Brendan-12-20.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+END:VCALENDAR

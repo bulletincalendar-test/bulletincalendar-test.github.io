@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SS. Cosmas & Damian (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-44-evec5c5ea-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Children's Christmas Pageant at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261224T154500
+DTEND;TZID=America/New_York:20261224T164500
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Pre-K to 4th grade\; before 4:00pm Children's Mass.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian fami
+ ly bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com
+ /download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K
+ 8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-lit9beacf-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Children's Mass at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Typically very crowded\; plan to arrive early.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bu
+ lletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/down
+ load.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJr
+ c7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-lit32cc34-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Adult Choir singing with additional musical accompaniment.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Dami
+ an family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
+ ass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN
+ 5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR8
+ 41k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-litf7084d-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Final Mass of Christmas Day.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 
+ 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
+ JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS
+ 0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-lit90fc84-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at SS. Cosmas & Damia
+ n
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 2026\
+ , page 5. https://bulletins.discovermass.com/download.php?bulletin=JRhBU
+ kKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDc
+ ddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-lit97e2d3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at SS. Cosmas & Damia
+ n
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
+  OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 2026\
+ , page 5. https://bulletins.discovermass.com/download.php?bulletin=JRhBU
+ kKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDc
+ ddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-felf82c4b-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Free Community Meal at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20270103T160000
+DTEND;TZID=America/New_York:20270103T173000
+LOCATION:Multipurpose Room\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, 
+ Twinsburg\, OH
+DESCRIPTION:Free meal\; volunteers sign up via QR code.\nSource: SS. Cosm
+ as & Damian family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.
+ discovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqA
+ ynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr
+ 6b8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-con625cc1-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
+DESCRIPTION:Continues on Wednesdays during office closure.\nSource: SS. C
+ osmas & Damian family bulletin\, Dec 20\, 2026\, page 1. https://bulleti
+ ns.discovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJ
+ mqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2
+ BAr6b8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-con1fe22a-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261226T144500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
+DESCRIPTION:Other times by appointment: 330.425.8141.\nSource: SS. Cosmas
+  & Damian family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.di
+ scovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAyn
+ bS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b
+ 8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

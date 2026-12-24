@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Agatha (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-43-lita674d5-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Solemnity of Mary (HDO) at St. Agatha
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Church\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Holy day of obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Agatha family bulletin\, Dec 27\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=WQX8Oji9
+ BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7v
+ nkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-litc52470-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God (HDO) at St. Agatha
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gatha family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET
+ %2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtx
+ hA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-lit577229-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Solemnity of Mary (HDO) at St. Agatha
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:Church\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gatha family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET
+ %2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtx
+ hA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve7db031-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:SvdP at St. Agatha
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Parish Hall\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gatha family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET
+ %2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtx
+ hA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-evee08928-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:1St Saturday Rosary at St. Agatha
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
+LOCATION:Church\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gatha family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET
+ %2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtx
+ hA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-evef4c5af-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donut Sunday at St. Agatha
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:No time printed.\nSource: St. Agatha family bulletin\, Dec 27
+ \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
+ in=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpn
+ OjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve062a60-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA: Holy Communion (Anita Schroeder) at St. Agatha
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Source: St. Agatha family bulletin\, Dec 27\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=WQX8Oji9BIhFa7g
+ ohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZ
+ lnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-evedff4e1-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA: Sacraments of Healing (Mary Ann Schirtzinger) at St. Agatha
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T203000
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Source: St. Agatha family bulletin\, Dec 27\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=WQX8Oji9BIhFa7g
+ ohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZ
+ lnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve04b54e-20270118@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA: The Mass\, Part 2 at St. Agatha
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T203000
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Why Should I Want to Go to Mass?.\nSource: St. Agatha family 
+ bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2Fb
+ W0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Nominations Due
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Online Nomination Form
+DESCRIPTION:No time printed.\nSource: St. Agatha family bulletin\, Dec 27
+ \, 2026\, page 4. https://bulletins.discovermass.com/download.php?bullet
+ in=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpn
+ OjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church
+DESCRIPTION:Bishop Earl Fernandes awards 2027 honoree.\nNo time printed.\
+ nSource: St. Agatha family bulletin\, Dec 27\, 2026\, page 4. https://bu
+ lletins.discovermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYO
+ WYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6
+ Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-deafb0182-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Visio Divina Registration Deadline
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Online Registration
+DESCRIPTION:No time printed.\nSource: St. Agatha family bulletin\, Dec 27
+ \, 2026\, page 6. https://bulletins.discovermass.com/download.php?bullet
+ in=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpn
+ OjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-dea357645-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Sanctuary Course Registration Deadline
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Scan QR Code
+DESCRIPTION:$20 fee\; bring check or cash.\nNo time printed.\nSource: St.
+  Agatha family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.disc
+ overmass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlG
+ ET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZ
+ txhA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:ICC Foundations Application Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Online
+DESCRIPTION:Free online event: Foundations in History.\nNo time printed.\
+ nSource: St. Agatha family bulletin\, Dec 27\, 2026\, page 8. https://bu
+ lletins.discovermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYO
+ WYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6
+ Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-con2a47e5-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Agatha
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Regular weekly reconciliation.\nEnd time not printed\, so it 
+ is set to 30 minutes.\nSource: St. Agatha family bulletin\, Dec 27\, 202
+ 6\, page 1. https://bulletins.discovermass.com/download.php?bulletin=WQX
+ 8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0
+ OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-evec27622-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:O.C.I.A. Class at St. Agatha
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Learn about the Catholic faith\; all welcome.\nSource: St. Ag
+ atha family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discove
+ rmass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%
+ 2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxh
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-lit569381-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary After Morning Mass at St. Agatha
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270322
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Divine Mercy Chaplet also on Thu and Fri.\nNo time printed.\n
+ Source: St. Agatha family bulletin\, Dec 27\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOW
+ YRwcNZn1HlGET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6A
+ te8r0n%2BTZtxhA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve2edca3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:ICC Foundations: Foundations in History
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T211500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Live Online Course
+DESCRIPTION:Live online\, Thursdays Jan 7 to Mar 18.\nSource: St. Agatha 
+ family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discovermass
+ .com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIY
+ VyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eve9ee5df-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sandwich Makers at St. Agatha
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Parish Hall Kitchen\, St. Agatha\, St. Agatha\, Upper Arlington\
+ , OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agatha f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYV
+ yS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-ado40bfe7-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Agatha
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agatha f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2BkIYV
+ yS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-evec53dcb-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Visio Divina: Praying with Sacred Art
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+LOCATION:Online (Microsoft Teams)
+DESCRIPTION:Free guided online prayer\; registration required.\nListed on
+  this weekday in more than one week\, so shown weekly.\nSource: St. Agat
+ ha family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discoverm
+ ass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1HlGET%2B
+ kIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BTZtxhA%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-43-eved42105-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Sanctuary Course at St. Agatha
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:Parish Hall\, St. Agatha\, St. Agatha\, Upper Arlington\, OH
+DESCRIPTION:Explores mental health\, stigma\, and recovery in faith.\nLis
+ ted on this weekday in more than one week\, so shown weekly.\nSource: St
+ . Agatha family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.dis
+ covermass.com/download.php?bulletin=WQX8Oji9BIhFa7gohYIW3nTYOWYRwcNZn1Hl
+ GET%2BkIYVyS%2FbW0S98I4FK8OrREFpnOjEmm0OJq7vnkAyLAZlnj8tg0OF6Ate8r0n%2BT
+ ZtxhA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

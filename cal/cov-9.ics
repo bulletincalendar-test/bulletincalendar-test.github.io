@@ -1,0 +1,291 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Bernard (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-9-lit4e2e2a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Christmas card intentions.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx
+ %2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwh
+ elRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-litd45550-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass
+DTSTART;TZID=America/New_York:20261224T174500
+DTEND;TZID=America/New_York:20261224T184500
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Christmas card intentions.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx
+ %2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwh
+ elRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-lit784235-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Christmas card intentions.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx
+ %2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwh
+ elRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-lit2d05be-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261225T091500
+DTEND;TZID=America/New_York:20261225T101500
+LOCATION:Church\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Christmas card intentions.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx
+ %2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwh
+ elRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-litf62377-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Christmas card intentions.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx
+ %2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwh
+ elRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-dea1d1abd-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Early-Bird Deadline: Ignatian Path to Hope Retreat at St. Bernard
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Garvey Hall\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Early-bird pricing ends\; retreat Feb 20.\nNo time printed.\n
+ Source: St. Bernard family bulletin\, Dec 20\, 2026\, page 9. https://bu
+ lletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxY
+ xrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0Y
+ Jqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-evef22529-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Session Begins
+DTSTART;TZID=America/New_York:20270117T120000
+DTEND;TZID=America/New_York:20270117T130000
+LOCATION:Charity Hall
+DESCRIPTION:New OCIA session\; contact Donna Wenstrup.\nSource: St. Berna
+ rd family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discoverm
+ ass.com/download.php?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEU
+ pg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9r
+ U%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-dea272db2-20270131@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coat Drive Barrels Close
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Back of Church
+DESCRIPTION:Coat donation barrels stay up until end of January.\nNo time 
+ printed.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 4. 
+ https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%2B5m
+ 5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRKr
+ kLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-evee58eb3-20270212@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:100-Day Raffle First Drawing at St. Bernard
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Tickets $20\; first drawing February 12.\nNo time printed.\nS
+ ource: St. Bernard family bulletin\, Dec 20\, 2026\, page 5. https://bul
+ letins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYx
+ rFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJ
+ qr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Holy Spirit Center\, Norwood\, OH
+DESCRIPTION:Weekend Feb 19-21\; apply at esharing.org.\nNo time printed.\
+ nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 4. https://b
+ ulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnx
+ YxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0
+ YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-cond57601-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T181000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Doors lock at 6:10 pm.\nSource: St. Bernard family bulletin\,
+  Dec 20\, 2026\, page 11. https://bulletins.discovermass.com/download.ph
+ p?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%
+ 2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-con889f0b-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Bernard
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Saturday confessions.\nSource: St. Bernard family bulletin\, 
+ Dec 20\, 2026\, page 11. https://bulletins.discovermass.com/download.php
+ ?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2
+ Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-conbdb679-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Bernard
+DTSTART;TZID=America/New_York:20261227T084500
+DTEND;TZID=America/New_York:20261227T090500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Sunday confessions.\nSource: St. Bernard family bulletin\, De
+ c 20\, 2026\, page 11. https://bulletins.discovermass.com/download.php?b
+ ulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bz
+ xx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-conf86e8f-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261227T070000
+DTEND;TZID=America/New_York:20261227T072000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Sunday confessions.\nSource: St. Bernard family bulletin\, De
+ c 20\, 2026\, page 11. https://bulletins.discovermass.com/download.php?b
+ ulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bz
+ xx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-con03f4ac-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T105000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Sunday confessions.\nSource: St. Bernard family bulletin\, De
+ c 20\, 2026\, page 11. https://bulletins.discovermass.com/download.php?b
+ ulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bz
+ xx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-ado993dda-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Divine Mercy\, Bellevue
+DESCRIPTION:Benediction 6:00-7:00 pm.\nSource: St. Bernard family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=3JWs8d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eD
+ E%2Bzxx0Z0xRLqe1ag46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-eved81e57-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Vincent de Paul Meeting
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270323T045959Z
+LOCATION:SVDP Meeting Room
+DESCRIPTION:Monthly SVDP meeting.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 11.
+  https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%2B5
+ m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhelRK
+ rkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-fel7dc55b-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:AA Meeting at St. Bernard
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;UNTIL=20270323T045959Z
+LOCATION:St. Bernard Hall\, St. Bernard\, St. Bernard\, Dayton\, OH
+DESCRIPTION:Alcoholics Anonymous meetings.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\,
+  page 11. https://bulletins.discovermass.com/download.php?bulletin=3JWs8
+ d%2Bx%2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag
+ 46xwhelRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-9-eved91ac9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Beginnings Separated/divorced Ministry
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+LOCATION:Catholic Charities\, 3629 Church St\, Covington
+DESCRIPTION:Winter session Jan 21–Mar 18\; registration covdio.org.\nNo t
+ ime printed.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page
+  5. https://bulletins.discovermass.com/download.php?bulletin=3JWs8d%2Bx%
+ 2B5m5pJPf9rnxYxrFpw0wkzqx1WIjEUpg%2FrQ3xWsFrK7eDE%2Bzxx0Z0xRLqe1ag46xwhe
+ lRKrkLsJBTXf0YJqr4bfJteFow9nE9rU%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+END:VCALENDAR

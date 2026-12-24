@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Most Precious Blood (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-10-lit9e4db8-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Children's Mass at Most Precious Blood
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Children's Mass with student ministers.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Most Precious Blood family bulletin\
+ , Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
+ p?bulletin=%2BkdXeFXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzSh
+ d5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-lit6db8d9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Vigil Mass at Most Precious Blood
+DTSTART;TZID=America/New_York:20261224T223000
+DTEND;TZID=America/New_York:20261224T233000
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Most Precious Blood family bulletin\, Dec 20\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=%2B
+ kdXeFXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXv
+ cYtzbQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-litbaae9f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Most Precious Blood
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Most Precious Blood family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=%2BkdXe
+ FXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtz
+ bQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-lit3d7cf8-20270210@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ash Wednesday at Most Precious Blood
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Lent begins\; Mass times not printed.\nNo time printed.\nSour
+ ce: Most Precious Blood family bulletin\, Dec 20\, 2026\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=%2BkdXeFXpMTtohi%2F7v
+ zQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0
+ s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-ado5b48e9-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Most Precious Blood
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+EXDATE;TZID=America/New_York:20261222T190000
+EXDATE;TZID=America/New_York:20261229T190000
+LOCATION:Church\, Most Precious Blood\, Most Precious Blood\, Fort Wayne\
+ , OH
+DESCRIPTION:No adoration Dec 22 or 29\; resumes Jan 5.\nSource: Most Prec
+ ious Blood family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=%2BkdXeFXpMTtohi%2F7vzQNLypVBWMM%2
+ FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0s0i6om6rTZmbx
+ lr%2FewWYU63Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-con73a593-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Most Precious Blood
+DTSTART;TZID=America/New_York:20261225T084500
+DTEND;TZID=America/New_York:20261225T091500
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270323T045959Z
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Before weekday Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ Most Precious Blood family bulletin\, Dec 20\, 2026\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=%2BkdXeFXpMTtohi%2F7vzQNL
+ ypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0s0i6
+ om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-con9d5b6c-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Most Precious Blood
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Thursday evening confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Most Precious Blood family bulletin\, Dec 2
+ 0\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
+ tin=%2BkdXeFXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI
+ %2FsMXvcYtzbQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-con06c0c8-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Most Precious Blood
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Most Precious Blood\, Most Precious Blood\, Fort Wayne\, OH
+DESCRIPTION:Saturday afternoon confession.\nSource: Most Precious Blood f
+ amily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=%2BkdXeFXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3
+ cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63
+ Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-fel876571-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee and Donuts at Most Precious Blood
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU;UNTIL=20270322
+LOCATION:Gym\, Most Precious Blood\, Most Precious Blood\, Fort Wayne\, O
+ H
+DESCRIPTION:Following the 8:00 and 10:30 Masses.\nNo time printed.\nSourc
+ e: Most Precious Blood family bulletin\, Dec 20\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=%2BkdXeFXpMTtohi%2F7vz
+ QNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtzbQtS6PC%2FQXz0s
+ 0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-felca35fd-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Spirit and Social Committee Prayer Group at Most Precious Blood
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T190000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+LOCATION:Church\, Most Precious Blood\, Most Precious Blood\, Fort Wayne\
+ , OH
+DESCRIPTION:Monthly prayer group.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Most Precious Blood family bulletin\, Dec 20\, 2026\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=%2BkdXe
+ FXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%2FsMXvcYtz
+ bQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-10-eve0d6b60-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parish Council at Most Precious Blood
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T190000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270323T045959Z
+LOCATION:Rectory\, Most Precious Blood\, Most Precious Blood\, Fort Wayne
+ \, OH
+DESCRIPTION:Monthly parish council meeting.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Most Precious Blood family bulletin\, Dec 20
+ \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
+ in=%2BkdXeFXpMTtohi%2F7vzQNLypVBWMM%2FWSQ56nQUxq3cKsuuoOzGoQkzShd5mKIrI%
+ 2FsMXvcYtzbQtS6PC%2FQXz0s0i6om6rTZmbxlr%2FewWYU63Q%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

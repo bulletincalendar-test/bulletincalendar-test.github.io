@@ -1,0 +1,388 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Dominic Parish (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-22-lit677b10-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass of Christmas at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=QCKM
+ XOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio
+ 2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lit4de7bc-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Advent Daily Mass at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261224T080000
+DTEND;TZID=America/New_York:20261224T090000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Eve morning Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=QC
+ KMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdM
+ io2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-con1fcf22-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261224T111500
+DTEND;TZID=America/New_York:20261224T114500
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Eve confessions.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Dominic Parish family bulletin\, Dec 20\,
+  2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin
+ =QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38
+ bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-eve7c9ec2-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Carols in the Church at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Eve carols before vigil.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Dominic Parish family bulletin\, Dec 
+ 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYP
+ uw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-litc4c4aa-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass During the Night (Midnight) at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Bilingual preaching.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp
+ 8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQ
+ MRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-litd3662f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at Dawn at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp8
+ BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQM
+ RSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lit81a640-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass During the Day at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp8
+ BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQM
+ RSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lite8af8d-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Misa del Día (Español) at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261225T123000
+DTEND;TZID=America/New_York:20261225T133000
+LOCATION:Church\, St. Dominic Parish\, St. Dominic Parish\, Youngstown\, 
+ OH
+DESCRIPTION:Christmas Day Spanish Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Dominic Parish family bulletin\, Dec 20\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=QC
+ KMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdM
+ io2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-fel019c91-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Going-Away Reception for Fr. Charles Rooney at St. Dominic Parish
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:Parish Center\, St. Dominic Parish\, St. Dominic Parish\, Youngs
+ town\, OH
+DESCRIPTION:After all weekend Masses\; cake and coffee.\nNo time printed.
+ \nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp8BXG1ZE
+ W4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSivBk
+ FbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-fel7a0bb9-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Going-Away Reception for Fr. Charles Rooney at St. Dominic Parish
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Parish Center\, St. Dominic Parish\, St. Dominic Parish\, Youngs
+ town\, OH
+DESCRIPTION:After all weekend Masses\; cake and coffee.\nNo time printed.
+ \nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp8BXG1ZE
+ W4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSivBk
+ FbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lit4de889-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass at St. Dominic Parish
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T180000
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Dominic Parish family bull
+ etin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqa
+ fZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-litb09895-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Dominic Parish
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Dominic Parish family bull
+ etin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqa
+ fZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lit304b3f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Dominic Parish
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Dominic Parish family bull
+ etin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqa
+ fZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-lit6ff7d3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Misa en Español at St. Dominic Parish
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Dominic Parish family bull
+ etin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqa
+ fZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:FOCUS SEEK Conference
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Columbus\, OH or San Antonio\, TX
+DESCRIPTION:January 1-5\, 2027\; see seek.focus.org/mmd.\nNo time printed
+ .\nSource: St. Dominic Parish family bulletin\, Dec 20\, 2026\, page 10.
+  https://bulletins.discovermass.com/download.php?bulletin=QCKMXOGvp8BXG1
+ ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSiv
+ BkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-litd17de8-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass for Life
+DTSTART;TZID=America/New_York:20270124T103000
+DTEND;TZID=America/New_York:20270124T113000
+LOCATION:St. Columba Cathedral\, 154 West Wood St\, Youngstown
+DESCRIPTION:Bishop David J. Bonnar presides\; all welcome.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Dominic Parish family bul
+ letin\, Dec 20\, 2026\, page 11. https://bulletins.discovermass.com/down
+ load.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlE
+ qafZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-adofe6840-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T164500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Benediction at 4:45 p.m.\nSource: St. Dominic Parish family b
+ ulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWl
+ EqafZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-ado81b476-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Adoration at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T164500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Families with small children welcome.\nSource: St. Dominic Pa
+ rish family bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discove
+ rmass.com/download.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8Q
+ TbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2B
+ Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-adoa44dff-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Hora Santa at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Short Spanish preaching\; confessions from 7:15.\nSource: St.
+  Dominic Parish family bulletin\, Dec 20\, 2026\, page 8. https://bullet
+ ins.discovermass.com/download.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrp
+ DfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnT
+ wD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-con83a9e0-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261229T192000
+DTEND;TZID=America/New_York:20261229T195000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Tuesday confessions until done.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Dominic Parish family bulletin\, Dec
+  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVY
+ Puw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-con9ef032-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261225T111500
+DTEND;TZID=America/New_York:20261225T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
+ vp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xN
+ zQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-conbab01f-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261226T111500
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
+ vp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xN
+ zQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-conb25108-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Source: St. Dominic Parish family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=QCKMXOG
+ vp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xN
+ zQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-con62f84b-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T123000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Spanish confessions not specified.\nSource: St. Dominic Paris
+ h family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discoverma
+ ss.com/download.php?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbC
+ iY8fTd8zWlEqafZ9LykKWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-22-evebb8b56-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:10 a.m. Choir Rehearsal at St. Dominic Parish
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Dominic Parish\, St. Dominic Parish\, Youngstown\, OH
+DESCRIPTION:Contact director Alec Ring for details.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Dominic Parish family bulletin\,
+  Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download.php
+ ?bulletin=QCKMXOGvp8BXG1ZEW4nLRj5ZjnQrpDfDPWU%2B8QTbCiY8fTd8zWlEqafZ9Lyk
+ KWVYPuw38bdMio2xNzQMRSivBkFbzVHjw%2FmnTwD6NJ99C%2BQ%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

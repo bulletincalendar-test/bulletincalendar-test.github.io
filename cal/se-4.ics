@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Family SE-4 (name not listed) (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-4-lit5dc762-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass at St. Margaret of York
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Solemnity of Mary\, Mother of God vigil.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Family SE-4 (name not listed) famil
+ y bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.co
+ m/bulletins/14/1420/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-lita4b89a-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Margaret of York
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Family SE-4 (name not listed) family bull
+ etin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bull
+ etins/14/1420/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-eve5ae5bf-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Expectant Mother Blessing at St. Margaret of York
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Day Chapel\, St. Margaret of York\, 9495 Columbia Rd\, Loveland\
+ , OH 45140
+DESCRIPTION:After 8:30 Mass\; Elizabeth Ministry.\nNo time printed.\nSour
+ ce: Family SE-4 (name not listed) family bulletin\, Dec 27\, 2026\, page
+  5. https://container.parishesonline.com/bulletins/14/1420/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-felfb75e1-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Heart & Soul Epiphany Dinner at St. Margaret of York
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+LOCATION:deSha's\, St. Margaret of York\, 9495 Columbia Rd\, Loveland\, O
+ H 45140
+DESCRIPTION:Reception at 6:00pm\; $47/person.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Family SE-4 (name not listed) family bulle
+ tin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulle
+ tins/14/1420/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-felc72114-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Parishioner Welcome Party at St. Margaret of York
+DTSTART;TZID=America/New_York:20270117T190000
+DTEND;TZID=America/New_York:20270117T200000
+LOCATION:Rectory\, St. Margaret of York\, 9495 Columbia Rd\, Loveland\, O
+ H 45140
+DESCRIPTION:RSVP to welcome@smoy.org.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Family SE-4 (name not listed) family bulletin\, De
+ c 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/
+ 1420/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-evec7ae75-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Enrich Your Marriage: Build a Eucharistic Marriage at St. Margare
+ t of York
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:7-night in-person series\; $20/couple materials.\nNo time pri
+ nted.\nSource: Family SE-4 (name not listed) family bulletin\, Dec 27\, 
+ 2026\, page 4. https://container.parishesonline.com/bulletins/14/1420/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-lit9a1c85-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass\, Fr. Ed Smith at St. Columban
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Church\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Doors open 2:00 p.m.\; overflow in Parish Hall.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Columban Bulletin\, Dec 
+ 20\, page 3. https://files.ecatholic.com/2677/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-lit830628-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass\, Fr. Steve Walter at St. Columban
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:Church\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Overflow seating and video feed in Parish Hall.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Columban Bulletin\, Dec 
+ 20\, page 3. https://files.ecatholic.com/2677/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-lit556ec3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Carols Begin at St. Columban
+DTSTART;TZID=America/New_York:20261224T233000
+DTEND;TZID=America/New_York:20261225T003000
+LOCATION:Church\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Carols before midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Columban Bulletin\, Dec 20\, page 3. https:
+ //files.ecatholic.com/2677/bulletins/20261220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-lit133910-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Midnight Mass\, Fr. Larry Tensi at St. Columban
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Columban Bulletin\, Dec 20\, page 3. https://files.ecatho
+ lic.com/2677/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-fel806c35-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Faith Sharing at St. Columban
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+LOCATION:Day Chapel\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Men's faith sharing group.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Columban Bulletin\, Dec 20\, page 3. https://
+ files.ecatholic.com/2677/bulletins/20261220.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-deabc0c80-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Poster Contest Due at St. Columban
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Gathering Space Box\, St. Columban\, 894 Oakland Rd\, Loveland\,
+  OH 45140
+DESCRIPTION:Return posters to box in Gathering Space.\nNo time printed.\n
+ Source: St. Columban Bulletin\, Dec 20\, page 4. https://files.ecatholic
+ .com/2677/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-evea0b8e5-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's CRHP Weekend at St. Columban
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Women's Christ Renews His Parish weekend\; email to register.
+ \nNo time printed.\nSource: St. Columban Bulletin\, Dec 20\, page 4. htt
+ ps://files.ecatholic.com/2677/bulletins/20261220.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-conc846ce-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Margaret of York
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Or until last confession is heard.\nSource: Family SE-4 (name
+  not listed) family bulletin\, Dec 27\, 2026\, page 1. https://container
+ .parishesonline.com/bulletins/14/1420/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-con0dc979-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Margaret of York
+DTSTART;TZID=America/New_York:20261226T084500
+DTEND;TZID=America/New_York:20261226T091500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/142
+ 0/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-cona2392c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Margaret of York
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/142
+ 0/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-ado34d9c5-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Margaret of York
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
+  family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
+ ine.com/bulletins/14/1420/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-ado328bd4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Margaret of York
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
+  family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
+ ine.com/bulletins/14/1420/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-ado4272b6-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at St. Margaret of York
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
+DESCRIPTION:Divine Mercy Chaplet 3:00pm\; Benediction 3:50pm.\nSource: Fa
+ mily SE-4 (name not listed) family bulletin\, Dec 27\, 2026\, page 7. ht
+ tps://container.parishesonline.com/bulletins/14/1420/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-eve0218f7-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Practice of the Presence of God Book Club at St. Margaret of 
+ York
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270129T045959Z
+LOCATION:Hospitality Room\, St. Margaret of York\, 9495 Columbia Rd\, Lov
+ eland\, OH 45140
+DESCRIPTION:Three-week series\; scan to register.\nListed on this weekday
+  in more than one week\, so shown weekly.\nSource: Family SE-4 (name not
+  listed) family bulletin\, Dec 27\, 2026\, page 8. https://container.par
+ ishesonline.com/bulletins/14/1420/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-4-conefd037-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Columban
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+LOCATION:Church\, St. Columban\, 894 Oakland Rd\, Loveland\, OH 45140
+DESCRIPTION:Confession before Holy Family weekend.\nListed on this weekda
+ y in more than one week\, so shown weekly.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Columban Bulletin\, Dec 20\, page 3.
+  https://files.ecatholic.com/2677/bulletins/20261220.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

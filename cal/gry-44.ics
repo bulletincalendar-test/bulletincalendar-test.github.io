@@ -1,0 +1,465 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Paul (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-44-fel5a885e-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cursillo Ladies Group at St. Paul
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T120000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Ladies group meeting.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Paul family bulletin\, Dec 27\, 2026\, page 4. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiD
+ DeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLE
+ QQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-con2c2087-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Paul
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T120000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Paul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2
+ F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkp
+ YA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-lit92b1d7-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Devotion to the Holy Face at St. Paul
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve0e739b-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Halls School Event
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+LOCATION:Halls School
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-fel37c06b-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cursillo Group at St. Paul
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T183000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve038421-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Club Board Meeting at St. Paul
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Early Education Center\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-lit332321-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Rosary at St. Paul
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve4f5dfb-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sunday Readings at St. Paul
+DTSTART;TZID=America/New_York:20261231T121500
+DTEND;TZID=America/New_York:20261231T131500
+LOCATION:SHC\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-lit3b0ab3-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bilingual Vigil Mass at St. Paul
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Vigil for Solemnity of Mary\, Mother of God.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 
+ 27\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bull
+ etin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%
+ 2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve504f12-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Citizenship Class at St. Paul
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Early Education Center\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Bilingual citizenship class.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Paul family bulletin\, Dec 27\, 2026\, page
+  4. https://bulletins.discovermass.com/download.php?bulletin=yAIdKs51Rrw
+ of6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77
+ jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eveab06f5-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:HM Choir Practice at St. Paul
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-evee1e29d-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:ESL at St. Paul
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Early Education Center\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve2edd48-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Welcome Meeting at St. Paul
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:SHC\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-litbc57a3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass for the Holy Day at St. Paul
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Paul family bulletin\, Dec 27\, 2026\
+ , page 4. https://bulletins.discovermass.com/download.php?bulletin=yAIdK
+ s51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR4
+ 7V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-conbf69ca-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Paul
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T163000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Paul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2
+ F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkp
+ YA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eved6f5c1-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:HM Choir Practice at St. Paul
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eveceb6d1-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monica Prayer Group at St. Paul
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:Chapel\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Mothers pray for children's return to Church.\nSource: St. Pa
+ ul family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discoverm
+ ass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jN
+ yNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-evee7c4c2-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Class at St. Paul
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:Social Hall\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Register via Religious Education office 219-464-8502.\nSource
+ : St. Paul family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.d
+ iscovermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO
+ 9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlng
+ vkpYA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-fel00117a-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Clothing Center Fellowship Meeting at St. Paul
+DTSTART;TZID=America/New_York:20270114T123000
+DTEND;TZID=America/New_York:20270114T143000
+LOCATION:Clothing Center Meeting Room\, St. Paul\, St. Paul\, Valparaiso\
+ , OH
+DESCRIPTION:Supply pickup\, rosary drop-off\; Rosary at 2pm.\nSource: St.
+  Paul family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.disco
+ vermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F
+ 43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpY
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-dea5f68c5-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Choir Tour to Rome Registration Deadline at St. Paul
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Present price $3\,374 without airfare and fuel surcharges.\nN
+ o time printed.\nSource: St. Paul family bulletin\, Dec 27\, 2026\, page
+  9. https://bulletins.discovermass.com/download.php?bulletin=yAIdKs51Rrw
+ of6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77
+ jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-deaa96a93-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Services Appeal Due Date at St. Paul
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:$13\,884.44 still needed to reach goal.\nNo time printed.\nSo
+ urce: St. Paul family bulletin\, Dec 27\, 2026\, page 9. https://bulleti
+ ns.discovermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563
+ cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhk
+ MlngvkpYA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve949aa1-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Book Club at St. Paul
+DTSTART;TZID=America/New_York:20261228T113000
+DTEND;TZID=America/New_York:20261228T133000
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270323T045959Z
+LOCATION:Newman Room\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Discussion then pot-luck\; January book Fly Girls.\nSource: S
+ t. Paul family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.disc
+ overmass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2
+ F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkp
+ YA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve5da9e5-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA at St. Paul
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Early Education Center Basement\, St. Paul\, St. Paul\, Valparai
+ so\, OH
+DESCRIPTION:Led by Deacon Mike Foster\; register by email.\nSource: St. P
+ aul family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discover
+ mass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43j
+ NyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve51fabe-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Basic Conversational Spanish at St. Paul
+DTSTART;TZID=America/New_York:20270111T133000
+DTEND;TZID=America/New_York:20270111T143000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Newman Room\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Starts Jan 11\; text 219 798 0794 to enroll.\nSource: St. Pau
+ l family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.discoverma
+ ss.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNy
+ NFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-evea03886-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Citizenship Classes at St. Paul
+DTSTART;TZID=America/New_York:20270121T163000
+DTEND;TZID=America/New_York:20270121T174500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Casa de Amistad\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Begin Jan 21 through May\; bilingual.\nSource: St. Paul famil
+ y bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discovermass.com
+ /download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQP
+ ZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-con3df1a7-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Paul
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church Reconciliation Rooms\, St. Paul\, St. Paul\, Valparaiso\,
+  OH
+DESCRIPTION:Regular Tuesday confession\; also by appointment.\nSource: St
+ . Paul family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F
+ 43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpY
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-conb607c5-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Paul
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Church Reconciliation Rooms\, St. Paul\, St. Paul\, Valparaiso\,
+  OH
+DESCRIPTION:Regular Wednesday confession.\nSource: St. Paul family bullet
+ in\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH
+ 0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-con639ce4-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Paul
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church Reconciliation Rooms\, St. Paul\, St. Paul\, Valparaiso\,
+  OH
+DESCRIPTION:Regular Saturday confession.\nSource: St. Paul family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQPZBsLyN9OH0
+ L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve115f00-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Becoming Roman Catholic Faith Discussion at St. Paul
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:EEC Basement\, St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Weekly faith discussion\; questions to Deacon Mike Foster.\nS
+ ource: St. Paul family bulletin\, Dec 27\, 2026\, page 2. https://bullet
+ ins.discovermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI56
+ 3cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlh
+ kMlngvkpYA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve606de3-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:HM Bible Study at St. Paul
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Monday Bible study.\nListed on this weekday in more than one 
+ week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Paul family bulletin\, Dec 27\, 2026\, page 4. https://bull
+ etins.discovermass.com/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI
+ 563cUdO9%2F43jNyNFXlQPZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmd
+ lhkMlngvkpYA%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-fel1c0ef8-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Rosary Fellowship at St. Paul
+DTSTART;TZID=America/New_York:20261230T194500
+DTEND;TZID=America/New_York:20261230T204500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Paul fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.co
+ m/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQ
+ PZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-44-eve8edbfe-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Small OCIA Class at St. Paul
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T140000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:St. Paul\, St. Paul\, Valparaiso\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Paul fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.co
+ m/download.php?bulletin=yAIdKs51Rrwof6NeiDDeB7SkqKI563cUdO9%2F43jNyNFXlQ
+ PZBsLyN9OH0L9CnaTT%2BTkGp4mR47V4c77jwINuLEQQzqhSjmdlhkMlngvkpYA%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

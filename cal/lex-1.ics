@@ -1,0 +1,285 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Annunciation (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-1-lit7f2674-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Annunciation family bulletin\, Dec 20\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=70FQ2oZ5SLknj88u
+ 2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDoH38
+ GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-lit214ab3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261224T223000
+DTEND;TZID=America/New_York:20261224T233000
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Christmas Eve late Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Annunciation family bulletin\, Dec 20\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=70FQ2oZ5SLk
+ nj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGr
+ DoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-lit2277ca-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at the Shrine
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:The Shrine\, Carlisle
+DESCRIPTION:Christmas Eve Mass at the Shrine.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Annunciation family bulletin\, Dec 20\, 20
+ 26\, page 4. https://bulletins.discovermass.com/download.php?bulletin=70
+ FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex
+ %2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-lit29fc77-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass (Hispanic) at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261225T180000
+DTEND;TZID=America/New_York:20261225T190000
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Christmas Day Hispanic Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Annunciation family bulletin\, Dec 20\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=70FQ2oZ
+ 5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZ
+ ScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-eve2d462c-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Way Bible Study at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Morning Bible study.\nSource: Annunciation family bulletin\, 
+ Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7
+ gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-eve7c4275-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Way Bible Study at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Evening Bible study.\nSource: Annunciation family bulletin\, 
+ Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7
+ gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-conad6f70-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261229T174500
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
+ tin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU
+ 6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-conaab464-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Regular weekly confession.\nSource: Annunciation family bulle
+ tin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU
+ 6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-conbaabe7-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Church of the Annunciation
+DTSTART;TZID=America/New_York:20270101T091500
+DTEND;TZID=America/New_York:20270101T103000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:First Friday confession.\nSource: Annunciation family bulleti
+ n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6x
+ wBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-ado369f77-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Runs until Saturday 9:00am\; Runs past midnight\, until 09:00
+  the next day.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Annunciation family bulletin\, Dec 20\, 2026\, page 2. https://bulletins
+ .discovermass.com/download.php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOds
+ I8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiS
+ Qypvnb7fU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-lit933469-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Annunciation family bulletin\, Dec 20\, 2026\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=70FQ2oZ5SLknj88u2RL7t
+ FzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSY
+ SDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-youe3a51f-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Group at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Weekly youth group.\nSource: Annunciation family bulletin\, D
+ ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7g
+ yb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-you8ccd21-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:CCD at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T101500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Religious education classes.\nSource: Annunciation family bul
+ letin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWveP
+ aU6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-eve378644-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Choir Practice at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Weekly choir practice.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Annunciation family bulletin\, Dec 20\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=70FQ2oZ5SLknj
+ 88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDo
+ H38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-fel21b37f-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Coffee and Donuts at Church of the Annunciation
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:Parish Hall\, Church of the Annunciation\, Church of the Annunci
+ ation\, Paris\, OH
+DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Annunciation fam
+ ily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.co
+ m/download.php?bulletin=70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXx
+ IsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-eve7c135b-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:O.C.I.A. at Church of the Annunciation
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Adults preparing for sacraments\; after 10:30 Mass.\nNo time 
+ printed.\nSource: Annunciation family bulletin\, Dec 20\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=70FQ2oZ5SLknj8
+ 8u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vbex%2FhZScGrDoH
+ 38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-1-fel896dd8-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bunco at Church of the Annunciation
+DTSTART;TZID=America/New_York:20261226T173000
+DTEND;TZID=America/New_York:20261226T183000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270131T045959Z
+LOCATION:Church of the Annunciation\, Church of the Annunciation\, Paris\
+ , OH
+DESCRIPTION:Social 5:30pm\, play 6:30pm\; adults only.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Annunciation family bulletin\, Dec 20\, 
+ 2026\, page 4. https://bulletins.discovermass.com/download.php?bulletin=
+ 70FQ2oZ5SLknj88u2RL7tFzH%2BTNOdsI8c3bSL5qFxUwAXxIsmWvePaU6xwBw7gyb%2B4vb
+ ex%2FhZScGrDoH38GZRSYSDws72amCiSQypvnb7fU%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+END:VCALENDAR

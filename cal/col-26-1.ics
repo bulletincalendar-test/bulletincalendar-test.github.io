@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary\, Chillicothe (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-26-litb23c98-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\,
+  Dec 20\, 2026\, page 4. https://files.ecatholic.com/2414/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-lit6ec7a2-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 2
+ 0\, 2026\, page 4. https://files.ecatholic.com/2414/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-con8b72e6-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Saturday confession before 5:00 p.m. Mass.\nEnd time not prin
+ ted\, so it is set to 30 minutes.\nSource: Our Lady\, Queen of the Apost
+ les family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.co
+ m/2414/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Nominations Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:Online nominations due\; catholicmensministry.com.\nNo time p
+ rinted.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 
+ 20\, 2026\, page 7. https://files.ecatholic.com/2414/bulletins/20261220.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-fel029fc4-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Clergy Who Cook
+DTSTART;TZID=America/New_York:20270129T180000
+DTEND;TZID=America/New_York:20270129T190000
+LOCATION:Walter Commons\, St. Charles Preparatory School\, Columbus
+DESCRIPTION:Josephinum fundraiser\; tickets at cwc27.givesmart.com.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of 
+ the Apostles family bulletin\, Dec 20\, 2026\, page 4. https://files.eca
+ tholic.com/2414/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Bishop Fernandes presents 2027 award.\nNo time printed.\nSour
+ ce: Our Lady\, Queen of the Apostles family bulletin\, Dec 20\, 2026\, p
+ age 7. https://files.ecatholic.com/2414/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-evedf00ac-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Boy Scout Meeting at St. Mary
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+LOCATION:Office Building\, St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Boy Scout meeting.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 20
+ \, 2026\, page 4. https://files.ecatholic.com/2414/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-eve71a5ac-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Choir Practice at St. Mary
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Choir Loft\, St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Practices Wednesdays\; anyone who likes to sing welcome.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of
+  the Apostles family bulletin\, Dec 20\, 2026\, page 4. https://files.ec
+ atholic.com/2414/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-eve5ce1e3-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Food for Families Distribution
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T110000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270323T045959Z
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:Monthly food distribution for Ross County families.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of the 
+ Apostles family bulletin\, Dec 20\, 2026\, page 5. https://files.ecathol
+ ic.com/2414/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-lit9374c3-20270121@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at VA Hospital
+DTSTART;TZID=America/New_York:20270121T100000
+DTEND;TZID=America/New_York:20270121T110000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270323T045959Z
+LOCATION:Chillicothe VA Hospital
+DESCRIPTION:Open to the public\; begins January.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles family
+  bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2414/bul
+ letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-adoe58baa-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261229T060000
+DTEND;TZID=America/New_York:20261229T070000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:Continues until 5:00 p.m. Thursday.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Our Lady\, Queen of the Apostles family 
+ bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2414/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-adoe586d3-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:Wednesday holy hour.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\, Dec 
+ 20\, 2026\, page 1. https://files.ecatholic.com/2414/bulletins/20261220.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-con05c754-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261224T084500
+DTEND;TZID=America/New_York:20261224T091500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
+ c 20\, 2026\, page 1. https://files.ecatholic.com/2414/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-adoadda05-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T170000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:Friday adoration until 5:00 p.m.\nSource: Our Lady\, Queen of
+  the Apostles family bulletin\, Dec 20\, 2026\, page 1. https://files.ec
+ atholic.com/2414/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-con04df07-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, St. Mary\, Chillicothe\, OH
+DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Our Lady\, Queen of the Apostles family bulletin\, De
+ c 20\, 2026\, page 1. https://files.ecatholic.com/2414/bulletins/2026122
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-26-ado96c91d-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20270102T091500
+DTEND;TZID=America/New_York:20270102T101500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+LOCATION:Our Lady\, Queen of the Apostles Family of Parishes
+DESCRIPTION:First Saturday holy hour.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Our Lady\, Queen of the Apostles family bulletin\,
+  Dec 20\, 2026\, page 1. https://files.ecatholic.com/2414/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

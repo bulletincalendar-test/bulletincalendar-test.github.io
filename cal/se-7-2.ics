@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Veronica\, Mt. Carmel (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-7-litba9e9d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Veronica
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litbf5d4e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Veronica
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit5478da-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Veronica
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litdbe9a5-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Veronica
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, pag
+ e 4. https://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litdfc3e2-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass (Mary\, Mother of God) at St. Veronica
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary Magdalene family bulletin\, Dec 20\, 2026\, page 4. htt
+ ps://files.ecatholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-litd3c9ad-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass (Mary\, Mother of God) at St. Veronica
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 
+ 20\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/20261220
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-evec930ab-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adult Spirituality Institute: The Making of the Modern U.S. Churc
+ h
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T123000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Three sessions\; speaker Father David Endres.\nSource: St. Ma
+ ry Magdalene family bulletin\, Dec 20\, 2026\, page 5. https://files.eca
+ tholic.com/22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-con851fe6-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Veronica
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T150000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 20\
+ , 2026\, page 3. https://files.ecatholic.com/22409/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-ado55396d-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at St. Veronica
+DTSTART;TZID=America/New_York:20270106T130000
+DTEND;TZID=America/New_York:20270106T170000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270323T045959Z
+LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
+DESCRIPTION:First Wednesday\, 1:00 to 5:00 p.m.\nSource: St. Mary Magdale
+ ne family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com
+ /22409/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+END:VCALENDAR

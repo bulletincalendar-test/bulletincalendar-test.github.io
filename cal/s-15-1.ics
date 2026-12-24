@@ -1,0 +1,190 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Francis Xavier\, Cincinnati (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-15-lite9f12d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Presider Fr. Paul Lickteig\, SJ.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Jesuit Parish Family family bulletin\, Dec 
+ 20\, 2026\, page 2. https://stxchurch.org/wp-content/uploads/2026/12/202
+ 6-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-lit0426d4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Livestreamed\; Presider Fr. James Ackerman\, SJ.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Jesuit Parish Family family
+  bulletin\, Dec 20\, 2026\, page 2. https://stxchurch.org/wp-content/upl
+ oads/2026/12/2026-12-20.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-lit3bf716-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261224T000000
+DTEND;TZID=America/New_York:20261224T010000
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Presider Fr. Damian Torres-Botello\, SJ.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Jesuit Parish Family family bulleti
+ n\, Dec 20\, 2026\, page 2. https://stxchurch.org/wp-content/uploads/202
+ 6/12/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-lita9b113-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T080000
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Presider Fr. James Ackerman\, SJ.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Jesuit Parish Family family bulletin\, Dec
+  20\, 2026\, page 2. https://stxchurch.org/wp-content/uploads/2026/12/20
+ 26-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-lita972fd-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Livestreamed\; Presider Fr. Damian Torres-Botello\, SJ.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Jesuit Parish Family
+  family bulletin\, Dec 20\, 2026\, page 2. https://stxchurch.org/wp-cont
+ ent/uploads/2026/12/2026-12-20.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-deafb7019-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Tender Mercies Food Dish Drop-Off at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T111500
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Call parish office or drop off food dish.\nSource: Jesuit Par
+ ish Family family bulletin\, Dec 20\, 2026\, page 3. https://stxchurch.o
+ rg/wp-content/uploads/2026/12/2026-12-20.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-eve0d2a39-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Spirituality Group at St. Francis Xavier
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Parish Center\, St. Francis Xavier\, 611 Sycamore St\, Cincinnat
+ i\, OH 45202
+DESCRIPTION:Contact parish office to learn more.\nNo time printed.\nSourc
+ e: Jesuit Parish Family family bulletin\, Dec 20\, 2026\, page 4. https:
+ //stxchurch.org/wp-content/uploads/2026/12/2026-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-evedc6198-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Jesuit Parish Family Winter Retreat at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270123T083000
+DTEND;TZID=America/New_York:20270123T150000
+LOCATION:Parish Center\, St. Francis Xavier\, 611 Sycamore St\, Cincinnat
+ i\, OH 45202
+DESCRIPTION:Saturday prayer and storytelling\; Ignatian tradition theme.\
+ nSource: Jesuit Parish Family family bulletin\, Dec 20\, 2026\, page 2. 
+ https://stxchurch.org/wp-content/uploads/2026/12/2026-12-20.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-deadec561-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Winter Retreat Registration Deadline at St. Francis Xavier
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Scan QR code to register.\nNo time printed.\nSource: Jesuit P
+ arish Family family bulletin\, Dec 20\, 2026\, page 2. https://stxchurch
+ .org/wp-content/uploads/2026/12/2026-12-20.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-ado37f9ed-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Exposition and adoration every weekday.\nSource: Jesuit Paris
+ h Family family bulletin\, Dec 20\, 2026\, page 1. https://stxchurch.org
+ /wp-content/uploads/2026/12/2026-12-20.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-con6dec14-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Confession every weekday.\nSource: Jesuit Parish Family famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://stxchurch.org/wp-content/up
+ loads/2026/12/2026-12-20.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-con9b303f-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
+DESCRIPTION:Confession only.\nSource: Jesuit Parish Family family bulleti
+ n\, Dec 20\, 2026\, page 1. https://stxchurch.org/wp-content/uploads/202
+ 6/12/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-15-adof7f48d-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration and Benediction at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T183000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270323T045959Z
+LOCATION:Church\, St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 
+ 45202
+DESCRIPTION:First Tuesday adoration and benediction.\nSource: Jesuit Pari
+ sh Family family bulletin\, Dec 20\, 2026\, page 3. https://stxchurch.or
+ g/wp-content/uploads/2026/12/2026-12-20.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+END:VCALENDAR

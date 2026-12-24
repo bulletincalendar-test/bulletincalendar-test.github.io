@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mary\, Queen of Heaven (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-5-lit61e230-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Ann
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit176360-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litfcdf48-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. James the Greater
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litdb5896-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. James the Greater
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit1b1c90-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit87c404-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Ann
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litb47191-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. James the Greater
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit9829a0-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\,
+  page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit62e167-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass Espanol at St. Ann
+DTSTART;TZID=America/New_York:20261225T160000
+DTEND;TZID=America/New_York:20261225T170000
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Spanish Christmas Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 20
+ 26\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-feld6e90c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:That Man Is You! Breakfast at St. Bernard
+DTSTART;TZID=America/New_York:20261226T064500
+DTEND;TZID=America/New_York:20261226T074500
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Men's breakfast.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, pa
+ ge 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-evead0fa2-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:That Man Is You! Program at St. Bernard
+DTSTART;TZID=America/New_York:20261226T071500
+DTEND;TZID=America/New_York:20261226T081500
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Program following breakfast.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20
+ \, 2026\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit0f62a3-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass at St. James the Greater
+DTSTART;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T160000
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\
+ , page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litf32c43-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\
+ , page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit0b0fe0-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at St. Ann
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page
+  8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-lit2b9b57-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at St. James the Greater
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page
+  8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-litdd7a21-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Spanish Mass at St. Ann
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T180000
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Holy Day Spanish Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 202
+ 6\, page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-fel2d3be3-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bunco! Ladies Night Out at St. Ann
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:$25 tickets\; volunteers and basket donations welcome.\nNo ti
+ me printed.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2
+ 026\, page 9. https://files.ecatholic.com/34184/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-con407d50-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Ann
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270323T045959Z
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Regular Monday and Thursday confessions.\nSource: Mary\, Quee
+ n of Heaven family bulletin\, Dec 20\, 2026\, page 3. https://files.ecat
+ holic.com/34184/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-cona8f299-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. James the Greater
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Regular Friday confessions.\nSource: Mary\, Queen of Heaven f
+ amily bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/341
+ 84/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-cone72c43-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Bernard
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Regular Saturday confessions.\nSource: Mary\, Queen of Heaven
+  family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/3
+ 4184/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-eve775589-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bible Study at St. James the Greater
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+LOCATION:St. James the Greater\, 3565 Hubble Rd\, Cincinnati\, OH 45247
+DESCRIPTION:Bible study.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
+ : Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\, page 8. https
+ ://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-eve55954f-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Groesbeck Discussion Group at St. Ann
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:St. Ann\, 2900 Galbraith Rd\, Cincinnati\, OH 45239
+DESCRIPTION:Groesbeck discussion group.\nListed on this weekday in more t
+ han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 20\, 2026\
+ , page 8. https://files.ecatholic.com/34184/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

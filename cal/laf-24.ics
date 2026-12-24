@@ -1,0 +1,500 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Elizabeth Seton (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-24-litffbdf4-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Nave\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 2
+ 0\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bulle
+ tin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4
+ Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-lit74ce0a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Social Hall\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel
+ \, OH
+DESCRIPTION:Second Christmas Eve Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 20
+ 26\, page 6. https://bulletins.discovermass.com/download.php?bulletin=ZD
+ ytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6
+ aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-litc7d55f-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Evening Christmas Eve Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 2
+ 026\, page 6. https://bulletins.discovermass.com/download.php?bulletin=Z
+ DytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F
+ 6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-litd4a2d9-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Midnight Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=ZDytSDr4o
+ 1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7K
+ Km3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-lit49e36a-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:No 8:00 or 10:00 am Mass this year.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, De
+ c 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bu
+ lletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdW
+ pQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-con41d0a4-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T100000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Confessions only at 9:30 am.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Elizabeth Seton family bulletin\, Dec 2
+ 0\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bulle
+ tin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4
+ Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-lit30075f-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Mary Mother of God at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\,
+  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
+ =ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%
+ 2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-lit8c1776-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin
+ \, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.p
+ hp?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUv
+ sEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-liteadb9e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270101T121500
+DTEND;TZID=America/New_York:20270101T131500
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin
+ \, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.p
+ hp?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUv
+ sEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-youdd6846-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Middle & High School Devotion & Game Day at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:Nave\, Family Room\, St. Elizabeth Seton\, St. Elizabeth Seton\,
+  Carmel\, OH
+DESCRIPTION:Mass\, Rosary\, Confession\, then games and snacks.\nSource: 
+ St. Elizabeth Seton family bulletin\, Dec 20\, 2026\, page 9. https://bu
+ lletins.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5n
+ HAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKj
+ DHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-youf362a3-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adrenaline Family Event
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T170000
+LOCATION:Adrenaline
+DESCRIPTION:Jump pass\, pizza\; parents must register.\nSource: St. Eliza
+ beth Seton family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.d
+ iscovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGS
+ LiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2F
+ g7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Destination Jesus Early Bird Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:Early bird $50 price ends.\nNo time printed.\nSource: St. Eli
+ zabeth Seton family bulletin\, Dec 20\, 2026\, page 8. https://bulletins
+ .discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XY
+ GSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%
+ 2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve67f0a7-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:GLP-1: What's the Buzz? at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T190000
+LOCATION:Social Hall\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel
+ \, OH
+DESCRIPTION:Dr. Anthony Bashall\; free\, registration advised.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Elizabeth Seton famil
+ y bulletin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com
+ /download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8Qnc
+ GpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Women's Ignatian 5-Day Silent Retreat
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:Fri-Tue\, Jan 8-12\; $425.\nNo time printed.\nSource: St. Eli
+ zabeth Seton family bulletin\, Dec 20\, 2026\, page 14. https://bulletin
+ s.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4X
+ YGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv
+ %2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve832a59-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Community Care Day
+DTSTART;TZID=America/New_York:20270109T084500
+DTEND;TZID=America/New_York:20270109T150000
+LOCATION:Holy Cross North School\, Anderson
+DESCRIPTION:Sort and distribute coats for Anderson students.\nSource: St.
+  Elizabeth Seton family bulletin\, Dec 20\, 2026\, page 10. https://bull
+ etins.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHA
+ Wy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDH
+ DZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve943442-20270119@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Get Away for a Day
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eveaae8c9-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Infant Baptism Preparation at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270124T133000
+DTEND;TZID=America/New_York:20270124T143000
+LOCATION:Ministry Room B109\, St. Elizabeth Seton\, St. Elizabeth Seton\,
+  Carmel\, OH
+DESCRIPTION:Register by emailing Sue Iffert.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 2
+ 0\, 2026\, page 15. https://bulletins.discovermass.com/download.php?bull
+ etin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ
+ 4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-evef8624b-20270127@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Silent Day Away
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Spirituality of the Liturgy of the Hours
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve1cb959-20270202@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Get Away for a Day
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eved9aac2-20270203@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Prepare Your Heart for Lent
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Ignatian-Guided Weekend Silent Retreat
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:Fri-Sun\, Feb 5-7\; $195.\nNo time printed.\nSource: St. Eliz
+ abeth Seton family bulletin\, Dec 20\, 2026\, page 14. https://bulletins
+ .discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XY
+ GSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%
+ 2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve3246cc-20270210@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Ash Wednesday Silent Day Away
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eveb22c01-20270213@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Destination Jesus Overnight Retreat
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:Guerin Catholic
+DESCRIPTION:Eucharistic overnight retreat\, Feb 13-14.\nNo time printed.\
+ nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 2026\, page 8. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2F
+ j9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHo
+ cpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve7da4e4-20270216@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Lenten Day of Reflection
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+LOCATION:St. Elizabeth Seton Family of Parishes
+DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-cona4432a-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Weekday confessions.\nSource: St. Elizabeth Seton family bull
+ etin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2
+ FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-conbc5f0f-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Wednesday evening confessions.\nSource: St. Elizabeth Seton f
+ amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8
+ QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-con1e3687-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261226T094500
+DTEND;TZID=America/New_York:20261226T101500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Page 1 says 9:30 am\; or call for appointment.\nEnd time not 
+ printed\, so it is set to 30 minutes.\nSource: St. Elizabeth Seton famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/
+ download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncG
+ pTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-ado297c91-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261224T050000
+DTEND;TZID=America/New_York:20261224T060000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
+ Carmel\, OH
+DESCRIPTION:Exposition until midnight\; Runs past midnight\, until 00:00 
+ the next day.\nEnd time not printed\, so it is set to 1 hour.\nSource: S
+ t. Elizabeth Seton family bulletin\, Dec 20\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nH
+ AWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjD
+ HDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-adod1995c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261226T060000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
+ Carmel\, OH
+DESCRIPTION:Saturday exposition.\nSource: St. Elizabeth Seton family bull
+ etin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2
+ FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve0b747d-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:SoulCore Prayer Experience at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270104T130000
+DTEND;TZID=America/New_York:20270104T140000
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
+LOCATION:Upper Room\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\
+ , OH
+DESCRIPTION:Rosary with core workout\; contact Kenya Cobb.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Elizabeth Seton family bu
+ lletin\, Dec 20\, 2026\, page 12. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTo
+ n%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-fel81cddd-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monday's Catholic Moms at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261228T093000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323T045959Z
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Childcare provided.\nSource: St. Elizabeth Seton family bulle
+ tin\, Dec 20\, 2026\, page 13. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2
+ FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve1969c6-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Finding Peace in Grief at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20270112T130000
+DTEND;TZID=America/New_York:20270112T140000
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270323T045959Z
+LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
+DESCRIPTION:Grief support group\; contact Liz Escoffery.\nSource: St. Eli
+ zabeth Seton family bulletin\, Dec 20\, 2026\, page 12. https://bulletin
+ s.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4X
+ YGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv
+ %2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-24-eve3a4d09-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Millions of Monicas at St. Elizabeth Seton
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
+ Carmel\, OH
+DESCRIPTION:Guided prayer for children who left the faith.\nSource: St. E
+ lizabeth Seton family bulletin\, Dec 20\, 2026\, page 13. https://bullet
+ ins.discovermass.com/download.php?bulletin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy
+ 4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZ
+ Fv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Immaculate Conception\, Auburn (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-7-litd65742-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour and Mass for Vocations
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:South Bend
+DESCRIPTION:Holy Hour before Cupertino Classic.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Immaculate Conception\, Auburn family bu
+ lletin\, Dec 27\, 2026\, page 7. https://irp.cdn-website.com/cf051328/fi
+ les/uploaded/12.27.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-7-eve08609e-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Cupertino Classic Basketball Game
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:South Bend
+DESCRIPTION:Doors open 6 p.m.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec 27\, 
+ 2026\, page 7. https://irp.cdn-website.com/cf051328/files/uploaded/12.27
+ .26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-7-you438269-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Flame Bible Study
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270322
+LOCATION:The Tilma Cafe
+DESCRIPTION:High school teens\; encounter Scripture with peers.\nNo time 
+ printed.\nSource: Immaculate Conception\, Auburn family bulletin\, Dec 2
+ 7\, 2026\, page 11. https://irp.cdn-website.com/cf051328/files/uploaded/
+ 12.27.26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

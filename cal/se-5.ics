@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Family (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-5-evec84a48-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Family Feast Day Celebration at St. Louis
+DTSTART;TZID=America/New_York:20261227T143000
+DTEND;TZID=America/New_York:20261227T163000
+LOCATION:St. Louis Gymnasium\, St. Louis\, 210 N Broadway St\, Owensville
+ \, OH 45160
+DESCRIPTION:Feast day party\, all welcome.\nSource: Holy Family family bu
+ lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
+ load.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQ
+ cVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-lit6f1b97-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of Mary\, Mother of God Mass at St. Louis
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4svn
+ CLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA6
+ 9lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-lit3d86d6-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Mass at St. Louis
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4
+ svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiua
+ eA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-litffded9-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mary\, Mother of God Mass at St. Louis
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4
+ svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiua
+ eA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-deaa2367e-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parents Club RSVP Deadline at St. Louis
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Louis School\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:RSVP for Parents Club event.\nNo time printed.\nSource: Holy 
+ Family family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disco
+ vermass.com/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2B
+ lyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhq
+ L%2BY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-fel7905b5-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donut Sunday at St. Louis
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Donuts after Mass.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 7. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4svnCL
+ nihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69l
+ j3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-fel1fb53a-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sisterhood of Faith at St. Philomena
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:St. Philomena Undercroft\, St. Philomena\, 1880 Balzhiser Rd\, B
+ atavia\, OH 45103
+DESCRIPTION:Women's group gathering.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 
+ 7. https://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp
+ 4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiu
+ aeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve0d3f8f-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Evangelization Ministry at Holy Trinity
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+LOCATION:Holy Trinity Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batav
+ ia\, OH 45103
+DESCRIPTION:Ministry meeting.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 7. http
+ s://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4svnCLn
+ ihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj
+ 3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-fel4d79c9-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parents Club Celebration at St. Louis
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+LOCATION:St. Louis School Gym\, St. Louis\, 210 N Broadway St\, Owensvill
+ e\, OH 45160
+DESCRIPTION:Each student invites one adult.\nSource: Holy Family family b
+ ulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7w
+ QcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-fel600040-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parents Club at St. Louis
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:St. Louis School Library\, St. Louis\, 210 N Broadway St\, Owens
+ ville\, OH 45160
+DESCRIPTION:Page 4 lists 8:30 AM gym instead.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 202
+ 6\, page 7. https://bulletins.discovermass.com/download.php?bulletin=y%2
+ BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0p
+ rwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-ado628c63-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at St. Louis
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T180000
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Resumes after holiday pause.\nSource: Holy Family family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcV
+ jA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-you19faad-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sunday School of Religion at St. Louis
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Meeting Room\, St. Louis\, 210 N Broadway St\, Owensville\, OH 4
+ 5160
+DESCRIPTION:Resumes following 10:00 Mass.\nNo time printed.\nSource: Holy
+  Family family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disc
+ overmass.com/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2
+ BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVh
+ qL%2BY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eveaa9686-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Louis School Open House at St. Louis
+DTSTART;TZID=America/New_York:20270117T113000
+DTEND;TZID=America/New_York:20270117T133000
+LOCATION:St. Louis School\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Tour school\, meet teachers.\nSource: Holy Family family bull
+ etin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcV
+ jA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-fel2d2907-20270206@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Louis School Gala
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T190000
+LOCATION:Stonelick Hills Golf Club\, Batavia
+DESCRIPTION:Dinner\, auction\, live entertainment\, dancing.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Family family bulletin
+ \, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.p
+ hp?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%
+ 2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-felb929d7-20270212@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Family Parish Fish Fry at St. Louis
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Times to be announced.\nNo time printed.\nSource: Holy Family
+  family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermas
+ s.com/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuO
+ GeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-felc37559-20270219@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Family Parish Fish Fry at St. Louis
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Louis Church\, St. Louis\, 210 N Broadway St\, Owensville\, 
+ OH 45160
+DESCRIPTION:Times to be announced.\nNo time printed.\nSource: Holy Family
+  family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermas
+ s.com/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuO
+ GeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:Ohio Expo Center\, Columbus
+DESCRIPTION:Theme: Abide in Me\; register online.\nSource: Holy Family fa
+ mily bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.c
+ om/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJ
+ piZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-evee9011c-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Scripture Study with Mr. Marlar at St. Philomena
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
+LOCATION:St. Philomena\, St. Philomena\, 1880 Balzhiser Rd\, Batavia\, OH
+  45103
+DESCRIPTION:Feast of the Holy Family study.\nListed on this weekday in mo
+ re than one week\, so shown weekly.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 
+ 7. https://bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp
+ 4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiu
+ aeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-eve11db27-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Vincent de Paul Food Pantry at Holy Trinity
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Connelly Hall\, Holy Trinity\, 140 N 6th St\, Batavia\, OH 45103
+DESCRIPTION:Food pantry open to all.\nListed on this weekday in more than
+  one week\, so shown weekly.\nSource: Holy Family family bulletin\, Dec 
+ 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
+ etin=y%2BNNCM5RZp4svnCLnihUfoMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pg
+ Qcb7xO0prwuExEWiuaeA69lj3pxG01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-5-you9a58f1-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Troop 741 Meeting at St. Louis
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:St. Louis Basement\, St. Louis\, 210 N Broadway St\, Owensville\
+ , OH 45160
+DESCRIPTION:Scout troop meeting.\nListed on this weekday in more than one
+  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 7. https://
+ bulletins.discovermass.com/download.php?bulletin=y%2BNNCM5RZp4svnCLnihUf
+ oMrIncdH9xf8%2BlyqRuOGeJpiZr7wQcVjA6%2BZX5pgQcb7xO0prwuExEWiuaeA69lj3pxG
+ 01thdzvnM9arVhqL%2BY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

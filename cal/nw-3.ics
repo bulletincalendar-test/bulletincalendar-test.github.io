@@ -1,0 +1,311 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saint Henry Parish (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-3-lita8d3f1-20270123@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation at St. Henry
+DTSTART;TZID=America/New_York:20270123T163000
+DTEND;TZID=America/New_York:20270123T173000
+LOCATION:St. Henry Church\, St. Henry\, 272 E Main St\, St Henry\, OH 458
+ 83
+DESCRIPTION:Confirmation Mass.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page
+  3. https://container.parishesonline.com/bulletins/14/1487/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-feldf43e6-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Waffle & Donut Sunday at St. Bernard
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Church Basement\, St. Bernard\, 71 Main St\, Burkettsville\, OH 
+ 45310
+DESCRIPTION:After 9am Mass.\nNo time printed.\nSource: Saint Henry Parish
+  family bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonl
+ ine.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-felb834f0-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donut Sunday at St. Francis
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:After 7:30am Mass.\nNo time printed.\nSource: Saint Henry Par
+ ish family bulletin\, Dec 27\, 2026\, page 8. https://container.parishes
+ online.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-adof29a83-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Resumes at St. Wendelin
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
+ 83
+DESCRIPTION:Closed Dec 21–Jan 1\; normally open Mon–Fri.\nNo time printed
+ .\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page 5. 
+ https://container.parishesonline.com/bulletins/14/1487/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-felbb1785-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:St. Bernard Ladies Guild Christmas Party at St. Bernard
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
+DESCRIPTION:Dinner 6:30pm\; $10/person\; 50/50\, door prizes\, live music
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Saint Henry P
+ arish family bulletin\, Dec 27\, 2026\, page 5. https://container.parish
+ esonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-evede73a8-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exodus 90 Info Meeting at St. Henry
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T210000
+LOCATION:Basement\, St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Exodus 90 challenge begins January 11.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, 
+ Dec 27\, 2026\, page 5. https://container.parishesonline.com/bulletins/1
+ 4/1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-you71604a-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Schola Cantorum Sings at Mass
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Saint Henry Parish Family of Parishes
+DESCRIPTION:Youth choir sings at Mass.\nNo time printed.\nSource: Saint H
+ enry Parish family bulletin\, Dec 27\, 2026\, page 5. https://container.
+ parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-youe470b0-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Fratres in Christo at St. Francis
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:Grades 7-12 young men\; food\, recreation\, prayer.\nNo time 
+ printed.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, p
+ age 5. https://container.parishesonline.com/bulletins/14/1487/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado437f8c-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Evening Prayer for Unborn Children at St. Bernard
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T200000
+LOCATION:St. Bernard Catholic Church\, St. Bernard\, 71 Main St\, Burkett
+ sville\, OH 45310
+DESCRIPTION:Exposition 7pm\; rosary hourly\; Benediction 11:45pm.\; Runs 
+ past midnight\, until 00:00 the next day.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\,
+  2026\, page 7. https://container.parishesonline.com/bulletins/14/1487/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit0e8735-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Holy Day Mass at St. Henry
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Holy Day Mass\; no confessions.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\
+ , 2026\, page 6. https://container.parishesonline.com/bulletins/14/1487/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit85325f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Holy Day Mass at St. Bernard
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Bernard\, 71 Main St\, Burkettsville\, OH 45310
+DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page
+  6. https://container.parishesonline.com/bulletins/14/1487/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-lit25823b-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Holy Day Mass at St. Henry
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Solemnity of Mary\; no 7:15am Mass at St. Henry.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Saint Henry Parish family b
+ ulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/b
+ ulletins/14/1487/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-conc22d4a-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Source: Saint Henry Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1487/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-concd48f7-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261230T111500
+DTEND;TZID=America/New_York:20261230T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Source: Saint Henry Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1487/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-conf31024-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261224T193000
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Source: Saint Henry Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1487/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-cond7d124-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Source: Saint Henry Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1487/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-conf50707-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Henry
+DTSTART;TZID=America/New_York:20261227T073000
+DTEND;TZID=America/New_York:20261227T081500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Source: Saint Henry Parish family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1487/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-ado5333b1-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. Wendelin
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. Wendelin\, 2997 Fort Recovery-Minster Rd\, St Henry\, OH 458
+ 83
+DESCRIPTION:Open Monday 8 AM through Friday 5 PM.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, D
+ ec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14
+ /1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-youe4e113-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Schola Cantorum Youth Choir Practice at St. Henry
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
+LOCATION:St. Henry Church\, St. Henry\, 272 E Main St\, St Henry\, OH 458
+ 83
+DESCRIPTION:Grades 4-8 practice.\nListed on this weekday in more than one
+  week\, so shown weekly.\nSource: Saint Henry Parish family bulletin\, D
+ ec 27\, 2026\, page 5. https://container.parishesonline.com/bulletins/14
+ /1487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-youa4a81d-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Grades 7-12 Small Group: Virtue & Vice at St. Henry
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270218T045959Z
+LOCATION:CCD Center\, St. Henry\, 272 E Main St\, St Henry\, OH 45883
+DESCRIPTION:Bring a friend.\nListed on this weekday in more than one week
+ \, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Saint Henry Parish family bulletin\, Dec 27\, 2026\, page 5. https:
+ //container.parishesonline.com/bulletins/14/1487/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-eve995f38-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Family Vespers at St. Francis
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270215T045959Z
+LOCATION:St. Francis Church\, St. Francis\, 1509 Cranberry Rd\, St Henry\
+ , OH 45883
+DESCRIPTION:Vespers\, then potluck dinner in basement.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec
+  27\, 2026\, page 5. https://container.parishesonline.com/bulletins/14/1
+ 487/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-3-eve198030-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reclaiming Vatican II Book Study at St. Henry
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270219T045959Z
+LOCATION:Church Basement\, St. Henry\, 272 E Main St\, St Henry\, OH 4588
+ 3
+DESCRIPTION:Book study with Fr. Blake Britton.\nListed on this weekday in
+  more than one week\, so shown weekly.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Saint Henry Parish family bulletin\, Dec 27\, 20
+ 26\, page 7. https://container.parishesonline.com/bulletins/14/1487/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. James the Less (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-56-con9934d5-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions Followed by Spanish Mass at St. James the Less
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T183000
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Followed by Spanish Mass.\nEnd time not printed\, so it is se
+ t to 30 minutes.\nSource: St. James the Less family bulletin\, Dec 27\, 
+ 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
+ 2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJ
+ PAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-ado4b90c8-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Hour & Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Holy Hour with confessions.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=2J
+ YZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJPA
+ Ik1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-litd23eb9-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass en Español at St. James the Less
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:New Year's Eve Spanish Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=2
+ JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJP
+ AIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-lit9d3cb3-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary Mass at St. James the Less
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=2JYZJj
+ DvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJPAIk1r
+ RtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-litf7689d-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnidad de María Misa en Español at St. James the Less
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=2JYZJj
+ DvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJPAIk1r
+ RtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-deae8d034-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sign-Up Deadline: Men's Bible Study
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Holy Family of Jesus\, Mary & Joseph
+DESCRIPTION:Contact Dave Frickey (614) 268-3828.\nNo time printed.\nSourc
+ e: St. James the Less family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=2JYZJjDvCmcLSLrlDE1AzRF
+ B1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJPAIk1rRtMremrJ7Ce%2FHLo
+ KFS0J0WvAj3Flahw%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-eve67da1a-20270216@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Spring Bible Study
+DTSTART;TZID=America/New_York:20270216T193000
+DTEND;TZID=America/New_York:20270216T210000
+LOCATION:Holy Family Ministry Center
+DESCRIPTION:Little Rock Scripture Study materials.\nSource: St. James the
+  Less family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discov
+ ermass.com/download.php?bulletin=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1
+ y8BbFmwjMlfJaNXV3i7PfktCT%2F7zvbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-conc8f6f5-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Regular Tuesday confessions.\nSource: St. James the Less fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com
+ /download.php?bulletin=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMl
+ fJaNXV3i7PfktCT%2F7zvbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-con310693-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Regular Wednesday confessions.\nSource: St. James the Less fa
+ mily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.c
+ om/download.php?bulletin=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwj
+ MlfJaNXV3i7PfktCT%2F7zvbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-con5c07f3-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. James the Less
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Regular Saturday confessions.\nSource: St. James the Less fam
+ ily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.co
+ m/download.php?bulletin=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjM
+ lfJaNXV3i7PfktCT%2F7zvbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-eve8352c6-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bible Study: St. Mark's Gospel at St. James the Less
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T110000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Ministry Center\, St. James the Less\, St. James the Less\, Colu
+ mbus\, OH
+DESCRIPTION:Jan 13-Feb 10\; study books $15.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. James the Less family bulletin\, Dec 27
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT%2F7z
+ vbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-56-ado769463-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. James the Less
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Church\, St. James the Less\, St. James the Less\, Columbus\, OH
+DESCRIPTION:Wednesday adoration.\nListed on this weekday in more than one
+  week\, so shown weekly.\nSource: St. James the Less family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=2JYZJjDvCmcLSLrlDE1AzRFB1oIrZIa9jFQl7c1y8BbFmwjMlfJaNXV3i7PfktCT
+ %2F7zvbJPAIk1rRtMremrJ7Ce%2FHLoKFS0J0WvAj3Flahw%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+END:VCALENDAR

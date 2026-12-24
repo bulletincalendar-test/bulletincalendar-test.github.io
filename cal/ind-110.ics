@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. John Paul II (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-110-lit3b394d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. John Paul II
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Children's Choir & Nativity\; music 3:30 PM\; livestreamed.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. John Paul II
+  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermas
+ s.com/download.php?bulletin=pszeboASpIXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%
+ 2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg%2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-lit8a822d-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Midnight Mass at St. John Paul II
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Music begins 11:30 PM.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. John Paul II family bulletin\, Dec 20\, 2026\, pa
+ ge 1. https://bulletins.discovermass.com/download.php?bulletin=pszeboASp
+ IXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg
+ %2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-lit57f5d6-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. John Paul II
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Music begins 9:30 AM.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. John Paul II family bulletin\, Dec 20\, 2026\, pag
+ e 1. https://bulletins.discovermass.com/download.php?bulletin=pszeboASpI
+ XniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg%
+ 2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-adoe43bb4-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration Honoring the Visit of the Magi at St. John Paul II
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T220000
+LOCATION:Main Sanctuary\, St. John Paul II\, St. John Paul II\, Sellersbu
+ rg\, OH
+DESCRIPTION:Prayer before Blessed Sacrament and Creche.\nSource: St. John
+  Paul II family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.dis
+ covermass.com/download.php?bulletin=pszeboASpIXniMo7eaOq93TSFS59hHufGJe1
+ l3zO9BA%2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg%2Ba99zRk8DpOEwxpB3w48uVHlG
+ qirgz00%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-dea02bf61-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Winter Glimmer Retreat Registration Deadline at St. John Paul II
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Register & pay by Jan 3\; $65\; scholarships available.\nNo t
+ ime printed.\nSource: St. John Paul II family bulletin\, Dec 20\, 2026\,
+  page 5. https://bulletins.discovermass.com/download.php?bulletin=pszebo
+ ASpIXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSz
+ Yyg%2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-you054b5b-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:March for Life Youth Pilgrimage
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:St. John Paul II Family of Parishes
+DESCRIPTION:Grades 8-12\, New Albany Deanery one-day pilgrimage.\nNo time
+  printed.\nSource: St. John Paul II family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://bulletins.discovermass.com/download.php?bulletin=pszeboASp
+ IXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg
+ %2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-con4d0dc7-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. John Paul II
+DTSTART;TZID=America/New_York:20261225T111500
+DTEND;TZID=America/New_York:20261225T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Regular Friday confessions.\nSource: St. John Paul II family 
+ bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=pszeboASpIXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6bT
+ 9c83Iq4VpNrelg9dLf%2B%2BSzYyg%2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-110-con91d801-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. John Paul II
+DTSTART;TZID=America/New_York:20261226T154500
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
+DESCRIPTION:Regular Saturday confessions.\nSource: St. John Paul II famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/
+ download.php?bulletin=pszeboASpIXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%2FktL6
+ bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg%2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

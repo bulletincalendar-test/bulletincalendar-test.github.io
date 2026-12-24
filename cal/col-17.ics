@@ -1,0 +1,209 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basilica of St. Mary of the Assumption (Bulletin to Calendar
+ )
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-17-litb57ac5-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Innocents Mass at Basilica of St. Mary of the Assumption
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T080000
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Holy Innocents\, Martyrs.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Basilica of St. Mary of the Assumption family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZP
+ Kt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lit91e47a-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Fifth Day Within the Octave at Basilica of St. Mary of the
+  Assumption
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T100000
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Fifth Day within the Octave.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Basilica of St. Mary of the Assumption family b
+ ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1
+ lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lit2e465f-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Sixth Day Within the Octave at Basilica of St. Mary of the
+  Assumption
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Sixth Day within the Octave.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Basilica of St. Mary of the Assumption family b
+ ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1
+ lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lite478ba-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Seventh Day Within the Octave at Basilica of St. Mary of t
+ he Assumption
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:No adoration this day.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Basilica of St. Mary of the Assumption family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZPKt6
+ GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lit15c25d-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Basilica of St. Mary of
+  the Assumption
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Solemnity of Mary\; incense.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Basilica of St. Mary of the Assumption family b
+ ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1
+ lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lit2f3bc6-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany Chalk Blessing at Basilica of St. Mary of the Assumption
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Blessed chalk available after Mass.\nNo time printed.\nSource
+ : Basilica of St. Mary of the Assumption family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=cf%2
+ BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb3mkdxeTh
+ lmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-lita04177-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Epiphany Chalk Blessing at Basilica of St. Mary of the Assumption
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Blessed chalk available after Mass.\nNo time printed.\nSource
+ : Basilica of St. Mary of the Assumption family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=cf%2
+ BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb3mkdxeTh
+ lmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Surviving Divorce Registration Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Basilica of St. Mary of the Assumption Family of Parishes
+DESCRIPTION:Register with Lorie Tipple\, ulook22@yahoo.com.\nNo time prin
+ ted.\nSource: Basilica of St. Mary of the Assumption family bulletin\, D
+ ec 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?b
+ ulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFN
+ lJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-evee765ba-20270126@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:OCIA Open House
+DTSTART;TZID=America/New_York:20270126T180000
+DTEND;TZID=America/New_York:20270126T190000
+LOCATION:Evangelization Center\, Emerald Campus\, 324 Gay St
+DESCRIPTION:For non-Catholics and those completing initiation.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Basilica of St. Mary of t
+ he Assumption family bulletin\, Dec 27\, 2026\, page 5. https://bulletin
+ s.discovermass.com/download.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHH
+ o9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06E
+ wamBZW8w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-eveaee913-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Surviving Divorce Series
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Mary Spirit Center
+DESCRIPTION:Catholic 12-week series for separated\, divorced\; $20 guide.
+ \nSource: Basilica of St. Mary of the Assumption family bulletin\, Dec 2
+ 7\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bulle
+ tin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2FHHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb
+ 3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub06EwamBZW8w%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-con1e0ee4-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Basilica of St. Mary of the Assumption
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Regular Saturday confession.\nSource: Basilica of St. Mary of
+  the Assumption family bulletin\, Dec 27\, 2026\, page 1. https://bullet
+ ins.discovermass.com/download.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2F
+ HHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub0
+ 6EwamBZW8w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-17-cona4de8f-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Basilica of St. Mary of the Assumption
+DTSTART;TZID=America/New_York:20261230T171500
+DTEND;TZID=America/New_York:20261230T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Basilica of St. Mary of the Assumption\, Basilica of St. Mary of
+  the Assumption\, Lancaster\, OH
+DESCRIPTION:Regular Wednesday confession.\nSource: Basilica of St. Mary o
+ f the Assumption family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=cf%2BtfaCOAPYTFU2B4lY0GgnU%2
+ FHHo9jGB6oyXfWllBROpYMNX1lZPKt6GGhFNlJdb3mkdxeThlmzjXh7EkrdJwrGSrpBOy5ub
+ 06EwamBZW8w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

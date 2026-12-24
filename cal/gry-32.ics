@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady Queen of Martyrs (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-32-litf458f5-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
+ tyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
+ uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
+ Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-lit07f7e0-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at North Campus
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:North Campus\, North Campus\, Merrillville\, OH
+DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
+ uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
+ Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-litfd47d2-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
+ tyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
+ uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
+ Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-litcd35bf-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at North Campus
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:North Campus\, North Campus\, Merrillville\, OH
+DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
+ uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
+ Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-lit3fe93a-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
+ tyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
+ uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
+ Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-lit38e51f-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261225T113000
+DTEND;TZID=America/New_York:20261225T123000
+LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
+ tyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Ministers list says North Campus\; verify.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Our Lady Queen of Martyrs family 
+ bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3Zvug
+ mdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-eveae9f60-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Blood Drive at North Campus
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T140000
+LOCATION:Ameling Hall\, North Campus\, North Campus\, Merrillville\, OH
+DESCRIPTION:Sponsored by Knights of Columbus\; walk-ins welcome.\nSource:
+  Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=1luPVWyqyBF8FWp4NY
+ v0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2Bi
+ TYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-dea9f4646-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bible Study Registration Deadline at Our Lady Queen of Martyrs\, 
+ South Campus
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T121500
+LOCATION:Parish Office\, Our Lady Queen of Martyrs\, South Campus\, Our L
+ ady Queen of Martyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Return form with payment to parish office.\nSource: Our Lady 
+ Queen of Martyrs family bulletin\, Dec 20\, 2026\, page 6. https://bulle
+ tins.discovermass.com/download.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02f
+ jdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItND
+ LerwTUi70%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-fel62da55-20270127@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Prayer Group at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T190000
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270323T045959Z
+LOCATION:Vamos Hall\, Our Lady Queen of Martyrs\, South Campus\, Our Lady
+  Queen of Martyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Prayer\, faith formation\, fellowship\; RSVP Duane Forbes.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Our Lady Queen of
+  Martyrs family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.dis
+ covermass.com/download.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2p
+ jEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi7
+ 0%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-con901f78-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
+ tyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:Also available by appointment.\nSource: Our Lady Queen of Mar
+ tyrs family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discove
+ rmass.com/download.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqU
+ aTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-ado9cf10b-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Adoration at Our Lady Queen of Martyrs\, South Campus
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:South Campus Chapel\, Our Lady Queen of Martyrs\, South Campus\,
+  Our Lady Queen of Martyrs\, South Campus\, Merrillville\, OH
+DESCRIPTION:All are welcome to pray.\nSource: Our Lady Queen of Martyrs f
+ amily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7Ks
+ N3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-32-eve0bfd68-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Genesis Part Two Bible Study at North Campus
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270216T045959Z
+LOCATION:801 W. 73Rd Ave\, North Campus\, North Campus\, Merrillville\, O
+ H
+DESCRIPTION:Little Rock Scripture Study\; Deacon Dale Webdell reflection.
+ \nListed on this weekday in more than one week\, so shown weekly.\nSourc
+ e: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=1luPVWyqyBF8FWp4
+ NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2
+ BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

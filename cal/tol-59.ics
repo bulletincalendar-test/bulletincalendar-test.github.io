@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-59-litd8338b-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Nativity of the Lord Mass
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Holy Trinity\, Bucyrus
+DESCRIPTION:Holy Trinity and St. Joseph parishioners.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 2
+ 0\, 2026\, page 10. https://bulletins.discovermass.com/download.php?bull
+ etin=bwYYpgD56sY3EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXn
+ skvCtrhtz0eIsnw9CrD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lit164b70-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of the Nativity of the Lord Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Joseph family bulletin\, Dec 20\, 2026\, page 10. https://bu
+ lletins.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%2BuaYh
+ e53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6EeveA
+ Gg7rKgQm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lite46166-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Midnight Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Fr. Ron Schock celebrant.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=bwYYpgD56sY3
+ EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9C
+ rD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lite01a84-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Nativity of the Lord Mass
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Holy Trinity\, Bucyrus
+DESCRIPTION:Holy Trinity and St. Joseph parishioners.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 2
+ 0\, 2026\, page 10. https://bulletins.discovermass.com/download.php?bull
+ etin=bwYYpgD56sY3EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXn
+ skvCtrhtz0eIsnw9CrD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-eveb364e9-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Rosary at St. Joseph
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Sunday rosary.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 5. https://
+ bulletins.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%2Bua
+ Yhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6Eev
+ eAGg7rKgQm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lit2ead0c-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Holy Trinity\, Bucyrus
+DESCRIPTION:Holy Trinity Mass.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%
+ 2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy
+ 6EeveAGg7rKgQm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lit212a89-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil of Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%2BuaYhe
+ 53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6EeveAG
+ g7rKgQm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Holy Trinity\, Bucyrus
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%2Bua
+ Yhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6Eev
+ eAGg7rKgQm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-con8d35d1-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Before Wednesday Mass.\nStart time worked out from the Mass t
+ ime printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource
+ : St. Joseph family bulletin\, Dec 20\, 2026\, page 10. https://bulletin
+ s.discovermass.com/download.php?bulletin=bwYYpgD56sY3EWWLgb%2BuaYhe53Kjo
+ oUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6EeveAGg7rKg
+ Qm896M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-cond416fc-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T113000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:When available.\nSource: St. Joseph family bulletin\, Dec 20\
+ , 2026\, page 10. https://bulletins.discovermass.com/download.php?bullet
+ in=bwYYpgD56sY3EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nugXnsk
+ vCtrhtz0eIsnw9CrD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-con30e508-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Holy Trinity\, Bucyrus
+DESCRIPTION:Half hour before Saturday evening Mass.\nEnd time not printed
+ \, so it is set to 30 minutes.\nSource: St. Joseph family bulletin\, Dec
+  20\, 2026\, page 10. https://bulletins.discovermass.com/download.php?bu
+ lletin=bwYYpgD56sY3EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91NIUouG1nug
+ XnskvCtrhtz0eIsnw9CrD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-59-conca5b9a-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270322
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Joseph family bull
+ etin\, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=bwYYpgD56sY3EWWLgb%2BuaYhe53KjooUb8QdMYAGGqwJvKVMhdTW91
+ NIUouG1nugXnskvCtrhtz0eIsnw9CrD60buy6EeveAGg7rKgQm896M%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

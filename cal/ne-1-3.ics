@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacred Heart\, St. Paris (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-1-lit25c75c-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vespers at Sacred Heart
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Sacred Heart\, 121 E Walnut St\, St Paris\, OH 43072
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Angels family bulletin\, Dec 27\, 2026\, page 4. https://bull
+ etins.discovermass.com/download.php?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkR
+ geMBV5zGHNiQFla%2BukzOj161gN%2BLNFqvdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOM
+ widw5FFE%2FkHtUY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-litf66bc9-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vespers at Sacred Heart
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:Sacred Heart\, 121 E Walnut St\, St Paris\, OH 43072
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Angels family bulletin\, Dec 27\, 2026\, page 7. https://bull
+ etins.discovermass.com/download.php?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkR
+ geMBV5zGHNiQFla%2BukzOj161gN%2BLNFqvdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOM
+ widw5FFE%2FkHtUY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-fel567e7a-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Santa Maria Book Club
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Schaeffer Home
+DESCRIPTION:Discussing Timeless\, Chapters 3-5.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Mary\, Queen of Angels family bulletin\,
+  Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/download.php
+ ?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkRgeMBV5zGHNiQFla%2BukzOj161gN%2BLNFq
+ vdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOMwidw5FFE%2FkHtUY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-litdbad90-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vespers at Sacred Heart
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:Sacred Heart\, 121 E Walnut St\, St Paris\, OH 43072
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Angels family bulletin\, Dec 27\, 2026\, page 7. https://bull
+ etins.discovermass.com/download.php?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkR
+ geMBV5zGHNiQFla%2BukzOj161gN%2BLNFqvdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOM
+ widw5FFE%2FkHtUY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-lit4cee1d-20270120@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270120T173000
+DTEND;TZID=America/New_York:20270120T183000
+LOCATION:Sacred Heart\, 121 E Walnut St\, St Paris\, OH 43072
+DESCRIPTION:Monthly Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Mary\, Queen of Angels family bulletin\, Dec 27\, 2026\, page 
+ 5. https://bulletins.discovermass.com/download.php?bulletin=bCHjh3K8TCl1
+ 3pqfe5X1WqoxBkRgeMBV5zGHNiQFla%2BukzOj161gN%2BLNFqvdL6kmlayUkyRont2wwPDG
+ ZGMjJXtSIH%2BOMwidw5FFE%2FkHtUY%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-youec6bef-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Damascus Winter Camp
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
+ amp.\nNo time printed.\nSource: Mary\, Queen of Angels family bulletin\,
+  Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkRgeMBV5zGHNiQFla%2BukzOj161gN%2BLNFq
+ vdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOMwidw5FFE%2FkHtUY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-you031e52-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Damascus Winter Camp
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
+ amp.\nNo time printed.\nSource: Mary\, Queen of Angels family bulletin\,
+  Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkRgeMBV5zGHNiQFla%2BukzOj161gN%2BLNFq
+ vdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOMwidw5FFE%2FkHtUY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-1-you01b12b-20270212@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Damascus Winter Camp
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Mary\, Queen of Angels Family of Parishes
+DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
+ amp.\nNo time printed.\nSource: Mary\, Queen of Angels family bulletin\,
+  Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.php
+ ?bulletin=bCHjh3K8TCl13pqfe5X1WqoxBkRgeMBV5zGHNiQFla%2BukzOj161gN%2BLNFq
+ vdL6kmlayUkyRont2wwPDGZGMjJXtSIH%2BOMwidw5FFE%2FkHtUY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

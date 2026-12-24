@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Spirit (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-70-lit2c78dd-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Student singers with Bell Choir and piano\; prelude 3:40 p.m.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Spirit fa
+ mily bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/3832
+ 9/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-litc07bff-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261224T200000
+DTEND;TZID=America/New_York:20261224T210000
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Parish Choir\, trumpet and organ\; prelude 7:40 p.m.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Holy Spirit family bull
+ etin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38329/bulleti
+ ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-lit33d2f6-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Congregational singing with cantor\, organ and trumpet.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Holy Spirit family b
+ ulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38329/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-conc8718b-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at Holy Spirit
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Saturday confessions in the Church.\nSource: Holy Spirit fami
+ ly bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/38329/
+ bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-evebbf181-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:SVDP Food Pantry at Holy Spirit
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T120000
+LOCATION:Holy Spirit\, Holy Spirit\, Whitehall\, OH
+DESCRIPTION:Saturday food pantry.\nSource: Holy Spirit family bulletin\, 
+ Dec 20\, 2026\, page 3. https://files.ecatholic.com/38329/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-eveb006e4-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Early Learners
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T110000
+LOCATION:Shepherd's Corner
+DESCRIPTION:Outside adventures\; $5.00 per learner.\nSource: Holy Spirit 
+ family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/38
+ 329/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-eve8e5bc5-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Outside Adventures
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T150000
+LOCATION:Shepherd's Corner
+DESCRIPTION:Ages 7 and up\; $5.00 per learner.\nSource: Holy Spirit famil
+ y bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/38329/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-eve1b1b0a-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:A Quiet Morning at Shepherd's Corner
+DTSTART;TZID=America/New_York:20261230T070000
+DTEND;TZID=America/New_York:20261230T110000
+LOCATION:Shepherd's Corner
+DESCRIPTION:Ages 18 and up\; $5.00 per person.\nSource: Holy Spirit famil
+ y bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/38329/b
+ ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-eve173b34-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Gingerbread Joy
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T140000
+LOCATION:Shepherd's Corner
+DESCRIPTION:Family-friendly\; $5.00 per person.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 20\, 2
+ 026\, page 5. https://files.ecatholic.com/38329/bulletins/20261220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic Man of the Year Nominations Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Holy Spirit Family of Parishes
+DESCRIPTION:Nominations due\; online form at catholicmensministry.com/cml
+ c.\nNo time printed.\nSource: Holy Spirit family bulletin\, Dec 20\, 202
+ 6\, page 5. https://files.ecatholic.com/38329/bulletins/20261220.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-70-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:2027 Catholic Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
+ No time printed.\nSource: Holy Spirit family bulletin\, Dec 20\, 2026\, 
+ page 5. https://files.ecatholic.com/38329/bulletins/20261220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

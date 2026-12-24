@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. John\, Bellaire (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:STB-9-eveaa7350-20270122@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:March for Life at St. John
+DTSTART;TZID=America/New_York:20270122T050000
+DTEND;TZID=America/New_York:20270122T220000
+LOCATION:Charter Bus from St. John's\, St. John\, St. John\, Bellaire\, O
+ H
+DESCRIPTION:Charter bus\; $75/person\; return by 10pm.\nSource: St. John 
+ Bellaire and St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 3.
+  https://bnspcatholic.org/wp-content/uploads/2026/12/12-6-2026.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-con7358c5-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. John
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
+ d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
+ spcatholic.org/wp-content/uploads/2026/12/12-6-2026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-conc08932-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. John
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
+ d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
+ spcatholic.org/wp-content/uploads/2026/12/12-6-2026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-9-conb75d85-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. John
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T074500
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270323T045959Z
+LOCATION:St. John Church\, St. John\, St. John\, Bellaire\, OH
+DESCRIPTION:Regular weekly confession time.\nSource: St. John Bellaire an
+ d St. Mary Shadyside family bulletin\, Dec 6\, 2026\, page 1. https://bn
+ spcatholic.org/wp-content/uploads/2026/12/12-6-2026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

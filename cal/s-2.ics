@@ -1,0 +1,256 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Good Shepherd (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-2-litfbb7e6-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Fr. Jack Wehman\; cantors and instrumentalists.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulleti
+ n\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit642f24-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Community Room\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\,
+  OH 45249
+DESCRIPTION:Bishop Joe Binzer\; cantors and instrumentalists.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulle
+ tin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lite4b5d9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Fr. Tom Kreidler\; cantors and instrumentalists.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Good Shepherd family bullet
+ in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lita27a3d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Community Room\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\,
+  OH 45249
+DESCRIPTION:Bishop Joe Binzer\; cantors and instrumentalists.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulle
+ tin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit51ee1e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261224T210000
+DTEND;TZID=America/New_York:20261224T220000
+LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Fr. Jack Wehman\; cantors and instrumentalists.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulleti
+ n\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit189d64-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Fr. Jim Bramlage\; cantors and instrumentalists.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Good Shepherd family bullet
+ in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins
+ /20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit0bc07b-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at Good Shepherd
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Bishop Joe Binzer\; cantors and instrumentalists.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulle
+ tin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletin
+ s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-con7cd8bf-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Good Shepherd
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T094500
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Replaces normal evening hour.\nSource: Good Shepherd family b
+ ulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/20220/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit56db12-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at Good Shepherd
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Holy Day of Obligation\; Bishop Joe Binzer.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Good Shepherd family bulletin\, 
+ Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-lit2ae563-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass\, Solemnity of Mary at Good Shepherd
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Holy Day of Obligation\; Fr. Jack Wehman.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Good Shepherd family bulletin\, De
+ c 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-eve42921b-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:January Coat Drive at Good Shepherd
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Foyer\, Kemper\, Weller\, Chapel Bins\, Good Shepherd\, 8815 E K
+ emper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Runs January 1-24\; coats and personal care items.\nNo time p
+ rinted.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 6.
+  https://files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-eve4f29a2-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Load Catholic Charities Coat Drive Van at Good Shepherd
+DTSTART;TZID=America/New_York:20270108T110000
+DTEND;TZID=America/New_York:20270108T120000
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Volunteers needed\; also Jan 15\, 22\, 29.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Good Shepherd family bulletin\, D
+ ec 20\, 2026\, page 6. https://files.ecatholic.com/20220/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-eve197f8f-20270113@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Day Grief Support at Good Shepherd
+DTSTART;TZID=America/New_York:20270113T130000
+DTEND;TZID=America/New_York:20270113T150000
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Nine consecutive Wednesdays through March 10\; register onlin
+ e.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 6. http
+ s://files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-dead56864-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Online Donation Deadline for 2026 Statement at Good Shepherd
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+LOCATION:Parish Website\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\,
+  OH 45249
+DESCRIPTION:Donations must be completed online by this date.\nNo time pri
+ nted.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 9. h
+ ttps://files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-dea738e92-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mailed and Drop-Off Donation Deadline at Good Shepherd
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Postmarked or dropped off by this date.\nNo time printed.\nSo
+ urce: Good Shepherd family bulletin\, Dec 20\, 2026\, page 9. https://fi
+ les.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-ado2b87e6-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition at Good Shepherd
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
+DESCRIPTION:Resumes Thursday\, January 7\; times not printed.\nNo time pr
+ inted.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 5. 
+ https://files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-cond09a4a-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Reconciliation at Good Shepherd
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Reconciliation Room\, Good Shepherd\, 8815 E Kemper Rd\, Cincinn
+ ati\, OH 45249
+DESCRIPTION:Regular weekly confession\; appointments available by phone.\
+ nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 10. https:
+ //files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-2-feld4a9c3-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Fellowship Group at Good Shepherd
+DTSTART;TZID=America/New_York:20261226T081500
+DTEND;TZID=America/New_York:20261226T091500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+LOCATION:Chapel\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
+ 9
+DESCRIPTION:Meets in the Chapel.\nListed on this weekday in more than one
+  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+END:VCALENDAR

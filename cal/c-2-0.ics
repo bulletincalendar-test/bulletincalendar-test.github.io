@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady of Sorrows\, Monroe (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:C-2-litf5d74d-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://irp.cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-lit5d1363-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
+  4. https://irp.cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-lite7ae4f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Our Lady of Peace Family of Parishes
+DESCRIPTION:Holy day\; Mass times not printed.\nNo time printed.\nSource:
+  Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 1. https://irp
+ .cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-dea397020-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Liturgical Minister Unavailable Dates Due at Our Lady of Sorrows
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
+DESCRIPTION:Submit dates to MSP website.\nNo time printed.\nSource: Our L
+ ady of Peace family bulletin\, Dec 20\, 2026\, page 11. https://irp.cdn-
+ website.com/24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-eve680122-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Indoor Rosary at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:Daily Mass Chapel\, Our Lady of Sorrows\, 330 Lebanon St\, Monro
+ e\, OH 45050
+DESCRIPTION:Come join us in the Daily Mass Chapel.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Our Lady of Peace family bulletin\, D
+ ec 20\, 2026\, page 10. https://irp.cdn-website.com/24e52caa/files/uploa
+ ded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-cond0bff2-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
+DESCRIPTION:First and third Wednesdays.\nSource: Our Lady of Peace family
+  bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/24e52caa
+ /files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-con36ff5c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Reconciliation Chapel\, Our Lady of Sorrows\, 330 Lebanon St\, M
+ onroe\, OH 45050
+DESCRIPTION:Saturday confessions before 4 pm Mass.\nSource: Our Lady of P
+ eace family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.c
+ om/24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-ado0c2732-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Eucharistic Exposition and Benediction at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270103T045959Z
+LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
+DESCRIPTION:Monday morning exposition and Benediction.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nSource: Our Lady of Peac
+ e family bulletin\, Dec 20\, 2026\, page 11. https://irp.cdn-website.com
+ /24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-eveebf81e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Bible and the Church Fathers Study at Our Lady of Sorrows
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+LOCATION:Parish Hall\, Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH
+  45050
+DESCRIPTION:Eleven Thursdays through Thursday before Palm Sunday.\nListed
+  on this weekday in more than one week\, so shown weekly.\nSource: Our L
+ ady of Peace family bulletin\, Dec 20\, 2026\, page 10. https://irp.cdn-
+ website.com/24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+END:VCALENDAR

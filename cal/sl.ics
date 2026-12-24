@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Luke\, Beavercreek (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-3-eve32af74-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adult Volleyball at St. Luke
+DTSTART;TZID=America/New_York:20261228T210000
+DTEND;TZID=America/New_York:20261228T220000
+LOCATION:Gym\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Adult volleyball.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 2026\
+ , page 16. https://bulletins.discovermass.com/download.php?bulletin=i9Pm
+ yUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FP
+ DBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit29a5f6-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vigil Mass at St. Luke
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:New Year's Eve Mass\; Solemnity vigil.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Michael the Archangel family bull
+ etin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03
+ R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-litcc4e13-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Luke
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-lit8f66ab-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at St. Luke
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Michael the Archangel fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7
+ Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-you4f77aa-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Youth Ministry at St. Luke
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:Bishop Ford Hall\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\
+ , OH 45432
+DESCRIPTION:Sunday youth ministry.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Michael the Archangel family bulletin\, Dec 27\, 
+ 2026\, page 16. https://bulletins.discovermass.com/download.php?bulletin
+ =i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fd
+ m%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve43a7a4-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
+  Michael the Archangel family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz
+ 4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5
+ O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-eve1706f8-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
+  Michael the Archangel family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz
+ 4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5
+ O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-evea160bd-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Genesis - from Creation to Covenant at St. Luke
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T113000
+LOCATION:Kramer Hall\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 
+ 45432
+DESCRIPTION:Women of Faith Bible Study\; guides $30.\nSource: St. Michael
+  the Archangel family bulletin\, Dec 27\, 2026\, page 8. https://bulleti
+ ns.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWD
+ owULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8
+ caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-deaa82177-20270129@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Trees and Decorations Donation Deadline at St. Luke
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Jansen Center\, St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, O
+ H 45432
+DESCRIPTION:Call Patti Blakely at 937-545-8954.\nNo time printed.\nSource
+ : St. Michael the Archangel family bulletin\, Dec 27\, 2026\, page 10. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=i9PmyUid4Q%2BuRI
+ CIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZXtX1%2Fdm%2FPDBbIMOH9RhrV
+ v9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con0dbe14-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Luke
+DTSTART;TZID=America/New_York:20261224T140000
+DTEND;TZID=America/New_York:20261224T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
+ ec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
+ ulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2BHQZX
+ tX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con1609d2-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Luke
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-3-con3eec4e-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Luke
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
+DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=i9PmyUid4Q%2BuRICIqviz4zpmIaWDowULfLT2uMo7HBWZ2G7Op5Pi03R%2
+ BHQZXtX1%2Fdm%2FPDBbIMOH9RhrVv9Uru5O8DMPhU8caDrjHDL4O%2BfY%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

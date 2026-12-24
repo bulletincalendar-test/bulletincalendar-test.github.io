@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:All Saints\, Cincinnati (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-11-litc882b9-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Innocents Mass at All Saints
+DTSTART;TZID=America/New_York:20261228T064500
+DTEND;TZID=America/New_York:20261228T074500
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Feast of the Holy Innocents\, Martyrs\; special intention.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Paul the Apos
+ tle family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discover
+ mass.com/download.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJF
+ wWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-lit17917b-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Mass at All Saints
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Thursday evening Mass\, December 31.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Paul the Apostle family bulletin\, 
+ Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drH
+ u%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-lit65baf2-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at All Saints
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiBAew
+ rugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUv
+ NNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-evec22441-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:MFC Meeting at All Saints
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T160000
+LOCATION:PC 6\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul the Apostle family bulletin\, Dec 27\, 2026\, page 5. https://bullet
+ ins.discovermass.com/download.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuA
+ qPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ
+ 0k3ofbhM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-lit023e18-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Epiphany of the Lord Mass at All Saints
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiBAew
+ rugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUv
+ NNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-lit4e0dd6-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Epiphany of the Lord Mass at All Saints
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiBAew
+ rugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUv
+ NNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-youb10edc-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation Retreat at All Saints
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:All Saints Campus\, All Saints\, 8939 Montgomery Rd\, Cincinnati
+ \, OH 45236
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ aul the Apostle family bulletin\, Dec 27\, 2026\, page 5. https://bullet
+ ins.discovermass.com/download.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuA
+ qPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ
+ 0k3ofbhM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-lit1a11c7-20270125@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Patronal Feast Day Mass and Light Reception at All Saints
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T190000
+LOCATION:All Saints Church & Campus\, All Saints\, 8939 Montgomery Rd\, C
+ incinnati\, OH 45236
+DESCRIPTION:Family patronal feast of St. Paul\; special Mass.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Paul the Apostle famil
+ y bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/
+ download.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlT
+ uhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donation Deadline for 2026 Tax Year
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Paul the Apostle Family of Parishes
+DESCRIPTION:Gifts received by December 31 count for 2026.\nNo time printe
+ d.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page 
+ 4. https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiBAe
+ wrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SU
+ vNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-dea6d1ce9-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:End-Of-Year School Donations Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Paul the Apostle Family of Parishes
+DESCRIPTION:Donate by December 31 to count for 2026 taxes.\nNo time print
+ ed.\nSource: St. Paul the Apostle family bulletin\, Dec 27\, 2026\, page
+  12. https://bulletins.discovermass.com/download.php?bulletin=cPVzSKuuiB
+ Aewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7
+ SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-cone37495-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at All Saints
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Weekly confession.\nSource: St. Paul the Apostle family bulle
+ tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUV
+ NZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-adod2568a-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at All Saints
+DTSTART;TZID=America/New_York:20261229T071500
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Weekly adoration.\nSource: St. Paul the Apostle family bullet
+ in\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVN
+ Z7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-fel7a9035-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Fellowship at All Saints
+DTSTART;TZID=America/New_York:20261226T070000
+DTEND;TZID=America/New_York:20261226T080000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:PC 6\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Paul the
+  Apostle family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.dis
+ covermass.com/download.php?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yM
+ YgfJFwWdvn9MlTuhwKsUVNZ7drHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbh
+ M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-11-you13bfdc-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:HighSchoolers of the Well at All Saints
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:AS Youth Room\, All Saints\, 8939 Montgomery Rd\, Cincinnati\, O
+ H 45236
+DESCRIPTION:Grades 9-12 meeting.\nListed on this weekday in more than one
+  week\, so shown weekly.\nSource: St. Paul the Apostle family bulletin\,
+  Dec 27\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
+ p?bulletin=cPVzSKuuiBAewrugz45ER064LmQuAqPBR5yMYgfJFwWdvn9MlTuhwKsUVNZ7d
+ rHu%2BCmtZNmgdCSmRoG7SUvNNfCYRhSAfonfgCJ0k3ofbhM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+END:VCALENDAR

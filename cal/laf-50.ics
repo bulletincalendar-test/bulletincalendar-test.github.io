@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary\, Union City (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-50-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Vigil Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Holy Trinity\, Bryant
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit48ecda-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 2026\
+ , page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit6bcf76-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Joseph\, Winchester
+DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 2026\
+ , page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-litb62aba-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 2026\
+ , page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit237724-20270102@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:First Saturday Mass
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Vincent Hospital Chapel\, Winchester
+DESCRIPTION:Father Logsdon\; anyone welcome.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec
+  27\, 2026\, page 5. https://files.ecatholic.com/17000/bulletins/2026122
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-ado1d269d-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Adoration at St. Mary
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:One hour after the 8am Mass.\nNo time printed.\nSource: St. M
+ ary\, Union City family bulletin\, Dec 27\, 2026\, page 5. https://files
+ .ecatholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-adof615e5-20270105@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Adoration
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T203000
+LOCATION:St. Joseph\, Winchester
+DESCRIPTION:Confessions also available during this time.\nSource: St. Mar
+ y\, Union City family bulletin\, Dec 27\, 2026\, page 5. https://files.e
+ catholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-felaec1a5-20270106@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Council 983 Meeting
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:Saint Joseph Parish Hall\, Winchester
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Union City family bulletin\, Dec 27\, 2026\, page 5. https://files
+ .ecatholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-ado7e1571-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Adoration
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Holy Trinity\, Bryant
+DESCRIPTION:After the 8am Mass until 6:30pm.\nNo time printed.\nSource: S
+ t. Mary\, Union City family bulletin\, Dec 27\, 2026\, page 4. https://f
+ iles.ecatholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-con32c73c-20270107@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T180000
+LOCATION:Holy Trinity\, Bryant
+DESCRIPTION:Source: St. Mary\, Union City family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-adoc80d8c-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Monthly Adoration
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:After the 8am Mass until 6:30pm.\nNo time printed.\nSource: S
+ t. Mary\, Union City family bulletin\, Dec 27\, 2026\, page 4. https://f
+ iles.ecatholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-con14ea96-20270108@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20270108T170000
+DTEND;TZID=America/New_York:20270108T180000
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:Source: St. Mary\, Union City family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-eve1a3b3c-20270111@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baptism Class
+DTSTART;TZID=America/New_York:20270111T183000
+DTEND;TZID=America/New_York:20270111T193000
+LOCATION:Immaculate Conception School Hall\, Portland
+DESCRIPTION:Bilingual\; questions email Father Logsdon.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Mary\, Union City family bul
+ letin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/17000/bullet
+ ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-felb65041-20270112@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Knights of Columbus Meeting
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:Immaculate Conception School Hall\, Portland
+DESCRIPTION:All Knight members encouraged to attend.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Mary\, Union City family bullet
+ in\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/17000/bulletins
+ /20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-eve00fc24-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Pastorate Council Meeting
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:Immaculate Conception School Hall\, Portland
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary\, Union City family bulletin\, Dec 27\, 2026\, page 3. https://files
+ .ecatholic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-fele75e30-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baked Steak Dinner
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Mary\, Union City Family of Parishes
+DESCRIPTION:Knights of Columbus\; $15\; dine-in or carry-out\; prepaid on
+ ly.\nNo time printed.\nSource: St. Mary\, Union City family bulletin\, D
+ ec 27\, 2026\, page 4. https://files.ecatholic.com/17000/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-deae8d034-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Baked Steak Dinner Ticket Sales Final Day
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Mary\, Union City Family of Parishes
+DESCRIPTION:Meals prepaid only\; sales Jan 9-10\, 16-17\, 23-24.\nNo time
+  printed.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-eve4186ed-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catechism Class
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:All welcome\; join anytime.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\,
+  2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-evedd789d-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Becoming Catholic
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Joseph\, Winchester
+DESCRIPTION:Questions: contact Paul.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 20
+ 26\, page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-eve8a17f9-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Becoming Catholic
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:Questions: contact Paul.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 20
+ 26\, page 3. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-evef3ecfa-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Hispanic Prayer & Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Hosted by Hispanic leaders.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27\,
+  2026\, page 5. https://files.ecatholic.com/17000/bulletins/20261227.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-con2cc39c-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261230T203000
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Holy Trinity\, Bryant
+DESCRIPTION:Weekly confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 202
+ 6\, page 4. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-cone98632-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261230T184500
+DTEND;TZID=America/New_York:20261230T191500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Immaculate Conception\, Portland
+DESCRIPTION:Weekly confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Mary\, Union City family bulletin\, Dec 27\, 202
+ 6\, page 4. https://files.ecatholic.com/17000/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-lit51e0ef-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Vespers
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270323T045959Z
+LOCATION:Holy Trinity\, Bryant
+DESCRIPTION:Evening prayer\; all welcome.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Mary\, Union City family bulletin\, Dec 27
+ \, 2026\, page 3. https://files.ecatholic.com/17000/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-con745ea4-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261230T184500
+DTEND;TZID=America/New_York:20261230T191500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:Also offered at Immaculate Conception.\nSource: St. Mary\, Un
+ ion City family bulletin\, Dec 27\, 2026\, page 7. https://files.ecathol
+ ic.com/17000/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-50-adobb0e10-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270104T083000
+DTEND;TZID=America/New_York:20270104T093000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270323T045959Z
+LOCATION:St. Mary\, St. Mary\, Union City\, OH
+DESCRIPTION:First Monday of the month.\nSource: St. Mary\, Union City fam
+ ily bulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/17000
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

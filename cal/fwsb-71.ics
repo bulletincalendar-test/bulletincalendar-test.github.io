@@ -1,0 +1,368 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Pius X (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-71-lit420e04-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Lessons and Carols at St. Pius X
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:Church and Main Gym\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 5. https://
+ bulletins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFP
+ wFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2
+ VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit9c5d3e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Church and Main Gym\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Live-streamed\; † Matthew Riley.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Pius X family bulletin\, Dec 20\, 2026\
+ , page 5. https://bulletins.discovermass.com/download.php?bulletin=NSeXr
+ QoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwP
+ s4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit9d799e-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Lessons and Carols at St. Pius X
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Church only.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 5. https://bu
+ lletins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwF
+ BLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2Vx
+ Q6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit663761-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T193000
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Live-streamed\; † Alex Gattman.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Pius X family bulletin\, Dec 20\, 2026\,
+  page 5. https://bulletins.discovermass.com/download.php?bulletin=NSeXrQ
+ oAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs
+ 4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit8050aa-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Lessons and Carols at St. Pius X
+DTSTART;TZID=America/New_York:20261224T231500
+DTEND;TZID=America/New_York:20261225T001500
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Church only.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 5. https://bu
+ lletins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwF
+ BLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2Vx
+ Q6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit5a3537-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Midnight Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Live-streamed\; deceased Fenker\, Hoy\, Jankowski\, Cieslak f
+ amilies.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Pi
+ us X family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discove
+ rmass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk
+ 8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-litbb9186-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at Dawn at St. Pius X
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Prelude 8:45 a.m.\; † Pelcin and Halicki families.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Pius X family bulleti
+ n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ8
+ 1xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-lit5d90ba-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass During the Day at St. Pius X
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Church\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Prelude 10:45 a.m.\; for all parishioners.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Pius X family bulletin\, Dec 
+ 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQ
+ RS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-ado06a293-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exposition and Confessions at St. Pius X
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T093000
+LOCATION:St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Exposition of the Blessed Sacrament with confessions.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Pius X family bull
+ etin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3z
+ JZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-conb128da-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confessions at St. Pius X
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+LOCATION:St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Saturday afternoon confessions.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Pius X family bulletin\, Dec 20\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=NS
+ eXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXh
+ LwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-dea77da92-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Year-End Giving Deadline at St. Pius X
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T091500
+LOCATION:Offertory Collection\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Gifts must be received by 9 a.m. for 2026 tax benefits.\nSour
+ ce: St. Pius X family bulletin\, Dec 20\, 2026\, page 12. https://bullet
+ ins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%
+ 2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pd
+ nFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-adoc8da07-20270103@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Begin the New Year in Praise at St. Pius X
+DTSTART;TZID=America/New_York:20270103T183000
+DTEND;TZID=America/New_York:20270103T193000
+LOCATION:St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Relaxed praise music and Benediction\; fellowship follows.\nS
+ ource: St. Pius X family bulletin\, Dec 20\, 2026\, page 9. https://bull
+ etins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBL
+ P%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6
+ pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-dea84deb8-20270104@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Current Family School Registration at St. Pius X
+DTSTART;TZID=America/New_York:20270104T173000
+DTEND;TZID=America/New_York:20270104T174500
+LOCATION:Catholic School\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:First-come\, first-served registration.\nSource: St. Pius X f
+ amily bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.
+ com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6
+ D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-eve2672ea-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Euchre Night at St. Pius X
+DTSTART;TZID=America/New_York:20270109T183000
+DTEND;TZID=America/New_York:20270109T193000
+LOCATION:Main Gym\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:$20 per person\, 21 and older\; cash prizes.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Pius X family bulletin\, De
+ c 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bu
+ lletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5M
+ ZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-dea52cdca-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Parishioner School Registration at St. Pius X
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270114T091500
+LOCATION:Catholic School\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:First-come\, first-served registration.\nSource: St. Pius X f
+ amily bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.
+ com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6
+ D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-eve58b9ce-20270114@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Come and See at St. Pius X
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:Parish Life Center\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Discover more about life with Jesus.\nSource: St. Pius X fami
+ ly bulletin\, Dec 20\, 2026\, page 11. https://bulletins.discovermass.co
+ m/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3
+ kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-eve145e7c-20270115@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Middle School Musical
+DTSTART;TZID=America/New_York:20270115T183000
+DTEND;TZID=America/New_York:20270115T193000
+LOCATION:St. Mary's McLaughlin Auditorium
+DESCRIPTION:Doors 6:00 p.m.\; adults $13\, children $9.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Pius X family bulletin\, Dec
+  20\, 2026\, page 10. https://bulletins.discovermass.com/download.php?bu
+ lletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5M
+ ZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-eveca745e-20270116@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Middle School Musical
+DTSTART;TZID=America/New_York:20270116T160000
+DTEND;TZID=America/New_York:20270116T170000
+LOCATION:St. Mary's McLaughlin Auditorium
+DESCRIPTION:Doors 3:30 p.m.\; adults $13\, children $9.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Pius X family bulletin\, Dec
+  20\, 2026\, page 10. https://bulletins.discovermass.com/download.php?bu
+ lletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5M
+ ZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-evee19b9b-20270130@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Dinner\, Dancing and Auction at St. Pius X
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T230000
+LOCATION:Main Gym and Multipurpose Room\, St. Pius X\, St. Pius X\, Grang
+ er\, OH
+DESCRIPTION:Tickets $65 in advance\; must be 21 or older.\nSource: St. Pi
+ us X family bulletin\, Dec 20\, 2026\, page 13. https://bulletins.discov
+ ermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNU
+ k8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-evea468af-20270131@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:School Open House at St. Pius X
+DTSTART;TZID=America/New_York:20270131T130000
+DTEND;TZID=America/New_York:20270131T143000
+LOCATION:Saint Pius X Catholic School\, St. Pius X\, St. Pius X\, Granger
+ \, OH
+DESCRIPTION:Open to prospective families.\nSource: St. Pius X family bull
+ etin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3z
+ JZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-deab2b455-20270201@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Public School Registration at St. Pius X
+DTSTART;TZID=America/New_York:20270201T090000
+DTEND;TZID=America/New_York:20270201T091500
+LOCATION:Catholic School\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Open to the public\; first-come\, first-served.\nSource: St. 
+ Pius X family bulletin\, Dec 20\, 2026\, page 8. https://bulletins.disco
+ vermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBN
+ Uk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BS
+ Q%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-fel5bf791-20270109@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:TMIY: For Men at St. Pius X
+DTSTART;TZID=America/New_York:20270109T063000
+DTEND;TZID=America/New_York:20270109T075500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:New season begins January 9.\nSource: St. Pius X family bulle
+ tin\, Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJ
+ Z81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-fel09e453-20270113@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:SHE: For Women at St. Pius X
+DTSTART;TZID=America/New_York:20270113T184500
+DTEND;TZID=America/New_York:20270113T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:New season begins January 13.\nSource: St. Pius X family bull
+ etin\, Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3z
+ JZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-eve141c9b-20261230@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Surviving Divorce at St. Pius X
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+LOCATION:Parish Office Conference Room 156\, St. Pius X\, St. Pius X\, Gr
+ anger\, OH
+DESCRIPTION:Jan 20 to Apr 7\; all welcome\, led by Dave and Ann Marie Lau
+ x.\nSource: St. Pius X family bulletin\, Dec 20\, 2026\, page 11. https:
+ //bulletins.discovermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3s
+ FPwFBLP%2BRpmPdBNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5
+ Q2VxQ6pdnFY8j%2BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-71-fel349cda-20261228@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Catholic in Recovery at St. Pius X
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+LOCATION:Church Basement\, St. Pius X\, St. Pius X\, Granger\, OH
+DESCRIPTION:Hope and healing for those impacted by addiction.\nSource: St
+ . Pius X family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.dis
+ covermass.com/download.php?bulletin=NSeXrQoAUNAUgrFPgei3sFPwFBLP%2BRpmPd
+ BNUk8EqrQ6D3kBSSJE3zJZ81xVf5MZQRS4tcXhLwPs4u3Q9VkDnn3kSO5Q2VxQ6pdnFY8j%2
+ BSQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

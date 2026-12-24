@@ -1,0 +1,251 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady of Fatima (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-56-litda51c0-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295o
+ 2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2Fo
+ xrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lit99502c-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295o
+ 2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2Fo
+ xrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lit8e5c08-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Christmas Day Mass\, printed as 12:00 AM.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Our Lady of Fatima family bulletin
+ \, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.p
+ hp?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggv
+ UQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lit787cb9-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295o
+ 2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2Fo
+ xrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lit794416-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261231T073000
+DTEND;TZID=America/New_York:20261231T083000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295
+ o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2F
+ oxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lite5903d-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Eve Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295
+ o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2F
+ oxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lita5731a-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295
+ o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2F
+ oxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-lit7b7a5f-20270101@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:New Year's Day Mass at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:New Year's Day Mass\, noon.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=Te
+ IfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6
+ kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-fel9f32c9-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donuts at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20270110T080000
+DTEND;TZID=America/New_York:20270110T090000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Hosted by K of C.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 
+ 4. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295o2X
+ Kzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2Foxr
+ cT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-fel2076af-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Donuts at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Hosted by K of C.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\, page 
+ 4. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt295o2X
+ Kzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2Foxr
+ cT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-eveaa4ab8-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Confirmation Session at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20270110T160000
+DTEND;TZID=America/New_York:20270110T180000
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Next Confirmation session.\nSource: Our Lady of Fatima family
+  bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdy
+ qdxmilggvUQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-deadc94bf-20270110@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Keep Christ in Christmas Poster Drop-Off at Our Lady of Fatima
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Church Entryway Table\, Our Lady of Fatima\, Our Lady of Fatima\
+ , Huntington\, OH
+DESCRIPTION:Drop off before 11:00 AM Mass.\nNo time printed.\nSource: Our
+  Lady of Fatima family bulletin\, Dec 20\, 2026\, page 7. https://bullet
+ ins.discovermass.com/download.php?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2Kgh
+ JCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2F
+ EW2iCHmGeinM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-eve3a7016-20270117@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Keep Christ in Christmas Poster Pickup at Our Lady of Fatima
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Entryway Table\, Our Lady of Fatima\, Our Lady of Fatima\, Hunti
+ ngton\, OH
+DESCRIPTION:Pick up posters.\nNo time printed.\nSource: Our Lady of Fatim
+ a family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discoverma
+ ss.com/download.php?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVn
+ Vq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-conaffc10-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Confession at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Also available by appointment.\nSource: Our Lady of Fatima fa
+ mily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s
+ 6zdyqdxmilggvUQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-condb56ef-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Sacrament of Confession at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261227T073000
+DTEND;TZID=America/New_York:20261227T075500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, OH
+DESCRIPTION:Before 8:00 AM Mass.\nStart time worked out from the Mass tim
+ e printed.\nSource: Our Lady of Fatima family bulletin\, Dec 20\, 2026\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=TeIfPt
+ 295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilggvUQuwI95P6lOio6kS9X
+ %2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-56-eve1ac8a3-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Faith Formation for Children at Our Lady of Fatima
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:School\, Our Lady of Fatima\, Our Lady of Fatima\, Huntington\, 
+ OH
+DESCRIPTION:Sunday FFC classes.\nSource: Our Lady of Fatima family bullet
+ in\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download
+ .php?bulletin=TeIfPt295o2XKzf9wp1R2Eo5G2KghJCWStB31yQijVnVq9s6zdyqdxmilg
+ gvUQuwI95P6lOio6kS9X%2FoxrcT2e%2FQmw5nkC%2FEW2iCHmGeinM%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Edward (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-21-lit9dde67-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Edward
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
+ 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
+ hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-lit7567f3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Eve Mass at St. Edward
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Christmas Eve.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
+ 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
+ hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-lit2fa5b4-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Edward
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
+ 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
+ hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-lit1053ba-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Day Mass at St. Edward
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
+ 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
+ hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-evee7afdf-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Bible Study at St. Edward
+DTSTART;TZID=America/New_York:20261226T084500
+DTEND;TZID=America/New_York:20261226T094500
+LOCATION:Front Room\, St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
+ dward family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%2Fowj2OnZNKo%2Bh
+ 4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pwhn%2BC3iUUH9CK3j
+ %2BwdnWs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-conc0f660-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Edward
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+LOCATION:Church\, St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Edward family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.di
+ scovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%2Fowj2OnZNKo
+ %2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pwhn%2BC3iUUH9
+ CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-you1e7379-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Hispanic Kids Choir Practice at St. Edward
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T190000
+LOCATION:Church\, St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
+ dward family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%2Fowj2OnZNKo%2Bh
+ 4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pwhn%2BC3iUUH9CK3j
+ %2BwdnWs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-adob5acc5-20261231@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:No Adoration or Confessions at St. Edward
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:No adoration or confessions this day.\nNo time printed.\nSour
+ ce: St. Edward family bulletin\, Dec 20\, 2026\, page 3. https://bulleti
+ ns.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%2Fowj2O
+ nZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pwhn%2BC3
+ iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-fel393591-20270124@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Clergy Appreciation Dinner
+DTSTART;TZID=America/New_York:20270124T160000
+DTEND;TZID=America/New_York:20270124T180000
+LOCATION:St. Martha's Gym\, 2825 Klondike Lane
+DESCRIPTION:Tickets $30\; contact Bill Ward 502-836-0678.\nSource: St. Ed
+ ward family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discove
+ rmass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%2Fowj2OnZNKo%2Bh4
+ UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pwhn%2BC3iUUH9CK3j%
+ 2BwdnWs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-con850c1c-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Edward
+DTSTART;TZID=America/New_York:20261224T183000
+DTEND;TZID=America/New_York:20261224T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270323T045959Z
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
+ , page 2. https://bulletins.discovermass.com/download.php?bulletin=f%2F5
+ LpBPK6qtmcPulhfGX%2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2b
+ FPDkhpsnlst6CKj2Pwhn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-con61d42c-20261226@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Edward
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
+ , page 2. https://bulletins.discovermass.com/download.php?bulletin=f%2F5
+ LpBPK6qtmcPulhfGX%2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2b
+ FPDkhpsnlst6CKj2Pwhn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-21-con86abd8-20261227@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Reconciliation at St. Edward
+DTSTART;TZID=America/New_York:20261227T114500
+DTEND;TZID=America/New_York:20261227T121500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+LOCATION:St. Edward\, St. Edward\, Louisville\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmc
+ PulhfGX%2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnls
+ t6CKj2Pwhn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Bernard\, Spring Grove Village (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-7-litfa40d2-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Vigil Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
+DESCRIPTION:Celebrant Fr. Bob T.\, SJ.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
+ ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
+ ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-fel5a8efa-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Men's Renewal Team at St. Bernard
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T140000
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, Dec 20\
+ , 2026\, page 9. https://bulletins.discovermass.com/download.php?bulleti
+ n=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTu
+ LOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-lit9aa598-20261225@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Christmas Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
+DESCRIPTION:Celebrant Fr. Bob T.\, SJ.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
+ ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
+ ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
+ ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-dead8313f-20261229@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Exodus 90 Interest Deadline
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:Our Lady of Divine Providence Family of Parishes
+DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
+  Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx6A4qHh
+ q%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7W
+ M8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve58e35a-20270201@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:Spiritual Book Club: A Faith Interrupted
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+LOCATION:Our Lady of Divine Providence Family of Parishes
+DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
+ e: Our Lady of Divine Providence family bulletin\, Dec 20\, 2026\, page 
+ 7. https://bulletins.discovermass.com/download.php?bulletin=3C4jgmC24CRx
+ 6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508ib2WTuLOZQUOj%2FtgV3
+ nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve062ecd-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
+DTSTART;TZID=America/New_York:20261224T113000
+DTEND;TZID=America/New_York:20261224T123000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
+ day in more than one week\, so shown weekly.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
+ tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
+ BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-7-eve6eade3-20261224@bulletin-to-calendar
+DTSTAMP:20261224T190041Z
+SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270108T045959Z
+LOCATION:Shappelle Center\, St. Bernard\, 735 Derby Ave\, Cincinnati\, OH
+  45232
+DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
+ day in more than one week\, so shown weekly.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Divine Providence family bulle
+ tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2
+ BfVV508ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR
