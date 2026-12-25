@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Rose\, Cincinnati (Bulletin to Calendar)
+X-WR-CALNAME:St. Rose\, Cincinnati (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-8-litc62009-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass at St. Rose
 DTSTART;TZID=America/New_York:20270101T121000
 DTEND;TZID=America/New_York:20270101T131000
@@ -39,7 +39,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evea5d242-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Chaplet of Divine Mercy at St. Rose
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -52,7 +52,7 @@ DESCRIPTION:Following 12:10 Mass.\nNo time printed.\nSource: Riverview Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-you06b656-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Young Adult Rave with DJ Oatmeal
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T193000
@@ -66,7 +66,7 @@ DESCRIPTION:Young adults event.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evebf0b52-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pizza & Men's/Women's Breakouts
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -80,7 +80,7 @@ DESCRIPTION:Listed with Exodus 90.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-fel57ed60-20270213@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee\, Donuts & Valentine's Day Service
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T100000
@@ -94,7 +94,7 @@ DESCRIPTION:Listed with Knights of Columbus.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -106,12 +106,12 @@ DESCRIPTION:Armor Up\; Lawrenceburg Event Center.\nSource: Riverview Cath
  wP%2FYbE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-adof668d2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-8-adof668d2-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Rose
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
 DESCRIPTION:Tuesday through Thursday adoration.\nEnd time not printed\, s
  o it is set to 1 hour.\nSource: Riverview Catholics family bulletin\, De
@@ -121,12 +121,12 @@ DESCRIPTION:Tuesday through Thursday adoration.\nEnd time not printed\, s
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-con1e0890-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-8-con1e0890-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Rose
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
 DESCRIPTION:Tuesday through Thursday confession.\nSource: Riverview Catho
  lics family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discov

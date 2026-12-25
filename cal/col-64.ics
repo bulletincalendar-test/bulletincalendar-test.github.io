@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Cecilia (Bulletin to Calendar)
+X-WR-CALNAME:St. Cecilia (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,274 +24,341 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-64-litf9f2a4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Mass for Chuck Matson (Bev Matson).\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2
- 026\, page 2. https://www.saintceciliachurch.org/wp-content/uploads/2026
- /12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin before you go
- .
+UID:COL-64-you3bc751-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball Practices at St. Cecilia
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T173000
+LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ ecilia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintcecili
+ achurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-litd43550-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Spanish Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
+UID:COL-64-con9f61a2-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T174500
+DTEND;TZID=America/New_York:20261229T181500
 LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Misa en español\; Augustina Santiago Marcos.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\, D
- ec 20\, 2026\, page 2. https://www.saintceciliachurch.org/wp-content/upl
- oads/2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Cecilia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintce
+ ciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-litbae15b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Midnight Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Music begins 11:45 p.m.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2
- . https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-
- Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-youb933d3-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR Volunteers Formation (Spanish) at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:Meeting Rooms a & B\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Spanish-language formation for PSR volunteers.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\,
+  Dec 27\, 2026\, page 2. https://www.saintceciliachurch.org/wp-content/u
+ ploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-litebbd4b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Cecilia
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Kathleen Walsh (The Smith Family).\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 20
- 26\, page 2. https://www.saintceciliachurch.org/wp-content/uploads/2026/
- 12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-youe4b13d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball Practices at St. Cecilia
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T173000
+LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ ecilia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintcecili
+ achurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-lit48eb2f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Mass at St. Cecilia
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil for Mary\, the Holy Mother of God at St. Cecilia
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Holy Day Mass\; English.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 
- 5. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia
- -Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; Carl & Bertha Case intention.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\, 
+ Dec 27\, 2026\, page 2. https://www.saintceciliachurch.org/wp-content/up
+ loads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-lit64c661-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Spanish Mass at St. Cecilia
+DTSTAMP:20261225T022040Z
+SUMMARY:Spanish Mass\, Mary the Holy Mother of God at St. Cecilia
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Holy Day Mass\; Spanish.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 
- 5. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia
- -Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; People of the Parish.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 27\,
+  2026\, page 2. https://www.saintceciliachurch.org/wp-content/uploads/20
+ 26/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-lit83edb9-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Cecilia
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, the Holy Mother of God Mass at St. Cecilia
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Holy Day of Obligation\; no 8:15 a.m. Mass.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\, De
- c 20\, 2026\, page 5. https://www.saintceciliachurch.org/wp-content/uplo
- ads/2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Holy Day of Obligation\; no 8:15 Mass\; no First Friday Adora
+ tion.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecil
+ ia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachu
+ rch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-con89f0e5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions at St. Cecilia
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T163000
-LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Saturday before Holy Family vigil Mass.\nEnd time not printed
- \, so it is set to 30 minutes.\nSource: St. Cecilia family bulletin\, De
- c 20\, 2026\, page 2. https://www.saintceciliachurch.org/wp-content/uplo
- ads/2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin befor
- e you go.
+UID:COL-64-evea5c15c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SEEK 2027
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Columbus Convention Center
+DESCRIPTION:Ever Ancient\, Ever New\; Jan 1-5.\nNo time printed.\nSource:
+  St. Cecilia family bulletin\, Dec 27\, 2026\, page 6. https://www.saint
+ ceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-eve0b0eda-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Hope Letters at St. Cecilia
-DTSTART;TZID=America/New_York:20261226T093000
-DTEND;TZID=America/New_York:20261226T103000
-LOCATION:Narthex\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Hope Letters gathering.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2
- . https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-
- Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-you9a0c99-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR (English) at St. Cecilia
+DTSTART;TZID=America/New_York:20270103T091500
+DTEND;TZID=America/New_York:20270103T101500
+LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ ecilia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintcecili
+ achurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-eveb7dd72-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coat Collection at St. Cecilia
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 LOCATION:Before All Weekend Masses\, St. Cecilia\, St. Cecilia\, Columbus
  \, OH
-DESCRIPTION:St. Vincent de Paul collecting new or gently used coats.\nNo 
- time printed.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, pag
- e 6. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecil
- ia-Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:St. Vincent de Paul\; winter coats\; Jan 9-10.\nNo time print
+ ed.\nSource: St. Cecilia family bulletin\, Dec 27\, 2026\, page 4. https
+ ://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12
+ -27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-evec54f32-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coat Collection at St. Cecilia
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 LOCATION:Before All Weekend Masses\, St. Cecilia\, St. Cecilia\, Columbus
  \, OH
-DESCRIPTION:St. Vincent de Paul collecting new or gently used coats.\nNo 
- time printed.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, pag
- e 6. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecil
- ia-Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:St. Vincent de Paul\; winter coats\; Jan 9-10.\nNo time print
+ ed.\nSource: St. Cecilia family bulletin\, Dec 27\, 2026\, page 4. https
+ ://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12
+ -27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Catholic Man of the Year Nominations Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Online (Catholicmensministry.com)
-DESCRIPTION:Nominations accepted through December 31.\nNo time printed.\n
- Source: St. Cecilia family bulletin\, Dec 20\, 2026\, page 7. https://ww
- w.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-20.p
- df\nUnofficial. Check the bulletin before you go.
+UID:COL-64-eve0a1b92-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at St. Cecilia
+DTSTART;TZID=America/New_York:20270113T130000
+DTEND;TZID=America/New_York:20270113T190000
+LOCATION:Parish Center (Gym)\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Knights of Columbus\; schedule at 1-800-RED-CROSS.\nSource: S
+ t. Cecilia family bulletin\, Dec 27\, 2026\, page 4. https://www.saintce
+ ciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-64-evedaf1a8-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:She Shall Be Called Woman at St. Cecilia
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:Meeting Rooms a & B\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:9-week women's program\; sessions start Jan 14.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\
+ , Dec 27\, 2026\, page 4. https://www.saintceciliachurch.org/wp-content/
+ uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-64-evec2a6a8-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Open House for Prospective Families at St. Cecilia
+DTSTART;TZID=America/New_York:20270121T160000
+DTEND;TZID=America/New_York:20270121T180000
+LOCATION:School & Preschool\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:For 2026-2027 school year.\nSource: St. Cecilia family bullet
+ in\, Dec 27\, 2026\, page 6. https://www.saintceciliachurch.org/wp-conte
+ nt/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-dea56b29e-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Euchre Knight Registration Closes
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-LOCATION:Online (Qgiv.com) or Advancement@brhs.org
-DESCRIPTION:Register for Bishop Ready Euchre Knight.\nNo time printed.\nS
- ource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 7. https://www
- .saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-20.pd
- f\nUnofficial. Check the bulletin before you go.
+LOCATION:Bishop Ready Euchre Knight
+DESCRIPTION:Contact advancement@brhs.org.\nNo time printed.\nSource: St. 
+ Cecilia family bulletin\, Dec 27\, 2026\, page 6. https://www.saintcecil
+ iachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-fel38c0a7-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Catholic Man of the Year Luncheon
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
-DESCRIPTION:Bishop Fernandes awards 2027 Catholic Man of the Year.\nNo ti
- me printed.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 
- 7. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia
- -Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-fel0cc758-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Euchre Knight Extravaganza
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T200000
+LOCATION:Joe Lang Gymnasium
+DESCRIPTION:Bishop Ready\; doors 6:00 p.m.\; 21+\; $30 per player.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Cecilia family bu
+ lletin\, Dec 27\, 2026\, page 6. https://www.saintceciliachurch.org/wp-c
+ ontent/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-fel2d2907-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bishop Ready Euchre Knight Extravaganza
-DTSTART;TZID=America/New_York:20270206T180000
-DTEND;TZID=America/New_York:20270206T190000
-LOCATION:Joe Lang Gymnasium\, Bishop Ready
-DESCRIPTION:21+ event\; $30 per player\; play at 7:00 p.m.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Cecilia family bulletin\,
-  Dec 20\, 2026\, page 7. https://www.saintceciliachurch.org/wp-content/u
- ploads/2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin be
- fore you go.
+UID:COL-64-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:Ohio State Fairgrounds\, Agricultural Center Building
+DESCRIPTION:Theme "Abide in Me"\; register at columbuscatholicwomen.com.\
+ nSource: St. Cecilia family bulletin\, Dec 27\, 2026\, page 5. https://w
+ ww.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-eve7b219a-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:COL-64-lit5e11f2-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Intercessory Prayer at St. Cecilia
 DTSTART;TZID=America/New_York:20261230T111500
 DTEND;TZID=America/New_York:20261230T121500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Meditation Room\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Prayer requests may be written in Intention Book.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Cecilia family bulleti
- n\, Dec 20\, 2026\, page 2. https://www.saintceciliachurch.org/wp-conten
- t/uploads/2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Prayer requests in intention book.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 27\, 20
+ 26\, page 2. https://www.saintceciliachurch.org/wp-content/uploads/2026/
+ 12/Cecilia-Cols-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-64-cond37bba-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Cecilia
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Before Vigil Mass.\nStart time worked out from the Mass time 
+ printed. Listed on this weekday in more than one week\, so shown weekly.
+ \nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Cecili
+ a family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachur
+ ch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-64-eve6a570a-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spanish Bible Study at St. Cecilia
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Narthex\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachurch
+ .org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-eve5ca6d4-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Conversational Spanish Class at St. Cecilia
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
 LOCATION:Saint Cecilia Room\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Conversational Spanish class.\nListed on this weekday in more
-  than one week\, so shown weekly.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2.
-  https://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-C
- ols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachurch
+ .org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-eve2f7059-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:ESL Classes at St. Cecilia
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
-LOCATION:Cafeteria\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:English as a Second Language classes.\nListed on this weekday
-  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\,
-  page 2. https://www.saintceciliachurch.org/wp-content/uploads/2026/12/C
- ecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-you37ebdd-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball Practices at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T173000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachurch
+ .org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-evec266ea-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Music Rehearsal (Spanish) at St. Cecilia
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Spanish music rehearsal.\nListed on this weekday in more than
-  one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2. http
- s://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-1
- 2-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-ado126f6e-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration of the Blessed Sacrament at St. Cecilia
+DTSTART;TZID=America/New_York:20261229T174500
+DTEND;TZID=America/New_York:20261229T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachurch
+ .org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-64-eve91c1de-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Music Rehearsal (English) at St. Cecilia
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:Church\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:English music rehearsal.\nListed on this weekday in more than
-  one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Cecilia family bulletin\, Dec 20\, 2026\, page 2. http
- s://www.saintceciliachurch.org/wp-content/uploads/2026/12/Cecilia-Cols-1
- 2-20.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-64-con7cdebf-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Cecilia
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Ceci
+ lia family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliach
+ urch.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-64-you901426-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR (Spanish) at St. Cecilia
+DTSTART;TZID=America/New_York:20261227T111500
+DTEND;TZID=America/New_York:20261227T121500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cecilia 
+ family bulletin\, Dec 27\, 2026\, page 2. https://www.saintceciliachurch
+ .org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-64-fel9f33b6-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pickleball at St. Cecilia
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T210000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270221T045959Z
 LOCATION:Gym\, St. Cecilia\, St. Cecilia\, Columbus\, OH
-DESCRIPTION:Bring your own paddle.\nListed on this weekday in more than o
- ne week\, so shown weekly.\nSource: St. Cecilia family bulletin\, Dec 20
- \, 2026\, page 6. https://www.saintceciliachurch.org/wp-content/uploads/
- 2026/12/Cecilia-Cols-12-20.pdf\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:Bring own paddle\; questions Mike Hall 614-570-5856.\nListed 
+ on this weekday in more than one week\, so shown weekly.\nSource: St. Ce
+ cilia family bulletin\, Dec 27\, 2026\, page 5. https://www.saintcecilia
+ church.org/wp-content/uploads/2026/12/Cecilia-Cols-12-27.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

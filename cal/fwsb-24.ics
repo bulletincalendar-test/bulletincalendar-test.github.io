@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony of Padua (Bulletin to Calendar)
+X-WR-CALNAME:St. Anthony of Padua (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,385 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-24-lit49b030-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemn Mass in English at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 2026\, p
+ age 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e1484
+ 5a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit208aae-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemn Mass in English
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 2026\, p
+ age 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e1484
+ 5a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-youaa0f86-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Ministry Tobogganing
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Pokagon State Park
+DESCRIPTION:Youth ministry outing.\nNo time printed.\nSource: St. Anthony
+  of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.stanthon
+ yangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-eve31bfc8-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adult Spanish OCIA Classes at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Adult Spanish OCIA classes.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 
+ 2026\, page 3. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e3
+ 0c5e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-litabdf4d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass in Spanish at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 2026\, 
+ page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e148
+ 45a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lita23ae1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass in English at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Anthony of Padua family bulletin\, De
+ c 20\, 2026\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_
+ 946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit3ef355-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass in English at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Anthony of Padua family bulletin\, De
+ c 20\, 2026\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_
+ 946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass in English
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Anthony of Padua family bulletin\, De
+ c 20\, 2026\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_
+ 946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-eve4f6731-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Presentation & Brunch
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:Religious education presentation and brunch.\nNo time printed
+ .\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49f
+ c2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-youd25fe0-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Group at St. Anthony of Padua
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Youth group.\nNo time printed.\nSource: St. Anthony of Padua 
+ family bulletin\, Dec 20\, 2026\, page 6. https://www.stanthonyangola.co
+ m/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-youbba30c-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Ministry Game Night
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Lakeland Nursing Home
+DESCRIPTION:Youth ministry game night.\nNo time printed.\nSource: St. Ant
+ hony of Padua family bulletin\, Dec 20\, 2026\, page 6. https://www.stan
+ thonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit917fa7-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Religious Services This Day at St. Anthony of Padua
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:No religious services this day.\nNo time printed.\nSource: St
+ . Anthony of Padua family bulletin\, Dec 20\, 2026\, page 6. https://www
+ .stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-eve10cac5-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Soup Sale at St. Anthony of Padua
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Soup sale.\nNo time printed.\nSource: St. Anthony of Padua fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://www.stanthonyangola.com/
+ _files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-eveff1dfd-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Soup Sale at St. Anthony of Padua
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Soup sale.\nNo time printed.\nSource: St. Anthony of Padua fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://www.stanthonyangola.com/
+ _files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con042b77-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Until last penitent.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 202
+ 6\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5
+ e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con682a74-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T093000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Until last penitent.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 202
+ 6\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5
+ e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con7e2e20-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Source: St. Anthony of Padua family bulletin\, Dec 20\, 2026\
+ , page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e1
+ 4845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-ado1904c2-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Adoration hours.\nSource: St. Anthony of Padua family bulleti
+ n\, Dec 20\, 2026\, page 1. https://www.stanthonyangola.com/_files/ugd/0
+ 048fa_946e0e30c5e14845a49fc2c92509738d.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-litfd463f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Mercy Chaplet at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.st
+ anthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con97194b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Until last penitent.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 202
+ 6\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5
+ e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con9752ec-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Anthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://ww
+ w.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-con70cfa7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T093000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Until last penitent.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 202
+ 6\, page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5
+ e14845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-conc92a63-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Source: St. Anthony of Padua family bulletin\, Dec 20\, 2026\
+ , page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e1
+ 4845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-conc5c09d-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Anthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://ww
+ w.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-condec5c6-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261227T114500
+DTEND;TZID=America/New_York:20261227T121500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:Source: St. Anthony of Padua family bulletin\, Dec 20\, 2026\
+ , page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e1
+ 4845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit02b899-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Votive Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270104T083000
+DTEND;TZID=America/New_York:20270104T093000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.st
+ anthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit2f0956-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass with Anointing of the Sick at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.st
+ anthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit00ef88-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass with Anointing of the Sick
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T100000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:St. Paul Catholic Chapel
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.st
+ anthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit1c68d1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacred Heart of Jesus Votive Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ nthony of Padua family bulletin\, Dec 20\, 2026\, page 1. https://www.st
+ anthonyangola.com/_files/ugd/0048fa_946e0e30c5e14845a49fc2c92509738d.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-24-lit12e0e9-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Newman Student Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Angola\, OH
+DESCRIPTION:August through April.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Anthony of Padua family bulletin\, Dec 20\, 2026\,
+  page 1. https://www.stanthonyangola.com/_files/ugd/0048fa_946e0e30c5e14
+ 845a49fc2c92509738d.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

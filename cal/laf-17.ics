@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anne\, Monterey (Bulletin to Calendar)
+X-WR-CALNAME:St. Anne\, Monterey (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,293 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-17-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Joseph\, Pulaski
+DESCRIPTION:Holy Mary\, Mother of God\; Harry and Lucile Roth intention.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: St. Anne\, Mont
+ erey family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.c
+ om/16971/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-lite0c55b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Holy Mary\, Mother of God\; Pastorate Family intention.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Anne\, Monterey 
+ family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/16
+ 971/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-eve350b16-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pastorate Office Closed
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Pastorate Office\, Winamac
+DESCRIPTION:Closed Dec 28 through Dec 31.\nNo time printed.\nSource: St. 
+ Anne\, Monterey family bulletin\, Dec 27\, 2026\, page 5. https://files.
+ ecatholic.com/16971/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:Solemnity of Mary\, Holy Day of Obligation\; Elizabeth Rebeck
+  intention.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  Anne\, Monterey family bulletin\, Dec 27\, 2026\, page 5. https://files
+ .ecatholic.com/16971/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-lit6407b5-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass (Español)
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Solemnity of Mary\; Spanish Mass\; Jan Halaschak intention.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Anne\, Monte
+ rey family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.co
+ m/16971/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-ado703c4e-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:First Tuesday\; Winamac in January.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Anne\, Monterey family bulletin\, De
+ c 27\, 2026\, page 5. https://files.ecatholic.com/16971/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-adoda2608-20270202@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T190000
+LOCATION:St. Joseph\, Pulaski
+DESCRIPTION:First Tuesday\; Pulaski in February.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Anne\, Monterey family bulletin\, D
+ ec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-dea765529-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study Enrollment and Payment Deadline
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Collection Basket or Contact Person
+DESCRIPTION:Enrollment form and payment due Wed Jan 17.\nNo time printed.
+ \nSource: St. Anne\, Monterey family bulletin\, Dec 27\, 2026\, page 4. 
+ https://files.ecatholic.com/16971/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con22e2b8-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261228T073000
+DTEND;TZID=America/New_York:20261228T075000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Pulaski
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con423748-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T075000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-conec0ee1-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T175000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con240cc0-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T172000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con70e395-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261225T114000
+DTEND;TZID=America/New_York:20261225T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-conf058c9-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con9f2cbe-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T161500
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-cone31407-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T071500
+DTEND;TZID=America/New_York:20261227T074500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Pulaski
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-con0a4fa5-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T084500
+DTEND;TZID=America/New_York:20261227T091500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Regular confession.\nSource: St. Anne\, Monterey family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/16971/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-adob7c336-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:First Fridays.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Anne\, Monterey family bulletin\, Dec 27\, 2026\, page 7.
+  https://files.ecatholic.com/16971/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-youe258cc-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education
+DTSTART;TZID=America/New_York:20270106T173000
+DTEND;TZID=America/New_York:20270106T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261227T173000
+EXDATE;TZID=America/New_York:20261230T173000
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:No class Dec 27 and 30\; resumes Jan 6.\nSource: St. Anne\, M
+ onterey family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholi
+ c.com/16971/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-you2af1f4-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education
+DTSTART;TZID=America/New_York:20270103T104500
+DTEND;TZID=America/New_York:20270103T114500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261227T104500
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:No class Dec 27\; resumes Jan 3.\nSource: St. Anne\, Monterey
+  family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/1
+ 6971/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-eve130b54-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, Rochester Parish Hall
+DESCRIPTION:Weekly OCIA meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Anne\, Monterey family bulletin\, Dec 27\, 2026\, p
+ age 5. https://files.ecatholic.com/16971/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-eve285570-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study: Romans\, the Gospel of Salvation
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Peter\, Winamac
+DESCRIPTION:Starts Jan 27\; video then discussion.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Anne\, Monterey family bulletin\,
+  Dec 27\, 2026\, page 4. https://files.ecatholic.com/16971/bulletins/202
+ 61227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-17-eved91ac9-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study: Romans\, the Gospel of Salvation
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+LOCATION:St. Joseph\, Rochester
+DESCRIPTION:Starts Jan 28\; after 6:00 PM Mass.\nNo time printed.\nSource
+ : St. Anne\, Monterey family bulletin\, Dec 27\, 2026\, page 4. https://
+ files.ecatholic.com/16971/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

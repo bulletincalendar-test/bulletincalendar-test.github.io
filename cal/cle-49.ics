@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart Chapel (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart Chapel (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,163 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-49-eve80c7bf-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation Winter Break at Sacred Heart Chapel
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:Sacred Heart Chapel\, Sacred Heart Chapel\, Lorain\, OH
+DESCRIPTION:Winter break Dec 26 through Jan 2.\nNo time printed.\nSource:
+  Sacred Heart Chapel family bulletin\, Dec 27\, 2026\, page 04. https://
+ container.parishesonline.com/bulletins/14/1823/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-litc35225-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Innocents Mass at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20261228T093000
+DTEND;TZID=America/New_York:20261228T103000
+LOCATION:Trinity Hall\, Sacred Heart Chapel\, Sacred Heart Chapel\, Lorai
+ n\, OH
+DESCRIPTION:Spanish Mass\, feast of Holy Innocents.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Sacred Heart Chapel family bulletin\
+ , Dec 27\, 2026\, page 03. https://container.parishesonline.com/bulletin
+ s/14/1823/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-litfe99e2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Frances Cabrini\, 2143 Homewood Drive
+DESCRIPTION:Bilingual\; Vigil of Mary Mother of God.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Sacred Heart Chapel family bulletin
+ \, Dec 27\, 2026\, page 03. https://container.parishesonline.com/bulleti
+ ns/14/1823/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-lit78835a-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Frances Cabrini\, 2143 Homewood Drive
+DESCRIPTION:Bilingual\; Mary Mother of God\, World Day of Peace.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Sacred Heart Chapel fam
+ ily bulletin\, Dec 27\, 2026\, page 03. https://container.parishesonline
+ .com/bulletins/14/1823/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-you083f0c-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Adults 18-39 Gathering at Sacred Heart Chapel
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Sacred Heart Chapel\, Sacred Heart Chapel\, Lorain\, OH
+DESCRIPTION:Eat\, pray\, worship\; call main office for details.\nNo time
+  printed.\nSource: Sacred Heart Chapel family bulletin\, Dec 27\, 2026\,
+  page 06. https://container.parishesonline.com/bulletins/14/1823/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-youa14672-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Adults 18-39 Gathering at Sacred Heart Chapel
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Sacred Heart Chapel\, Sacred Heart Chapel\, Lorain\, OH
+DESCRIPTION:Eat\, pray\, worship\; call main office for details.\nNo time
+  printed.\nSource: Sacred Heart Chapel family bulletin\, Dec 27\, 2026\,
+  page 06. https://container.parishesonline.com/bulletins/14/1823/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-you83457a-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar Servers Meetings at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T130000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+LOCATION:Gym\, Sacred Heart Chapel\, Sacred Heart Chapel\, Lorain\, OH
+DESCRIPTION:Every 1st and 3rd Saturday.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Sacred Heart Chapel family bulletin\, Dec 27\, 2
+ 026\, page 06. https://container.parishesonline.com/bulletins/14/1823/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-fel7d6151-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Men's Fellowship at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20270109T080000
+DTEND;TZID=America/New_York:20270109T093000
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+LOCATION:San Juan Bautista Room\, Sacred Heart Chapel\, Sacred Heart Chap
+ el\, Lorain\, OH
+DESCRIPTION:Every 2nd Saturday.\nSource: Sacred Heart Chapel family bulle
+ tin\, Dec 27\, 2026\, page 06. https://container.parishesonline.com/bull
+ etins/14/1823/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-fel3887de-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Alzheimer's Association Caregiver Group at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20261230T103000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,-1WE;UNTIL=20270324T045959Z
+LOCATION:Guadalupe Room\, Sacred Heart Chapel\, Sacred Heart Chapel\, Lor
+ ain\, OH
+DESCRIPTION:For caregivers of people with dementia.\nSource: Sacred Heart
+  Chapel family bulletin\, Dec 27\, 2026\, page 06. https://container.par
+ ishesonline.com/bulletins/14/1823/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-fel3e80a7-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Alcohólicos Anónimos Grupo Un Día a la Vez at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20261225T183000
+DTEND;TZID=America/New_York:20261225T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270324T045959Z
+LOCATION:Salón Trinitario\, Sacred Heart Chapel\, Sacred Heart Chapel\, L
+ orain\, OH
+DESCRIPTION:Call Sr. Audías Yañez (440) 538-9955.\nSource: Sacred Heart C
+ hapel family bulletin\, Dec 27\, 2026\, page 06. https://container.paris
+ hesonline.com/bulletins/14/1823/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-eve08d954-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Legión de María at Sacred Heart Chapel
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:San Juan Bautista Room\, Sacred Heart Chapel\, Sacred Heart Chap
+ el\, Lorain\, OH
+DESCRIPTION:Prayer\, apostolic work\, formation\; new members welcome.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Sacred Heart Chap
+ el family bulletin\, Dec 27\, 2026\, page 06. https://container.parishes
+ online.com/bulletins/14/1823/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-49-eve51186a-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA Order of Christian Initiation of Adults at Sacred Heart Chap
+ el
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Enter Through Gym\, Sacred Heart Chapel\, Sacred Heart Chapel\, 
+ Lorain\, OH
+DESCRIPTION:Walk-ins welcome.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Sacred Heart Chapel family bulletin\, Dec 27\, 2026\, page
+  06. https://container.parishesonline.com/bulletins/14/1823/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

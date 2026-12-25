@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Trinity\, Dayton (Bulletin to Calendar)
+X-WR-CALNAME:Holy Trinity\, Dayton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,36 +24,35 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:NE-6-eve19c878-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Program & Lunch
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T140000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
+  Gaspar family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
+ overmass.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQ
+ SfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomr
+ cY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
- d time not printed\, so it is set to 1 hour.\nSource: St. Gaspar family 
- bulletin\, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/do
- wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
- kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-litc7a13a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
-DESCRIPTION:Caroling 30 minutes before Mass.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 20\, page 9.
-  https://bulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVm
- KDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH
- 4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin
+ \, Dec 27\, 2026\, page 8. https://bulletins.discovermass.com/download.p
+ hp?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2
+ FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lite35ad9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -66,7 +65,7 @@ DESCRIPTION:Prelude begins 8:20 AM.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit2a77a2-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Solemnity of Mary Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -79,11 +78,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con6ea85b-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T082500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F

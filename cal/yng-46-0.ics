@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph (Alliance)\, Alliance (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-19-eve8703ec-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Make and Take at St. Joseph (Alliance)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph (Alliance)\, St. Joseph (Alliance)\, Alliance\, OH
+DESCRIPTION:Epiphany make and take activity.\nNo time printed.\nSource: C
+ atholic Community Serving Alliance\, Maximo and Sebring family bulletin\
+ , Dec 20\, 2026\, page 9. https://bulletins.discovermass.com/download.ph
+ p?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku
+ 0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-dea697206-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pastoral Council Member Contact Deadline at St. Joseph (Alliance)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph Maximo Parish Office\, St. Joseph (Alliance)\, St. Jo
+ seph (Alliance)\, Alliance\, OH
+DESCRIPTION:Contact parish office or current council members.\nNo time pr
+ inted.\nSource: Catholic Community Serving Alliance\, Maximo and Sebring
+  family bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discovermas
+ s.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2Frem
+ QjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2
+ BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-you7cebb1-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth & Young Adult Gathering at St. Joseph (Alliance)
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T160000
+LOCATION:Saint Michael Parish Center\, Canfield\, St. Joseph (Alliance)\,
+  St. Joseph (Alliance)\, Alliance\, OH
+DESCRIPTION:Lunch provided\; Mass at 4:00 pm that day.\nSource: Catholic 
+ Community Serving Alliance\, Maximo and Sebring family bulletin\, Dec 20
+ \, 2026\, page 5. https://bulletins.discovermass.com/download.php?bullet
+ in=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2Bt
+ FWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-felec0079-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Euchre Resumes at St. Joseph (Alliance)
+DTSTART;TZID=America/New_York:20270129T163000
+DTEND;TZID=America/New_York:20270129T173000
+LOCATION:St. Isidore at Sacred Heart of Mary Hall\, St. Joseph (Alliance)
+ \, St. Joseph (Alliance)\, Alliance\, OH
+DESCRIPTION:Doors open 4:30\; no euchre in December.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Catholic Community Serving Alliance
+ \, Maximo and Sebring family bulletin\, Dec 20\, 2026\, page 9. https://
+ bulletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH6
+ 9PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8i
+ lgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-ado985616-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Joseph (Alliance)
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+LOCATION:Dominic Chapel\, St. Joseph (Alliance)\, St. Joseph (Alliance)\,
+  Alliance\, OH
+DESCRIPTION:Monday 9am through Thursday midnight\; Runs past midnight\, u
+ ntil 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Catholic Community Serving Alliance\, Maximo and Sebring famil
+ y bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/
+ download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B
+ 1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtc
+ hMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-eved3f73c-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study Group at St. Joseph (Alliance)
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Schwartz Center\, St. Joseph (Alliance)\, St. Joseph (Alliance)\
+ , Alliance\, OH
+DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo an
+ d Sebring family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaY
+ dzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXz
+ dHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-fel317f25-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:December Fellowship Wednesday at St. Joseph (Alliance)
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270128T045959Z
+LOCATION:Schwartz Center\, St. Joseph (Alliance)\, St. Joseph (Alliance)\
+ , Alliance\, OH
+DESCRIPTION:Bring a snack to share.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Catholic Community Serving Alliance\, Maximo and Sebring fa
+ mily bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjP
+ m6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMu
+ wtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

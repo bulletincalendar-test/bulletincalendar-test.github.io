@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Thomas (Bulletin to Calendar)
+X-WR-CALNAME:St. Thomas (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-18-litca7c64-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St Teresa Hall\, St. Thomas\, St. Thomas\, Bardstown\, OH
-DESCRIPTION:Revised Christmas Eve Mass schedule.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2
- 026\, page 3. https://files.ecatholic.com/2782/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-18-lite65150-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Historic Church\, St. Thomas\, St. Thomas\, Bardstown\, OH
-DESCRIPTION:Revised Christmas Eve Mass schedule.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2
- 026\, page 3. https://files.ecatholic.com/2782/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-18-lit7c0c1c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:Saint Monica
-DESCRIPTION:Revised Christmas Eve Mass schedule.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2
- 026\, page 3. https://files.ecatholic.com/2782/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-18-lit4fc8b9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -73,7 +37,7 @@ DESCRIPTION:Revised Christmas Day Mass schedule.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -85,7 +49,7 @@ DESCRIPTION:Revised Christmas Day Mass schedule.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-litcff718-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -97,7 +61,7 @@ DESCRIPTION:No adoration or confession that day.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-litd19e4a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -108,24 +72,24 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-18-cona3f328-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-18-cona3f328-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Thomas
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, OH
 DESCRIPTION:Weekly confession Thursday evening.\nSource: St. Thomas famil
  y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2782/bu
  lletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-18-ado7b0009-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-18-ado7b0009-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Thomas
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T182000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T182000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, OH
 DESCRIPTION:Weekly adoration Thursday evening.\nSource: St. Thomas family
   bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2782/bul
@@ -133,11 +97,11 @@ DESCRIPTION:Weekly adoration Thursday evening.\nSource: St. Thomas family
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-eveb3b089-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exercise Class at St. Thomas
 DTSTART;TZID=America/New_York:20261230T164500
 DTEND;TZID=America/New_York:20261230T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, OH
 DESCRIPTION:Weekly exercise class.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page 5. 
@@ -146,11 +110,11 @@ DESCRIPTION:Weekly exercise class.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-18-youb16512-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Boy Scouts at St. Thomas
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Thomas\, St. Thomas\, Bardstown\, OH
 DESCRIPTION:Weekly Boy Scouts meeting.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page

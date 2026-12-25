@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Charles Borromeo\, Flemingsburg (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-14-litc377cf-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYM
+ kS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-lit169443-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYM
+ kS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-con4b3a32-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T185000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
+ St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHT
+ dNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9
+ SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-con041bbc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T165000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
+ St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHT
+ dNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9
+ SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-ado0ba17c-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration & Confessions at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T185000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
+DESCRIPTION:Regular weekly adoration with confessions.\nSource: St. Charl
+ es Borromeo and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=GLOf2sKkvA6z
+ I0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV
+ 0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Egypt (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Egypt (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -37,7 +37,7 @@ DESCRIPTION:St. Andre Bessette relic veneration.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mercer County Right to Life Essay Contest Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -49,7 +49,7 @@ DESCRIPTION:Essays due by email.\nNo time printed.\nSource: Christ Our Li
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve48d30a-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pose It to the Priest\, Fun Questions and Good Times
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -61,7 +61,7 @@ DESCRIPTION:Doors 6:00 pm\; event starts 7:30 pm.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Life in the Spirit Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -73,7 +73,7 @@ DESCRIPTION:Feb 12-14\; more details to come.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-adof9aee4-20270216@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Tuesday Holy Hour Resumes with Stations of the Cross at St. Josep
  h
 DTSTART;VALUE=DATE:20270216
@@ -85,12 +85,12 @@ DESCRIPTION:Resumes for Lent\; time not printed.\nNo time printed.\nSourc
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-con405be7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NW-8-con405be7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:St. Joseph\, 2441 OH-364\, Minster\, OH 45865
 DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
  ht family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheso
@@ -99,11 +99,11 @@ DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado827135-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, 2441 OH-364\, Minster\, OH 45865
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 4. https://container.parishesonline.com/bulletins/14/1857/20261227B.p

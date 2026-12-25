@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Corpus Christi (Bulletin to Calendar)
+X-WR-CALNAME:Corpus Christi (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,82 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-19-eve08609e-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bereavement Gathering: Grief from a Faith Perspective
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:St. John Parish Center\, Benwood\, WV
+DESCRIPTION:Dates subject to change\; sponsored by Mount Calvary Cemetery
+ .\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page 7. http
+ s://corpuschristiwheeling.org/download/december-25th-and-27th/?wpdmdl=28
+ 98&refresh=6b2d857355afc1798145395\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-lit7e6377-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass of Mary\, Mother of God at Corpus Christi
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, OH
+DESCRIPTION:Holy day Mass\; no Mass Thursday Dec 31.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, De
+ c 27\, 2026\, page 2. https://corpuschristiwheeling.org/download/decembe
+ r-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-eved3a392-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Concert
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Cathedral of Saint Joseph\, 1300 Eoff Street\, Wheeling\, WV
+DESCRIPTION:Corpus Christi Food Pantry needs listed items.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Corpus Christi family bulleti
+ n\, Dec 27\, 2026\, page 6. https://corpuschristiwheeling.org/download/d
+ ecember-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-fel08dc6a-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies Guild Meeting at Corpus Christi
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cafeteria\, Corpus Christi\, Corpus Christi\, Wheeling\, OH
+DESCRIPTION:After 10:30 Mass.\nNo time printed.\nSource: Corpus Christi f
+ amily bulletin\, Dec 27\, 2026\, page 5. https://corpuschristiwheeling.o
+ rg/download/december-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc179
+ 8145395\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-ado79b29d-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Corpus Christi
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T093000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, OH
+DESCRIPTION:Weekly adoration.\nSource: Corpus Christi family bulletin\, D
+ ec 27\, 2026\, page 1. https://corpuschristiwheeling.org/download/decemb
+ er-25th-and-27th/?wpdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-19-con1e72f4-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Corpus Christi
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Corpus Christi\, Corpus Christi\, Wheeling\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Corpus Christi family bulletin\, Dec 27\, 2026\, page
+  1. https://corpuschristiwheeling.org/download/december-25th-and-27th/?w
+ pdmdl=2898&refresh=6b2d857355afc1798145395\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
 END:VCALENDAR

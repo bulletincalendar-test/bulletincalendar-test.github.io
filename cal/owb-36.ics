@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,261 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-36-lit5050c2-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosario y Comunión at St. Joseph
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Weekday evening Rosary and Communion.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 
+ 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-applica
+ tion/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lit29a9eb-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosario y Comunión at St. Joseph
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Weekday evening Rosary and Communion.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 
+ 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-applica
+ tion/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-litee7f91-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosario y Comunión at St. Joseph
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Weekday evening Rosary and Communion.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 
+ 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-applica
+ tion/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lit355956-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosario y Comunión at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Weekday evening Rosary and Communion.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 
+ 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-applica
+ tion/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-dead7cd8d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Self-Study Sign-Up Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Email Fr. Riley to join self-study.\nNo time printed.\nSource
+ : St. Joseph family bulletin\, Dec 27\, 2026\, page 2. https://www.stjos
+ ephmayfield.com/bulletins/122726-application/\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lit482797-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God\, Holy Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Bilingual Holy Day Mass\; no Rosario y Comunión.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\
+ , Dec 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122
+ 726-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-litca8fd6-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
+ /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eveaab9fb-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Extraordinary Ministers of Holy Communion Formation at St. Joseph
+DTSTART;TZID=America/New_York:20270102T173000
+DTEND;TZID=America/New_York:20270102T183000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Alternate Jan 10\; must attend to be commissioned.\nSource: S
+ t. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.stjoseph
+ mayfield.com/bulletins/122726-application/\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eveff84af-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spiritual Adoption Gifts Received at St. Joseph
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Newborn and baby items for Hope Center.\nNo time printed.\nSo
+ urce: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.s
+ tjosephmayfield.com/bulletins/122726-application/\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lite5afe7-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
+ /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-lit95340c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epifanía del Señor Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https:/
+ /www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve5fde70-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Readers Ministry Formation at St. Joseph
+DTSTART;TZID=America/New_York:20270103T163000
+DTEND;TZID=America/New_York:20270103T173000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Alternate Jan 9\; must attend to be commissioned.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin
+ \, Dec 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/12
+ 2726-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-evee7c710-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spiritual Adoption Gifts Received at St. Joseph
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Newborn and baby items for Hope Center.\nNo time printed.\nSo
+ urce: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.s
+ tjosephmayfield.com/bulletins/122726-application/\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve8750c4-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Readers Ministry Formation at St. Joseph
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T183000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Alternate session\; must attend to be commissioned.\nSource: 
+ St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://www.stjosep
+ hmayfield.com/bulletins/122726-application/\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eve75d413-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Extraordinary Ministers of Holy Communion Formation at St. Joseph
+DTSTART;TZID=America/New_York:20270110T163000
+DTEND;TZID=America/New_York:20270110T173000
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Alternate session\; must attend to be commissioned.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Joseph family bullet
+ in\, Dec 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/
+ 122726-application/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eveb74b5b-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adult Vatican II Classes at St. Joseph
+DTSTART;TZID=America/New_York:20270119T103000
+DTEND;TZID=America/New_York:20270119T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Resume Jan 19.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://
+ www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-eved467e7-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adult Vatican II Classes at St. Joseph
+DTSTART;TZID=America/New_York:20270119T183500
+DTEND;TZID=America/New_York:20270119T193500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Resume Jan 19.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://
+ www.stjosephmayfield.com/bulletins/122726-application/\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-ado29b607-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T180000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Adoration Fridays.\nSource: St. Joseph family bulletin\, Dec 
+ 27\, 2026\, page 1. https://www.stjosephmayfield.com/bulletins/122726-ap
+ plication/\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-con916363-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
+  30 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 
+ 1. https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-confa87b2-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1.
+  https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-36-con02098d-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Mayfield\, OH
+DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
+ 0 minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1.
+  https://www.stjosephmayfield.com/bulletins/122726-application/\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

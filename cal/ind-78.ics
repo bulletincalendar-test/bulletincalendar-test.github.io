@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Good Shepherd (Bulletin to Calendar)
+X-WR-CALNAME:Good Shepherd (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-78-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Holy Name
-DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 
- 4. https://bulletins.discovermass.com/download.php?bulletin=gkTdjy7MEYfe
- %2FChD66weXUcVD41wDCGf1HdXLpvtN2HqVUZ6dbv2KLgZbR7kAzywVNf8j595QcgeWe6KMI
- g1%2Bz46sCTka6v4Nkg%2FB1m26f4%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-78-litb7d76c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Good Shepherd
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 4. 
- https://bulletins.discovermass.com/download.php?bulletin=gkTdjy7MEYfe%2F
- ChD66weXUcVD41wDCGf1HdXLpvtN2HqVUZ6dbv2KLgZbR7kAzywVNf8j595QcgeWe6KMIg1%
- 2Bz46sCTka6v4Nkg%2FB1m26f4%3D\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-78-lit00fdf8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:Holy Name
-DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 
- 4. https://bulletins.discovermass.com/download.php?bulletin=gkTdjy7MEYfe
- %2FChD66weXUcVD41wDCGf1HdXLpvtN2HqVUZ6dbv2KLgZbR7kAzywVNf8j595QcgeWe6KMI
- g1%2Bz46sCTka6v4Nkg%2FB1m26f4%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-78-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -81,7 +39,7 @@ DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-litcee4c0-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -95,7 +53,7 @@ DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -109,7 +67,7 @@ DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-lit7036e9-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -123,7 +81,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-fel6c354e-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Card Party
 DTSTART;TZID=America/New_York:20270114T133000
 DTEND;TZID=America/New_York:20270114T153000
@@ -136,11 +94,11 @@ DESCRIPTION:Euchre\, Bridge\, 5 Crowns\; bring a snack.\nSource: Good She
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-con7501bd-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Good Shepherd
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T084500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Communal penance in Advent and Lent.\nSource: Good Shepherd f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
@@ -149,12 +107,12 @@ DESCRIPTION:Communal penance in Advent and Lent.\nSource: Good Shepherd f
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-78-ado326f5b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-78-ado326f5b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary\, Vespers & Adoration at Good Shepherd
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Thursday evening adoration.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, 
@@ -165,11 +123,11 @@ DESCRIPTION:Thursday evening adoration.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-ado8e1508-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Second Tuesday of each month.\nSource: Good Shepherd family b
  ulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/dow

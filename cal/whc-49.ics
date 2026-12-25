@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,159 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-49-lit526f7f-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Holiday Mass Schedule listing.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 1. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_
+ 2026_12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit510654-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Franklin\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, F
+ ranklin\, OH
+DESCRIPTION:Christmas Day Mass at noon.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 
+ 3. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_202
+ 6_12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-ado3732c1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:New Year's Eve\, followed by Mass at 8 PM.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20
+ \, 2026\, page 1. https://www.potomachighlandwvcatholic.org/docs/bulleti
+ ns/Bulletin_2026_12_20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit2c8f1a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Followed by Adoration at 7 PM.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 1. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_
+ 2026_12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-litb3fc7e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Holiday Mass Schedule listing.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 1. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_
+ 2026_12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit839225-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Elizabeth Ann Seton
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Franklin\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, F
+ ranklin\, OH
+DESCRIPTION:New Year's Day Mass at noon.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page
+  3. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_20
+ 26_12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-con99af6d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T123000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:After Wednesday weekday Mass.\nStart time worked out from the
+  Mass time printed.\nEnd time not printed\, so it is set to 30 minutes.\
+ nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. https://www.
+ potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_20.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-con684770-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T091500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+  printed.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-adoecc781-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Followed by noon Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit2ee50b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass at St. Mary
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T130000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:First Saturday Holy Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2.
+  https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_
+ 12_20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-eve3227c7-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Legion of Mary Praesidium at St. Mary
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Narthex\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:All are invited.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. https://
+ www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_2026_12_20.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-49-lit220079-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Prayer at St. Mary
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Petersburg\, St. Mary\, St. Mary\, Petersburg\, OH
+DESCRIPTION:Before Sunday Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Dec 20\, 2026\, page 2. https://www.potomachighlan
+ dwvcatholic.org/docs/bulletins/Bulletin_2026_12_20.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

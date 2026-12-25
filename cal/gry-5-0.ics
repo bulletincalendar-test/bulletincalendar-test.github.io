@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Dyer (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Dyer (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-5-eve0e739b-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Hark the Angels Sing Bible Day
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
@@ -38,7 +38,7 @@ DESCRIPTION:Ages 4-10\, $10 per child\; registration required.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-litc4fd03-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass Mary\, Mother of God at St. Joseph
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -50,34 +50,8 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
  J6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-5-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass Mary\, Mother of God
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Saint Maria Goretti Church
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 2. https://
- bulletins.discovermass.com/download.php?bulletin=jH5P8v2xAlE7Y5cludyg11b
- eBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3kZvpySKVdYrWbsceCQVEbXJ6tYlx
- kzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-5-con59ee43-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation
-DTSTART;TZID=America/New_York:20270102T140000
-DTEND;TZID=America/New_York:20270102T150000
-LOCATION:Saint Maria Goretti Church
-DESCRIPTION:Penance service.\nSource: St. Joseph family bulletin\, Dec 27
- \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
- in=jH5P8v2xAlE7Y5cludyg11beBSkS5gvZfk4D%2BwT4Duo0anHypoN38TAqrOLuC2iX3kZ
- vpySKVdYrWbsceCQVEbXJ6tYlxkzOJ9NaRq5P%2BjY%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-5-felb0af93-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Halo Ladies
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T200000
@@ -90,7 +64,7 @@ DESCRIPTION:Women's Ministry\; doors open 6:00 pm.\nSource: St. Joseph fa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-fel29cad9-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Parish Book Club: The House of Special Purpose
 DTSTART;TZID=America/New_York:20270119T130000
 DTEND;TZID=America/New_York:20270119T143000
@@ -103,7 +77,7 @@ DESCRIPTION:Author John Boyne\; contact Stephanie White.\nSource: St. Jos
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-evec66d79-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Gospel Reflection at St. Joseph
 DTSTART;TZID=America/New_York:20261229T094500
 DTEND;TZID=America/New_York:20261229T104500
@@ -119,7 +93,7 @@ DESCRIPTION:Gospel reflection at St. Joseph.\nListed on this weekday in m
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-eve285570-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:AA Meeting
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -134,7 +108,7 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-fel7d1f53-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Soup & Salad Supper
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T190000

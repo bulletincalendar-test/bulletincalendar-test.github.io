@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Christ Our Light (Bulletin to Calendar)
+X-WR-CALNAME:Christ Our Light (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-litb4d9cd-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of Anticipation\, Solemnity of Mary at St. Augustine
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day vigil\; livestreamed.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-litfae5eb-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of Anticipation\, Solemnity of Mary at Holy Redeemer
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day vigil\; livestreamed.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit769a76-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of Anticipation\, Solemnity of Mary at St. John the Baptist
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -62,7 +62,7 @@ DESCRIPTION:Holy Day vigil\; livestreamed\; incense.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit89f303-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at Precious Blood
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -74,7 +74,7 @@ DESCRIPTION:Holy Day of Obligation\; livestreamed.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit07dba8-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at Holy Redeemer
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -86,7 +86,7 @@ DESCRIPTION:Holy Day of Obligation\; livestreamed.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lite8f128-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Augustine
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -98,7 +98,7 @@ DESCRIPTION:Holy Day of Obligation\; livestreamed.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-litf4a215-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at St. John the Baptist
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -111,7 +111,7 @@ DESCRIPTION:Holy Day of Obligation\; livestreamed.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit331428-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Rose
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -123,7 +123,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -135,7 +135,7 @@ DESCRIPTION:St. Andre Bessette relic veneration.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve04534a-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Family Rosary at St. Augustine
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -147,7 +147,7 @@ DESCRIPTION:All families invited to pray together.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve121461-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Stronger in the Word at St. Augustine
 DTSTART;TZID=America/New_York:20270109T073000
 DTEND;TZID=America/New_York:20270109T083000
@@ -160,7 +160,7 @@ DESCRIPTION:Men's study of Sunday Mass readings.\nSource: Christ Our Ligh
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mercer County Right to Life Essay Contest Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -172,7 +172,7 @@ DESCRIPTION:Essays due by email.\nNo time printed.\nSource: Christ Our Li
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve48d30a-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pose It to the Priest\, Fun Questions and Good Times
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -184,7 +184,7 @@ DESCRIPTION:Doors 6:00 pm\; event starts 7:30 pm.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve38a724-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Welcome Retreat at St. Rose
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -197,7 +197,7 @@ DESCRIPTION:Men 18 and older\; runs through Jan 31.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado92ebe8-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Welcome Retreat Adoration at St. Rose
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T100000
@@ -209,7 +209,7 @@ DESCRIPTION:Continues until Sun Jan 31 10:00 am.\nSource: Christ Our Ligh
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Life in the Spirit Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -221,7 +221,7 @@ DESCRIPTION:Feb 12-14\; more details to come.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-adof9aee4-20270216@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Tuesday Holy Hour Resumes with Stations of the Cross at St. Josep
  h
 DTSTART;VALUE=DATE:20270216
@@ -234,7 +234,7 @@ DESCRIPTION:Resumes for Lent\; time not printed.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-evede5ef2-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Preparation Class at St. Augustine
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -246,7 +246,7 @@ DESCRIPTION:Register with the parish office.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve5c1935-20270209@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Preparation Class at St. Rose
 DTSTART;TZID=America/New_York:20270209T190000
 DTEND;TZID=America/New_York:20270209T200000
@@ -259,11 +259,11 @@ DESCRIPTION:Register with the parish office.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con6c1af2-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Sebastian
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
 LOCATION:St. Sebastian\, 3280 Co Rd 716A\, Celina\, OH 45822
 DESCRIPTION:After 5:30 pm Mass\; not 3rd Monday.\nNo time printed.\nSourc
  e: Christ Our Light family bulletin\, Dec 27\, 2026\, page 3. https://co
@@ -272,11 +272,11 @@ DESCRIPTION:After 5:30 pm Mass\; not 3rd Monday.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con0abe97-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Redeemer
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T184500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261227B.p
@@ -284,11 +284,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con86d3cb-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Rose
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
 LOCATION:St. Rose\, 7428 OH-119\, Maria Stein\, OH 45860
 DESCRIPTION:After 7:15 am Mass.\nNo time printed.\nSource: Christ Our Lig
  ht family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheso
@@ -297,11 +297,11 @@ DESCRIPTION:After 7:15 am Mass.\nNo time printed.\nSource: Christ Our Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-conacd154-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Precious Blood
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
 LOCATION:Precious Blood\, 35 Maple St\, Maria Stein\, OH 45860
 DESCRIPTION:After 7:15 am Mass.\nNo time printed.\nSource: Christ Our Lig
  ht family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheso
@@ -310,23 +310,23 @@ DESCRIPTION:After 7:15 am Mass.\nNo time printed.\nSource: Christ Our Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-conddc192-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Redeemer
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T114500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261227B.p
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-con405be7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NW-8-con405be7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:St. Joseph\, 2441 OH-364\, Minster\, OH 45865
 DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
  ht family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheso
@@ -334,12 +334,12 @@ DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-8-cone36b2b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NW-8-cone36b2b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Augustine
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:After 12:00 pm Mass.\nNo time printed.\nSource: Christ Our Li
  ght family bulletin\, Dec 27\, 2026\, page 3. https://container.parishes
@@ -348,11 +348,11 @@ DESCRIPTION:After 12:00 pm Mass.\nNo time printed.\nSource: Christ Our Li
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con0e3806-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Augustine
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
  ht family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheso
@@ -361,11 +361,11 @@ DESCRIPTION:After 8:00 am Mass.\nNo time printed.\nSource: Christ Our Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con87ce9f-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Redeemer
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261227B.p
@@ -373,11 +373,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-cone88c57-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Precious Blood\, 35 Maple St\, Maria Stein\, OH 45860
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261227B.p
@@ -385,11 +385,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con775ff5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 3. https://container.parishesonline.com/bulletins/14/1857/20261227B.p
@@ -397,11 +397,11 @@ DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado24d936-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Augustine\, 48 N Hanover St\, Minster\, OH 45865
 DESCRIPTION:Benediction 7:45PM\, not on holy days or holidays.\nSource: C
  hrist Our Light family bulletin\, Dec 27\, 2026\, page 4. https://contai
@@ -410,11 +410,11 @@ DESCRIPTION:Benediction 7:45PM\, not on holy days or holidays.\nSource: C
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado0017cc-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Sebastian
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Sebastian\, 3280 Co Rd 716A\, Celina\, OH 45822
 DESCRIPTION:Until the 5:30PM Mass.\nSource: Christ Our Light family bulle
  tin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulle
@@ -423,11 +423,11 @@ DESCRIPTION:Until the 5:30PM Mass.\nSource: Christ Our Light family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado8f9c6e-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Holy Redeemer
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T205000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Holy Redeemer\, 120 S Eastmoor Dr\, New Bremen\, OH 45869
 DESCRIPTION:Exposition within 7:30AM Mass\, Benediction 8:50PM.\nSource: 
  Christ Our Light family bulletin\, Dec 27\, 2026\, page 4. https://conta
@@ -436,11 +436,11 @@ DESCRIPTION:Exposition within 7:30AM Mass\, Benediction 8:50PM.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado827135-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, 2441 OH-364\, Minster\, OH 45865
 DESCRIPTION:Source: Christ Our Light family bulletin\, Dec 27\, 2026\, pa
  ge 4. https://container.parishesonline.com/bulletins/14/1857/20261227B.p

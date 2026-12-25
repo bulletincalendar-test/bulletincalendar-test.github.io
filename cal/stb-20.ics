@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Agnes Mingo Junction (Bulletin to Calendar)
+X-WR-CALNAME:St. Agnes Mingo Junction (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,33 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-20-eveb5364b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Carols by Parish Choir at St. Agnes
-DTSTART;TZID=America/New_York:20261224T180500
-DTEND;TZID=America/New_York:20261224T190500
-LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
-DESCRIPTION:Before Christmas Eve Mass\, after Carillon bells.\nStart time
-  worked out from the Mass time printed.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Agnes Mingo Junction family bulletin\, Dec 
- 20\, 2026\, page 2. https://files.ecatholic.com/40506/bulletins/20261220
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-20-litdbeba6-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Agnes
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
-DESCRIPTION:For the Deceased Pastors of St. Agnes Parish.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Agnes Mingo Junction famil
- y bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/40506/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-20-litbc4036-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Agnes
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -62,11 +37,11 @@ DESCRIPTION:For the People of the Parish.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-20-con4021dd-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Agnes
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Agnes Mingo Junction family bulletin\,
@@ -75,11 +50,11 @@ DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-20-condf1edb-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Agnes
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Mingo Junction\, OH
 DESCRIPTION:Regular Sunday confessions.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Agnes Mingo Junction family bulletin\, D
@@ -88,7 +63,7 @@ DESCRIPTION:Regular Sunday confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-20-eve0abf17-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Carmelite Book Club: Impact of God
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T193000

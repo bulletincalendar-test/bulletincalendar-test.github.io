@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Augusta (Bulletin to Calendar)
+X-WR-CALNAME:St. Augusta (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,170 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-18-eveadc6cf-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pastorate Rosary (Seven Sorrows)
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:St. Cecilia\, DeMotte
+DESCRIPTION:Closing the year\; prayers for priests.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Augusta family bulletin\, Dec 27
+ \, 2026\, page 6. https://files.ecatholic.com/34424/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-litcee4c0-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Sorrowful Mother\, Wheatfield
+DESCRIPTION:Vigil for Solemnity of Mary\, Mother of God.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Augusta family bulletin\, D
+ ec 27\, 2026\, page 4. https://files.ecatholic.com/34424/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Cecilia\, DeMotte
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Augusta family bulletin\, Dec 27\, 2026\, page 4
+ . https://files.ecatholic.com/34424/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-lit8a9ebf-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. Cecilia\, DeMotte
+DESCRIPTION:English with some Spanish.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Augusta family bulletin\, Dec 27\, 2026\, pag
+ e 4. https://files.ecatholic.com/34424/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-lita27dd6-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+LOCATION:Sorrowful Mother\, Wheatfield
+DESCRIPTION:First Saturday.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Augusta family bulletin\, Dec 27\, 2026\, page 4. https:
+ //files.ecatholic.com/34424/bulletins/20261227.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-conbc3248-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T093000
+LOCATION:Sorrowful Mother\, Wheatfield
+DESCRIPTION:First Saturday confessions.\nSource: St. Augusta family bulle
+ tin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/34424/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-eve82bb04-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T083000
+LOCATION:Sorrowful Mother\, Wheatfield
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Augusta family bulletin\, Dec 27\, 2026\, page 4. 
+ https://files.ecatholic.com/34424/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-eve9e5745-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:COR for Men
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Cecilia\, DeMotte
+DESCRIPTION:Men's formation with Knights of Columbus Council 14368.\nSour
+ ce: St. Augusta family bulletin\, Dec 27\, 2026\, page 6. https://files.
+ ecatholic.com/34424/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-youc756b9-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation Resumes
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T100000
+LOCATION:Sorrowful Mother\, Wheatfield
+DESCRIPTION:Kids' formation resumes after Christmas break.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Augusta family bulletin\,
+  Dec 27\, 2026\, page 7. https://files.ecatholic.com/34424/bulletins/202
+ 61227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-youfcea74-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation Resumes
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:St. Cecilia\, DeMotte
+DESCRIPTION:Kids' formation resumes after Christmas break.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Augusta family bulletin\,
+  Dec 27\, 2026\, page 7. https://files.ecatholic.com/34424/bulletins/202
+ 61227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Ministries Appeal Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Augusta Family of Parishes
+DESCRIPTION:St. Augusta needs $151\; St. Cecilia needs $8\,059.\nNo time 
+ printed.\nSource: St. Augusta family bulletin\, Dec 27\, 2026\, page 7. 
+ https://files.ecatholic.com/34424/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-evefbeb02-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:March for Life
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:Indianapolis\, IN
+DESCRIPTION:Pro-life witness.\nNo time printed.\nSource: St. Augusta fami
+ ly bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/34424/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:March for Life
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Washington\, D.C.
+DESCRIPTION:Pro-life witness.\nNo time printed.\nSource: St. Augusta fami
+ ly bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/34424/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-18-eve8ac510-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Oak Grove Rosary Ministry
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T140000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Oak Grove
+DESCRIPTION:Pray rosary with residents\; volunteers needed.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Augusta family bulletin\
+ , Dec 27\, 2026\, page 6. https://files.ecatholic.com/34424/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

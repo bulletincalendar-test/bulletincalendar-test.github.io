@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Berea (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Berea (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,51 +24,297 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:CLE-130-lit4e248c-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Holyday of obligation\; priest intention.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Mary\, Berea family bulletin\,
+  Dec 20\, 2026\, page 3. https://files.ecatholic.com/12892/bulletins/202
+ 61220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-litc078ed-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Holyday of obligation\; priest intention.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Mary\, Berea family bulletin\,
+  Dec 20\, 2026\, page 3. https://files.ecatholic.com/12892/bulletins/202
+ 61220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-con876818-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Confessions at St. Mary
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:No confessions Saturday Dec 26 at 4pm.\nNo time printed.\nSou
+ rce: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 3. https://
+ files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:CLE-130-eve173b34-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blood Drive
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T180000
-LOCATION:Berea Library\, Large Meeting Room\, 7 Berea Commons
-DESCRIPTION:Berea Kiwanis co-sponsored\; appointments via RedCrossBlood.o
- rg.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 9. 
- https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+LOCATION:Berea Library\, Large Meeting Room
+DESCRIPTION:Co-sponsored by Berea Kiwanis\; sign up at RedCrossBlood.org.
+ \nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 7. htt
+ ps://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you7b4e9b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SMS Free Skate Night
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Brunswick Skate Station
+DESCRIPTION:Free admission\; skate rental fee if needed.\nSource: St. Mar
+ y\, Berea family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatho
+ lic.com/12892/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-dea3c2ba6-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Year-End Contributions Deadline at St. Mary
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Contribution Deadline at St. Mary
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-LOCATION:Parish Office\, St. Mary\, St. Mary\, Berea\, OH
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
 DESCRIPTION:Gifts must be received by Dec 31 for 2026 statement.\nNo time
-  printed.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, pa
- ge 3. https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnoffici
+  printed.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-130-deabe156e-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Campaign Pledge Postmark Deadline at St. Mary
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Post Office\, St. Mary\, St. Mary\, Berea\, OH
-DESCRIPTION:Pledges for 2026 must be postmarked by Dec 31.\nNo time print
- ed.\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 3. 
- https://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Ch
+UID:CLE-130-litf0a2eb-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit334eef-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit9ede16-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-cona067db-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Solemnity of the Epiphany holiday schedule.\nSource: St. Mary
+ \, Berea family bulletin\, Dec 20\, 2026\, page 3. https://files.ecathol
+ ic.com/12892/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit58f496-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Mass at St. Mary
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\
+ , page 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit13f1ac-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of Our Homes at St. Mary
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Jan 2 and 3\; receive House Blessing Bag at Mass.\nNo time pr
+ inted.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 
+ 8. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit5b65d8-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\
+ , page 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-litd58812-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\
+ , page 3. https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you3306f4-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Publications Club
+DTSTART;TZID=America/New_York:20270105T074500
+DTEND;TZID=America/New_York:20270105T084500
+LOCATION:DH
+DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\, 
+ Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you44a6ff-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice
+DTSTART;TZID=America/New_York:20270105T121000
+DTEND;TZID=America/New_York:20270105T131000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:School activity.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 6. 
+ https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Ch
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-130-eveb98835-20270211@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Kalahari Night at St. Mary
+UID:CLE-130-you87153d-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Grades 6-8 Electives
+DTSTART;TZID=America/New_York:20270105T135000
+DTEND;TZID=America/New_York:20270105T143000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\, 
+ Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-youc97658-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chess Club
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Music Room
+DESCRIPTION:Grades 3-8 with Mrs. Macey at lunch/recess.\nNo time printed.
+ \nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-youfa5edf-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Drama Club
+DTSTART;TZID=America/New_York:20270106T153000
+DTEND;TZID=America/New_York:20270106T163000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\, 
+ Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-eve2d9242-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Alumni Association
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Discovery Hall/Virtual
+DESCRIPTION:Tickets on sale now\; scan QR code on school news.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Mary\, Berea family b
+ ulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bull
+ etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you807df1-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Student Council
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T083000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\, 
+ Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you9fd4b7-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice
+DTSTART;TZID=America/New_York:20270107T121000
+DTEND;TZID=America/New_York:20270107T131000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:School activity.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 6. 
+ https://files.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-you0a36fe-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Crochet Club
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T160000
+LOCATION:St. Mary\, Berea Family of Parishes
+DESCRIPTION:Grades 6-8\; Mrs. Bratton's Room.\nSource: St. Mary\, Berea f
+ amily bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/128
+ 92/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-lit514aae-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:All School Mass at St. Mary
+DTSTART;TZID=America/New_York:20270108T100000
+DTEND;TZID=America/New_York:20270108T110000
+LOCATION:SMS Church\, St. Mary\, St. Mary\, Berea\, OH
+DESCRIPTION:Weather permitting.\nSource: St. Mary\, Berea family bulletin
+ \, Dec 20\, 2026\, page 6. https://files.ecatholic.com/12892/bulletins/2
+ 0261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-130-felec9e08-20270211@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kalahari Night
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-LOCATION:St. Mary\, St. Mary\, Berea\, OH
-DESCRIPTION:Annual school event\; reservations open now.\nNo time printed
- .\nSource: St. Mary\, Berea family bulletin\, Dec 13\, 2026\, page 6. ht
- tps://files.ecatholic.com/12892/bulletins/20261213.pdf\nUnofficial. Chec
- k the bulletin before you go.
+LOCATION:Reservations Open\; Link in School News
+DESCRIPTION:Annual event\; reservations open now.\nNo time printed.\nSour
+ ce: St. Mary\, Berea family bulletin\, Dec 20\, 2026\, page 6. https://f
+ iles.ecatholic.com/12892/bulletins/20261220.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 END:VCALENDAR

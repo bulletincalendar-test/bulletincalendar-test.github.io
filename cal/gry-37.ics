@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Nativity of Our Savior (Bulletin to Calendar)
+X-WR-CALNAME:Nativity of Our Savior (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-37-lit418772-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Nativity of Our Savior
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:Nativity of Our Savior\, Nativity of Our Savior\, Portage\, OH
-DESCRIPTION:All Nativity parishioners.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Nativity of Our Savior family bulletin\, Dec 20\,
-  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
- =aeRkluDUnpNZ65t2BNpZuBCBLw%2FhJVFt0%2FCMIGMAi1ZElpzI7ae1rQ7glg%2FI2gOvD
- akgHswYHYmcC3WWoUYpKCjfBLI1%2FGBdd9nqJoJYyTs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-37-litfcacf6-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Nativity of Our Savior
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:Nativity of Our Savior\, Nativity of Our Savior\, Portage\, OH
-DESCRIPTION:All Nativity parishioners.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Nativity of Our Savior family bulletin\, Dec 20\,
-  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
- =aeRkluDUnpNZ65t2BNpZuBCBLw%2FhJVFt0%2FCMIGMAi1ZElpzI7ae1rQ7glg%2FI2gOvD
- akgHswYHYmcC3WWoUYpKCjfBLI1%2FGBdd9nqJoJYyTs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-37-lit3a4d47-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Nativity of Our Savior
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -67,7 +39,7 @@ DESCRIPTION:All Nativity parishioners.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-37-eve827456-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Free Christmas Dinner at Nativity of Our Savior
 DTSTART;TZID=America/New_York:20261225T130000
 DTEND;TZID=America/New_York:20261225T140000
@@ -81,7 +53,7 @@ DESCRIPTION:Doors open 12:30 PM.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-37-dea8d9ec5-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Service Appeal Closes at Nativity of Our Savior
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -95,7 +67,7 @@ DESCRIPTION:Official close of 2026 CSA campaign.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-37-fel20a0c0-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Altar & Rosary Sodality Meeting at Nativity of Our Savior
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T191500
@@ -110,11 +82,11 @@ DESCRIPTION:Ends with White Elephant Auction.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-37-con4ff455-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation at Nativity of Our Savior
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Nativity of Our Savior\, Nativity of Our Savior\, Portage\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: Nativity of Our Savior 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -124,11 +96,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: Nativity of Our Savior
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-37-evea67567-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rebuilt Team Meeting at Nativity of Our Savior
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Nativity of Our Savior\, Nativity of Our Savior\, Portage\, OH
 DESCRIPTION:Working to move the parish forward.\nSource: Nativity of Our 
  Savior family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.disco

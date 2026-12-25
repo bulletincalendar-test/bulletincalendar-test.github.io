@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Strongsville (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Strongsville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,267 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-118-lite591ec-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Cantors.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Joseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/14/0116/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-lit7ce939-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Men's chant choir.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 27\, 2026
+ \, page 3. https://container.parishesonline.com/bulletins/14/0116/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve13f9df-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Prelude Concert at St. Joseph
+DTSTART;TZID=America/New_York:20261225T223000
+DTEND;TZID=America/New_York:20261225T233000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Listed under Christmas Day.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 
+ 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/01
+ 16/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-evea8ede9-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary for Peace at St. Joseph
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+LOCATION:Chapel\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https://c
+ ontainer.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-evef8180b-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CLOW Children's Liturgy of the Word at St. Joseph
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T113000
+LOCATION:Holy Family Center\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Ages 3-7\; drop-in\, no registration.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph\, Strongsville family bulle
+ tin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulle
+ tins/14/0116/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve2f8cb4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T120000
+LOCATION:Rectory Meeting Room\, St. Joseph\, St. Joseph\, Strongsville\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https://c
+ ontainer.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve6a5aff-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary for Life at St. Joseph
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:Chapel\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https://c
+ ontainer.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-evec49f77-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Prayer Shawl Ministry at St. Joseph
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Nazareth Room\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https://c
+ ontainer.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-litb525e3-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Communion Service
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T110000
+LOCATION:Kemper House & Vitalia
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https://c
+ ontainer.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-con088258-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Joseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 2. https
+ ://container.parishesonline.com/bulletins/14/0116/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-litd81f74-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Intention: Julia Spaeth.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 27\
+ , 2026\, page 3. https://container.parishesonline.com/bulletins/14/0116/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-lit5eb5c9-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:No 8:05 am Mass on this day.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec
+  27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0
+ 116/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-fel01453e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Joseph Men's Fellowship at St. Joseph
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:Holy Family Center Room 1\, St. Joseph\, St. Joseph\, Strongsvil
+ le\, OH
+DESCRIPTION:Men 18+\; Mass first\, then refreshments and sharing.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Joseph\, Strongsvi
+ lle family bulletin\, Dec 27\, 2026\, page 4. https://container.parishes
+ online.com/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eved9b88c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Praying with Sacred Art at St. Joseph
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Bethlehem Room\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:OCIA-sponsored\; after 8:00 am Mass\; all welcome.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Joseph\, Strongsville
+  family bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonl
+ ine.com/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve2ec2d2-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Something's Cooking at St. Joe's at St. Joseph
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Save the date.\nNo time printed.\nSource: St. Joseph\, Strong
+ sville family bulletin\, Dec 27\, 2026\, page 5. https://container.paris
+ hesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve71b182-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mother Angelica Multi-Media Live Drama at St. Joseph
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T200000
+LOCATION:Holy Family Center\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Adult faith formation\; all welcome.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Joseph\, Strongsville family bullet
+ in\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bullet
+ ins/14/0116/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-con9a0f9c-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Reconciliation at St. Joseph
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T103000
+LOCATION:St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Sacramental date.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 27\, 2
+ 026\, page 4. https://container.parishesonline.com/bulletins/14/0116/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-con45e326-20270204@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation Before First Saturday at St. Joseph
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T200000
+LOCATION:St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Thursday before First Saturday.\nSource: St. Joseph\, Strongs
+ ville family bulletin\, Dec 27\, 2026\, page 2. https://container.parish
+ esonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve4146c7-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Monday Morning Bible Study at St. Joseph
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Zoom\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Series "The Search" from Augustine Institute.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Joseph\, Strongsville fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.c
+ om/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-eve49fe14-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish School of Religion (PSR)\, Grades 1-8 at St. Joseph
+DTSTART;TZID=America/New_York:20270106T184500
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261230T184500
+LOCATION:Sts. Joseph and John School\, St. Joseph\, St. Joseph\, Strongsv
+ ille\, OH
+DESCRIPTION:No PSR Dec 30\; meets through April.\nSource: St. Joseph\, St
+ rongsville family bulletin\, Dec 27\, 2026\, page 2. https://container.p
+ arishesonline.com/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-118-conb4fb53-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Joseph
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Joseph\, Strongsville famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co
+ m/bulletins/14/0116/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

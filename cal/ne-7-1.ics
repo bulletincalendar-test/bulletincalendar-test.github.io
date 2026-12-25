@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Immaculate Conception\, Dayton (Bulletin to Calendar)
+X-WR-CALNAME:Immaculate Conception\, Dayton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit6424cb-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Carols at 4:00 pm.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 20
- 26\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-lit2759f8-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -49,7 +37,7 @@ DESCRIPTION:Carols at 8:30 am.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve8ce4b8-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Casserole Collection for St. Vincent de Paul at Immaculate Concep
  tion
 DTSTART;TZID=America/New_York:20270105T170000
@@ -63,7 +51,7 @@ DESCRIPTION:Monthly casseroles for St. Vincent DePaul guests.\nSource: Br
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-dea3366d7-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Address Change Deadline for Tax Letters at Immaculate Conception
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -75,11 +63,11 @@ DESCRIPTION:Send address changes to Martha before tax letters mailed.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve2c7e47-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Workshop at Immaculate Conception
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
 DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family b

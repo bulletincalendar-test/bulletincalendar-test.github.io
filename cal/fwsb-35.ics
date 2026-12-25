@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John Bosco (Bulletin to Calendar)
+X-WR-CALNAME:St. John Bosco (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,250 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-35-lit15fcbd-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass at St. John Bosco
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Christmas Eve midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\
+ , page 3. https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-lit015b9d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:Immaculate Conception\, Ege
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3.
+  https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-litc95dbc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John Bosco
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3.
+  https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Immaculate Conception\, Ege
+DESCRIPTION:New Year's Eve Vigil Mass.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, 
+ page 3. https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-lit154e8d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. John Bosco
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3
+ . https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-lit8a9ebf-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Immaculate Conception\, Ege
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3
+ . https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-eve3a2c13-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chili Cook-Off at St. John Bosco
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Following 4:00pm Mass\; sign-up sheet to follow.\nNo time pri
+ nted.\nSource: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. 
+ https://files.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-con547aaa-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. John Bosco
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Weekly.\nSource: St. John Bosco family bulletin\, Dec 13\, 20
+ 26\, page 1. https://files.ecatholic.com/37054/bulletins/20261213.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-con690daa-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. John Bosco
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261226T150000
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Weekly\; no confessions Dec 26.\nSource: St. John Bosco famil
+ y bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/37054/b
+ ulletins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-ado3585a1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. John Bosco
+DTSTART;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T220000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261224T150000
+LOCATION:St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Weekly\; none Dec 24\; resumes Dec 31.\nSource: St. John Bosc
+ o family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholic.com/
+ 37054/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-ado784e5d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Adoration Hour at St. John Bosco
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T150000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261224T140000
+LOCATION:Church\, St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Weekly\; none Dec 24.\nSource: St. John Bosco family bulletin
+ \, Dec 13\, 2026\, page 3. https://files.ecatholic.com/37054/bulletins/2
+ 0261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-lit06f952-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. John Bosco
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-fel5ad87c-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:K of C at St. John Bosco
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-eveb8dde8-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SPARC at St. John Bosco
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T190000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-fel9adaa6-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bosco Brunch Bunch at St. John Bosco
+DTSTART;TZID=America/New_York:20270108T103000
+DTEND;TZID=America/New_York:20270108T113000
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-fel6d1bfd-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Quilt Club at St. John Bosco
+DTSTART;TZID=America/New_York:20270121T100000
+DTEND;TZID=America/New_York:20270121T110000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-eve932997-20270126@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kingdom Builders at St. John Bosco
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270324T045959Z
+LOCATION:Church\, St. John Bosco\, St. John Bosco\, Churubusco\, OH
+DESCRIPTION:Monthly.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. John Bosco family bulletin\, Dec 13\, 2026\, page 3. https://fi
+ les.ecatholic.com/37054/bulletins/20261213.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-evee5f830-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. John Bosco
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:After Friday Mass.\nNo time printed.\nSource: St. John Bosco 
+ family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/37
+ 054/bulletins/20261213.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-35-you4fd82e-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Group at St. John Bosco
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T190000
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270324T045959Z
+LOCATION:Church Basement\, St. John Bosco\, St. John Bosco\, Churubusco\,
+  OH
+DESCRIPTION:Grades 6 through high school.\nSource: St. John Bosco family 
+ bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.com/37054/bul
+ letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

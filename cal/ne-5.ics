@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mother of God (Bulletin to Calendar)
+X-WR-CALNAME:Mother of God (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,105 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-5-lit36048b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Ascension
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-lit197eb0-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-lit6f8936-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-lit66fb83-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Ascension
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-litd78504-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-litac2319-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-lit06a3d5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Ascension
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
-DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
- 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-5-lit01b13c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Lessons & Carols at Ascension
-DTSTART;TZID=America/New_York:20261224T213000
-DTEND;TZID=America/New_York:20261224T223000
-LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
-DESCRIPTION:Before the 10:00 PM Mass.\nStart time worked out from the Mas
- s time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource:
-  Mother of God family bulletin\, Dec 20\, 2026\, page 7. https://www.mgp
- arish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-5-lit4f7d5c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -134,7 +37,7 @@ DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litcde8b0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Ascension
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -146,7 +49,7 @@ DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit965126-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -158,7 +61,7 @@ DESCRIPTION:Intention of the Celebrant.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lite517a8-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
@@ -170,7 +73,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit56b849-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -182,7 +85,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit51981b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Holy Day Mass at Ascension
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -194,7 +97,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve41717b-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Recyclables Collection at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -207,7 +110,7 @@ DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-evea4fa65-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Recyclables Collection at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -220,7 +123,7 @@ DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eveb2b1c4-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Infant Baptism Preparation Class at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -233,7 +136,7 @@ DESCRIPTION:RSVP required\; parents attend.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-fel032f8d-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bunco Night at Ascension
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -246,7 +149,7 @@ DESCRIPTION:Evening of fun\, friendship and fellowship.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Chosen
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -258,7 +161,7 @@ DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve465f75-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Chosen
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -270,7 +173,7 @@ DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve8371d5-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Infant Baptism Preparation Class at Ascension
 DTSTART;TZID=America/New_York:20270207T093000
 DTEND;TZID=America/New_York:20270207T103000
@@ -282,19 +185,8 @@ DESCRIPTION:RSVP required\; parents attend.\nEnd time not printed\, so it
  ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-lit433ddc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary for Life in Dayton
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:Dayton Women’s Med Center\, Kettering
-DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
- y Archdiocese of Cincinnati. https://resources.catholicaoc.org/events\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-5-lit986764-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20261230T104500
 DTEND;TZID=America/New_York:20261230T130000
@@ -305,7 +197,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit79daa2-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -316,7 +208,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litbe9c23-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270106T104500
 DTEND;TZID=America/New_York:20270106T130000
@@ -327,7 +219,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litfa6c54-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270107T150000
 DTEND;TZID=America/New_York:20270107T160000
@@ -338,7 +230,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit1bb3f9-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270113T104500
 DTEND;TZID=America/New_York:20270113T130000
@@ -349,7 +241,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litc066d8-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270114T150000
 DTEND;TZID=America/New_York:20270114T160000
@@ -360,7 +252,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litd2d423-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T100000
@@ -371,7 +263,7 @@ DESCRIPTION:3rd Saturday of each month at 9 AM: Rosary with Knight of Col
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-youc25eba-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bethany Brunch – January 16\, 2027 at Ascension
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -383,7 +275,7 @@ DESCRIPTION:BETHANY BRUNCH WITH THE FRANCISCAN SISTERS TOR of PENANCE of
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litd131a8-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270120T104500
 DTEND;TZID=America/New_York:20270120T130000
@@ -394,7 +286,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit755d45-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270121T150000
 DTEND;TZID=America/New_York:20270121T160000
@@ -405,7 +297,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit6b42d0-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270127T104500
 DTEND;TZID=America/New_York:20270127T130000
@@ -416,7 +308,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit0968c8-20270128@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T160000
@@ -427,7 +319,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litf78298-20270203@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270203T104500
 DTEND;TZID=America/New_York:20270203T130000
@@ -438,7 +330,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit884a01-20270204@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270204T150000
 DTEND;TZID=America/New_York:20270204T160000
@@ -449,7 +341,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit6b3442-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270210T104500
 DTEND;TZID=America/New_York:20270210T130000
@@ -460,7 +352,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit32b496-20270211@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270211T150000
 DTEND;TZID=America/New_York:20270211T160000
@@ -471,7 +363,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit68715c-20270217@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270217T104500
 DTEND;TZID=America/New_York:20270217T130000
@@ -482,7 +374,7 @@ DESCRIPTION:Every Wednesday at 10:45 AM: Rosary (15 decades).\nSource: Po
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litcc80d2-20270218@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270218T150000
 DTEND;TZID=America/New_York:20270218T160000
@@ -493,7 +385,7 @@ DESCRIPTION:Every Thursday at 3 PM: Rosary (5 decades).\nSource: Posted b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litf05a44-20270220@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Life in Dayton
 DTSTART;TZID=America/New_York:20270220T090000
 DTEND;TZID=America/New_York:20270220T100000
@@ -504,23 +396,23 @@ DESCRIPTION:3rd Saturday of each month at 9 AM: Rosary with Knight of Col
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-ado998b0e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition and Confessions at St. Albert the Great
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
 DESCRIPTION:Following Noon Mass.\nNo time printed.\nSource: Mother of God
   family bulletin\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MG
  FP_122026_.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-ado5246bc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-5-ado5246bc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Chapel Open at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T053000
-DTEND;TZID=America/New_York:20261224T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T053000
+DTEND;TZID=America/New_York:20261225T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
 LOCATION:Eucharistic Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
   Kettering\, OH 45429
 DESCRIPTION:Open daily for prayer.\nSource: Mother of God family bulletin
@@ -529,11 +421,11 @@ DESCRIPTION:Open daily for prayer.\nSource: Mother of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-adoab7253-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration with Exposition at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
 LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
 DESCRIPTION:Following 8:30 a.m. Mass.\nNo time printed.\nSource: Mother o
  f God family bulletin\, Dec 20\, 2026\, page 2. https://www.mgparish.org
@@ -541,11 +433,11 @@ DESCRIPTION:Following 8:30 a.m. Mass.\nNo time printed.\nSource: Mother o
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-adofa2353-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Hour for Vocations at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
 DESCRIPTION:First Fridays holy hour.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, pag
@@ -554,11 +446,11 @@ DESCRIPTION:First Fridays holy hour.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con61969b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
 DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
  in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
@@ -566,11 +458,11 @@ DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con4a8ca1-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
 DESCRIPTION:Sunday reconciliation.\nSource: Mother of God family bulletin
  \, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf\n
@@ -578,11 +470,11 @@ DESCRIPTION:Sunday reconciliation.\nSource: Mother of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con9c0f2d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
 DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
  in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
@@ -590,34 +482,34 @@ DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con09d9b6-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
 DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
  in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-eve5b94b8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-5-eve5b94b8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Divorce Care & Support Group
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Francis of Assisi Campus\, Centerville
 DESCRIPTION:13-week group\, Jan 7–Apr 8\, 2027.\nSource: Mother of God fa
  mily bulletin\, Dec 20\, 2026\, page 6. https://www.mgparish.org/s/MGFP_
  122026_.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-5-youcccf23-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-5-youcccf23-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:High School Youth Ministry at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T200000
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T200000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
 LOCATION:St. Charles Campus\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
   Kettering\, OH 45429

@@ -1,0 +1,264 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Toledo 
+ (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-28-litdc1062-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Midnight Mass at Our Lady\, Queen of the Most Holy Rosa
+ ry Cathedral
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral family bul
+ letin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp
+ 3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit5e21dc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral famil
+ y bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/
+ download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxC
+ enOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit55a924-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral famil
+ y bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/
+ download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxC
+ enOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit6b880d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathed
+ ral family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discover
+ mass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ub
+ DULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit6a8bdb-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady\, Queen of the
+  Most Holy Rosary Cathedral
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathed
+ ral family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discover
+ mass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ub
+ DULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-evef51437-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA Class at Our Lady\, Queen of the Most Holy Rosary Cathedral
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Classes resume Wednesday evening.\nNo time printed.\nSource: 
+ Our Lady\, Queen of the Most Holy Rosary Cathedral family bulletin\, Dec
+  20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bul
+ letin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B1
+ 7QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-eve819c2e-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Carol Singalong at Our Lady\, Queen of the Most Holy Rosary Cathe
+ dral
+DTSTART;TZID=America/New_York:20270108T150000
+DTEND;TZID=America/New_York:20270108T160000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Christmas and Epiphany carols on Skinner Organ.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of the Most
+  Holy Rosary Cathedral family bulletin\, Dec 20\, 2026\, page 5. https:/
+ /bulletins.discovermass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe
+ 77clo2icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJ
+ OkKbpz%2BHjudrXPeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-litf3506b-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemn Vespers at Our Lady\, Queen of the Most Holy Rosary Cathed
+ ral
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T170000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Evening Prayer with chanted psalms and Christmas music.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of 
+ the Most Holy Rosary Cathedral family bulletin\, Dec 20\, 2026\, page 5.
+  https://bulletins.discovermass.com/download.php?bulletin=5oCfZvXZhSqLio
+ HkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrW
+ zah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-fel25dcef-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Cookie Reception at Our Lady\, Queen of the Most Holy R
+ osary Cathedral
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Monsignor Smith Auditorium\, Our Lady\, Queen of the Most Holy R
+ osary Cathedral\, Our Lady\, Queen of the Most Holy Rosary Cathedral\, T
+ oledo\, OH
+DESCRIPTION:Follows Solemn Vespers.\nNo time printed.\nSource: Our Lady\,
+  Queen of the Most Holy Rosary Cathedral family bulletin\, Dec 20\, 2026
+ \, page 5. https://bulletins.discovermass.com/download.php?bulletin=5oCf
+ ZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2F
+ hHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-you6e3a11-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Religious Education Resumes at Our Lady\, Queen of the
+  Most Holy Rosary Cathedral
+DTSTART;TZID=America/New_York:20270110T084500
+DTEND;TZID=America/New_York:20270110T094500
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Classes resume Sunday morning.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cath
+ edral family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discov
+ ermass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6
+ ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPe
+ QM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lita2b589-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of the Luminous Mysteries Murals at Our Lady\, Queen of 
+ the Most Holy Rosary Cathedral
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T110000
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Bishop Thomas blesses murals during Mass.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy 
+ Rosary Cathedral family bulletin\, Dec 20\, 2026\, page 6. https://bulle
+ tins.discovermass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2
+ icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz
+ %2BHjudrXPeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Share Your Faith Day
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Toledo Walleye Game
+DESCRIPTION:Diocese event\; tickets $13.91 including fees.\nNo time print
+ ed.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral family b
+ ulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenO
+ hp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-conf058c9-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
+ overmass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oM
+ g6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrX
+ PeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-con58e99b-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Our Lady\, Queen of the Most Holy Rosary Cathedral
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
+ Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
+ overmass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oM
+ g6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrX
+ PeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-eve618e74-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Luminous Mysteries Rosary at Our Lady\, Queen of the Most Holy Ro
+ sary Cathedral
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T191500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270205T045959Z
+LOCATION:Cathedral Narthex\, Our Lady\, Queen of the Most Holy Rosary Cat
+ hedral\, Our Lady\, Queen of the Most Holy Rosary Cathedral\, Toledo\, O
+ H
+DESCRIPTION:Prayer evening\; all parishioners welcome.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nSource: Our Lady\, Queen
+  of the Most Holy Rosary Cathedral family bulletin\, Dec 20\, 2026\, pag
+ e 6. https://bulletins.discovermass.com/download.php?bulletin=5oCfZvXZhS
+ qLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6Ub
+ ZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+END:VCALENDAR

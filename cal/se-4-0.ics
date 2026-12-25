@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Margaret of York\, Loveland (Bulletin to Calendar)
+X-WR-CALNAME:St. Margaret of York\, Loveland (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-4-lit5dc762-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Margaret of York
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -38,7 +38,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God vigil.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-lita4b89a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Margaret of York
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -51,7 +51,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-eve5ae5bf-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Expectant Mother Blessing at St. Margaret of York
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -64,7 +64,7 @@ DESCRIPTION:After 8:30 Mass\; Elizabeth Ministry.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-felfb75e1-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Heart & Soul Epiphany Dinner at St. Margaret of York
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -78,7 +78,7 @@ DESCRIPTION:Reception at 6:00pm\; $47/person.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-felc72114-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Parishioner Welcome Party at St. Margaret of York
 DTSTART;TZID=America/New_York:20270117T190000
 DTEND;TZID=America/New_York:20270117T200000
@@ -91,7 +91,7 @@ DESCRIPTION:RSVP to welcome@smoy.org.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-evec7ae75-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Enrich Your Marriage: Build a Eucharistic Marriage at St. Margare
  t of York
 DTSTART;VALUE=DATE:20270120
@@ -104,11 +104,11 @@ DESCRIPTION:7-night in-person series\; $20/couple materials.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-conc846ce-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Margaret of York
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Or until last confession is heard.\nSource: Family SE-4 (name
   not listed) family bulletin\, Dec 27\, 2026\, page 1. https://container
@@ -117,11 +117,11 @@ DESCRIPTION:Or until last confession is heard.\nSource: Family SE-4 (name
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-con0dc979-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Margaret of York
 DTSTART;TZID=America/New_York:20261226T084500
 DTEND;TZID=America/New_York:20261226T091500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
  7\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/142
@@ -129,11 +129,11 @@ DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-cona2392c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Margaret of York
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
  7\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/142
@@ -141,11 +141,11 @@ DESCRIPTION:Source: Family SE-4 (name not listed) family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-ado34d9c5-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Margaret of York
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
   family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
@@ -153,12 +153,12 @@ DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-4-ado328bd4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:SE-4-ado328bd4-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Margaret of York
-DTSTART;TZID=America/New_York:20261224T090000
-DTEND;TZID=America/New_York:20261224T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
   family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
@@ -167,11 +167,11 @@ DESCRIPTION:Benediction at 9:00pm.\nSource: Family SE-4 (name not listed)
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-4-ado4272b6-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Margaret of York
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Margaret of York\, 9495 Columbia Rd\, Loveland\, OH 45140
 DESCRIPTION:Divine Mercy Chaplet 3:00pm\; Benediction 3:50pm.\nSource: Fa
  mily SE-4 (name not listed) family bulletin\, Dec 27\, 2026\, page 7. ht
@@ -179,12 +179,12 @@ DESCRIPTION:Divine Mercy Chaplet 3:00pm\; Benediction 3:50pm.\nSource: Fa
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-4-eve0218f7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:SE-4-eve0218f7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:The Practice of the Presence of God Book Club at St. Margaret of 
  York
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T200000
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T200000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270129T045959Z
 LOCATION:Hospitality Room\, St. Margaret of York\, 9495 Columbia Rd\, Lov
  eland\, OH 45140

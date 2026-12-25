@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John the Evangelist\, Covington (Bulletin to Calendar)
+X-WR-CALNAME:St. John the Evangelist\, Covington (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,150 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-27-lit722221-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Christmas Midnight Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 
+ 2026\, page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-lit93276a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\
+ , page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-lit0fe813-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Time changed\; Mass begins at 4:00PM.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. John the Evangelist family bulleti
+ n\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/35785/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-lit028e0b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-eve6f6152-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:St. John the Evangelist Family of Parishes
+DESCRIPTION:Next meeting\; contact a member with concerns.\nNo time print
+ ed.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-con0e6632-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T174500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Eucharistic Adoration at same time.\nSource: St. John the Eva
+ ngelist family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholi
+ c.com/35785/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-adoe298df-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T174500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Same time as confession.\nSource: St. John the Evangelist fam
+ ily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/35785
+ /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-con942a03-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T081500
+DTEND;TZID=America/New_York:20261225T084500
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-con00150a-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:Before Saturday 4:00PM Mass.\nStart time worked out from the 
+ Mass time printed.\nSource: St. John the Evangelist family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/35785/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-cond86260-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T174500
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:First Friday\; Mass at 6:00PM.\nSource: St. John the Evangeli
+ st family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com
+ /35785/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-adoa36b43-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T174500
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Covington\, 
+ OH
+DESCRIPTION:First Friday\; same time as confession.\nSource: St. John the
+  Evangelist family bulletin\, Dec 20\, 2026\, page 2. https://files.ecat
+ holic.com/35785/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Saints of God (Bulletin to Calendar)
+X-WR-CALNAME:Holy Saints of God (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,335 +24,270 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SE-1-lit615ef5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Columbkille
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Carols sung half hour before Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 
- 20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-lit0a4d1c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Carols sung half hour before Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 
- 20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-lit45f956-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Columbkille
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Carols sung half hour before Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 
- 20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-litca1edc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Columbkille
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Carols sung half hour before Mass.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 
- 20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SE-1-litd6245a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Columbkille
+DTSTAMP:20261225T022040Z
+SUMMARY:The Nativity of the Lord Mass at St. Columbkille
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
 LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Carols sung 15 minutes before Mass.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec
-  20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Alisha Cebull.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026
+ \, page 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-litd3a840-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Augustine
+DTSTAMP:20261225T022040Z
+SUMMARY:The Nativity of the Lord Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Carols sung 15 minutes before Mass.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec
-  20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220
- .pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Fr. Jim Manning.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\, 20
+ 26\, page 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-lit09c166-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Columbkille
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Holy Name Chapel\, St. Columbkille\, 73 N Mulberry St\, Wilmingt
- on\, OH 45177
-DESCRIPTION:Carols sung 15 minutes before Mass.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec
-  20\, 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261220
- .pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-lit502d24-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Columbkille
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Holy Saints of God family bulletin\, Dec 20\, 2026\, page 5. 
- https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-lit279a5f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Augustine
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Holy Saints of God family bulletin\, Dec 20\, 2026\, page 5. 
- https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-evece0fea-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Men's Bible Study at St. Columbkille
-DTSTART;TZID=America/New_York:20270111T183000
-DTEND;TZID=America/New_York:20270111T193000
-LOCATION:Holy Name Chapel Social Hall\, St. Columbkille\, 73 N Mulberry S
- t\, Wilmington\, OH 45177
-DESCRIPTION:Six sessions\, every other Monday. Contact Tim Rannells 937-2
- 18-8320.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy S
- aints of God family bulletin\, Dec 20\, 2026\, page 6. https://files.eca
- tholic.com/2873/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-eve6fe6fc-20270202@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Tuesday Adult Education at St. Columbkille
-DTSTART;TZID=America/New_York:20270202T190000
-DTEND;TZID=America/New_York:20270202T203000
-LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
-  Wilmington\, OH 45177
-DESCRIPTION:Resumes Feb 2\; Lectio study to follow.\nSource: Holy Saints 
- of God family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic
- .com/2873/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-dea17d7db-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:End-Of-Year Contribution Deadline at St. Columbkille
+UID:SE-1-deac5e4d0-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Contributions Deadline
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T121500
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Gifts for 2026 tax deduction due at noon.\nSource: Holy Saint
- s of God family bulletin\, Dec 20\, 2026\, page 2. https://files.ecathol
- ic.com/2873/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-deac63b94-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:End-Of-Year Contribution Deadline at St. Augustine
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T121500
-LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Gifts for 2026 tax deduction due at noon.\nSource: Holy Saint
- s of God family bulletin\, Dec 20\, 2026\, page 2. https://files.ecathol
- ic.com/2873/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
+LOCATION:Holy Saints of God Family of Parishes
+DESCRIPTION:Must be received by noon for 2026 tax deduction.\nSource: Hol
+ y Saints of God family bulletin\, Dec 27\, 2026\, page 2. https://files.
+ ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-dea334556-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Online EFT Giving Ends at St. Augustine
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Deactivate automatic payments before this date.\nNo time prin
- ted.\nSource: Holy Saints of God family bulletin\, Dec 20\, 2026\, page 
- 4. https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
+DESCRIPTION:Deactivate automatic payments before Dec 31.\nNo time printed
+ .\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026\, page 4. 
+ https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-ado12b135-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Exposition at St. Augustine
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261225T170000
-EXDATE;TZID=America/New_York:20270101T170000
+UID:SE-1-lit113cc6-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass: Solemnity of Mary\, Mother of God at St. Augustine
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Not held Dec 25 or Jan 1.\nSource: Holy Saints of God family 
- bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2873/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Tom & LouAnn Manhan.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\
+ , 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-ado64bdd8-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Exposition at St. Columbkille
-DTSTART;TZID=America/New_York:20261230T193000
-DTEND;TZID=America/New_York:20261230T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+UID:SE-1-lit502d24-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Columbkille
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 20\, 2026\, 
- page 5. https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Intention: Paul Camp.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026\, p
+ age 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-ado0e0937-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Exposition at St. Columbkille
-DTSTART;TZID=America/New_York:20270108T093000
-DTEND;TZID=America/New_York:20270108T150000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261225T093000
-EXDATE;TZID=America/New_York:20270101T093000
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Not held Dec 25 or Jan 1.\nSource: Holy Saints of God family 
- bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2873/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-adoa69f1b-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Exposition at St. Augustine
-DTSTART;TZID=America/New_York:20270108T091500
-DTEND;TZID=America/New_York:20270108T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261225T091500
-EXDATE;TZID=America/New_York:20270101T091500
+UID:SE-1-lit279a5f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Augustine
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Not held Dec 25 or Jan 1.\nSource: Holy Saints of God family 
- bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/2873/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Bill & Glenna Craft.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\
+ , 2026\, page 3. https://files.ecatholic.com/2873/bulletins/20261227.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-con13bd77-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Augustine
-DTSTART;TZID=America/New_York:20261229T181500
-DTEND;TZID=America/New_York:20261229T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+UID:SE-1-deac37301-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Elizabeth's New Life Center Gift Drop-Off at St. Augustine
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 20\, 2026\, 
- page 5. https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Drop unwrapped baby gifts with ornament attached.\nNo time pr
+ inted.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026\, pag
+ e 4. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-cone440cb-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Columbkille
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 20\, 2026\, 
- page 5. https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-con0808db-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Columbkille
-DTSTART;TZID=America/New_York:20270102T150000
-DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
-LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
-DESCRIPTION:First Saturday confession times.\nSource: Holy Saints of God 
- family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/28
- 73/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-fel4ccd62-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Sunday Adult Fellowship & Bible Study at St. Columbkille
-DTSTART;TZID=America/New_York:20261227T101500
-DTEND;TZID=America/New_York:20261227T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:Parish Center Classroom 6\, St. Columbkille\, 73 N Mulberry St\,
-  Wilmington\, OH 45177
-DESCRIPTION:Not first Sunday of month or Dec 27.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Holy Saints of God family bulletin\, De
- c 20\, 2026\, page 6. https://files.ecatholic.com/2873/bulletins/2026122
- 0.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SE-1-eve416150-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Monday AM Bible Study at St. Augustine
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
+UID:SE-1-eve416150-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Monday AM Bible Study: The Chosen Season 6 at St. Augustine
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
 LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
-DESCRIPTION:Contact Cathy Moore 513-319-0887 for upcoming studies.\nNo ti
- me printed.\nSource: Holy Saints of God family bulletin\, Dec 20\, 2026\
- , page 6. https://files.ecatholic.com/2873/bulletins/20261220.pdf\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:Begins Jan 11\; contact Cathy Moore.\nNo time printed.\nSourc
+ e: Holy Saints of God family bulletin\, Dec 27\, 2026\, page 9. https://
+ files.ecatholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-evee45eef-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Church History Class at St. Augustine
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Meeting Room\, St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 
  45068
-DESCRIPTION:Discover our rich Catholic heritage\; questions to Parish Off
- ice.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Saint
- s of God family bulletin\, Dec 20\, 2026\, page 6. https://files.ecathol
- ic.com/2873/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Questions: Parish Office.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Saints of God family bulletin\, Dec 27\, 2026
+ \, page 9. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-1-eve69fec6-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Women's Encounter Group at St. Columbkille
-DTSTART;TZID=America/New_York:20270107T094500
-DTEND;TZID=America/New_York:20270107T104500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:Parish Center Classroom 7/8\, St. Columbkille\, 73 N Mulberry St
- \, Wilmington\, OH 45177
-DESCRIPTION:Resumes Jan 7\; exploring Luminous Mysteries.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Holy Saints of God family bull
- etin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/2873/bulletin
- s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:SE-1-ado12b135-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Augustine
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T170000
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Not held Fri Jan 1.\nSource: Holy Saints of God family bullet
+ in\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-con13bd77-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Augustine
+DTSTART;TZID=America/New_York:20261229T181500
+DTEND;TZID=America/New_York:20261229T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
+ page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-1-eve98e8cf-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sunday Mass Choir Practice at St. Columbkille
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Choir Loft\, St. Columbkille\, 73 N Mulberry St\, Wilmington\, O
  H 45177
-DESCRIPTION:Contact Tim Metter\, metter@sbcglobal.net.\nEnd time not prin
+DESCRIPTION:New members welcome\; contact Tim Metter.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Saints of God family bulletin
+ \, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-eve083ce1-20270202@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Tuesday Adult Education at St. Columbkille
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Parish Center Lower Level\, St. Columbkille\, 73 N Mulberry St\,
+  Wilmington\, OH 45177
+DESCRIPTION:Resumes Feb 2.\nSource: Holy Saints of God family bulletin\, 
+ Dec 27\, 2026\, page 9. https://files.ecatholic.com/2873/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-con892eb1-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Augustine
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
+ page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-ado64bdd8-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Columbkille
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:Source: Holy Saints of God family bulletin\, Dec 27\, 2026\, 
+ page 7. https://files.ecatholic.com/2873/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-fel3d667f-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Encounter Group at St. Columbkille
+DTSTART;TZID=America/New_York:20270107T094500
+DTEND;TZID=America/New_York:20270107T104500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Parish Center Classroom 7/8\, St. Columbkille\, 73 N Mulberry St
+ \, Wilmington\, OH 45177
+DESCRIPTION:Christmas break until Jan 7\; then Luminous Mysteries study.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Saints of 
+ God family bulletin\, Dec 27\, 2026\, page 9. https://files.ecatholic.co
+ m/2873/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-adoa69f1b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Augustine
+DTSTART;TZID=America/New_York:20261225T091500
+DTEND;TZID=America/New_York:20261225T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T091500
+LOCATION:St. Augustine\, 5715 Lytle Rd\, Waynesville\, OH 45068
+DESCRIPTION:No exposition Fri Jan 1.\nSource: Holy Saints of God family b
+ ulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-ado0e0937-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T150000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T093000
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:No exposition Fri Jan 1.\nSource: Holy Saints of God family b
+ ulletin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/2873/bulle
+ tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-con0808db-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Columbkille
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T154500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, 73 N Mulberry St\, Wilmington\, OH 45177
+DESCRIPTION:Other times by appointment via Parish Office.\nSource: Holy S
+ aints of God family bulletin\, Dec 27\, 2026\, page 7. https://files.eca
+ tholic.com/2873/bulletins/20261227.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-1-fel4ccd62-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sunday Adult Fellowship & Bible Study at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T101500
+DTEND;TZID=America/New_York:20261227T111500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Parish Center Classroom 6\, St. Columbkille\, 73 N Mulberry St\,
+  Wilmington\, OH 45177
+DESCRIPTION:No session first Sunday monthly or Dec 27.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: Holy Saints of God family bulleti
- n\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/2873/bulletins/2
- 0261220.pdf\nUnofficial. Check the bulletin before you go.
+ n\, Dec 27\, 2026\, page 9. https://files.ecatholic.com/2873/bulletins/2
+ 0261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,210 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-36-litd742b6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 2. https://
+ stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Batc
+ h-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-fel4761c0-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Senior Potluck Lunch at St. Joseph
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T123000
+LOCATION:Parish Hall\, St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:All are invited.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 2. https:
+ //stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Ba
+ tch-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-eve8ffd51-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent DePaul Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Item of the month: canned meat.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\,
+  page 2. https://stjosephwinchester.com/wp-content/uploads/2026/12/Bulle
+ tin-12.26.26_Batch-Compress.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-eve3c1769-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women of St. Joseph Planning Social
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T190000
+LOCATION:Kathy Beauchamp's House
+DESCRIPTION:Planning social at home.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 2
+ . https://stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.
+ 26.26_Batch-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-evee8524e-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Joseph Men's Group at St. Joseph
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T103000
+LOCATION:Office Building Blue Room\, St. Joseph\, St. Joseph\, Winchester
+ \, OH
+DESCRIPTION:Contact Zach Carroll 859-230-4792.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 26\, 202
+ 6\, page 2. https://stjosephwinchester.com/wp-content/uploads/2026/12/Bu
+ lletin-12.26.26_Batch-Compress.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-eve917fdc-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Meeting at St. Joseph
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Grand Knight Matt Goulet.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 
+ 2. https://stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12
+ .26.26_Batch-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-dea8a9d31-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights Hockey Trip Sign-Up Deadline at St. Joseph
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Contact John Hall or Joe Prekopa.\nNo time printed.\nSource: 
+ St. Joseph family bulletin\, Dec 26\, 2026\, page 3. https://stjosephwin
+ chester.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Batch-Compress.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-fel5fcf1d-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Senior Outing at Peppers
+DTSTART;TZID=America/New_York:20270121T113000
+DTEND;TZID=America/New_York:20270121T123000
+LOCATION:Peppers\, Winchester
+DESCRIPTION:RSVP Tina Flinchum\; carpool meets church 11am.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\,
+  Dec 26\, 2026\, page 2. https://stjosephwinchester.com/wp-content/uploa
+ ds/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-fel2ecc83-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Cincinnati Cyclones vs Kalamazoo Wings
+DTSTART;TZID=America/New_York:20270129T190500
+DTEND;TZID=America/New_York:20270129T200500
+LOCATION:Heritage Bank Center\, Cincinnati
+DESCRIPTION:Knights trip\; transport leaves church 4:45pm.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, 
+ Dec 26\, 2026\, page 3. https://stjosephwinchester.com/wp-content/upload
+ s/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-con47de69-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Joseph
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 1. 
+ https://stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.26
+ .26_Batch-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-ado91c7c8-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Resumes Jan 8 on regular schedule.\nSource: St. Joseph family
+  bulletin\, Dec 26\, 2026\, page 2. https://stjosephwinchester.com/wp-co
+ ntent/uploads/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-eveb4b026-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph family bulletin\, Dec 26\, 2026\, page 2. https://stjosephwinchest
+ er.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-eveaf3fbd-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Order of Christian Initiation for Adults at St. Joseph
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270103T094500
+LOCATION:Church Office Building\, St. Joseph\, St. Joseph\, Winchester\, 
+ OH
+DESCRIPTION:No OCIA Jan 3.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 3. https://
+ stjosephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Batc
+ h-Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-deab6bad1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Announcement Deadline at St. Joseph
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Stjoseph@cdlex.org\, St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:Email by Thursday 5pm.\nSource: St. Joseph family bulletin\, 
+ Dec 26\, 2026\, page 3. https://stjosephwinchester.com/wp-content/upload
+ s/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-feld16f41-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pancake Breakfast at St. Joseph
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323
+LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Winchester\, OH
+DESCRIPTION:November through May.\nNo time printed.\nSource: St. Joseph f
+ amily bulletin\, Dec 26\, 2026\, page 4. https://stjosephwinchester.com/
+ wp-content/uploads/2026/12/Bulletin-12.26.26_Batch-Compress.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-36-felf111f1-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Singles Second Saturday Coffee
+DTSTART;TZID=America/New_York:20270109T110000
+DTEND;TZID=America/New_York:20270109T120000
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+LOCATION:DV8 Kitchen\, Lexington
+DESCRIPTION:Open to all.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 3. https://st
+ josephwinchester.com/wp-content/uploads/2026/12/Bulletin-12.26.26_Batch-
+ Compress.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

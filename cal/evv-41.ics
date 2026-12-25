@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John (Bulletin to Calendar)
+X-WR-CALNAME:St. John (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,216 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:EVV-41-litc982aa-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Christmas Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. John family bulletin\, Dec 20\, 2026\, page 1. http://stj
+ ohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-lit124309-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 1. http:
+ //stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-lite99053-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 1. http:
+ //stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-litc12f59-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T160000
+DTEND;TZID=America/New_York:20261225T170000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 1. http:
+ //stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-fel756cf3-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar Server Appreciation Dinner
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:Stoll's Lakeview Restaurant
+DESCRIPTION:Let Ashton know if attending\; transportation needed.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. John family bullet
+ in\, Dec 20\, 2026\, page 2. http://stjohnloogootee.com/wp-content/uploa
+ ds/2026/12/Bulletin-12-20-2026.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-lit40e423-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Listed under Save the Date.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 
+ 2. http://stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-
+ 2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-lit7e5dc1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 2. http:/
+ /stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-litc5fbf1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 2. http:/
+ /stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-litadb3e2-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Epiphany of the Lord at St. John the Evangelist
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Holy day\; Mass times not printed.\nNo time printed.\nSource:
+  St. John family bulletin\, Dec 20\, 2026\, page 2. http://stjohnloogoot
+ ee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-evebb5e32-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:K of C 3Rd Degree Meeting at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page
+  2. http://stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20
+ -2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-eve19b1ae-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pastoral Council Meeting at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Pastoral council meeting.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 2.
+  http://stjohnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-20
+ 26.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-evece0b71-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Savio at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270124T180000
+DTEND;TZID=America/New_York:20270124T200000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Listed under Save the Date.\nSource: St. John family bulletin
+ \, Dec 20\, 2026\, page 2. http://stjohnloogootee.com/wp-content/uploads
+ /2026/12/Bulletin-12-20-2026.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-cona3c9f6-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Saturday Confessions at St. John the Evangelist
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+EXDATE;VALUE=DATE:20261226
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Call for appointment\; no confessions Dec 26.\nNo time printe
+ d.\nSource: St. John family bulletin\, Dec 20\, 2026\, page 2. http://st
+ johnloogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-ado76f8cf-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel at St. Joseph
+DESCRIPTION:Everyday\; no adoration at St. John Dec 24.\nSource: St. John
+  family bulletin\, Dec 20\, 2026\, page 1. http://stjohnloogootee.com/wp
+ -content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-you10ec25-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes at St. John the Evangelist
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Resume Jan 6\; semester concluded.\nNo time printed.\nSource:
+  St. John family bulletin\, Dec 20\, 2026\, page 2. http://stjohnloogoot
+ ee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-41-youea8998-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes at St. John the Evangelist
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Loogootee\, 
+ OH
+DESCRIPTION:Resume Jan 11\; location update to come.\nNo time printed.\nS
+ ource: St. John family bulletin\, Dec 20\, 2026\, page 2. http://stjohnl
+ oogootee.com/wp-content/uploads/2026/12/Bulletin-12-20-2026.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

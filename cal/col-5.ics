@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,295 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-5-lit0459a4-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Christmas Day Midnight Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvM
+ TIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-litc4e9c0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. htt
+ ps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2
+ UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-dea3625de-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:iGiveCatholic Giving Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Now through Dec 31\; return envelopes by end of December.\nNo
+  time printed.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, pag
+ e 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMT
+ IvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Man of the Year Nominations Due
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Online
+DESCRIPTION:Nominations accepted through Dec 31\, 2026.\nNo time printed.
+ \nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 5. https://f
+ iles.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0
+ ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-lit42452f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of Mary\, Mother of God Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:New Year's Holy Day of Obligation.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 202
+ 6\, page 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjI
+ wMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-lit9943a8-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:New Year's Holy Day of Obligation.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 202
+ 6\, page 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjI
+ wMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-evea5c15c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SEEK 2027 Ever Ancient\, Ever New
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Columbus\, OH
+DESCRIPTION:Jan 1–5 in Columbus\, OH.\nNo time printed.\nSource: St. Jose
+ ph family bulletin\, Dec 20\, 2026\, page 4. https://files.tilmaplatform
+ .com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYz
+ EyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Maria Stein Shrine\; not at St. Joseph.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\
+ , 2026\, page 5. https://files.tilmaplatform.com/system/resources/W1siZi
+ IsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-you2ce11c-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Middle School Youth Group at St. Joseph
+DTSTART;TZID=America/New_York:20270110T160000
+DTEND;TZID=America/New_York:20270110T170000
+LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
+ OH
+DESCRIPTION:Junior High religious education classes resume Jan 10.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Joseph family bul
+ letin\, Dec 20\, 2026\, page 3. https://files.tilmaplatform.com/system/r
+ esources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1
+ d/2026sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-you8a936d-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Elementary Religious Education Classes Resume at St. Joseph
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:No religious education classes Jan 17–18.\nNo time printed.\n
+ Source: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. https://fil
+ es.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZX
+ ZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-eve2a366b-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Millions of Monica's at St. Joseph
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T200000
+LOCATION:Church\, St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Jan 28 event.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. https://f
+ iles.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0
+ ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-you307d5d-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Retreat for Religious Education 5Th-8th Grade at St. Joseph
+DTSTART;TZID=America/New_York:20270129T180000
+DTEND;TZID=America/New_York:20270129T210000
+LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
+ OH
+DESCRIPTION:Religious education retreat.\nSource: St. Joseph family bulle
+ tin\, Dec 20\, 2026\, page 3. https://files.tilmaplatform.com/system/res
+ ources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/
+ 2026sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-you90b23c-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mandatory Confirmation Retreat 7Th-8th Grade at St. Joseph
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T180000
+LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
+ OH
+DESCRIPTION:Religious education retreat\; includes family Vigil Mass.\nSo
+ urce: St. Joseph family bulletin\, Dec 20\, 2026\, page 3. https://files
+ .tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZr
+ MF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-lit921bd0-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass for Family at St. Joseph
+DTSTART;TZID=America/New_York:20270130T170000
+DTEND;TZID=America/New_York:20270130T180000
+LOCATION:Parish Activity Center\, St. Joseph\, St. Joseph\, Plain City\, 
+ OH
+DESCRIPTION:Part of Confirmation retreat.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, p
+ age 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYv
+ MTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Man of the Year Luncheon
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
+DESCRIPTION:Bishop Earl Fernandes awards 2027 Catholic Man of the Year.\n
+ No time printed.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, p
+ age 5. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYv
+ MTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-conb146b4-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1
+ . https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvM
+ jAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-condb0e36-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1
+ . https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvM
+ jAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/2026sjcc1220.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-ado0ec8e1-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261228T060000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/202
+ 6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-ado328175-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/202
+ 6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-ado4319aa-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T080000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/202
+ 6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-ado772165-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/202
+ 6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-5-ado83ef42-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261225T163000
+DTEND;TZID=America/New_York:20261225T183000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Plain City\, OH
+DESCRIPTION:Coordinator Erin Giddens.\nSource: St. Joseph family bulletin
+ \, Dec 20\, 2026\, page 1. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjAvN2UyaXd0ZXZrMF8yMDI2c2pjYzEyMjAucGRmIl1d/202
+ 6sjcc1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

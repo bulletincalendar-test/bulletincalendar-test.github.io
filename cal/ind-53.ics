@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anne (Bulletin to Calendar)
+X-WR-CALNAME:St. Anne (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,152 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-53-you7044d0-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Ed\, OCIA\, Youth Group at St. Anne
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:No meetings Dec 27-Jan 3.\nNo time printed.\nSource: St. Anne
+  family bulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/
+ ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-eve68f1af-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Office Closed This Week at St. Anne
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Parish Office\, St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:Reopens Monday\, January 4.\nNo time printed.\nSource: St. An
+ ne family bulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_file
+ s/ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-litf02280-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Weekday Mass
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:St. Elizabeth Church
+DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
+ ulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/ugd/9a5ef
+ a_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-lit568053-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Weekday Mass at St. Anne
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
+ ulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/ugd/9a5ef
+ a_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-lit2afca6-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Weekday Mass at St. Anne
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:No weekday Mass.\nNo time printed.\nSource: St. Anne family b
+ ulletin\, Dec 27\, 2026\, page 2. https://www.sa-se.org/_files/ugd/9a5ef
+ a_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-lit6ce0fd-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Elizabeth Church
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Anne family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-litf5d688-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mother of God Mass at St. Anne
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Anne family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-eve0f6b47-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Saturday Lessons
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. Elizabeth Church
+DESCRIPTION:Beginning Jan 9\; with Bible & Beer for Men.\nNo time printed
+ .\nSource: St. Anne family bulletin\, Dec 27\, 2026\, page 3. https://ww
+ w.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c5b2d2292258770.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-con00a307-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions and Holy Hour
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T171500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Elizabeth Church
+DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
+ tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
+ 69de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-con4f3001-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions and Holy Hour at St. Anne
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:Also available by appointment.\nSource: St. Anne family bulle
+ tin\, Dec 27\, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_59
+ 69de9bca3b4c9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-con7d8b67-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession and Holy Hour at St. Anne
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T113000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
+ , so it is set to 30 minutes.\nSource: St. Anne family bulletin\, Dec 27
+ \, 2026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c
+ 9a9c5b2d2292258770.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-53-litd03f63-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass and Devotion at St. Anne
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Anne\, St. Anne\, New Castle\, OH
+DESCRIPTION:First Fridays\; Sacred Heart devotion.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Anne family bulletin\, Dec 27\, 2
+ 026\, page 1. https://www.sa-se.org/_files/ugd/9a5efa_5969de9bca3b4c9a9c
+ 5b2d2292258770.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

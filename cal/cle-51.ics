@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart of Jesus\, Wadsworth (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart of Jesus\, Wadsworth (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,267 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-51-lit89370a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Vigil of Solemnity of Mary at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
+DESCRIPTION:Intention: Jean LeFevre.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Sacred Heart of Jesus\, Wadsworth family bulletin\,
+  Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/
+ 14/1608/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-lit8e0eeb-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
+DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart of Jesus\, Wadsworth family bulletin\, Dec 27\,
+  2026\, page 3. https://container.parishesonline.com/bulletins/14/1608/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-lit4db634-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
+DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Sacred Heart of Jesus\, Wadsworth family bulletin\, Dec 27\,
+  2026\, page 3. https://container.parishesonline.com/bulletins/14/1608/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-evee01810-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Public Pro-Life Rosary at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270109T103000
+DTEND;TZID=America/New_York:20270109T113000
+LOCATION:East Nave of the Church\, Sacred Heart of Jesus\, Sacred Heart o
+ f Jesus\, Wadsworth\, OH
+DESCRIPTION:Second Saturday of the month\; all welcome.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Wadswort
+ h family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheson
+ line.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eve5fae39-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacred Heart School Science Fair
+DTSTART;TZID=America/New_York:20270129T123000
+DTEND;TZID=America/New_York:20270129T150000
+LOCATION:Sacred Heart of Jesus\, Wadsworth Family of Parishes
+DESCRIPTION:Seeking volunteer judges\; call school or email.\nSource: Sac
+ red Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 5.
+  https://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eve231c1d-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:ITE Project Holy Habits Half-Day Retreat
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T220000
+LOCATION:Sacred Heart of Jesus\, Wadsworth Family of Parishes
+DESCRIPTION:Free\; registration ends Jan 13.\nSource: Sacred Heart of Jes
+ us\, Wadsworth family bulletin\, Dec 27\, 2026\, page 5. https://contain
+ er.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Theology on the Rocks: Vocations in Our Diocese
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:Sacred Heart of Jesus\, Wadsworth Family of Parishes
+DESCRIPTION:Adults 40 and over\; $15\; doors 6:30pm.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Wadsworth f
+ amily bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonlin
+ e.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eve897bab-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Undecorating the Church at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270110T183000
+DTEND;TZID=America/New_York:20270110T193000
+LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
+ th\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-you3c98ff-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Jr. Legion of Mary Children's Rosary at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
+ th\, OH
+DESCRIPTION:Refreshments afterward in Labak Room.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, Wadsworth fami
+ ly bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.c
+ om/bulletins/14/1608/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-fele36bce-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Group at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+LOCATION:Parish Library\, Sacred Heart of Jesus\, Sacred Heart of Jesus\,
+  Wadsworth\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eve6d9e99-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SVDP Food Pantry at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+LOCATION:Parish Center\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, 
+ Wadsworth\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eve5ebb82-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SVDP Food Pantry at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+LOCATION:Parish Center\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, 
+ Wadsworth\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-fel63f1aa-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Gathered in Grace at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Labak Room\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wad
+ sworth\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-fel3f1b6d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T130000
+LOCATION:Andes Room\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wad
+ sworth\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-evedb541a-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Latin Rosary for Priests at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
+ th\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eveb9c362-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pilgrimage to Spain & Rome Information Meeting
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+LOCATION:Sacred Heart of Jesus\, Wadsworth Family of Parishes
+DESCRIPTION:Pilgrimage June 14-25\, 2027\; led by Fr. Lindholm.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Sacred Heart of Jesus\, 
+ Wadsworth family bulletin\, Dec 27\, 2026\, page 7. https://container.pa
+ rishesonline.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-con27d297-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Penance at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
+ th\, OH
+DESCRIPTION:Or by appointment.\nSource: Sacred Heart of Jesus\, Wadsworth
+  family bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonl
+ ine.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eveaf106e-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Patriotic Rosary & Divine Mercy Chaplet at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20270103T181500
+DTEND;TZID=America/New_York:20270103T191500
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
+ th\, OH
+DESCRIPTION:Rosary for consecration of our nation.\nSource: Sacred Heart 
+ of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. https://c
+ ontainer.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-evee3a3a0-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Total Consecration Series at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T164500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270201T045959Z
+LOCATION:Parish Library\, Sacred Heart of Jesus\, Sacred Heart of Jesus\,
+  Wadsworth\, OH
+DESCRIPTION:Sundays Jan 3-31\; book available $10.\nListed on this weekda
+ y in more than one week\, so shown weekly.\nSource: Sacred Heart of Jesu
+ s\, Wadsworth family bulletin\, Dec 27\, 2026\, page 5. https://containe
+ r.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-51-eveaf2b25-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T113000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Labak Room\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wad
+ sworth\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Sacred Heart
+  of Jesus\, Wadsworth family bulletin\, Dec 27\, 2026\, page 6. https://
+ container.parishesonline.com/bulletins/14/1608/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

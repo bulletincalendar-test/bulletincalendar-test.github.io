@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Stanislaus Kostka (Bulletin to Calendar)
+X-WR-CALNAME:St. Stanislaus Kostka (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,86 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-34-dea80f3df-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CSA 2026 Donations Due to Diocese at St. Stanislaus Kostka
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
+ OH
+DESCRIPTION:Goal $45\,903.00\; $28\,965.33 received so far.\nNo time prin
+ ted.\nSource: St. Stanislaus Kostka family bulletin\, Dec 13\, 2026\, pa
+ ge 3. https://ststanschurch.com/wp-content/uploads/2026/12/1213059.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-34-eve7383d6-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Annual Cabin Fever Raffle Night at St. Stanislaus Kostka
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
+ OH
+DESCRIPTION:Annual parish raffle night.\nNo time printed.\nSource: St. St
+ anislaus Kostka family bulletin\, Dec 13\, 2026\, page 3. https://ststan
+ schurch.com/wp-content/uploads/2026/12/1213059.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-34-eved3bc4b-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bingo at St. Stanislaus Kostka
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
+ OH
+DESCRIPTION:Doors open 4:00pm.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 13\, 2026\, p
+ age 3. https://ststanschurch.com/wp-content/uploads/2026/12/1213059.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-34-eve6c9638-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Stanislaus Kostka
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Instructional Room\, School Building\, St. Stanislaus Kostka\, S
+ t. Stanislaus Kostka\, Michigan City\, OH
+DESCRIPTION:With Father Rakoczy.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec 13\, 2026\,
+  page 3. https://ststanschurch.com/wp-content/uploads/2026/12/1213059.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-34-eve68b577-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights Meeting at St. Stanislaus Kostka
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324T045959Z
+LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
+ OH
+DESCRIPTION:Every 3rd Thursday of the month.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Stanislaus Kostka family bulletin\, Dec
+  13\, 2026\, page 3. https://ststanschurch.com/wp-content/uploads/2026/1
+ 2/1213059.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-34-evefae30c-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Polish Class at St. Stanislaus Kostka
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323
+LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
+ OH
+DESCRIPTION:Every second Wednesday of the month.\nNo time printed.\nSourc
+ e: St. Stanislaus Kostka family bulletin\, Dec 13\, 2026\, page 3. https
+ ://ststanschurch.com/wp-content/uploads/2026/12/1213059.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

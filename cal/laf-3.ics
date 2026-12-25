@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Church of the Blessed Sacrament (Bulletin to Calendar)
+X-WR-CALNAME:Church of the Blessed Sacrament (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,75 +24,290 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-3-cond02e71-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
-  Sacrament\, West Lafayette\, OH
-DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
- rament family bulletin\, Dec 6\, 2026\, page 1. https://files.ecatholic.
- com/3075/bulletins/20261206.pdf\nUnofficial. Check the bulletin before y
- ou go.
+UID:LAF-3-lit099f49-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at Indiana Veterans Home
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T110000
+LOCATION:Indiana Veterans Home
+DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 27\, 
+ 2026\, page 8. https://files.ecatholic.com/3075/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-conbd5e74-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
-  Sacrament\, West Lafayette\, OH
-DESCRIPTION:Begins 6:00 PM\, continues until all are heard.\nEnd time not
-  printed\, so it is set to 30 minutes.\nSource: Church of the Blessed Sa
- crament family bulletin\, Dec 6\, 2026\, page 1. https://files.ecatholic
- .com/3075/bulletins/20261206.pdf\nUnofficial. Check the bulletin before 
+UID:LAF-3-eve9c6800-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spanish Cursillo at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261228T184500
+DTEND;TZID=America/New_York:20261228T210000
+LOCATION:HH\, Church of the Blessed Sacrament\, Church of the Blessed Sac
+ rament\, West Lafayette\, OH
+DESCRIPTION:Spanish-language Cursillo.\nSource: Church of the Blessed Sac
+ rament family bulletin\, Dec 27\, 2026\, page 8. https://files.ecatholic
+ .com/3075/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-concbac72-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
-  Sacrament\, West Lafayette\, OH
-DESCRIPTION:Regular weekly confession.\nSource: Church of the Blessed Sac
- rament family bulletin\, Dec 6\, 2026\, page 1. https://files.ecatholic.
- com/3075/bulletins/20261206.pdf\nUnofficial. Check the bulletin before y
- ou go.
+UID:LAF-3-eve42dff0-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Library\, Church of the Blessed Sacrament\, Church of the Blesse
+ d Sacrament\, West Lafayette\, OH
+DESCRIPTION:No OCIA Dec 27 & Jan 3\; resumes Jan 10.\nSource: Church of t
+ he Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 8. https://f
+ iles.ecatholic.com/3075/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-ado0aa3ae-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Perpetual Adoration at Church of the Blessed Sacrament
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270322
+UID:LAF-3-eve69cd3d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Grupo de Oracion at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T210000
+LOCATION:HH\, Church of the Blessed Sacrament\, Church of the Blessed Sac
+ rament\, West Lafayette\, OH
+DESCRIPTION:Spanish-language prayer group.\nSource: Church of the Blessed
+  Sacrament family bulletin\, Dec 27\, 2026\, page 8. https://files.ecath
+ olic.com/3075/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-deab103d8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline at Church of the Blessed Sacrament
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
-DESCRIPTION:Available 24/7 at adorationpro.org/bswl.\nNo time printed.\nS
- ource: Church of the Blessed Sacrament family bulletin\, Dec 6\, 2026\, 
- page 1. https://files.ecatholic.com/3075/bulletins/20261206.pdf\nUnoffic
+DESCRIPTION:Contributions received or post-dated by this date.\nNo time p
+ rinted.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 2
+ 7\, 2026\, page 9. https://files.ecatholic.com/3075/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-lit795052-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Bilingual Vigil Mass at Church of the Blesse
+ d Sacrament
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Vigil for Holy Day of Obligation.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Church of the Blessed Sacrament family bul
+ letin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/3075/bulleti
+ ns/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-lit2882c6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Church of the Blessed S
+ acrament
+DTSTART;TZID=America/New_York:20270101T120500
+DTEND;TZID=America/New_York:20270101T130500
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Holy Day of Obligation\; no Holy Hour.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Church of the Blessed Sacrament famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/3075/bu
+ lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-lite2fd3d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Mercy Chaplet at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20270101T091500
+DTEND;TZID=America/New_York:20270101T101500
+LOCATION:MC\, Church of the Blessed Sacrament\, Church of the Blessed Sac
+ rament\, West Lafayette\, OH
+DESCRIPTION:Friday devotion.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 27\, 
+ 2026\, page 8. https://files.ecatholic.com/3075/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve387871-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Gala Tickets on Sale at Church of the Blessed Sacrament
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Gathering Space\, Church of the Blessed Sacrament\, Church of th
+ e Blessed Sacrament\, West Lafayette\, OH
+DESCRIPTION:$25 individual\, $60 family.\nNo time printed.\nSource: Churc
+ h of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://files.ecatholic.com/3075/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve98318b-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Take Down Christmas Decorations at Church of the Blessed Sacramen
+ t
+DTSTART;TZID=America/New_York:20270110T120000
+DTEND;TZID=America/New_York:20270110T130000
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Noon.\nEnd time not printed\, so it is set to 1 hour.\nSource
+ : Church of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, page
+  2. https://files.ecatholic.com/3075/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve7f8d6a-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Family Faith Formation\, OCIA & OCIC Resume at Church of the Bles
+ sed Sacrament
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:No classes Dec 27 & Jan 3.\nNo time printed.\nSource: Church 
+ of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 2. https
+ ://files.ecatholic.com/3075/bulletins/20261227.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve67f6e0-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stephen Ministry Informational Meeting at Church of the Blessed S
+ acrament
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Start time unreadable\; contact Denise Newton.\nNo time print
+ ed.\nSource: Church of the Blessed Sacrament family bulletin\, Dec 27\, 
+ 2026\, page 6. https://files.ecatholic.com/3075/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-dea704e78-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Scholarship Deadline at Church of the Blessed
+  Sacrament
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Fr. David Douglas HS senior merit award\; contact Amy.\nNo ti
+ me printed.\nSource: Church of the Blessed Sacrament family bulletin\, D
+ ec 27\, 2026\, page 6. https://files.ecatholic.com/3075/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-fel0ad227-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young at Heart at Church of the Blessed Sacrament
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Followed by potluck lunch and bingo.\nNo time printed.\nSourc
+ e: Church of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, pag
+ e 4. https://files.ecatholic.com/3075/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve91523d-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:James\, Pearls for Wise Living at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Jan 11 - Mar 22\; $26 includes workbook.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Church of the Blessed Sacrament fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/3075/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-eve41fee5-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Romans: The Gospel of Salvation at Church of the Blessed Sacramen
+ t
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Jan 19 - Mar 16\; $26 includes workbook.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Church of the Blessed Sacrament fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/3075/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-cond02e71-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, West Lafayette\, OH
+DESCRIPTION:Wednesday confessions.\nSource: Church of the Blessed Sacrame
+ nt family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com
+ /3075/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-concbac72-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
+  Sacrament\, West Lafayette\, OH
+DESCRIPTION:Saturday confessions.\nSource: Church of the Blessed Sacramen
+ t family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/
+ 3075/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-ado03b2c3-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour (Eucharistic Adoration) at Church of the Blessed Sacram
+ ent
+DTSTART;TZID=America/New_York:20270205T090000
+DTEND;TZID=America/New_York:20270205T100000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T090000
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:No Holy Hour Jan 1\, 2027.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Church of the Blessed Sacrament family bulletin\,
+  Dec 27\, 2026\, page 1. https://files.ecatholic.com/3075/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-3-ado0aa3ae-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration at Church of the Blessed Sacrament
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323
+LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
+ t\, West Lafayette\, OH
+DESCRIPTION:Available 24/7\; adorationpro.org/bswl.\nNo time printed.\nSo
+ urce: Church of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, 
+ page 1. https://files.ecatholic.com/3075/bulletins/20261227.pdf\nUnoffic
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-ado03b2c3-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Holy Hour (Eucharistic Adoration) at Church of the Blessed Sacram
- ent
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, West Lafayette\, OH
-DESCRIPTION:First Friday of the month.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Church of the Blessed Sacrament family bulletin\,
-  Dec 6\, 2026\, page 1. https://files.ecatholic.com/3075/bulletins/20261
- 206.pdf\nUnofficial. Check the bulletin before you go.
+UID:LAF-3-eve24807a-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Caregiver Support Group at Church of the Blessed Sacrament
+DTSTART;TZID=America/New_York:20270102T093000
+DTEND;TZID=America/New_York:20270102T103000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+LOCATION:Holy Cross Room\, Church of the Blessed Sacrament\, Church of th
+ e Blessed Sacrament\, West Lafayette\, OH
+DESCRIPTION:Next meeting Jan 2.\nSource: Church of the Blessed Sacrament 
+ family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/30
+ 75/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

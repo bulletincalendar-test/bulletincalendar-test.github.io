@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Edward the Confessor (Bulletin to Calendar)
+X-WR-CALNAME:St. Edward the Confessor (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,267 +24,242 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-34-litd2ba3d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Christmas Vigil Mass\, Fr. Hayes.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Edward the Confessor family bulletin\,
-  Dec 20\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-lit6fdc2a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Night Mass at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261224T210000
-DTEND;TZID=America/New_York:20261224T220000
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Mass at Night with incense.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Edward the Confessor family bulletin\, Dec 2
- 0\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-lit70fb51-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Dawn at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Christmas morning Mass\, Fr. Ghiloni.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. Edward the Confessor family bullet
- in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-lit65aa5b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Day at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Christmas Day Mass with incense.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Edward the Confessor family bulletin\, 
- Dec 20\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins/2026
- 1220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-34-lit0094c8-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. Edward the Confessor
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Edward the 
+ Confessor
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Edward the Confessor family bulletin\, Dec 20
- \, 2026\, page 2. https://files.ecatholic.com/11674/bulletins/20261220.p
- df\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day vigil Mass\; Fr. Hayes.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Edward the Confessor family bulletin\, 
+ Dec 27\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-lit889063-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass\, Solemnity of Mary at St. Edward the Confessor
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Edward the Confesso
+ r
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Mass\, Mother of God.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Edward the Confessor family bulletin\, Dec 20\, 20
- 26\, page 2. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day of obligation\; Fr. Hayes.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Edward the Confessor family bulletin
+ \, Dec 27\, 2026\, page 3. https://files.ecatholic.com/11674/bulletins/2
+ 0261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-34-lit80de60-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of the Epiphany Mass at St. Edward the Confessor
+DTSTART;TZID=America/New_York:20270103T081500
+DTEND;TZID=America/New_York:20270103T091500
+LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
+ , OH
+DESCRIPTION:Fr. Hayes.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: St. Edward the Confessor family bulletin\, Dec 27\, 2026\, page 3
+ . https://files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-34-lit72d9b6-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of the Epiphany Mass at St. Edward the Confessor
+DTSTART;TZID=America/New_York:20270103T104500
+DTEND;TZID=America/New_York:20270103T114500
+LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
+ , OH
+DESCRIPTION:Fr. Hayes.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: St. Edward the Confessor family bulletin\, Dec 27\, 2026\, page 3
+ . https://files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-34-evec63a30-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Rosary Group at St. Edward the Confessor
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Church & Lounge\, St. Edward the Confessor\, St. Edward the Conf
+ essor\, Granville\, OH
+DESCRIPTION:Wednesday evening.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Edward the Confessor family bulletin\, Dec 27\, 2026\
+ , page 14. https://files.ecatholic.com/11674/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve1492c5-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Protecting God's Children Training at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T120000
-LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
- ranville\, OH
-DESCRIPTION:Required for volunteers\; register at virtusonline.org.\nSour
- ce: St. Edward the Confessor family bulletin\, Dec 20\, 2026\, page 8. h
- ttps://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
+LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
+ , OH
+DESCRIPTION:Register virtusonline.org\; limited to 25 people.\nSource: St
+ . Edward the Confessor family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eveb7de76-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Protecting God's Children Training at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T210000
-LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
- ranville\, OH
-DESCRIPTION:Required for volunteers\; register at virtusonline.org.\nSour
- ce: St. Edward the Confessor family bulletin\, Dec 20\, 2026\, page 8. h
- ttps://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
+LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
+ , OH
+DESCRIPTION:Register virtusonline.org\; limited to 25 people.\nSource: St
+ . Edward the Confessor family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-34-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Ohio Agriculture Center\, Ohio Expo Center
+DESCRIPTION:Details coming soon.\nNo time printed.\nSource: St. Edward th
+ e Confessor family bulletin\, Dec 27\, 2026\, page 3. https://files.ecat
+ holic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-deadb4b36-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Deadline to Register: When You Pray Study at St. Edward the Confe
- ssor
+DTSTAMP:20261225T022040Z
+SUMMARY:Deadline: When You Pray Sign-Up at St. Edward the Confessor
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Sign up in Gathering Space after Masses.\nNo time printed.\nS
- ource: St. Edward the Confessor family bulletin\, Dec 20\, 2026\, page 1
- 0. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial.
-  Check the bulletin before you go.
+LOCATION:Gathering Space\, St. Edward the Confessor\, St. Edward the Conf
+ essor\, Granville\, OH
+DESCRIPTION:Sign up after Masses from Jan 2.\nNo time printed.\nSource: S
+ t. Edward the Confessor family bulletin\, Dec 27\, 2026\, page 13. https
+ ://files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-34-eve3127cc-20270201@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:When You Pray Study Begins at St. Edward the Confessor
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+UID:COL-34-adob40415-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Edward the Confessor
+DTSTART;TZID=America/New_York:20270104T060000
+DTEND;TZID=America/New_York:20270104T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261228T060000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Monday evenings\, 8-week study.\nNo time printed.\nSource: St
- . Edward the Confessor family bulletin\, Dec 20\, 2026\, page 10. https:
- //files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-eve1f0779-20270203@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:When You Pray Study Begins at St. Edward the Confessor
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
- , OH
-DESCRIPTION:Wednesday mornings\, 8-week study.\nNo time printed.\nSource:
-  St. Edward the Confessor family bulletin\, Dec 20\, 2026\, page 10. htt
- ps://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-eve4983c0-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:March for Life at St. Edward the Confessor
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-LOCATION:Washington\, D.C.\, St. Edward the Confessor\, St. Edward the Co
- nfessor\, Granville\, OH
-DESCRIPTION:Transportation available from St. Edward.\nNo time printed.\n
- Source: St. Edward the Confessor family bulletin\, Dec 20\, 2026\, page 
- 7. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnofficial.
-  Check the bulletin before you go.
+DESCRIPTION:No Adoration Dec 28.\nSource: St. Edward the Confessor family
+  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/11674/bu
+ lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-cond7af09-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
 DESCRIPTION:Regular Saturday confessions.\nSource: St. Edward the Confess
- or family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com
- /11674/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+ or family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com
+ /11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-34-adob40415-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261228T060000
-DTEND;TZID=America/New_York:20261228T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+UID:COL-34-eve5bc284-20270201@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:When You Pray Bible Study at St. Edward the Confessor
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Regular Monday adoration.\nSource: St. Edward the Confessor f
- amily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/116
- 74/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:8 weeks\; begins Feb 1\, 2027.\nNo time printed.\nSource: St.
+  Edward the Confessor family bulletin\, Dec 27\, 2026\, page 13. https:/
+ /files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-34-eve00bd64-20270203@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:When You Pray Bible Study at St. Edward the Confessor
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
+ , OH
+DESCRIPTION:8 weeks\; begins Feb 3\, 2027.\nNo time printed.\nSource: St.
+  Edward the Confessor family bulletin\, Dec 27\, 2026\, page 13. https:/
+ /files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve3a3c2a-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Church History: 2\,000 Years of History (Men) at St. Edward the C
  onfessor
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
  ranville\, OH
 DESCRIPTION:Designated for men\, starts January 6.\nSource: St. Edward th
- e Confessor family bulletin\, Dec 20\, 2026\, page 9. https://files.ecat
- holic.com/11674/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
- efore you go.
+ e Confessor family bulletin\, Dec 27\, 2026\, page 12. https://files.eca
+ tholic.com/11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve6bdb72-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Church History: 2\,000 Years of History at St. Edward the Confess
  or
 DTSTART;TZID=America/New_York:20270108T094500
 DTEND;TZID=America/New_York:20270108T111500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
  ranville\, OH
 DESCRIPTION:Open to all\, starts January 8.\nSource: St. Edward the Confe
- ssor family bulletin\, Dec 20\, 2026\, page 9. https://files.ecatholic.c
- om/11674/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-34-eveb91c32-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Men's Advent Hallow Discussion at St. Edward the Confessor
-DTSTART;TZID=America/New_York:20261230T060000
-DTEND;TZID=America/New_York:20261230T070000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20261225T045959Z
-LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
- ranville\, OH
-DESCRIPTION:Men's Advent discussion.\nListed on this weekday in more than
-  one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Edward the Confessor family bulletin\, Dec 20\, 2026\,
-  page 14. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
+ ssor family bulletin\, Dec 27\, 2026\, page 12. https://files.ecatholic.
+ com/11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-fel0aa818-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Fellowship Breakfast at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261230T070000
 DTEND;TZID=America/New_York:20261230T080000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Men's fellowship breakfast.\nListed on this weekday in more t
- han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Edward the Confessor family bulletin\, Dec 20\, 202
- 6\, page 14. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Wednesday breakfast.\nListed on this weekday in more than one
+  week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Edward the Confessor family bulletin\, Dec 27\, 2026\, pag
+ e 14. https://files.ecatholic.com/11674/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-fel8c860c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Fellowship at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
 LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
  ranville\, OH
-DESCRIPTION:Men's fellowship breakfast.\nListed on this weekday in more t
- han one week\, so shown weekly.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Edward the Confessor family bulletin\, Dec 20\, 202
- 6\, page 14. https://files.ecatholic.com/11674/bulletins/20261220.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Saturday morning.\nListed on this weekday in more than one we
+ ek\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nS
+ ource: St. Edward the Confessor family bulletin\, Dec 27\, 2026\, page 1
+ 4. https://files.ecatholic.com/11674/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve1b636d-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Presence: The Mystery of the Eucharist at St. Edward the Confesso
  r
 DTSTART;TZID=America/New_York:20261229T100000
@@ -292,15 +267,15 @@ DTEND;TZID=America/New_York:20261229T120000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Eucharist study\, morning session.\nListed on this weekday in
-  more than one week\, so shown weekly.\nSource: St. Edward the Confessor
-  family bulletin\, Dec 20\, 2026\, page 11. https://files.ecatholic.com/
- 11674/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Morning session\; also Jan 12 and 26.\nListed on this weekday
+  in more than one week\, so shown weekly.\nSource: St. Edward the Confes
+ sor family bulletin\, Dec 27\, 2026\, page 10. https://files.ecatholic.c
+ om/11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve03f701-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Presence: The Mystery of the Eucharist at St. Edward the Confesso
  r
 DTSTART;TZID=America/New_York:20261229T180000
@@ -308,10 +283,10 @@ DTEND;TZID=America/New_York:20261229T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
-DESCRIPTION:Eucharist study\, evening session.\nListed on this weekday in
-  more than one week\, so shown weekly.\nSource: St. Edward the Confessor
-  family bulletin\, Dec 20\, 2026\, page 11. https://files.ecatholic.com/
- 11674/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Evening session\; also Jan 12 and 26.\nListed on this weekday
+  in more than one week\, so shown weekly.\nSource: St. Edward the Confes
+ sor family bulletin\, Dec 27\, 2026\, page 10. https://files.ecatholic.c
+ om/11674/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:The Immaculate Heart of the Blessed Virgin Mary (Bulletin to
-  Calendar)
+X-WR-CALNAME:The Immaculate Heart of the Blessed Virgin Mary (Mass and Mo
+ re)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +24,348 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-76-lit6ae120-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at Dawn at Immaculate Heart of the Blessed Virgin Mary (form
+ erly St. John XXIII)
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Repose of the Soul of Rob Hartman by Elaine Hartman.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: The Immaculate Heart of
+  the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 2. https
+ ://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6
+ MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint
+ %20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-lita8a253-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at Immaculate Heart o
+ f the Blessed Virgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Holy Day Mass\, New Year's Eve.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: The Immaculate Heart of the Blessed Virgin M
+ ary family bulletin\, Dec 20\, 2026\, page 2. https://files.tilmaplatfor
+ m.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TY
+ WludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-lit9cefb3-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at Immaculate Heart o
+ f the Blessed Virgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Holy Day Mass\, New Year's Day.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: The Immaculate Heart of the Blessed Virgin M
+ ary family bulletin\, Dec 20\, 2026\, page 2. https://files.tilmaplatfor
+ m.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TY
+ WludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-litdfd14b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at Immaculate Heart o
+ f the Blessed Virgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Holy Day Mass\, New Year's Day.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: The Immaculate Heart of the Blessed Virgin M
+ ary family bulletin\, Dec 20\, 2026\, page 2. https://files.tilmaplatfor
+ m.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TY
+ WludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Man of the Year Nominations Due
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:The Immaculate Heart of the Blessed Virgin Mary Family of Parish
+ es
+DESCRIPTION:Diocesan nominations close\; online form required.\nNo time p
+ rinted.\nSource: The Immaculate Heart of the Blessed Virgin Mary family 
+ bulletin\, Dec 20\, 2026\, page 5. https://files.tilmaplatform.com/syste
+ m/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2hu
+ X1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Surviving Divorce Registration Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:The Immaculate Heart of the Blessed Virgin Mary Family of Parish
+ es
+DESCRIPTION:Email Lorie Tipple at ulook22@yahoo.com.\nNo time printed.\nS
+ ource: The Immaculate Heart of the Blessed Virgin Mary family bulletin\,
+  Dec 20\, 2026\, page 7. https://files.tilmaplatform.com/system/resource
+ s/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXz
+ EyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve5b1285-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Loss of a Spouse at Immaculate Heart of the Blessed Virgin Ma
+ ry (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270109T130000
+DTEND;TZID=America/New_York:20270109T150000
+LOCATION:Church\, Immaculate Heart of the Blessed Virgin Mary (formerly S
+ t. John XXIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly S
+ t. John XXIII)\, Canal Winchester\, OH
+DESCRIPTION:GriefShare special event for those grieving a spouse.\nSource
+ : The Immaculate Heart of the Blessed Virgin Mary family bulletin\, Dec 
+ 20\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzI
+ wLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve42ecf3-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Advent with the Saints Study at Immaculate Heart of the Blessed V
+ irgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T123000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Thursday morning final session.\nSource: The Immaculate Heart
+  of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvN
+ jJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Sa
+ int%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve229529-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Advent with the Saints Study at Immaculate Heart of the Blessed V
+ irgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Thursday evening final session.\nSource: The Immaculate Heart
+  of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 3. ht
+ tps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvN
+ jJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Sa
+ int%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve7c39c3-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Isidore's Gardening Guild at Immaculate Heart of the Blessed 
+ Virgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T193000
+LOCATION:Lower Level\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Canal Winchester\, OH
+DESCRIPTION:Monthly meeting after daily Mass\; no December meeting.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: The Immaculate Heart
+  of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 4. ht
+ tps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvN
+ jJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Sa
+ int%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-felc297ac-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sisters in Christ Women's Ministry at Immaculate Heart of the Ble
+ ssed Virgin Mary (formerly St. John XXIII)
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Resumes after Advent pause.\nNo time printed.\nSource: The Im
+ maculate Heart of the Blessed Virgin Mary family bulletin\, Dec 20\, 202
+ 6\, page 5. https://files.tilmaplatform.com/system/resources/W1siZiIsIjI
+ wMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJ
+ dXQ/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-conf8868e-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Immaculate Heart of the Blessed Virgin Mary (fo
+ rmerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Regular weekly confessions.\nSource: The Immaculate Heart of 
+ the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 2. https:
+ //files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6M
+ WxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%
+ 20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-conc498ae-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Immaculate Heart of the Blessed Virgin Mary (fo
+ rmerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Or by appointment.\nSource: The Immaculate Heart of the Bless
+ ed Virgin Mary family bulletin\, Dec 20\, 2026\, page 2. https://files.t
+ ilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl
+ 9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20
+ XXIII%2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-con751417-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Immaculate Heart of the Blessed Virgin Mary (fo
+ rmerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Or by appointment.\nSource: The Immaculate Heart of the Bless
+ ed Virgin Mary family bulletin\, Dec 20\, 2026\, page 2. https://files.t
+ ilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl
+ 9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20
+ XXIII%2012-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-adodd6d04-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration Holy Hour at Immaculate Heart of the Blesse
+ d Virgin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Fr. O'Connor available for Confessions.\nSource: The Immacula
+ te Heart of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvM
+ TIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IH
+ BVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-lit5f169f-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Miraculous Medal Novena at Immaculate Heart of the Blessed Virgin
+  Mary (formerly St. John XXIII)
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
+LOCATION:Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Immaculate Heart of the Blessed Virgin Mary (formerly St. John X
+ XIII)\, Canal Winchester\, OH
+DESCRIPTION:Recited after daily Mass every Monday.\nNo time printed.\nSou
+ rce: The Immaculate Heart of the Blessed Virgin Mary family bulletin\, D
+ ec 20\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/
+ W1siZiIsIjIwMjYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEy
+ XzIwLnBkZiJdXQ/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eveaee913-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Surviving Divorce Program
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Mary Spirit Center\, Basilica of St. Mary of the Assumption 
+ Lancaster
+DESCRIPTION:Tuesdays Jan 5-Mar 23\; $20\; 12 weeks.\nSource: The Immacula
+ te Heart of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 7. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvM
+ TIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IH
+ BVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-evede8d9d-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:GriefShare Support Group at Immaculate Heart of the Blessed Virgi
+ n Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Lower Level\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Canal Winchester\, OH
+DESCRIPTION:13-week session Jan 19-Apr 14.\nSource: The Immaculate Heart 
+ of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, page 3. htt
+ ps://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMTgvNj
+ J6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/IHBVM%20Sai
+ nt%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve27139e-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:GriefShare Support Group at Immaculate Heart of the Blessed Virgi
+ n Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Lower Level\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Canal Winchester\, OH
+DESCRIPTION:Jan 19-Apr 14\; register at griefshare.org.\nSource: The Imma
+ culate Heart of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\
+ , page 3. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwM
+ jYvMTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdX
+ Q/IHBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-76-eve9ffb6b-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Going Deeper Women's Group at Immaculate Heart of the Blessed Vir
+ gin Mary (formerly St. John XXIII)
+DTSTART;TZID=America/New_York:20270106T103000
+DTEND;TZID=America/New_York:20270106T113000
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270324T045959Z
+LOCATION:Lower Level\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Immaculate Heart of the Blessed Virgin Mary (forme
+ rly St. John XXIII)\, Canal Winchester\, OH
+DESCRIPTION:Reading Sacrament of the Present Moment\; ends before Noon Ma
+ ss.\nEnd time not printed\, so it is set to 1 hour.\nSource: The Immacul
+ ate Heart of the Blessed Virgin Mary family bulletin\, Dec 20\, 2026\, p
+ age 5. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYv
+ MTIvMTgvNjJ6MWxzYXBhcl9JSEJWTV9TYWludF9Kb2huX1hYSUlJXzEyXzIwLnBkZiJdXQ/I
+ HBVM%20Saint%20John%20XXIII%2012-20.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
 END:VCALENDAR

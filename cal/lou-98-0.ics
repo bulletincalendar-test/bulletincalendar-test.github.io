@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Immaculate Conception\, New Haven (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-98-litf9db72-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Nativity of the Lord Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T080000
+LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
+ hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
+ CM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-litee6493-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Immaculate Conception\, St. Catherine and St. Vincent de Paul Fa
+ mily of Parishes
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent d
+ e Paul family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4
+ chptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybas
+ PCM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-lit9454e6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent d
+ e Paul family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4
+ chptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybas
+ PCM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-con290b97-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Immaculate Conception
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:8191 New Haven Rd.\, Culvertown\, Immaculate Conception\, Immacu
+ late Conception\, New Haven\, OH
+DESCRIPTION:After 8:45am Mass.\nNo time printed.\nSource: Immaculate Conc
+ eption\, St. Catherine and St. Vincent de Paul family bulletin\, Dec 20\
+ , 2026\, page 7. https://bulletins.discovermass.com/download.php?bulleti
+ n=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4chptYQnAZsEVuKf1RDJY%2BrgsE9a%2F
+ pfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasPCM%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+END:VCALENDAR

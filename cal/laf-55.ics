@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Thomas Aquinas Catholic Center at Purdue (Bulletin to Ca
- lendar)
+X-WR-CALNAME:St. Thomas Aquinas Catholic Center at Purdue (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,86 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-55-con99c0c7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Thomas Aquinas Catholic Center at Purdue
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T112500
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
-DESCRIPTION:Christmas Eve morning confessions.\nSource: St. Thomas Aquina
- s Catholic Center at Purdue family bulletin\, Dec 20\, 2026\, page 3. ht
- tps://bulletins.discovermass.com/download.php?bulletin=rbu7ImZFAkMbDmtU1
- k%2FuopTqBiH3ZKLlcsE2T7xSxgxciMnQrJqKHuB%2FULc00znpT6gVVklRGdvd2mmvMdAEm
- SQRmXGUzdh86Riyfcjl2Mg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-55-litd2ff07-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Morning Mass at St. Thomas Aquinas Catholic Center 
- at Purdue
-DTSTART;TZID=America/New_York:20261224T113000
-DTEND;TZID=America/New_York:20261224T123000
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
-DESCRIPTION:Christmas Eve morning Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Thomas Aquinas Catholic Center at Purdue fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.co
- m/download.php?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgxciM
- nQrJqKHuB%2FULc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-55-lit0415c3-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Children's Mass at St. Thomas Aquinas Catholic Cent
- er at Purdue
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
-DESCRIPTION:Holy day Mass\, children's.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Thomas Aquinas Catholic Center at Purdue fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.co
- m/download.php?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgxciM
- nQrJqKHuB%2FULc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-55-litc0c647-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas Aquinas Catholic Center at Purdu
- e
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Thomas Aquinas Catholic Center at Purdue family bulletin\
- , Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
- p?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgxciMnQrJqKHuB%2FU
- Lc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-55-lit6cdce0-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas Aquinas Catholic Center at Purdu
- e
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
- as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
-DESCRIPTION:Intention: Connor Simmons.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Thomas Aquinas Catholic Center at Purdue fami
- ly bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com
- /download.php?bulletin=rbu7ImZFAkMbDmtU1k%2FuopTqBiH3ZKLlcsE2T7xSxgxciMn
- QrJqKHuB%2FULc00znpT6gVVklRGdvd2mmvMdAEmSQRmXGUzdh86Riyfcjl2Mg%3D\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-55-lite41a31-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Thomas Aquinas Catholic Center at Purdu
  e
 DTSTART;TZID=America/New_York:20261225T090000
@@ -120,7 +41,7 @@ DESCRIPTION:Solemnity of the Nativity\; holy day Mass.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-eve622da1-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Korean Mass and Supper at St. Thomas Aquinas Catholic Center at P
  urdue
 DTSTART;VALUE=DATE:20261226
@@ -137,7 +58,7 @@ DESCRIPTION:Korean Mass followed by supper.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-con6bf400-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Thomas Aquinas Catholic Center at Purdue
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T112500
@@ -151,7 +72,7 @@ DESCRIPTION:Source: St. Thomas Aquinas Catholic Center at Purdue family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-confcfd3d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Thomas Aquinas Catholic Center at Purdue
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
@@ -165,7 +86,7 @@ DESCRIPTION:Source: St. Thomas Aquinas Catholic Center at Purdue family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-con75e77c-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession (Morning) at St. Thomas Aquinas Catholic Center at Pur
  due
 DTSTART;VALUE=DATE:20261231
@@ -181,7 +102,7 @@ DESCRIPTION:Before New Year's holy day Mass.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-con44f8ca-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession (Afternoon) at St. Thomas Aquinas Catholic Center at P
  urdue
 DTSTART;VALUE=DATE:20261231
@@ -197,7 +118,7 @@ DESCRIPTION:Before New Year's holy day Mass.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-lit8fe387-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Mary Mother of God at St. Thomas Aquinas Catholic Ce
  nter at Purdue
 DTSTART;TZID=America/New_York:20261231T173000
@@ -213,7 +134,7 @@ DESCRIPTION:Solemnity vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-dea56f0ba-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Year-End Gift Deadline at St. Thomas Aquinas Catholic Center at P
  urdue
 DTSTART;VALUE=DATE:20261231
@@ -229,7 +150,7 @@ DESCRIPTION:Give online by midnight\; mail or postmark by Dec. 31.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-con049a6d-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Thomas Aquinas Catholic Center at Purdue
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T112500
@@ -244,7 +165,7 @@ DESCRIPTION:Before 11:30 holy day Mass.\nStart time worked out from the M
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-lit497dad-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Thomas Aquinas Ca
  tholic Center at Purdue
 DTSTART;TZID=America/New_York:20270101T113000
@@ -260,7 +181,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-lit28cb39-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Thomas Aquinas Vigil Mass at St. Thomas Aquinas Catholic Cent
  er at Purdue
 DTSTART;TZID=America/New_York:20270127T210000
@@ -276,7 +197,7 @@ DESCRIPTION:Feast vigil Mass celebrated by Fr. Peter Lewitzke.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-litdb26e4-20270128@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Thomas Aquinas Feast Mass at St. Thomas Aquinas Catholic Cent
  er at Purdue
 DTSTART;TZID=America/New_York:20270128T173000
@@ -292,12 +213,12 @@ DESCRIPTION:Feast Mass celebrated by Fr. Peter Lewitzke.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-55-dea9c12dd-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:ACE Food Pantry Donation Drop-Off at St. Thomas Aquinas Catholic 
  Center at Purdue
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270323
 LOCATION:Church\, St. Thomas Aquinas Catholic Center at Purdue\, St. Thom
  as Aquinas Catholic Center at Purdue\, West Lafayette\, OH
 DESCRIPTION:Drop off donations at church before first Monday.\nNo time pr

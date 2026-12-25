@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Columbkille (Bulletin to Calendar)
+X-WR-CALNAME:St. Columbkille (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,307 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-89-lit5aee81-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Intention: Deceased Members of the Mondragon Family.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Columbkille family 
+ bulletin\, Dec 20\, 2026\, page 2. https://irp.cdn-website.com/b80bca3b/
+ files/uploaded/12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-lit2c8f7e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Intention: Priests and Deacons Who Served at St. Columbkille.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Columbkill
+ e family bulletin\, Dec 20\, 2026\, page 2. https://irp.cdn-website.com/
+ b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-lit4f1693-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Intention: Fr. Neil O'Connor and Fr. Edwin Leonard.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Columbkille family b
+ ulletin\, Dec 20\, 2026\, page 2. https://irp.cdn-website.com/b80bca3b/f
+ iles/uploaded/12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-eve453cc7-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Warm Up America Meeting at St. Columbkille
+DTSTART;TZID=America/New_York:20270111T130000
+DTEND;TZID=America/New_York:20270111T140000
+LOCATION:Rectory Basement\, St. Columbkille\, St. Columbkille\, Parma\, O
+ H
+DESCRIPTION:No December meeting\; next meeting Jan 11.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Columbkille family bulletin\,
+  Dec 20\, 2026\, page 7. https://irp.cdn-website.com/b80bca3b/files/uplo
+ aded/12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-dea4b28bd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Called to Flourish 2026 Payment Postmark Deadline at St. Columbki
+ lle
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Mail to Gift Processor\, St. Columbkille\, St. Columbkille\, Par
+ ma\, OH
+DESCRIPTION:Drop off at office by Dec 28\; mail after.\nNo time printed.\
+ nSource: St. Columbkille family bulletin\, Dec 20\, 2026\, page 7. https
+ ://irp.cdn-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-dea223e93-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Angel Scholarship Fund Deadline (Next School Year) at St. Columbk
+ ille
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Online or by Phone 216-902-1312\, St. Columbkille\, St. Columbki
+ lle\, Parma\, OH
+DESCRIPTION:Tax credit deadline Apr 15\, 2027.\nNo time printed.\nSource:
+  St. Columbkille family bulletin\, Dec 20\, 2026\, page 4. https://irp.c
+ dn-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-eve4ffd8f-20270208@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parent and Child Hour (Children 5 and Under) at St. Columbkille
+DTSTART;TZID=America/New_York:20270208T100000
+DTEND;TZID=America/New_York:20270208T110000
+LOCATION:St. Columbkille Parish Center\, St. Columbkille\, St. Columbkill
+ e\, Parma\, OH
+DESCRIPTION:RSVP Melissa Martinka\, mamartinka@gmail.com\; also Mar 8\, A
+ pr 12\, May 10.\nSource: St. Columbkille family bulletin\, Dec 20\, 2026
+ \, page 8. https://irp.cdn-website.com/b80bca3b/files/uploaded/12-20.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-concbbce8-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Columbkille
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Columbkille family bulletin
+ \, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/b80bca3b/files/up
+ loaded/12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado371cfe-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261228T040000
+DTEND;TZID=America/New_York:20261228T050000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adod28a1c-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adodeff31-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado1743bb-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T210000
+DTEND;TZID=America/New_York:20261225T220000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adod110b2-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261225T230000
+DTEND;TZID=America/New_York:20261226T000000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831\; Runs pas
+ t midnight\, until 00:00 the next day.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Columbkille family bulletin\, Dec 20\, 2026\
+ , page 6. https://irp.cdn-website.com/b80bca3b/files/uploaded/12-20.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado38076e-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261226T040000
+DTEND;TZID=America/New_York:20261226T050000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adod01a34-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261226T060000
+DTEND;TZID=America/New_York:20261226T070000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adof9b718-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T030000
+DTEND;TZID=America/New_York:20261227T040000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado270d2c-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-adocefefa-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado75ad29-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T150000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-ado9525ea-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration (Adorers Needed) at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Adorers needed\; call Scott or Amanda 216-310-6831.\nSource: 
+ St. Columbkille family bulletin\, Dec 20\, 2026\, page 6. https://irp.cd
+ n-website.com/b80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-eve8472f4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Jesus: The Child of Promise Bible Study at St. Columbkille
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Parish Center Faith Formation Rooms\, St. Columbkille\, St. Colu
+ mbkille\, Parma\, OH
+DESCRIPTION:Weekly study on the birth of Christ.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Columbkille family bulletin\, Dec 2
+ 0\, 2026\, page 7. https://irp.cdn-website.com/b80bca3b/files/uploaded/1
+ 2-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-youcd6e69-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catching Fire Young Adult Ministry (Ages 18-39) at St. Columbkill
+ e
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Church B.\, St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Calendar lists 6:00 PM\; GroupMe via catchingfirestc.com.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Columbkille fa
+ mily bulletin\, Dec 20\, 2026\, page 7. https://irp.cdn-website.com/b80b
+ ca3b/files/uploaded/12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-89-conbc258b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions (Thursday Before First Friday) at St. Columbkille
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270205T045959Z
+LOCATION:St. Columbkille\, St. Columbkille\, Parma\, OH
+DESCRIPTION:Monthly\; First Friday of January is Jan 1.\nListed on this w
+ eekday in more than one week\, so shown weekly.\nSource: St. Columbkille
+  family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/b
+ 80bca3b/files/uploaded/12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
 END:VCALENDAR

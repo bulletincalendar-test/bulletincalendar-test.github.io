@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary Magdalene (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary Magdalene (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,144 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-65-lit208aae-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass (English)
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Christmas music begins 9:30 a.m.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 13
+ \, 2026\, page 5. https://irp.cdn-website.com/53b45990/files/uploaded/Ma
+ ry+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-lit960d0d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass (Spanish)
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Misa en español.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, page 5
+ . https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Columbus+
+ 12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-ado645be8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Adoración eucarística.\nSource: St. Mary Magdalene family bul
+ letin\, Dec 13\, 2026\, page 5. https://irp.cdn-website.com/53b45990/fil
+ es/uploaded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-lit43b317-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary (Spanish)
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Misa de Vigilia en español.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 20
+ 26\, page 5. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Ma
+ g+Columbus+12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass (English)
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Mary Magdalene Family of Parishes
+DESCRIPTION:Spanish version also listed at 10:00am.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\,
+  Dec 13\, 2026\, page 5. https://irp.cdn-website.com/53b45990/files/uplo
+ aded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-adobce78a-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Monday Morning Holy Hour with Mary and Her Son at St. Mary Magdal
+ ene
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:English.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, page 1. https:
+ //irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Columbus+12-13.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-lit7121cc-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Miraculous Medal Novena Before Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:English.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, page 1. https:
+ //irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Columbus+12-13.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-cona9fbf2-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, 
+ page 1. https://irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Col
+ umbus+12-13.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-con6c7b0c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:Or by appointment.\nSource: St. Mary Magdalene family bulleti
+ n\, Dec 13\, 2026\, page 1. https://irp.cdn-website.com/53b45990/files/u
+ ploaded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-ado30a211-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:Adoración eucarística.\nSource: St. Mary Magdalene family bul
+ letin\, Dec 13\, 2026\, page 1. https://irp.cdn-website.com/53b45990/fil
+ es/uploaded/Mary+Mag+Columbus+12-13.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-65-ado74247b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Hora Santa at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T194500
+DTEND;TZID=America/New_York:20261231T204500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Columbus\, OH
+DESCRIPTION:Spanish.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Mary Magdalene family bulletin\, Dec 13\, 2026\, page 1. https:
+ //irp.cdn-website.com/53b45990/files/uploaded/Mary+Mag+Columbus+12-13.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

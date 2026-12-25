@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Most Holy Name of Jesus (Bulletin to Calendar)
+X-WR-CALNAME:Most Holy Name of Jesus (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,42 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-79-lit283d01-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Holy Name of Jesus\, Most Holy Name of Jesu
- s Catholic Church
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
- hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
- eech Grove\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Most Holy Name of Jesus family bulletin\, Dec 20\, 2026\
- , page 4. https://bulletins.discovermass.com/download.php?bulletin=lhXMO
- Re3hqtEooY%2FwZleTQraMAnkJl%2FhjNAJdta8LEZ9Mh5WKOqNiM3BESWaE43EO73APoYAa
- X1p1BF2ay06Z11MkglymzDJDd7IWrTVtUE%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-79-lita91772-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Holy Name of Jesus\, Most Holy Name of Jesu
- s Catholic Church
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
- hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
- eech Grove\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Most Holy Name of Jesus family bulletin\, Dec 20\, 2026\
- , page 4. https://bulletins.discovermass.com/download.php?bulletin=lhXMO
- Re3hqtEooY%2FwZleTQraMAnkJl%2FhjNAJdta8LEZ9Mh5WKOqNiM3BESWaE43EO73APoYAa
- X1p1BF2ay06Z11MkglymzDJDd7IWrTVtUE%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-79-lit45152c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Holy Name of Jesus\, Most Holy Name of Jesu
  s Catholic Church
 DTSTART;TZID=America/New_York:20261225T100000
@@ -76,7 +42,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-lit53f121-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
 DTSTART;TZID=America/New_York:20261231T173000
@@ -93,7 +59,7 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-lit8de27c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at Holy Name of Jesus\, Most Holy Name of Jes
  us Catholic Church
 DTSTART;TZID=America/New_York:20270101T100000
@@ -110,7 +76,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-fel238b73-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Donuts at Holy Name of Jesus\, Most Holy Name of Jesus Catho
  lic Church
 DTSTART;VALUE=DATE:20270103
@@ -126,7 +92,7 @@ DESCRIPTION:After 10:30am Mass.\nNo time printed.\nSource: Most Holy Name
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-evec42245-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Respect Life
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -139,12 +105,12 @@ DESCRIPTION:Respect Life event at Franciscan.\nSource: Most Holy Name of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-ado64b199-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Holy Name of Jesus\, Most Holy Name of Jesus Catholi
  c Church
 DTSTART;TZID=America/New_York:20261228T181500
 DTEND;TZID=America/New_York:20261228T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -155,13 +121,13 @@ DESCRIPTION:Monday evening adoration.\nSource: Most Holy Name of Jesus fa
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-79-ado8afc78-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-79-ado8afc78-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Holy Name of Jesus\, Most Holy Name of Jesus Catholi
  c Church
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -173,12 +139,12 @@ DESCRIPTION:After 8:00 am Mass until Benediction.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-con3fced2-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -190,12 +156,12 @@ DESCRIPTION:Weekly confession.\nSource: Most Holy Name of Jesus family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-con995fec-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T075000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -207,12 +173,12 @@ DESCRIPTION:Weekly confession.\nSource: Most Holy Name of Jesus family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-con68a92a-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
 DTSTART;TZID=America/New_York:20261230T181500
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -223,13 +189,13 @@ DESCRIPTION:Weekly confession.\nSource: Most Holy Name of Jesus family bu
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-79-con783ce8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-79-con783ce8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T075000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T073000
+DTEND;TZID=America/New_York:20261231T075000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH
@@ -241,12 +207,12 @@ DESCRIPTION:Weekly confession.\nSource: Most Holy Name of Jesus family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-79-con9242dc-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Name of Jesus\, Most Holy Name of Jesus Cathol
  ic Church
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T162000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic C
  hurch\, Holy Name of Jesus\, Most Holy Name of Jesus Catholic Church\, B
  eech Grove\, OH

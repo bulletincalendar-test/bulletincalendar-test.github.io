@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Leo (Bulletin to Calendar)
+X-WR-CALNAME:St. Leo (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,56 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-42-evebeb1b4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Carols at St. Leo
-DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T110000
-LOCATION:St. Leo\, St. Leo\, Versailles\, OH
-DESCRIPTION:Christmas Eve carols.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 4. http
- s://files.ecatholic.com/24431/bulletins/20261220.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-42-lit3bdda6-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Mass at St. Leo
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Leo\, St. Leo\, Versailles\, OH
-DESCRIPTION:Christmas Eve children's Mass.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, pag
- e 4. https://files.ecatholic.com/24431/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-42-lit731e11-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Misa en Español at St. Leo
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Leo\, St. Leo\, Versailles\, OH
-DESCRIPTION:Spanish Christmas Eve Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 4
- . https://files.ecatholic.com/24431/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-42-lit34fc37-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Night at St. Leo
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:St. Leo\, St. Leo\, Versailles\, OH
-DESCRIPTION:Christmas Eve Mass at night.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 
- 4. https://files.ecatholic.com/24431/bulletins/20261220.pdf\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-42-lit4ffb39-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Leo
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -85,7 +37,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-con436cc0-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:No Confessions at St. Leo
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -97,7 +49,7 @@ DESCRIPTION:No confessions and no Mass.\nNo time printed.\nSource: St. Le
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-lit55f6ef-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at St. Leo
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -109,7 +61,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-litf87858-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Misa en Español at St. Leo
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -121,7 +73,7 @@ DESCRIPTION:New Year's Eve Spanish Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-ado6092cf-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Leo
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T094500
@@ -132,7 +84,7 @@ DESCRIPTION:Adoration before Solemnity of Mary.\nSource: St. Leo family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-litd5cb81-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary Mass at St. Leo
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -144,11 +96,11 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-cond4c400-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261227T072000
 DTEND;TZID=America/New_York:20261227T074000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Sunday confession before Mass.\nSource: St. Leo family bullet
  in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bulletins
@@ -156,11 +108,11 @@ DESCRIPTION:Sunday confession before Mass.\nSource: St. Leo family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-con7fa733-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T174000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Sunday evening confession.\nSource: St. Leo family bulletin\,
   Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bulletins/202
@@ -168,11 +120,11 @@ DESCRIPTION:Sunday evening confession.\nSource: St. Leo family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-con7431fe-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T174000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Wednesday confession before Mass.\nSource: St. Leo family bul
  letin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bullet
@@ -180,11 +132,11 @@ DESCRIPTION:Wednesday confession before Mass.\nSource: St. Leo family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-conea753e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T084500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Friday confession before Mass.\nSource: St. Leo family bullet
  in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bulletins
@@ -192,11 +144,11 @@ DESCRIPTION:Friday confession before Mass.\nSource: St. Leo family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-condcafeb-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T081500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Saturday morning confession.\nSource: St. Leo family bulletin
  \, Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bulletins/2
@@ -204,11 +156,11 @@ DESCRIPTION:Saturday morning confession.\nSource: St. Leo family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-con116552-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Leo
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Saturday afternoon confession.\nSource: St. Leo family bullet
  in\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/24431/bulletins
@@ -216,11 +168,11 @@ DESCRIPTION:Saturday afternoon confession.\nSource: St. Leo family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-eve5b026d-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Book and Other Studies at St. Leo
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Office Conference Room\, St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Book and other studies.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 7. ht
@@ -229,11 +181,11 @@ DESCRIPTION:Book and other studies.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-eve0123eb-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacraments\, Catechism\, OCIA at St. Leo
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Media Center\, St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Sacraments\, catechism\, and OCIA formation.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 2
@@ -242,11 +194,11 @@ DESCRIPTION:Sacraments\, catechism\, and OCIA formation.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-evee27b45-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Hijas de María at St. Leo
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Salón Parroquial\, St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Women's group\; contact Rosario Jiménez.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 
@@ -255,11 +207,11 @@ DESCRIPTION:Women's group\; contact Rosario Jiménez.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-evedaa5dd-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Apologetics: The Bible\, Mary & More at St. Leo
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Apologetics study.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 7. https:/
@@ -267,12 +219,12 @@ DESCRIPTION:Apologetics study.\nEnd time not printed\, so it is set to 1
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-42-eve2443c0-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LEX-42-eve2443c0-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Prayer at St. Leo
-DTSTART;TZID=America/New_York:20261224T060000
-DTEND;TZID=America/New_York:20261224T070000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T060000
+DTEND;TZID=America/New_York:20261231T070000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Men's prayer.\nEnd time not printed\, so it is set to 1 hour.
  \nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 7. https://file
@@ -280,12 +232,12 @@ DESCRIPTION:Men's prayer.\nEnd time not printed\, so it is set to 1 hour.
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-42-eve14f32c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LEX-42-eve14f32c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Way Bible Study at St. Leo
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Media Center\, St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 7. https://files
@@ -294,11 +246,11 @@ DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-eved716e5-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Renovados en Cristo at St. Leo
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261225T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Biblioteca\, St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Men's group\; contact Roberto Castillo.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2
@@ -307,11 +259,11 @@ DESCRIPTION:Men's group\; contact Roberto Castillo.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-feldcdfc4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Group at St. Leo
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Leo\, St. Leo\, Versailles\, OH
 DESCRIPTION:Men's group.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 7. https://files
@@ -320,7 +272,7 @@ DESCRIPTION:Men's group.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-42-eve5d26e8-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's 35-And-Over Basketball at St. Leo
 DTSTART;TZID=America/New_York:20261227T193000
 DTEND;TZID=America/New_York:20261227T213000

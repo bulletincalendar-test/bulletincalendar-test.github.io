@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Gaspar del Bufalo (Bulletin to Calendar)
+X-WR-CALNAME:St. Gaspar del Bufalo (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,252 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-33-eve88ee76-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Cupertino Classic 2026
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Saint Joseph High School\, South Bend
+DESCRIPTION:Priests and seminarians play together\; all invited.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Gaspar del Bufalo f
+ amily bulletin\, Dec 27\, 2026\, page 6. https://www.stgasparrc.org/_fil
+ es/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-lit89c27b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Ushers and Eucharistic ministers listed.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Gaspar del Bufalo family bullet
+ in\, Dec 27\, 2026\, page 7. https://www.stgasparrc.org/_files/ugd/85206
+ 1_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-lit4806a9-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Ushers\, lector and ministers listed.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Gaspar del Bufalo family bulletin\
+ , Dec 27\, 2026\, page 7. https://www.stgasparrc.org/_files/ugd/852061_2
+ 6c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-fel800b87-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Pork and Sauerkraut at St. Gaspar del Bufalo
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Gaspar Parish Hall\, St. Gaspar del Bufalo\, St. Gaspar del 
+ Bufalo\, Rome City\, OH
+DESCRIPTION:Strater family\; after 10:00 AM Mass\; sign-up in narthex.\nN
+ o time printed.\nSource: St. Gaspar del Bufalo family bulletin\, Dec 27\
+ , 2026\, page 3. https://www.stgasparrc.org/_files/ugd/852061_26c1fcaae2
+ 8e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-lit0dac07-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:Oratory of the Holy Family\, Our Lady Patroness of America
+DESCRIPTION:Rosary 10:25 AM first\; Fr. Jorge Sis\, FM celebrant.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Gaspar del Bufalo 
+ family bulletin\, Dec 27\, 2026\, page 6. https://www.stgasparrc.org/_fi
+ les/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-deaf8e118-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Helping Hands Food Drive: Bring Sacks Back at St. Gaspar del Bufa
+ lo
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Bring filled sacks back first weekend in January.\nNo time pr
+ inted.\nSource: St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026\, 
+ page 4. https://www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea828
+ 4c03d2e4e0b41.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-eve836d84-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Concert
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T210000
+LOCATION:2304 Lower Huntington Rd 46819
+DESCRIPTION:Free\; freewill offering benefits St. Therese School.\nSource
+ : St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026\, page 7. https:
+ //www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-evef0ca0f-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Second Greatest Story Ever Told Bible Study at St. Gaspar del
+  Bufalo
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+LOCATION:St. Gaspar Parish Hall\, St. Gaspar del Bufalo\, St. Gaspar del 
+ Bufalo\, Rome City\, OH
+DESCRIPTION:10 weeks\; no homework or book purchase.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Gaspar del Bufalo family bullet
+ in\, Dec 27\, 2026\, page 3. https://www.stgasparrc.org/_files/ugd/85206
+ 1_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-eve32b62e-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ aspar del Bufalo family bulletin\, Dec 27\, 2026\, page 2. https://www.s
+ tgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-fel802d5f-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Round Table at St. Gaspar del Bufalo
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:After Thursday 6:00 PM Adoration.\nNo time printed.\nSource: 
+ St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026\, page 2. https://
+ www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-eve6fb0af-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Second Greatest Story Ever Told Bible Study at St. Gaspar del
+  Bufalo
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T100000
+LOCATION:St. Gaspar Parish Hall\, St. Gaspar del Bufalo\, St. Gaspar del 
+ Bufalo\, Rome City\, OH
+DESCRIPTION:Alternate start\; 10 weeks\; no homework or book purchase.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Gaspar del Bu
+ falo family bulletin\, Dec 27\, 2026\, page 3. https://www.stgasparrc.or
+ g/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-eve89d973-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Delay and Pray Book Study Begins at St. Gaspar del Bufalo
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Women's study\; first class after 6 PM Adoration.\nNo time pr
+ inted.\nSource: St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026\, 
+ page 4. https://www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea828
+ 4c03d2e4e0b41.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-fel4cc724-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Trivia Night at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20270129T180000
+DTEND;TZID=America/New_York:20270129T190000
+LOCATION:St. Gaspar Parish Hall\, St. Gaspar del Bufalo\, St. Gaspar del 
+ Bufalo\, Rome City\, OH
+DESCRIPTION:50s & 60s theme\; $5 per person\; sign up with Karen Edwards.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gaspar del
+  Bufalo family bulletin\, Dec 27\, 2026\, page 3. https://www.stgasparrc
+ .org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-ado4b25a5-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Precious Blood Adoration at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:First Tuesday monthly\; next Jan 5\, 2027.\nSource: St. Gaspa
+ r del Bufalo family bulletin\, Dec 27\, 2026\, page 2. https://www.stgas
+ parrc.org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-adobb88c2-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T090000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Wednesday morning adoration.\nSource: St. Gaspar del Bufalo f
+ amily bulletin\, Dec 27\, 2026\, page 2. https://www.stgasparrc.org/_fil
+ es/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-adoff1d68-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Thursday evenings.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026\, p
+ age 2. https://www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea8284
+ c03d2e4e0b41.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-con1302c7-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T090000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Source: St. Gaspar del Bufalo family bulletin\, Dec 27\, 2026
+ \, page 2. https://www.stgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea
+ 8284c03d2e4e0b41.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-conc65ba3-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Gaspar del Bufalo
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:Except first Saturday of the month.\nSource: St. Gaspar del B
+ ufalo family bulletin\, Dec 27\, 2026\, page 2. https://www.stgasparrc.o
+ rg/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-33-conc9fea4-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Gaspar del Bufalo
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270323
+LOCATION:St. Gaspar del Bufalo\, St. Gaspar del Bufalo\, Rome City\, OH
+DESCRIPTION:20 minutes before each Mass.\nNo time printed.\nSource: St. G
+ aspar del Bufalo family bulletin\, Dec 27\, 2026\, page 2. https://www.s
+ tgasparrc.org/_files/ugd/852061_26c1fcaae28e40ea8284c03d2e4e0b41.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

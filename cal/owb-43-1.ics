@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Immaculate Conception\, Hawesville (Bulletin to Calendar)
+X-WR-CALNAME:Immaculate Conception\, Hawesville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,49 +24,37 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-43-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Immaculate Conception
-DESCRIPTION:Choir begins 9:30 pm.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026\, page 3. 
- https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:OWB-43-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
+UID:OWB-43-lit6df209-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Immaculate Conception
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
   hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026\, page 3. ht
  tps://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. Chec
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-43-lit9718b7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+UID:OWB-43-lit1c4fc4-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
-LOCATION:Immaculate Conception
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
 DESCRIPTION:Holy day Mass at noon.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. Columba family bulletin\, Dec 20\, 2026\, page 5.
   https://files.ecatholic.com/15043/bulletins/20261220.pdf\nUnofficial. C
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:OWB-43-ado38120b-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration
+UID:OWB-43-adoea17a7-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Immaculate Conception
 DTSTART;TZID=America/New_York:20261229T070000
 DTEND;TZID=America/New_York:20261229T173000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
-LOCATION:Immaculate Conception
+LOCATION:Immaculate Conception\, Immaculate Conception\, Hawesville\, OH
 DESCRIPTION:Tuesday adoration.\nListed on this weekday in more than one w
  eek\, so shown weekly.\nSource: St. Columba family bulletin\, Dec 20\, 2
  026\, page 4. https://files.ecatholic.com/15043/bulletins/20261220.pdf\n

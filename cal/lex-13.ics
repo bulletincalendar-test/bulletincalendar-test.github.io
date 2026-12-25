@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mother of Good Counsel (Bulletin to Calendar)
+X-WR-CALNAME:Mother of Good Counsel (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,40 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-13-lit2e149c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass for Mary Mother of God at Mother of Good Counsel
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Mother of Good Counsel\, Mother of Good Counsel\, Hazard\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mother of Good Counsel family bulletin\, Dec 20\, 2026\, page
+  2. https://mgccc.org/wp-content/uploads/2026/12/Dec-20-2026.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-13-fel527090-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Brunch at Mother of Good Counsel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Mother of Good Counsel\, Mother of Good Counsel\, Hazard\, OH
+DESCRIPTION:Time not printed.\nNo time printed.\nSource: Mother of Good C
+ ounsel family bulletin\, Dec 20\, 2026\, page 2. https://mgccc.org/wp-co
+ ntent/uploads/2026/12/Dec-20-2026.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-13-evef9597f-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Becoming Catholic Classes at Mother of Good Counsel
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T210000
+LOCATION:Mother of Good Counsel\, Mother of Good Counsel\, Hazard\, OH
+DESCRIPTION:All are welcome to attend.\nSource: Mother of Good Counsel fa
+ mily bulletin\, Dec 20\, 2026\, page 2. https://mgccc.org/wp-content/upl
+ oads/2026/12/Dec-20-2026.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
 END:VCALENDAR

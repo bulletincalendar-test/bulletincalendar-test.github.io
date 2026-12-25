@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony of Padua and St. Joseph Bridgeport (Bulletin to 
- Calendar)
+X-WR-CALNAME:St. Anthony of Padua and St. Joseph Bridgeport (Mass and Mor
+ e)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE

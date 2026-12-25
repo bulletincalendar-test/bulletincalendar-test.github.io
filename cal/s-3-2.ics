@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Immaculate Heart of Mary\, Anderson Township (Bulletin to Ca
- lendar)
+X-WR-CALNAME:Immaculate Heart of Mary\, Anderson Township (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-3-litd4e6df-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
- 45255
-DESCRIPTION:Prelude music from 3:00 pm\; overflow Heritage Hall.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Gregory the Great f
- amily bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.
- com/download.php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk
- 1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-3-lit7975a2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Immaculate Heart of Mary
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
- 45255
-DESCRIPTION:Prelude music\; overflow Heritage Hall.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Gregory the Great family bulleti
- n\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/download.
- php?bulletin=iqvbf97yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7
- TdNawoVkhsU4uLMIY2ohkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-3-lite6ed38-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -71,7 +40,7 @@ DESCRIPTION:Prelude music from 11:15 pm.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-litc23367-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
@@ -86,7 +55,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-litd9d10f-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (en Español) at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261225T133000
 DTEND;TZID=America/New_York:20261225T143000
@@ -101,7 +70,7 @@ DESCRIPTION:Misa en español.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eveb22726-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Dinner at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
@@ -115,7 +84,7 @@ DESCRIPTION:Homemade meal\; dine-in or pickup\; deliveries from 1 pm.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-dea9998ae-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Grade-Level Auction Basket Deadline at Immaculate Heart of Mary
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -130,7 +99,7 @@ DESCRIPTION:Voluntary contributions\; contact grade-level lead.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:2026 Tax-Year Donation Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -144,7 +113,7 @@ DESCRIPTION:Gifts must be postmarked or received by church office.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit84d017-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -159,7 +128,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve50aa45-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Continuing God's Mission for Man at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T210000
@@ -173,7 +142,7 @@ DESCRIPTION:Video and discussion on work-family balance.\nSource: St. Gre
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fele7ef38-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Father's Team at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270108T060300
 DTEND;TZID=America/New_York:20270108T070300
@@ -187,7 +156,7 @@ DESCRIPTION:Also GA Conference Room B and SJF Nativity Room.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Ignatian Weekend Retreat
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -201,7 +170,7 @@ DESCRIPTION:Silent retreat through Jan 10 at Jesuit Spiritual Center\, Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-dead64924-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Auction Donations Due at Immaculate Heart of Mary
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -215,7 +184,7 @@ DESCRIPTION:For 2027 IHM Mardi Gras Gala.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
@@ -228,7 +197,7 @@ DESCRIPTION:60+ group\; free\, limited to 40\; parking $6.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-felc594c2-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Knights of Columbus Euchre Tournament at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T200000
@@ -243,7 +212,7 @@ DESCRIPTION:Doors 6:30 pm\; $15 entry\; RSVP Tom Geers.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fel9770c5-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Knights of Columbus Euchre Tournament at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270123T190000
 DTEND;TZID=America/New_York:20270123T200000
@@ -258,7 +227,7 @@ DESCRIPTION:Doors 6:30 pm\; $15 entry\; second night.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve5b1e2b-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:2027 IHM Mardi Gras Gala at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -273,11 +242,11 @@ DESCRIPTION:Proceeds fund IHM teacher and staff recognition bonuses.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-ado051bd7-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition of the Blessed Sacrament at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261229T060000
 DTEND;TZID=America/New_York:20261229T220000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Exposition\; Adoration Chapel open daily.\nSource: St. Gregor
@@ -288,11 +257,11 @@ DESCRIPTION:Exposition\; Adoration Chapel open daily.\nSource: St. Gregor
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-conbf9b17-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
@@ -303,11 +272,11 @@ DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-con8e7e89-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Immaculate Heart of Mary\, 7820 Beechmont Ave\, Cincinnati\, OH 
  45255
 DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
@@ -318,11 +287,11 @@ DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-fel49e0b9-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Faith Forward at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T203000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
 LOCATION:St. Matthew Room\, IHM Welcome Center\, Immaculate Heart of Mary
  \, 7820 Beechmont Ave\, Cincinnati\, OH 45255
 DESCRIPTION:Women's faith series\; contact Rosanne Thomas.\nSource: St. G

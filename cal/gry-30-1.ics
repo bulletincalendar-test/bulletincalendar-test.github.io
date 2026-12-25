@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart\, LaPorte (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart\, LaPorte (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,95 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-30-litb957ef-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 6
+ . https://irp.cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-lit6aec48-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of Homes Chalk Pickup
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Pick up blessed chalk Jan 2-3 weekend.\nNo time printed.\nSou
+ rce: Holy Family family bulletin\, Dec 27\, 2026\, page 6. https://irp.c
+ dn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-ado346353-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spend Time with Our Lord\; Meet Our Seminarians at Sacred Heart
+DTSTART;TZID=America/New_York:20270104T180900
+DTEND;TZID=America/New_York:20270104T190900
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, OH
+DESCRIPTION:Vocations event\; time as printed.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 20
+ 26\, page 6. https://irp.cdn-website.com/c10989a8/files/uploaded/1227241
+ -4.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-con2df4df-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20261229T071500
+DTEND;TZID=America/New_York:20261229T074500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, OH
+DESCRIPTION:Before 8 a.m. Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
+ site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-con96258c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20261231T071500
+DTEND;TZID=America/New_York:20261231T074500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, OH
+DESCRIPTION:Before 8 a.m. Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
+ site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-adobe0133-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart Church\, Sacred Heart\, Sacred Heart\, LaPorte\, OH
+DESCRIPTION:Before 8 a.m. Mass\; livestream.\nStart time worked out from 
+ the Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: Holy Family family bulletin\, Dec 27\, 2026\, page 2. https://ir
+ p.cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-fele9da09-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Fit Shepherds
+DTSTART;TZID=America/New_York:20261226T063000
+DTEND;TZID=America/New_York:20261226T073000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Men's fitness and prayer\; Boston Middle School track.\nSourc
+ e: Holy Family family bulletin\, Dec 27\, 2026\, page 10. https://irp.cd
+ n-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

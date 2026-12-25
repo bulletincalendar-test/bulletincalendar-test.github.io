@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Charles Borromeo (Bulletin to Calendar)
+X-WR-CALNAME:St. Charles Borromeo and St. Rose of Lima (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,143 +24,131 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-14-litba144c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
+UID:COV-14-litc377cf-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=37U9f37r
- gLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439PbJu35XpvWGbDkWbQ1gPI1K
- M4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYM
+ kS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-14-lit20057d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Rose of Lima\, Mayslick
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=37U9f37r
- gLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439PbJu35XpvWGbDkWbQ1gPI1K
- M4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check the bulletin before yo
- u go.
+UID:COV-14-lit4061cf-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Rose of Lima
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYM
+ kS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-14-lit030ec2-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
+UID:COV-14-lit169443-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=37U9f37r
- gLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439PbJu35XpvWGbDkWbQ1gPI1K
- M4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-14-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Rose of Lima\, Mayslick
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=37U9f37r
- gLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439PbJu35XpvWGbDkWbQ1gPI1K
- M4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Charles Borromeo and St. Rose of Lima family bullet
+ in\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download
+ .php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYM
+ kS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-con4b3a32-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T185000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Weekly confession.\nSource: St. Charles Borromeo family bulle
- tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
- d.php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439
- PbJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
+ St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHT
+ dNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9
+ SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-con041bbc-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Weekly confession.\nSource: St. Charles Borromeo family bulle
- tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
- d.php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439
- PbJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
+ St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHT
+ dNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9
+ SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-con5ab9a4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Rose of Lima
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T085000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Charles Borromeo and 
+ St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://bulle
+ tins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHqdkHT
+ dNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5oPX9
+ SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-14-conacfcae-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Rose of Lima
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T185000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
+DESCRIPTION:Page 2 lists Tue 5.30-6.45 pm.\nSource: St. Charles Borromeo 
+ and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 1. https://b
+ ulletins.discovermass.com/download.php?bulletin=GLOf2sKkvA6zI0Sy8a5EquHq
+ dkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV0Sie6u3D%2B5
+ oPX9SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-14-ado0ba17c-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Charles Borromeo
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration & Confessions at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T185000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Flemingsburg\, OH
-DESCRIPTION:Weekly adoration.\nSource: St. Charles Borromeo family bullet
- in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439P
- bJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check 
- the bulletin before you go.
+DESCRIPTION:Regular weekly adoration with confessions.\nSource: St. Charl
+ es Borromeo and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=GLOf2sKkvA6z
+ I0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV
+ 0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-14-con02ae09-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T085000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:St. Rose of Lima\, Mayslick
-DESCRIPTION:Weekly confession.\nSource: St. Charles Borromeo family bulle
- tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
- d.php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439
- PbJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-14-con2caf23-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261229T173000
-DTEND;TZID=America/New_York:20261229T185000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. Rose of Lima\, Mayslick
-DESCRIPTION:Weekly confession.\nSource: St. Charles Borromeo family bulle
- tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
- d.php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439
- PbJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-14-ado066216-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration
+UID:COV-14-ado64518b-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration & Confessions at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. Rose of Lima\, Mayslick
-DESCRIPTION:Weekly adoration.\nSource: St. Charles Borromeo family bullet
- in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=37U9f37rgLFIJYlBQpgnnJaOrhwKIfnwKRRihG04GHTeMITwerpEgi439P
- bJu35XpvWGbDkWbQ1gPI1KM4VgXtR8QADC4rKZyJvCKQ4wLWI%3D\nUnofficial. Check 
- the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Rose of Lima\, St. Rose of Lima\, Mays Lick\, OH
+DESCRIPTION:Regular weekly adoration with confessions.\nSource: St. Charl
+ es Borromeo and St. Rose of Lima family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=GLOf2sKkvA6z
+ I0Sy8a5EquHqdkHTdNDmB2r0HMw5os7ct7m1nEW9w6ZAYMkS6SCb1p45EbrwXu0lTht9zHhV
+ 0Sie6u3D%2B5oPX9SbWWkgQ1Y%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 END:VCALENDAR

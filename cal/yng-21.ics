@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Columba Cathedral Parish (Bulletin to Calendar)
+X-WR-CALNAME:St. Columba Cathedral Parish (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,166 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-21-lit0129f2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Columba\, St. Columba Cathedral\, St. Columba Cathedral\, Yo
+ ungstown\, OH
+DESCRIPTION:New Year's Eve vigil\, Mary Mother of God.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Columba Cathedral Parish fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://www.stcolumbacathedral.org
+ /_files/ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-lit3554da-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass at St. Edward
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Edward\, St. Edward\, Youngstown\, OH
+DESCRIPTION:New Year's Eve vigil\, Mary Mother of God.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Columba Cathedral Parish fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://www.stcolumbacathedral.org
+ /_files/ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-lit2cdbc6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Edward
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Edward\, St. Edward\, Youngstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Columba Cathedral Parish family bulle
+ tin\, Dec 27\, 2026\, page 2. https://www.stcolumbacathedral.org/_files/
+ ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-lit2b0fcc-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Columba\, St. Columba Cathedral\, St. Columba Cathedral\, Yo
+ ungstown\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Columba Cathedral Parish family bulle
+ tin\, Dec 27\, 2026\, page 2. https://www.stcolumbacathedral.org/_files/
+ ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-evea6614c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:300 Club Raffle at St. Columba Cathedral
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Columba Cathedral\, St. Columba Cathedral\, Youngstown\, OH
+DESCRIPTION:Starts Jan 3\; $25 to join\; weekly $50 drawing.\nNo time pri
+ nted.\nSource: St. Columba Cathedral Parish family bulletin\, Dec 27\, 2
+ 026\, page 5. https://www.stcolumbacathedral.org/_files/ugd/3fa2e3_45c63
+ 9daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-eve9f4a2a-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA: Eucharist 1\, Liturgy of the Word at St. Edward
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+LOCATION:St. Edward\, St. Edward\, Youngstown\, OH
+DESCRIPTION:Presenter Jim Merhaut.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Columba Cathedral Parish family bulletin\, Dec 27
+ \, 2026\, page 4. https://www.stcolumbacathedral.org/_files/ugd/3fa2e3_4
+ 5c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-eve24f5f3-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus January Meeting at St. Edward
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T190000
+LOCATION:St. Edward\, St. Edward\, Youngstown\, OH
+DESCRIPTION:Monthly meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Columba Cathedral Parish family bulletin\, Dec 27\, 202
+ 6\, page 6. https://www.stcolumbacathedral.org/_files/ugd/3fa2e3_45c639d
+ af4f4420284202072fd150c0f.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-eve921bc8-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Concert: Rashaan Allwood at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20270115T183000
+DTEND;TZID=America/New_York:20270115T193000
+LOCATION:St. Columba Cathedral\, 159 Rayen Ave.\, St. Columba Cathedral\,
+  St. Columba Cathedral\, Youngstown\, OH
+DESCRIPTION:Freewill donation\; from Canada.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Columba Cathedral Parish family bulleti
+ n\, Dec 27\, 2026\, page 7. https://www.stcolumbacathedral.org/_files/ug
+ d/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-evef3292b-20270219@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Concert: Abigail Haake at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20270219T183000
+DTEND;TZID=America/New_York:20270219T193000
+LOCATION:St. Columba Cathedral\, 159 Rayen Ave.\, St. Columba Cathedral\,
+  St. Columba Cathedral\, Youngstown\, OH
+DESCRIPTION:Freewill donation.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Columba Cathedral Parish family bulletin\, Dec 27\, 2
+ 026\, page 7. https://www.stcolumbacathedral.org/_files/ugd/3fa2e3_45c63
+ 9daf4f4420284202072fd150c0f.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-con973f6f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20261229T130000
+DTEND;TZID=America/New_York:20261229T133000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+LOCATION:St. Columba\, St. Columba Cathedral\, St. Columba Cathedral\, Yo
+ ungstown\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Columba Cathedral Parish fami
+ ly bulletin\, Dec 27\, 2026\, page 5. https://www.stcolumbacathedral.org
+ /_files/ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-con430dfc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Columba Cathedral
+DTSTART;TZID=America/New_York:20261226T091500
+DTEND;TZID=America/New_York:20261226T094500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Columba\, St. Columba Cathedral\, St. Columba Cathedral\, Yo
+ ungstown\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Columba Cathedral Parish fami
+ ly bulletin\, Dec 27\, 2026\, page 5. https://www.stcolumbacathedral.org
+ /_files/ugd/3fa2e3_45c639daf4f4420284202072fd150c0f.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-21-conc763df-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Edward
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+LOCATION:St. Edward\, St. Edward\, Youngstown\, OH
+DESCRIPTION:Before 8:30 am Mass each Saturday.\nNo time printed.\nSource:
+  St. Columba Cathedral Parish family bulletin\, Dec 27\, 2026\, page 5. 
+ https://www.stcolumbacathedral.org/_files/ugd/3fa2e3_45c639daf4f44202842
+ 02072fd150c0f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Margaret of Cortona (Bulletin to Calendar)
+X-WR-CALNAME:St. Margaret of Cortona (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,203 +24,247 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-48-lit710a1e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Mass at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
- H
-DESCRIPTION:Christmas Eve Holy Day of Obligation Mass.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family bu
- lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-48-eve748f8d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Singing of Carols
-DTSTART;TZID=America/New_York:20261224T213000
-DTEND;TZID=America/New_York:20261224T223000
-LOCATION:St. Margaret of Cortona Family of Parishes
-DESCRIPTION:Carols precede the 10:00 p.m. Christmas Eve Mass.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Margaret of Cortona fa
- mily bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/2632
- 8/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-48-lit1eb4bf-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Evening Mass at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
- H
-DESCRIPTION:Christmas Eve Holy Day of Obligation Mass.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family bu
- lletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-48-lit583638-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
- H
-DESCRIPTION:Only Christmas Day Mass this parish.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Margaret of Cortona family bulletin
- \, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bulletins/2
- 0261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-48-lit64d7b3-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Margaret of Cortona
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Margaret of Corto
+ na
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
  H
-DESCRIPTION:Holy Day of Obligation\; no 9:00 a.m. Mass.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family b
- ulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; no 9:00 a.m. Mass Dec 31 or Jan 1.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Margaret of Cortona f
+ amily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/263
+ 28/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-48-litd99ab4-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Margaret of Cortona
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Margaret of Corto
+ na
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
  H
-DESCRIPTION:Holy Day of Obligation\; no 9:00 a.m. Mass.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family b
- ulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; intention Knights of Columbus and families.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Margaret of 
+ Cortona family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholi
+ c.com/26328/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-48-evef03c83-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Baptismal Preparation Class at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20270118T190000
-DTEND;TZID=America/New_York:20270118T200000
-LOCATION:Parish Office\, St. Margaret of Cortona\, St. Margaret of Corton
- a\, Columbus\, OH
-DESCRIPTION:Register by calling 614-279-1690.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Margaret of Cortona family bulletin\, 
- Dec 20\, 2026\, page 1. https://files.ecatholic.com/26328/bulletins/2026
- 1220.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-48-fele56dbb-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee & Donuts at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Kulp Hall\, St. Margaret of Cortona\, St. Margaret of Cortona\, 
+ Columbus\, OH
+DESCRIPTION:After 8:30 and 10:30 a.m. Masses\; sponsored by Racanelli Fam
+ ily.\nStart time worked out from the Mass time printed.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family 
+ bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/26328/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-48-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Catholic Man of the Year Nominations Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Online at Catholicmensministry.com/cmlc
-DESCRIPTION:Diocesan nominations close\; full instructions required.\nNo 
- time printed.\nSource: St. Margaret of Cortona family bulletin\, Dec 20\
- , 2026\, page 5. https://files.ecatholic.com/26328/bulletins/20261220.pd
- f\nUnofficial. Check the bulletin before you go.
+UID:COL-48-fel7708d8-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young at Heart Lunch
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T130000
+LOCATION:The Olympic Diner\, 5454 Roberts Road\, Hilliard
+DESCRIPTION:Open to anyone over 55.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Margaret of Cortona family bulletin\, Dec 27\, 2
+ 026\, page 2. https://files.ecatholic.com/26328/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-eveb14c6d-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T193000
+LOCATION:Kulp Hall\, St. Margaret of Cortona\, St. Margaret of Cortona\, 
+ Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ argaret of Cortona family bulletin\, Dec 27\, 2026\, page 3. https://fil
+ es.ecatholic.com/26328/bulletins/20261227.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-eve41910f-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mandatory Meeting for All Servers at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
+ umbus\, OH
+DESCRIPTION:Mandatory\; attend Jan 6 or Jan 14.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Margaret of Cortona family bulletin\
+ , Dec 27\, 2026\, page 2. https://files.ecatholic.com/26328/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass with Relic Veneration
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relics of St. Andre Bessette\; mariasteinshrine.org.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Margaret of Cortona
+  family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/2
+ 6328/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-evea57ef1-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Training for Lectors\, Ushers and Eucharistic Ministers at St. Ma
+ rgaret of Cortona
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:About half an hour\; attend Jan 7 or Jan 13.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family 
+ bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/26328/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-evec82bb0-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Training for Lectors\, Ushers and Eucharistic Ministers at St. Ma
+ rgaret of Cortona
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:About half an hour\; attend Jan 7 or Jan 13.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family 
+ bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/26328/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-eve0d5bd3-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mandatory Meeting for All Servers at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
+ umbus\, OH
+DESCRIPTION:Mandatory\; attend Jan 6 or Jan 14.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Margaret of Cortona family bulletin\
+ , Dec 27\, 2026\, page 2. https://files.ecatholic.com/26328/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-48-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Catholic Man of the Year Luncheon
+DTSTAMP:20261225T022040Z
+SUMMARY:2027 Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 LOCATION:Columbus St. Patrick Church\, 280 N. Grant Avenue
-DESCRIPTION:Bishop Fernandes awards 2027 Catholic Man of the Year.\nNo ti
- me printed.\nSource: St. Margaret of Cortona family bulletin\, Dec 20\, 
- 2026\, page 5. https://files.ecatholic.com/26328/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
+ ce: St. Margaret of Cortona family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://files.ecatholic.com/26328/bulletins/20261227.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-48-adod8a60c-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261231T093000
-DTEND;TZID=America/New_York:20261231T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261224T093000
-LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
- umbus\, OH
-DESCRIPTION:Not held Thursday\, December 24.\nSource: St. Margaret of Cor
- tona family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.c
- om/26328/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
+UID:COL-48-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T170000
+LOCATION:Ohio State Fairgrounds
+DESCRIPTION:Breakfast and lunch included\; scholarships available.\nSourc
+ e: St. Margaret of Cortona family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://files.ecatholic.com/26328/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-48-con13670b-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Sacrament of Reconciliation at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261231T093000
-DTEND;TZID=America/New_York:20261231T100000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261224T093000
-LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
- umbus\, OH
-DESCRIPTION:Not held Thursday\, December 24.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: St. Margaret of Cortona family bulletin
- \, Dec 20\, 2026\, page 1. https://files.ecatholic.com/26328/bulletins/2
- 0261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-48-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Nominations Deadline: 2027 Catholic Man of the Year
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Catholicmensministry.com/cmlc
+DESCRIPTION:Online nomination form\; accepted through Dec 31.\nNo time pr
+ inted.\nSource: St. Margaret of Cortona family bulletin\, Dec 27\, 2026\
+ , page 3. https://files.ecatholic.com/26328/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-adod8a60c-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration of the Blessed Sacrament at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T120000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261231T093000
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:No adoration Dec 31.\nSource: St. Margaret of Cortona family 
+ bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/26328/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-con13670b-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation (Confessions) at St. Margaret of Cort
+ ona
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T100000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261231T093000
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:No confessions Dec 31.\nEnd time not printed\, so it is set t
+ o 30 minutes.\nSource: St. Margaret of Cortona family bulletin\, Dec 27\
+ , 2026\, page 1. https://files.ecatholic.com/26328/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-48-conf489ce-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Sacrament of Reconciliation at St. Margaret of Cortona
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation (Confessions) at St. Margaret of Cort
+ ona
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
- umbus\, OH
-DESCRIPTION:Or by appointment via Parish Office.\nSource: St. Margaret of
-  Cortona family bulletin\, Dec 20\, 2026\, page 1. https://files.ecathol
- ic.com/26328/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-48-eved54e2e-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Choir Practice at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Church\, St. Margaret of Cortona\, St. Margaret of Cortona\, Col
- umbus\, OH
-DESCRIPTION:All voices welcome\; no experience necessary.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family
-  bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bu
- lletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-48-deabda43f-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Update Deadline at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20261229T120000
-DTEND;TZID=America/New_York:20261229T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:Parish Office\, St. Margaret of Cortona\, St. Margaret of Corton
- a\, Columbus\, OH
-DESCRIPTION:Submit bulletin updates by noon Tuesdays.\nSource: St. Margar
- et of Cortona family bulletin\, Dec 20\, 2026\, page 1. https://files.ec
- atholic.com/26328/bulletins/20261220.pdf\nUnofficial. Check the bulletin
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:Also by appointment\; call Parish Office.\nSource: St. Margar
+ et of Cortona family bulletin\, Dec 27\, 2026\, page 1. https://files.ec
+ atholic.com/26328/bulletins/20261227.pdf\nUnofficial. Check the bulletin
   before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-48-fel1eb5ed-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Men's Club Meeting at St. Margaret of Cortona
-DTSTART;TZID=America/New_York:20270119T190000
-DTEND;TZID=America/New_York:20270119T200000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323T045959Z
-LOCATION:Kulp Hall\, St. Margaret of Cortona\, St. Margaret of Cortona\, 
- Columbus\, OH
-DESCRIPTION:All men invited\; Faith\, Fellowship and fun.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Margaret of Cortona family
-  bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/26328/bu
- lletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-48-eve2d9b23-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptismal Preparation Class at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
+LOCATION:Parish Office\, St. Margaret of Cortona\, St. Margaret of Corton
+ a\, Columbus\, OH
+DESCRIPTION:Jan\, Mar\, May\, Jul\, Sep\, Nov\; register 614-279-1690.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Margaret of C
+ ortona family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic
+ .com/26328/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-48-deabda43f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Deadline for Bulletin Updates at St. Margaret of Cortona
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T121500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Margaret of Cortona\, St. Margaret of Cortona\, Columbus\, O
+ H
+DESCRIPTION:Parish Office deadline.\nSource: St. Margaret of Cortona fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/26328/
+ bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

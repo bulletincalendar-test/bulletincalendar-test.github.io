@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Francis de Sales (Bulletin to Calendar)
+X-WR-CALNAME:St. Francis de Sales (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,164 +24,228 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-24-lita07151-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass of Christmas at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Christmas Vigil Mass.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 20\, 2026\,
-  page 1. https://stfrancis-wv.org/download/bulletin-december-20-2026/?wp
- dmdl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-24-litac47f2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Choir Begins at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261224T231500
-DTEND;TZID=America/New_York:20261225T001500
-LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Before Midnight Mass.\nStart time worked out from the Mass ti
- me printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
-  Francis de Sales family bulletin\, Dec 20\, 2026\, page 1. https://stfr
- ancis-wv.org/download/bulletin-december-20-2026/?wpdmdl=15369&refresh=6b
- 29ab43cc4d71797892931\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-24-lit5cf8ad-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Christmas Midnight Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 20\, 202
- 6\, page 1. https://stfrancis-wv.org/download/bulletin-december-20-2026/
- ?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:Intention: Irish McCauley.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2
+ 026\, page 2. https://stfrancis-wv.org/download/bulletin-december-25-202
+ 6/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-lit067336-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Day at St. Francis de Sales
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Francis de Sales family bulletin\, Dec 20\, 2026\, p
- age 1. https://stfrancis-wv.org/download/bulletin-december-20-2026/?wpdm
- dl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check the bulletin
-  before you go.
+DESCRIPTION:Intention: Oscar Vecellio.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2
+ 026\, page 2. https://stfrancis-wv.org/download/bulletin-december-25-202
+ 6/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-litfb48eb-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Misa en Español at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261225T133000
-DTEND;TZID=America/New_York:20261225T143000
+UID:WHC-24-litc5429e-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Communion Service at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Spanish Mass on Christmas Day.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 20
- \, 2026\, page 2. https://stfrancis-wv.org/download/bulletin-december-20
- -2026/?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check t
- he bulletin before you go.
+DESCRIPTION:Holy Innocents\, Martyrs.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 20
+ 26\, page 2. https://stfrancis-wv.org/download/bulletin-december-25-2026
+ /?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-fel91195b-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Decorate for Christmas Around the Globe at St. Francis de Sales
+UID:WHC-24-lit796245-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Communion Service at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261229T083000
+DTEND;TZID=America/New_York:20261229T093000
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:St. Thomas Becket.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://stfrancis-wv.org/download/bulletin-december-25-2026/?wpdmd
+ l=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-lit795c49-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Communion Service at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T093000
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
+ cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
+ c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-lit029b3f-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Evening Prayer/Benediction at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T174500
+DTEND;TZID=America/New_York:20261230T184500
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
+ cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
+ c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-lit59e34c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass (Vigil of Solemnity of Mary) at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:Intention of Deacon Jay & Sherylann Ziolkowski.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Francis de Sales family 
+ bulletin\, Dec 27\, 2026\, page 2. https://stfrancis-wv.org/download/bul
+ letin-december-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-litff866b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Francis de Sales
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:Intention: Carmen Torres (anniv) & Petra Castillo.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Francis de Sales fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://stfrancis-wv.org/download/
+ bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-eve746698-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies Decorate for Christmas Around the Globe at St. Francis de 
+ Sales
 DTSTART;TZID=America/New_York:20270102T130000
 DTEND;TZID=America/New_York:20270102T140000
 LOCATION:Parish Center\, St. Francis de Sales\, St. Francis de Sales\, Be
  ckley\, OH
-DESCRIPTION:Ladies help decorate.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Francis de Sales family bulletin\, Dec 20\, 2026\,
-  page 2. https://stfrancis-wv.org/download/bulletin-december-20-2026/?wp
- dmdl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check the bullet
- in before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
+ cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
+ c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-eve5ec1ee-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Food for Families at St. Francis de Sales
+DTSTAMP:20261225T022040Z
+SUMMARY:Food for Families (Jan 2-3) at St. Francis de Sales
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
-DESCRIPTION:Knights of Columbus\; benefits Helping Hands\; also Jan. 3.\n
- No time printed.\nSource: St. Francis de Sales family bulletin\, Dec 20\
- , 2026\, page 2. https://stfrancis-wv.org/download/bulletin-december-20-
- 2026/?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Benefit of Helping Hands.\nNo time printed.\nSource: St. Fran
+ cis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfrancis
+ -wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2dc38
+ 15f26b1798161281\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-fela36c23-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:WHC-24-eve887c29-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Around the Globe at St. Francis de Sales
-DTSTART;TZID=America/New_York:20270103T120000
-DTEND;TZID=America/New_York:20270103T130000
-LOCATION:Parish Center\, St. Francis de Sales\, St. Francis de Sales\, Be
- ckley\, OH
-DESCRIPTION:Held after 11:00 a.m. Mass\; heritage food.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Francis de Sales family bull
- etin\, Dec 20\, 2026\, page 2. https://stfrancis-wv.org/download/bulleti
- n-december-20-2026/?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nUnoffi
- cial. Check the bulletin before you go.
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:Heritage food\; contact Sr. Pat to volunteer.\nNo time printe
+ d.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, page 
+ 2. https://stfrancis-wv.org/download/bulletin-december-25-2026/?wpdmdl=1
+ 5370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-24-fel46bd0a-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Feast of St. Francis de Sales Dinner at St. Francis de Sales
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-LOCATION:KofC/Parish Center\, St. Francis de Sales\, St. Francis de Sales
- \, Beckley\, OH
-DESCRIPTION:Dinner after 11:00 a.m. Mass.\nNo time printed.\nSource: St. 
- Francis de Sales family bulletin\, Dec 20\, 2026\, page 2. https://stfra
- ncis-wv.org/download/bulletin-december-20-2026/?wpdmdl=15369&refresh=6b2
- 9ab43cc4d71797892931\nUnofficial. Check the bulletin before you go.
+UID:WHC-24-felebc008-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ageless Wonders Pizza Party at St. Francis de Sales
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+LOCATION:De Sales Hall\, St. Francis de Sales\, St. Francis de Sales\, Be
+ ckley\, OH
+DESCRIPTION:$8 dinner\; bingo after\; age 55+.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Francis de Sales family bulletin\, De
+ c 27\, 2026\, page 2. https://stfrancis-wv.org/download/bulletin-decembe
+ r-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-con110e30-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Reconciliation Room in Church\, St. Francis de Sales\, St. Franc
  is de Sales\, Beckley\, OH
-DESCRIPTION:Regular Saturday confession.\nSource: St. Francis de Sales fa
- mily bulletin\, Dec 20\, 2026\, page 1. https://stfrancis-wv.org/downloa
- d/bulletin-december-20-2026/?wpdmdl=15369&refresh=6b29ab43cc4d7179789293
- 1\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Also by appointment.\nSource: St. Francis de Sales family bul
+ letin\, Dec 27\, 2026\, page 1. https://stfrancis-wv.org/download/bullet
+ in-december-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-cond91dbb-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Reconciliation Room in Church\, St. Francis de Sales\, St. Franc
  is de Sales\, Beckley\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Francis de Sales family bulle
- tin\, Dec 20\, 2026\, page 1. https://stfrancis-wv.org/download/bulletin
- -december-20-2026/?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nUnoffic
+ tin\, Dec 27\, 2026\, page 1. https://stfrancis-wv.org/download/bulletin
+ -december-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b1798161281\nUnoffic
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-24-ado866d0b-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Beckley\,
-  OH
-DESCRIPTION:Benediction at 6:00 p.m.\nSource: St. Francis de Sales family
-  bulletin\, Dec 20\, 2026\, page 1. https://stfrancis-wv.org/download/bu
- lletin-december-20-2026/?wpdmdl=15369&refresh=6b29ab43cc4d71797892931\nU
- nofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:Ends with Benediction at 6:00 p.m.\nSource: St. Francis de Sa
+ les family bulletin\, Dec 27\, 2026\, page 1. https://stfrancis-wv.org/d
+ ownload/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2dc3815f26b179
+ 8161281\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-fel00d41c-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Seniors Exercise at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270324T045959Z
+LOCATION:De Sales Hall\, St. Francis de Sales\, St. Francis de Sales\, Be
+ ckley\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis de Sales family bulletin\, Dec 27\, 2026\, page 2. https://stfran
+ cis-wv.org/download/bulletin-december-25-2026/?wpdmdl=15370&refresh=6b2d
+ c3815f26b1798161281\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-24-you1d85c7-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Christian Formation K-12 at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Beckley\, OH
+DESCRIPTION:No CF classes this Sunday.\nListed on this weekday in more th
+ an one week\, so shown weekly.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, p
+ age 2. https://stfrancis-wv.org/download/bulletin-december-25-2026/?wpdm
+ dl=15370&refresh=6b2dc3815f26b1798161281\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 END:VCALENDAR

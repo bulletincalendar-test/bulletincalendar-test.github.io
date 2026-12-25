@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Martin de Porres (Bulletin to Calendar)
+X-WR-CALNAME:St. Martin de Porres (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,66 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-66-eve39e3b7-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul at St. Martin de Porres
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T133000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Monday\; no St. Vincent de Paul Society Dec 30.\nSource: St. 
+ Martin de Porres family bulletin\, Dec 27\, 2026\, page 4. https://www.s
+ aintmartindeporres.com/bulletins/2026-12-27\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-evec378e1-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul at St. Martin de Porres
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T133000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Tuesday session.\nSource: St. Martin de Porres family bulleti
+ n\, Dec 27\, 2026\, page 4. https://www.saintmartindeporres.com/bulletin
+ s/2026-12-27\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-litbd9a2a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Martin de Porres
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:Solemnity of Mary\, Holy Day of Obligation.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Martin de Porres family bull
+ etin\, Dec 27\, 2026\, page 2. https://www.saintmartindeporres.com/bulle
+ tins/2026-12-27\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-evecc825e-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Recitation of the Rosary at St. Martin de Porres
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:Conference Room\, St. Martin de Porres\, St. Martin de Porres\, 
+ Toledo\, OH
+DESCRIPTION:Before 10:30 am Mass\; every Sunday in January.\nNo time prin
+ ted.\nSource: St. Martin de Porres family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://www.saintmartindeporres.com/bulletins/2026-12-27\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-66-con7408ad-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Martin de Porres
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270323
+LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
+DESCRIPTION:15 minutes before Mass.\nNo time printed.\nSource: St. Martin
+  de Porres family bulletin\, Dec 27\, 2026\, page 1. https://www.saintma
+ rtindeporres.com/bulletins/2026-12-27\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
 END:VCALENDAR

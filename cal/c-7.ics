@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Maximilian Kolbe (Bulletin to Calendar)
+X-WR-CALNAME:St. Maximilian Kolbe (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,44 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:C-7-litc0e837-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass at St. Maximilian Kolbe
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Maximilian Kolbe\, 5720 Hamilton Mason Rd\, Liberty Township
+ \, OH 45011
+DESCRIPTION:Midnight Mass\; no clock time printed\; incense used.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Maximilian Kolbe f
+ amily bulletin\, Dec 27\, 2026\, page 18. https://www.saint-max.org/s/Na
+ tivity-20261225-WA-St-Max-ndn8.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-7-lite450af-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Maximilian Kolbe
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Maximilian Kolbe\, 5720 Hamilton Mason Rd\, Liberty Township
+ \, OH 45011
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Maximilian Kolbe family bulletin\, Dec 27\, 2026\, p
+ age 19. https://www.saint-max.org/s/Nativity-20261225-WA-St-Max-ndn8.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-7-lit13e3c1-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Maximilian Kolbe
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Maximilian Kolbe\, 5720 Hamilton Mason Rd\, Liberty Township
+ \, OH 45011
+DESCRIPTION:Christmas Day Mass\; incense used.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Maximilian Kolbe family bulletin\, De
+ c 27\, 2026\, page 19. https://www.saint-max.org/s/Nativity-20261225-WA-
+ St-Max-ndn8.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

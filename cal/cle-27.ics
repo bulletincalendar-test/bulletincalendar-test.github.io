@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Nativity of Blessed Virgin Mary\, Lorain (Bulletin to Calend
- ar)
+X-WR-CALNAME:Nativity of Blessed Virgin Mary\, Lorain (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,55 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-27-you39a2e1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Musical Prelude to 4:00 Pm Mass at Nativity of Blessed Virgin Mar
- y
-DTSTART;TZID=America/New_York:20261224T154000
-DTEND;TZID=America/New_York:20261224T164000
-LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
- y\, Lorain\, OH
-DESCRIPTION:Children and youth of the parish perform.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: Nativity of Blessed Virgin Mary\, 
- Lorain family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.disco
- vermass.com/download.php?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895ZYy%
- 2BmymhxJpzg6Hhx0G4rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5IoFY0e
- xBPxgCU%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-27-lit6bc7fd-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Nativity of Blessed Virgin Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
- y\, Lorain\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Nativity of Blessed Virgin Mary\, Lorain family bulletin
- \, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.p
- hp?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895ZYy%2BmymhxJpzg6Hhx0G4rIEE
- Zk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5IoFY0exBPxgCU%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-27-evef3990b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Choral Prelude to Midnight Mass at Nativity of Blessed Virgin Mar
- y
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
- y\, Lorain\, OH
-DESCRIPTION:Eastern European carols and Handel's Messiah.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Nativity of Blessed Virgin Mar
- y\, Lorain family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.d
- iscovermass.com/download.php?bulletin=Beh9liUOgojmnyvB5vNzXIfr7%2FTRG895
- ZYy%2BmymhxJpzg6Hhx0G4rIEEZk5r3m%2FqHl%2Fi5wgz3lzxpeu9DAgcKpQqEyTP%2B5Io
- FY0exBPxgCU%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-27-litfd2579-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -88,7 +40,7 @@ DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-eve3362af-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Musical Prelude to 10:30 Am Mass at Nativity of Blessed Virgin Ma
  ry
 DTSTART;TZID=America/New_York:20261225T101500
@@ -104,7 +56,7 @@ DESCRIPTION:Eastern European carols.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-litea9bdd-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -119,7 +71,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-eve765203-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pre-Baptism Class
 DTSTART;TZID=America/New_York:20270117T140000
 DTEND;TZID=America/New_York:20270117T150000
@@ -133,11 +85,11 @@ DESCRIPTION:Required by the Diocese.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-conbbccf9-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Penance at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
  y\, Lorain\, OH
 DESCRIPTION:Or call office for an appointment.\nSource: Nativity of Bless
@@ -149,11 +101,11 @@ DESCRIPTION:Or call office for an appointment.\nSource: Nativity of Bless
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-adob9b1ff-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Holy Hour at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Nativity of Blessed Virgin Mary\, Nativity of Blessed Virgin Mar
  y\, Lorain\, OH
 DESCRIPTION:Every Saturday.\nSource: Nativity of Blessed Virgin Mary\, Lo
@@ -164,11 +116,11 @@ DESCRIPTION:Every Saturday.\nSource: Nativity of Blessed Virgin Mary\, Lo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-fel6bd5d3-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Prayer Group at Nativity of Blessed Virgin Mary
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
 LOCATION:Church\, Nativity of Blessed Virgin Mary\, Nativity of Blessed V
  irgin Mary\, Lorain\, OH
 DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
@@ -180,11 +132,11 @@ DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-you7527ef-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Forming Faith Religion Classes Grades 1-8
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Peter Parish
 DESCRIPTION:Religion classes for grades 1-8.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: Nativity of Blessed Virgin Mary\, Lorain fa
@@ -195,11 +147,11 @@ DESCRIPTION:Religion classes for grades 1-8.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-27-eved1fbc0-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:OCIA Classes
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Peter Parish
 DESCRIPTION:Catholic instruction for adults.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: Nativity of Blessed Virgin Mary\, Lorain fa

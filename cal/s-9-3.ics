@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Hyde Park (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Hyde Park (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-9-lit4b6e75-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-litf819eb-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-9-lit451c0b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
- ide Catholics family bulletin\, Dec 13\, 2026\, page 4. https://files.ec
- atholic.com/12344/bulletins/20261213.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-9-lit54a035-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -73,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Easts
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-lit12cb8d-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -85,7 +49,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-lit022ca4-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Vigil Mass and New Year's Eve Celebration at
   St. Mary
 DTSTART;TZID=America/New_York:20261231T220000
@@ -98,7 +62,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-eve3cad99-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Home Blessing Kits at St. Mary
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -110,7 +74,7 @@ DESCRIPTION:Handed out at all Masses Jan 2-3.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-eve63d056-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Mary School Open House at St. Mary
 DTSTART;TZID=America/New_York:20270131T113000
 DTEND;TZID=America/New_York:20270131T123000
@@ -123,11 +87,11 @@ DESCRIPTION:Following the 10:30 a.m. Mass.\nStart time worked out from th
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-ado67c081-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Hour at St. Mary
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
 DESCRIPTION:Source: Eastside Catholics family bulletin\, Dec 13\, 2026\, 
  page 2. https://files.ecatholic.com/12344/bulletins/20261213.pdf\nUnoffi
@@ -135,11 +99,11 @@ DESCRIPTION:Source: Eastside Catholics family bulletin\, Dec 13\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-9-con0e3a5b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mary\, 2853 Erie Ave\, Cincinnati\, OH 45208
 DESCRIPTION:One hour before Mass until 30 minutes before.\nSource: Eastsi
  de Catholics family bulletin\, Dec 13\, 2026\, page 2. https://files.eca

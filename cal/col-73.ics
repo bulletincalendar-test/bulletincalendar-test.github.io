@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Catharine (Bulletin to Calendar)
+X-WR-CALNAME:St. Catharine (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,257 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-73-lit83cb11-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass for the Solemnity of Mary at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Holy day vigil Mass for Solemnity of Mary.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Catharine family bulletin\, D
+ ec 27\, 2026\, page 3. https://stcatharine.nucleus.church/download/5de97
+ 260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-liteae127-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass John E. Prunte at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Catharine family bulletin\, 
+ Dec 27\, 2026\, page 3. https://stcatharine.nucleus.church/download/5de9
+ 7260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-lit0e6ffe-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass: Solemnity of Mary at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Catharine family bulletin\, 
+ Dec 27\, 2026\, page 3. https://stcatharine.nucleus.church/download/5de9
+ 7260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-fel8442e3-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Light Social and Night Prayer
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:St. Catharine Family of Parishes
+DESCRIPTION:Sisters invite all to social and night prayer.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Catharine family bulletin
+ \, Dec 27\, 2026\, page 8. https://stcatharine.nucleus.church/download/5
+ de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-con95f29c-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessional Closed at St. Catharine of Siena
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Confessional closed Saturday\, January 2.\nNo time printed.\n
+ Source: St. Catharine family bulletin\, Dec 27\, 2026\, page 3. https://
+ stcatharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa629a0
+ 1ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-adoe76839-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration Chapel Closed at St. Catharine of Siena
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Adoration Chapel closed Saturday\, January 2.\nNo time printe
+ d.\nSource: St. Catharine family bulletin\, Dec 27\, 2026\, page 3. http
+ s://stcatharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa6
+ 29a01ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-eve7aa3f8-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Drive at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:Parish Ministry Center\, 470 S. Gould Rd.\, St. Catharine of Sie
+ na\, St. Catharine of Siena\, Columbus (Bexley)\, OH
+DESCRIPTION:American Red Cross\; schedule appointment online.\nSource: St
+ . Catharine family bulletin\, Dec 27\, 2026\, page 9. https://stcatharin
+ e.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-fel360a21-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Christina Ann Allwein Catholic Retreat Fund Dinner at St. Cat
+ harine of Siena
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T190000
+LOCATION:500 S Gould Rd\, St. Catharine of Siena\, St. Catharine of Siena
+ \, Columbus (Bexley)\, OH
+DESCRIPTION:Food\, reflection\; reservations at stcatharine.com/allwein-d
+ inner.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cath
+ arine family bulletin\, Dec 27\, 2026\, page 9. https://stcatharine.nucl
+ eus.church/download/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Columbus Catholic Women's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Catharine Family of Parishes
+DESCRIPTION:Register at columbuscatholicwomen.com.\nNo time printed.\nSou
+ rce: St. Catharine family bulletin\, Dec 27\, 2026\, page 10. https://st
+ catharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa629a01c
+ e1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-ado68ee46-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration Chapel at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T070000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Sign up for a visit online\; Runs past midnight\, until 00:00
+  the next day.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ St. Catharine family bulletin\, Dec 27\, 2026\, page 3. https://stcathar
+ ine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-ado3a34dd-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration Chapel at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261226T060000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270102T060000
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Saturday hours\; closed Jan 2.\nSource: St. Catharine family 
+ bulletin\, Dec 27\, 2026\, page 3. https://stcatharine.nucleus.church/do
+ wnload/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-con2c6d9a-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Also by appointment: info@stcatharine.com.\nEnd time not prin
+ ted\, so it is set to 30 minutes.\nSource: St. Catharine family bulletin
+ \, Dec 27\, 2026\, page 3. https://stcatharine.nucleus.church/download/5
+ de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-con9ecc82-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270102T090000
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Closed Jan 2\; by appointment at info@stcatharine.com.\nEnd t
+ ime not printed\, so it is set to 30 minutes.\nSource: St. Catharine fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://stcatharine.nucleus.churc
+ h/download/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-adoa589ce-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Respect Life Holy Hour at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261230T160000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Weekly holy hour.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Catharine family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://stcatharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37a
+ a629a01ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-lit5967bd-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chaplet of Divine Mercy at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261225T150000
+DTEND;TZID=America/New_York:20261225T160000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Weekly devotion.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Catharine family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://stcatharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa
+ 629a01ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-ado968ec7-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Holy Hour at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Weekly children's holy hour.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Catharine family bulletin\, Dec 27\, 2026\,
+  page 3. https://stcatharine.nucleus.church/download/5de97260fcdcbc99588
+ 0105dc5c37aa629a01ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-ado4236de-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:ADORE Night at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
+ na\, Columbus (Bexley)\, OH
+DESCRIPTION:Candle-lit adoration with confession\, praise\, prayers.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Catharine famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://stcatharine.nucleus.church/
+ download/5de97260fcdcbc995880105dc5c37aa629a01ce1.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-73-eve2e3818-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Infant Baptism Prep at St. Catharine of Siena
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
+ ey)\, OH
+DESCRIPTION:Two sessions after 8:30 am Mass each month.\nNo time printed.
+ \nSource: St. Catharine family bulletin\, Dec 27\, 2026\, page 3. https:
+ //stcatharine.nucleus.church/download/5de97260fcdcbc995880105dc5c37aa629
+ a01ce1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

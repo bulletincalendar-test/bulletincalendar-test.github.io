@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Riverview Catholics (Bulletin to Calendar)
+X-WR-CALNAME:Riverview Catholics (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-8-litf83d0e-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Vigil Mass at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -40,7 +40,7 @@ DESCRIPTION:Vigil for Solemnity of Mary\, Mother of God.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-lit4e88fe-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20270101T081500
 DTEND;TZID=America/New_York:20270101T091500
@@ -55,7 +55,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-lit671a64-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass at St. Stephen
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -69,7 +69,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-litc62009-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass at St. Rose
 DTSTART;TZID=America/New_York:20270101T121000
 DTEND;TZID=America/New_York:20270101T131000
@@ -83,7 +83,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-lit5d7687-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -97,7 +97,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eve4ce1d4-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Millions of Monicas at St. Stephen
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
@@ -111,7 +111,7 @@ DESCRIPTION:Guided prayer and Rosary for children in need.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evea5d242-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Chaplet of Divine Mercy at St. Rose
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -124,7 +124,7 @@ DESCRIPTION:Following 12:10 Mass.\nNo time printed.\nSource: Riverview Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-you06b656-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Young Adult Rave with DJ Oatmeal
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T193000
@@ -138,7 +138,7 @@ DESCRIPTION:Young adults event.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evebf0b52-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pizza & Men's/Women's Breakouts
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -152,7 +152,7 @@ DESCRIPTION:Listed with Exodus 90.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-fel57ed60-20270213@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee\, Donuts & Valentine's Day Service
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T100000
@@ -166,7 +166,7 @@ DESCRIPTION:Listed with Knights of Columbus.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -179,11 +179,11 @@ DESCRIPTION:Armor Up\; Lawrenceburg Event Center.\nSource: Riverview Cath
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-ado27acc6-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
 DESCRIPTION:Monday adoration.\nEnd time not printed\, so it is set to 1 h
  our.\nSource: Riverview Catholics family bulletin\, Dec 27\, 2026\, page
@@ -194,11 +194,11 @@ DESCRIPTION:Monday adoration.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-confb7910-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
 DESCRIPTION:Monday confession.\nSource: Riverview Catholics family bullet
  in\, Dec 27\, 2026\, page 10. https://bulletins.discovermass.com/downloa
@@ -207,12 +207,12 @@ DESCRIPTION:Monday confession.\nSource: Riverview Catholics family bullet
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-adof668d2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-8-adof668d2-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Rose
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
 DESCRIPTION:Tuesday through Thursday adoration.\nEnd time not printed\, s
  o it is set to 1 hour.\nSource: Riverview Catholics family bulletin\, De
@@ -222,12 +222,12 @@ DESCRIPTION:Tuesday through Thursday adoration.\nEnd time not printed\, s
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-8-con1e0890-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-8-con1e0890-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Rose
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Rose\, 2501 Riverside Dr\, Cincinnati\, OH 45202
 DESCRIPTION:Tuesday through Thursday confession.\nSource: Riverview Catho
  lics family bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discov
@@ -237,11 +237,11 @@ DESCRIPTION:Tuesday through Thursday confession.\nSource: Riverview Catho
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-ado27a004-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Our Lord Christ the King\, 3223 Linwood Ave\, Cincinnati\, OH 45
  226
 DESCRIPTION:Friday adoration.\nSource: Riverview Catholics family bulleti
@@ -252,11 +252,11 @@ DESCRIPTION:Friday adoration.\nSource: Riverview Catholics family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-con857612-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Our Lord Christ the King\, 3223 Linwood Ave\, Cincinnati\, OH 45
  226
 DESCRIPTION:Friday confession.\nSource: Riverview Catholics family bullet
@@ -267,11 +267,11 @@ DESCRIPTION:Friday confession.\nSource: Riverview Catholics family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-con069bda-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Our Lord Christ the King\, 3223 Linwood Ave\, Cincinnati\, OH 45
  226
 DESCRIPTION:Saturday confession.\nSource: Riverview Catholics family bull
@@ -282,11 +282,11 @@ DESCRIPTION:Saturday confession.\nSource: Riverview Catholics family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eve399c48-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Our Lord Christ the King\, 3223 Linwood Ave\, Cincinnati\, OH 45
  226
 DESCRIPTION:Monday Rosary.\nEnd time not printed\, so it is set to 1 hour
@@ -298,11 +298,11 @@ DESCRIPTION:Monday Rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eve4183b0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261225T075000
 DTEND;TZID=America/New_York:20261225T085000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Our Lord Christ the King\, 3223 Linwood Ave\, Cincinnati\, OH 45
  226
 DESCRIPTION:Friday Rosary.\nEnd time not printed\, so it is set to 1 hour
@@ -314,11 +314,11 @@ DESCRIPTION:Friday Rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-fel53b908-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Group at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
 LOCATION:Christ the King Atrium\, Our Lord Christ the King\, 3223 Linwood
   Ave\, Cincinnati\, OH 45226
 DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to 
@@ -330,11 +330,11 @@ DESCRIPTION:Men's group meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-eve6910a0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Immaculata Prayer Group at Holy Cross-Immaculata
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=MONTHLY;BYDAY=2FR,4FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR,4FR;UNTIL=20270324T045959Z
 LOCATION:Holy Cross-Immaculata\, 30 Guido St\, Cincinnati\, OH 45202
 DESCRIPTION:Prayer group meeting.\nEnd time not printed\, so it is set to
   1 hour.\nSource: Riverview Catholics family bulletin\, Dec 27\, 2026\, 
@@ -345,11 +345,11 @@ DESCRIPTION:Prayer group meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-8-fel05494d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:F8 at Our Lord Christ the King
 DTSTART;TZID=America/New_York:20261225T064500
 DTEND;TZID=America/New_York:20261225T080000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Christ the King Atrium\, Our Lord Christ the King\, 3223 Linwood
   Ave\, Cincinnati\, OH 45226
 DESCRIPTION:Friday morning group.\nSource: Riverview Catholics family bul

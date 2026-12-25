@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Old St. Mary's\, Cincinnati (Bulletin to Calendar)
+X-WR-CALNAME:Old St. Mary's\, Cincinnati (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-16-lit1b601d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Low Latin) at Old St. Mary's
-DTSTART;TZID=America/New_York:20261224T071500
-DTEND;TZID=America/New_York:20261224T081500
-LOCATION:Old St. Mary's\, Old St. Mary's\, 123 E 13th St\, Cincinnati\, O
- H 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-16-lit279211-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (English) at Old St. Mary's
-DTSTART;TZID=America/New_York:20261224T090000
-DTEND;TZID=America/New_York:20261224T100000
-LOCATION:Old St. Mary's\, Old St. Mary's\, 123 E 13th St\, Cincinnati\, O
- H 45202
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-16-litbcc1a8-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass (High Latin) at Old St. Mary's
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -64,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-litd78129-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (Low Latin) at Old St. Mary's
 DTSTART;TZID=America/New_York:20261225T073000
 DTEND;TZID=America/New_York:20261225T083000
@@ -77,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-litc4d3f1-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (High Latin) at Old St. Mary's
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -90,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-lit174629-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (German) at Old St. Mary's
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
@@ -103,7 +77,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-litb12102-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (English) at Old St. Mary's
 DTSTART;TZID=America/New_York:20261225T130000
 DTEND;TZID=America/New_York:20261225T140000
@@ -116,7 +90,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-ado7a71fa-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Hour at Old St. Mary's
 DTSTART;TZID=America/New_York:20261231T230000
 DTEND;TZID=America/New_York:20270101T000000
@@ -130,7 +104,7 @@ DESCRIPTION:New Year's Eve holy hour\; Runs past midnight\, until 00:00 t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-lit457903-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass (Low Latin) at Old St. Mary's
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -143,7 +117,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-lit88a4a6-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass (English) at Old St. Mary's
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000

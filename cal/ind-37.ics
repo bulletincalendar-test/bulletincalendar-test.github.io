@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Paul the Apostle (Bulletin to Calendar)
+X-WR-CALNAME:St. Paul the Apostle (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-37-lit706c94-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Divine Mercy Chaplet at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T160000
@@ -39,7 +39,7 @@ DESCRIPTION:This Sunday only.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-eve1a6c81-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Choose Life Meeting at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -53,7 +53,7 @@ DESCRIPTION:Parish Choose Life meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-lit1aef74-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass (Solemnity of Mary\, Mother of God) at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-litda558c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -81,7 +81,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-dea2d0e8f-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Scholarship Application Deadline at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270118T170000
 DTEND;TZID=America/New_York:20270118T171500
@@ -95,11 +95,11 @@ DESCRIPTION:Knights of Columbus and Ladies Guild scholarships.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-con4eae18-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261226T181500
 DTEND;TZID=America/New_York:20261226T184500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Paul the Apostle family bulletin\, Dec 
@@ -110,11 +110,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-con76de91-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T123000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
 DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. Paul the Apostle family bulletin\, Dec 27
@@ -125,11 +125,11 @@ DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-youa536c2-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Youth Group at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T190000
-RRULE:FREQ=MONTHLY;BYDAY=2SU,3SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU,3SU;UNTIL=20270324T045959Z
 LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH
 DESCRIPTION:Middle and high school.\nSource: St. Paul the Apostle family 
  bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/do
@@ -139,11 +139,11 @@ DESCRIPTION:Middle and high school.\nSource: St. Paul the Apostle family
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-37-evec87489-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:OCIA at St. Paul the Apostle
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261224T183000
 EXDATE;TZID=America/New_York:20261231T183000
 LOCATION:St. Paul the Apostle\, St. Paul the Apostle\, Greencastle\, OH

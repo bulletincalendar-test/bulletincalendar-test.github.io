@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Resurrection of Our Lord (Bulletin to Calendar)
+X-WR-CALNAME:Resurrection of Our Lord (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,267 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-43-litf3d068-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Pastoral Staff and parishioners intentions.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Resurrection of Our Lord family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/1733/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-fel51d964-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Gathering at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Emmaus Hall\, Resurrection of Our Lord\, Resurrection of Our Lor
+ d\, Solon\, OH
+DESCRIPTION:Deli tray provided\; bring a dish to share\; Auld Lang Syne 8
+ pm.\nEnd time not printed\, so it is set to 1 hour.\nSource: Resurrectio
+ n of Our Lord family bulletin\, Dec 27\, 2026\, page 8. https://containe
+ r.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-dead93d2b-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Gathering RSVP Deadline at Resurrection of Our Lor
+ d
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:RSVP at signupgenius.com/go/4090D4B.\nNo time printed.\nSourc
+ e: Resurrection of Our Lord family bulletin\, Dec 27\, 2026\, page 8. ht
+ tps://container.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve3606cb-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:Emmaus Hall\, Resurrection of Our Lord\, Resurrection of Our Lor
+ d\, Solon\, OH
+DESCRIPTION:Appointments at redcrossblood.org.\nSource: Resurrection of O
+ ur Lord family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-evec76c49-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chorale Rehearsal at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Worship Space\, Resurrection of Our Lord\, Resurrection of Our L
+ ord\, Solon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Resur
+ rection of Our Lord family bulletin\, Dec 27\, 2026\, page 6. https://co
+ ntainer.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-lit45f968-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Resurrection of Our Lor
+ d
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Intentions: Joann Casey\, Joe Casey.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Resurrection of Our Lord family bulleti
+ n\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulleti
+ ns/14/1733/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eveb80312-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:F.A. (Food Addicts) Meeting at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Upper Room a\, Resurrection of Our Lord\, Resurrection of Our Lo
+ rd\, Solon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Resur
+ rection of Our Lord family bulletin\, Dec 27\, 2026\, page 6. https://co
+ ntainer.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-litdf5452-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Intentions: Rory Bourke\, Ed and Peg Ames.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Resurrection of Our Lord family b
+ ulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/b
+ ulletins/14/1733/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-lit9f8411-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Intention: Roje Yap\, Ann Yap.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Resurrection of Our Lord family bulletin\, De
+ c 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/
+ 1733/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve1e88b6-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Caregiver Support Group at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270110T123000
+DTEND;TZID=America/New_York:20270110T133000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Memory loss caregivers\; register with Sr. Susan\; companions
+ hip provided.\nSource: Resurrection of Our Lord family bulletin\, Dec 27
+ \, 2026\, page 7. https://container.parishesonline.com/bulletins/14/1733
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve3c48ee-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Music in a Sacred Space: Andrew Sords and Friends at Resurrection
+  of Our Lord
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Viva Vivaldi\; works by Vivaldi\, Schubert\, Vitali\, Bach.\n
+ End time not printed\, so it is set to 1 hour.\nSource: Resurrection of 
+ Our Lord family bulletin\, Dec 27\, 2026\, page 8. https://container.par
+ ishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-dea533013-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Labyrinth Walk Registration Deadline at Resurrection of Our Lord
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Register with Sr. Susan by Jan 18.\nNo time printed.\nSource:
+  Resurrection of Our Lord family bulletin\, Dec 27\, 2026\, page 7. http
+ s://container.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve9c0cb6-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Indoor Labyrinth Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270120T170000
+DTEND;TZID=America/New_York:20270120T200000
+LOCATION:Emmaus Hall\, Resurrection of Our Lord\, Resurrection of Our Lor
+ d\, Solon\, OH
+DESCRIPTION:Private prayer\; introductory materials available.\nSource: R
+ esurrection of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https:
+ //container.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve6823d8-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Indoor Labyrinth Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270121T080000
+DTEND;TZID=America/New_York:20270121T200000
+LOCATION:Emmaus Hall\, Resurrection of Our Lord\, Resurrection of Our Lor
+ d\, Solon\, OH
+DESCRIPTION:Private prayer\; introductory materials available.\nSource: R
+ esurrection of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https:
+ //container.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-evedc5227-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Indoor Labyrinth Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270122T080000
+DTEND;TZID=America/New_York:20270122T170000
+LOCATION:Emmaus Hall\, Resurrection of Our Lord\, Resurrection of Our Lor
+ d\, Solon\, OH
+DESCRIPTION:Private prayer\; introductory materials available.\nSource: R
+ esurrection of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https:
+ //container.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve262171-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Ministry Potluck and Labyrinth Walk at Resurrection of Ou
+ r Lord
+DTSTART;TZID=America/New_York:20270122T180000
+DTEND;TZID=America/New_York:20270122T190000
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Potluck and brief presentation\; register by Jan 18.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Resurrection of Our Lor
+ d family bulletin\, Dec 27\, 2026\, page 7. https://container.parisheson
+ line.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-con26b053-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Or by appointment.\nSource: Resurrection of Our Lord family b
+ ulletin\, Dec 27\, 2026\, page 9. https://container.parishesonline.com/b
+ ulletins/14/1733/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-evea8c82a-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Centering Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20270104T150000
+DTEND;TZID=America/New_York:20270104T160000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Jerusalem\, Resurrection of Our Lord\, Resurrection of Our Lord\
+ , Solon\, OH
+DESCRIPTION:Begins Jan 4\; experience not required.\nSource: Resurrection
+  of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https://container
+ .parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve665b87-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Centering Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T121500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Tuesday morning session\; repeats evening material.\nListed o
+ n this weekday in more than one week\, so shown weekly.\nSource: Resurre
+ ction of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https://cont
+ ainer.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-43-eve9b11e6-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Centering Prayer at Resurrection of Our Lord
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T201500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Resurrection of Our Lord\, Resurrection of Our Lord\, Solon\, OH
+DESCRIPTION:Tuesday evening session\; same material as morning.\nListed o
+ n this weekday in more than one week\, so shown weekly.\nSource: Resurre
+ ction of Our Lord family bulletin\, Dec 27\, 2026\, page 7. https://cont
+ ainer.parishesonline.com/bulletins/14/1733/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

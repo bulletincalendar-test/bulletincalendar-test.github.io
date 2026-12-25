@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Trinity\, Norwood (Bulletin to Calendar)
+X-WR-CALNAME:Holy Trinity\, Norwood (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-6-lit7c6b4b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spanish Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -39,7 +39,7 @@ DESCRIPTION:New Year's Day Spanish Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve8437e2-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Latina Baptism Class at Holy Trinity
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -54,7 +54,7 @@ DESCRIPTION:Baptism preparation class.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve589aad-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Trinity SVdP Meeting at Holy Trinity
 DTSTART;TZID=America/New_York:20270105T130000
 DTEND;TZID=America/New_York:20270105T140000
@@ -69,7 +69,7 @@ DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-evea8fd6b-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Trinity Men's Club Mtg at Holy Trinity
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -84,7 +84,7 @@ DESCRIPTION:Men's Club meeting.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve4b69ae-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Comunidad Prayer Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -98,7 +98,7 @@ DESCRIPTION:Comunidad prayer group.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-you2238c3-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Comunidad Youth Group at Holy Trinity
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T200000
@@ -113,11 +113,11 @@ DESCRIPTION:Comunidad youth group.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-ado88aa9d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration of the Blessed Sacrament at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T210000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
 DESCRIPTION:Weekly Saturday adoration.\nSource: Crescent Parishes family 
  bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/do
@@ -127,11 +127,11 @@ DESCRIPTION:Weekly Saturday adoration.\nSource: Crescent Parishes family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-con7ffe02-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation (en Español) at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T210000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
 LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
 DESCRIPTION:Spanish confession\, 2nd and 4th Saturdays.\nSource: Crescent
   Parishes family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
@@ -141,7 +141,7 @@ DESCRIPTION:Spanish confession\, 2nd and 4th Saturdays.\nSource: Crescent
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve22a0ee-20270202@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:GriefShare at Holy Trinity
 DTSTART;TZID=America/New_York:20270202T163000
 DTEND;TZID=America/New_York:20270202T180000
@@ -156,7 +156,7 @@ DESCRIPTION:Starts Feb 2\, runs through Apr 27.\nSource: Crescent Parishe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve7aa35d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Comunidad Bible Study at Holy Trinity
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -172,7 +172,7 @@ DESCRIPTION:Comunidad Bible Study.\nListed on this weekday in more than o
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eve9e74d3-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Comunidad Bible Study at Holy Trinity
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -187,11 +187,11 @@ DESCRIPTION:Comunidad Bible Study.\nListed on this weekday in more than o
  HuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-6-eve3a6d5c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-6-eve3a6d5c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Prayer Group at Holy Trinity
-DTSTART;TZID=America/New_York:20261224T060000
-DTEND;TZID=America/New_York:20261224T070000
+DTSTART;TZID=America/New_York:20261231T060000
+DTEND;TZID=America/New_York:20261231T070000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
 LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
  212
@@ -204,7 +204,7 @@ DESCRIPTION:Men's prayer group.\nListed on this weekday in more than one
 END:VEVENT
 BEGIN:VEVENT
 UID:S-6-eveada7c1-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Asamblea at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T180000

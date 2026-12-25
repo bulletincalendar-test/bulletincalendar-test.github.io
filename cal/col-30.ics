@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Church of the Ascension (Bulletin to Calendar)
+X-WR-CALNAME:Church of the Ascension (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,145 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-30-lit25367d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass with Incense at Church of the Ascension
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Mother of God vigil\; Holy Day with incense.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Church of the Ascension family 
+ bulletin\, Dec 27\, 2026\, page 2. https://www.cotaj.org/_api/public/fil
+ e/download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-lit26d66a-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass at Church of the Ascension
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Ad orientem\, no music\; Solemnity of Mary.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Church of the Ascension family b
+ ulletin\, Dec 27\, 2026\, page 2. https://www.cotaj.org/_api/public/file
+ /download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-lit97f74d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at Church of the Ascension
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Church of the Ascension family bulle
+ tin\, Dec 27\, 2026\, page 2. https://www.cotaj.org/_api/public/file/dow
+ nload/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-con6735dd-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration/Confession at Church of the Ascension
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Printed in Jan 2 Mass intentions.\nSource: Church of the Asce
+ nsion family bulletin\, Dec 27\, 2026\, page 3. https://www.cotaj.org/_a
+ pi/public/file/download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-confc26ae-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Church of the Ascension
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Regular weekly confession.\nSource: Church of the Ascension f
+ amily bulletin\, Dec 27\, 2026\, page 2. https://www.cotaj.org/_api/publ
+ ic/file/download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-ado7f76db-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Church of the Ascension
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:Regular weekly adoration.\nSource: Church of the Ascension fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://www.cotaj.org/_api/publi
+ c/file/download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-conb1fd6e-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Church of the Ascension
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:2027 schedule\; before Vigil Mass.\nEnd time not printed\, so
+  it is set to 30 minutes.\nSource: Church of the Ascension family bullet
+ in\, Dec 27\, 2026\, page 4. https://www.cotaj.org/_api/public/file/down
+ load/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-con3acf1e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Church of the Ascension
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T180000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:First Fridays only.\nSource: Church of the Ascension family b
+ ulletin\, Dec 27\, 2026\, page 4. https://www.cotaj.org/_api/public/file
+ /download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-ado6ea3ae-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Church of the Ascension
+DTSTART;TZID=America/New_York:20270205T083000
+DTEND;TZID=America/New_York:20270205T180000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T083000
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:No Jan 1 2027 adoration\; Family Hour 5-6 p.m.\nSource: Churc
+ h of the Ascension family bulletin\, Dec 27\, 2026\, page 4. https://www
+ .cotaj.org/_api/public/file/download/bond_e9751de03bc84f22a212fa40f87d1b
+ fb\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-30-adof97421-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Church of the Ascension
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:Church\, Church of the Ascension\, Church of the Ascension\, Joh
+ nstown\, OH
+DESCRIPTION:First Saturday only in 2027.\nSource: Church of the Ascension
+  family bulletin\, Dec 27\, 2026\, page 4. https://www.cotaj.org/_api/pu
+ blic/file/download/bond_e9751de03bc84f22a212fa40f87d1bfb\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

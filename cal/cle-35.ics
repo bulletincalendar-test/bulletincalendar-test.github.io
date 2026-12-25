@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of Lourdes (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of Lourdes (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,134 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-35-litc2522f-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass (English) at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Lourdes family bulletin\, Dec 20\, 2026\, page 3. https://www.our
+ ladyoflourdes-cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-
+ 20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-lit2505f7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Vigil Mass\, Mother of God (English) at Our Lady o
+ f Lourdes
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Lourdes family bulletin\, Dec 20\, 2026\, page 3. https://www.our
+ ladyoflourdes-cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-
+ 20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-lit8afc6e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigilia Madre de Dios (Español) at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Lourdes family bulletin\, Dec 20\, 2026\, page 3. https://www.our
+ ladyoflourdes-cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-
+ 20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-lit2b6f89-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God (English) at Our Lady of Lourde
+ s
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Lourdes family bulletin\, Dec 20\, 2026\, page 3. https://www.our
+ ladyoflourdes-cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-
+ 20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-eve75258d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pre-Baptism Class at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270110T130000
+DTEND;TZID=America/New_York:20270110T140000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:English page: 1PM. Register 216-271-4242.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Our Lady of Lourdes family bulleti
+ n\, Dec 20\, 2026\, page 3. https://www.ourladyoflourdes-cle.com/wp-cont
+ ent/uploads/2026/12/OLOL-Bulletin-December-20-2026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-eveb15fb7-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pre-Baptism Class (Spanish) at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:Conflict: Spanish page says parish 11AM.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Our Lady of Lourdes family bulletin
+ \, Dec 20\, 2026\, page 3. https://www.ourladyoflourdes-cle.com/wp-conte
+ nt/uploads/2026/12/OLOL-Bulletin-December-20-2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-con295f2c-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:Saturday confessions before Mass.\nSource: Our Lady of Lourde
+ s family bulletin\, Dec 20\, 2026\, page 1. https://www.ourladyoflourdes
+ -cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-20-2026.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-ado44f0bd-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:First Thursday of the month.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Lourdes family bulletin\, Dec 20\, 
+ 2026\, page 1. https://www.ourladyoflourdes-cle.com/wp-content/uploads/2
+ 026/12/OLOL-Bulletin-December-20-2026.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-eve0172e2-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Food Pantry at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T163000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:Needs canned goods and donations.\nSource: Our Lady of Lourde
+ s family bulletin\, Dec 20\, 2026\, page 3. https://www.ourladyoflourdes
+ -cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-December-20-2026.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-35-lit155d95-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Before Spanish Mass at Our Lady of Lourdes
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T123000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Cleveland\, OH
+DESCRIPTION:Before 12:30PM Spanish Mass.\nStart time worked out from the 
+ Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Our Lady of Lourdes family bulletin\, Dec 20\, 2026\, page 3. https:
+ //www.ourladyoflourdes-cle.com/wp-content/uploads/2026/12/OLOL-Bulletin-
+ December-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

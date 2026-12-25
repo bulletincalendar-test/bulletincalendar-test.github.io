@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Sebastian\, St. Sebastian (Bulletin to Calendar)
+X-WR-CALNAME:St. Sebastian\, St. Sebastian (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -37,7 +37,7 @@ DESCRIPTION:St. Andre Bessette relic veneration.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mercer County Right to Life Essay Contest Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -49,7 +49,7 @@ DESCRIPTION:Essays due by email.\nNo time printed.\nSource: Christ Our Li
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve48d30a-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pose It to the Priest\, Fun Questions and Good Times
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -61,7 +61,7 @@ DESCRIPTION:Doors 6:00 pm\; event starts 7:30 pm.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Life in the Spirit Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -73,11 +73,11 @@ DESCRIPTION:Feb 12-14\; more details to come.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-con6c1af2-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Sebastian
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
 LOCATION:St. Sebastian\, 3280 Co Rd 716A\, Celina\, OH 45822
 DESCRIPTION:After 5:30 pm Mass\; not 3rd Monday.\nNo time printed.\nSourc
  e: Christ Our Light family bulletin\, Dec 27\, 2026\, page 3. https://co
@@ -86,11 +86,11 @@ DESCRIPTION:After 5:30 pm Mass\; not 3rd Monday.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-8-ado0017cc-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Sebastian
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Sebastian\, 3280 Co Rd 716A\, Celina\, OH 45822
 DESCRIPTION:Until the 5:30PM Mass.\nSource: Christ Our Light family bulle
  tin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulle

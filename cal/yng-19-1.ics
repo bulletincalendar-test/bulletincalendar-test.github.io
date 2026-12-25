@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Regina Coeli\, Alliance (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-19-lit47fde1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at Regina Coeli
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo and Seb
+ ring family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discove
+ rmass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2
+ FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO
+ 0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-felfd531a-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pasta Dinner and Magic Show at Regina Coeli
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T190000
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Supports Catholic Community School.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Catholic Community Serving Alliance\, Ma
+ ximo and Sebring family bulletin\, Dec 20\, 2026\, page 7. https://bulle
+ tins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdI
+ aj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9H
+ zAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-felfddd24-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chili Cook-Off at Regina Coeli
+DTSTART;TZID=America/New_York:20270130T180000
+DTEND;TZID=America/New_York:20270130T190000
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Annual chili cook-off\; recipes needed.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Catholic Community Serving Alliance\
+ , Maximo and Sebring family bulletin\, Dec 20\, 2026\, page 7. https://b
+ ulletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69
+ PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8il
+ gX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-dea33ef56-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pastoral Council Member Sign-Up Deadline at Regina Coeli
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph Maximo Parish Office\, Regina Coeli\, Regina Coeli\, 
+ Alliance\, OH
+DESCRIPTION:Four council members needed\; contact parish office.\nNo time
+  printed.\nSource: Catholic Community Serving Alliance\, Maximo and Sebr
+ ing family bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discover
+ mass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2F
+ remQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0
+ V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-youe22393-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth & Young Adult Gathering at Regina Coeli
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T160000
+LOCATION:Saint Michael Parish Center\, Canfield\, Regina Coeli\, Regina C
+ oeli\, Alliance\, OH
+DESCRIPTION:Lunch provided\; Mass at 4:00 pm.\nSource: Catholic Community
+  Serving Alliance\, Maximo and Sebring family bulletin\, Dec 20\, 2026\,
+  page 5. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2
+ BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bq
+ fz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-eveb6c261-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Euchre Resumes at Regina Coeli
+DTSTART;TZID=America/New_York:20270129T163000
+DTEND;TZID=America/New_York:20270129T173000
+LOCATION:St. Isidore at Sacred Heart of Mary Hall\, Regina Coeli\, Regina
+  Coeli\, Alliance\, OH
+DESCRIPTION:Doors open at 4:30.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Catholic Community Serving Alliance\, Maximo and Sebring
+  family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discovermas
+ s.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2Frem
+ QjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2
+ BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-ado177368-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Regina Coeli
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Monday 9:00 am through Thursday midnight\; Runs past midnight
+ \, until 00:00 the next day.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Catholic Community Serving Alliance\, Maximo and Sebring f
+ amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQj
+ Pm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BM
+ uwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-ado4d1cf5-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Regina Coeli
+DTSTART;TZID=America/New_York:20261229T073000
+DTEND;TZID=America/New_York:20261229T163000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Tuesday adoration at St. Louis.\nSource: Catholic Community S
+ erving Alliance\, Maximo and Sebring family bulletin\, Dec 20\, 2026\, p
+ age 1. https://bulletins.discovermass.com/download.php?bulletin=jHNn%2BJ
+ 4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz
+ 8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-eve7c4755-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study Group at Regina Coeli
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
+DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo an
+ d Sebring family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaY
+ dzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXz
+ dHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-felaa0c59-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:December Fellowship Wednesday at Regina Coeli
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270128T045959Z
+LOCATION:Schwartz Center at St. Joseph Alliance\, Regina Coeli\, Regina C
+ oeli\, Alliance\, OH
+DESCRIPTION:Bring a snack to share.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Catholic Community Serving Alliance\, Maximo and Sebring fa
+ mily bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.c
+ om/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjP
+ m6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMu
+ wtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

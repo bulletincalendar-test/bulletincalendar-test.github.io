@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Trinity\, Struthers (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soccer and Spirituality: My Journey to Priesthood
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Christ Our Savior Parish (Struthers) with Holy Rosary (Lowellvil
+ le) and Christ the Good Shepherd (Campbell) Family of Parishes
+DESCRIPTION:Echoing the Call episode with Deacon Arthur.\nNo time printed
+ .\nSource: Christ Our Savior Parish (Struthers) with Holy Rosary (Lowell
+ ville) and Christ the Good Shepherd (Campbell) family bulletin\, Dec 20\
+ , 2026\, page 6. https://files.ecatholic.com/16896/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-eve0e63c9-20270210@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Sales at Holy Trinity
+DTSTART;TZID=America/New_York:20270210T160000
+DTEND;TZID=America/New_York:20270210T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish (Stru
+ thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
+ bell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.
+ com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-evea3c1c8-20270204@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Sales at Holy Trinity
+DTSTART;TZID=America/New_York:20270204T090000
+DTEND;TZID=America/New_York:20270204T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish (Stru
+ thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
+ bell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.
+ com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-eve3531b0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Pickup at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Pickup for pirohy orders.\nSource: Christ Our Savior Parish (
+ Struthers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (
+ Campbell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatho
+ lic.com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+END:VCALENDAR

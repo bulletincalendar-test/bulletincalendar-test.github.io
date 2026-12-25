@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Margaret Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Margaret Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-45-eve7a72e4-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blood Drive at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261230T113000
 DTEND;TZID=America/New_York:20261230T163000
@@ -39,7 +39,7 @@ DESCRIPTION:Give blood\; reserve a time slot online.\nSource: St. Margare
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-lit4c2684-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -53,7 +53,7 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-lit538d70-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270101T081500
 DTEND;TZID=America/New_York:20270101T091500
@@ -67,7 +67,7 @@ DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-lit3d163b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -81,7 +81,7 @@ DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve3620a6-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Saturday Devotion Rosary at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270102T074500
 DTEND;TZID=America/New_York:20270102T084500
@@ -94,7 +94,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-youbc309d-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:PREP at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270103T111500
 DTEND;TZID=America/New_York:20270103T121500
@@ -109,7 +109,7 @@ DESCRIPTION:Parish religious education program.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-litfdda7a-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Charities Mass Collection at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
@@ -123,7 +123,7 @@ DESCRIPTION:Special Mass with Notre Dame Folk Choir music.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve0be9a5-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Notre Dame Folk Choir Concert at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T190000
@@ -137,7 +137,7 @@ DESCRIPTION:Concert immediately after 5 p.m. Mass.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve94442b-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Second Annual Gathering at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
@@ -151,7 +151,7 @@ DESCRIPTION:Prayer\, community\, refreshments\; RSVP Karen Donahoe.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-fel3a0503-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Keenagers Lunch
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T140000
@@ -165,7 +165,7 @@ DESCRIPTION:No January meeting\; lunch only.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eveb831d9-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Preschool Sunday School Parent Meeting at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270117T093000
 DTEND;TZID=America/New_York:20270117T103000
@@ -180,7 +180,7 @@ DESCRIPTION:Register child\; parent volunteers needed.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Retreat
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -194,7 +194,7 @@ DESCRIPTION:Welcome Retreat\; register via online form.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Retreat
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -207,11 +207,11 @@ DESCRIPTION:Welcome Retreat\, second day.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-adoa6f8c5-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:Weekly adoration.\nSource: St. Margaret Mary family bulletin\
  , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
@@ -220,12 +220,12 @@ DESCRIPTION:Weekly adoration.\nSource: St. Margaret Mary family bulletin\
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-45-adoc6a0cb-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-45-adoc6a0cb-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Margaret Mary
-DTSTART;TZID=America/New_York:20261224T130000
-DTEND;TZID=America/New_York:20261224T140000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T140000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:Weekly adoration.\nSource: St. Margaret Mary family bulletin\
  , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
@@ -235,11 +235,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. Margaret Mary family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-con1da820-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Margaret Mary family bulletin
  \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
@@ -249,11 +249,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Margaret Mary family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-con3969ed-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
 LOCATION:St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:First Wednesday\; or by appointment.\nSource: St. Margaret Ma
  ry family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discoverm
@@ -263,11 +263,11 @@ DESCRIPTION:First Wednesday\; or by appointment.\nSource: St. Margaret Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-adoab9b9f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Friday Adoration at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T140000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:First Friday adoration.\nSource: St. Margaret Mary family bul
  letin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downl
@@ -277,11 +277,11 @@ DESCRIPTION:First Friday adoration.\nSource: St. Margaret Mary family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-eve6e41c6-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Nourish for Caregivers at St. Margaret Mary
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
 LOCATION:Spirituality Center\, St. Margaret Mary\, St. Margaret Mary\, Lo
  uisville\, OH
 DESCRIPTION:Support for caregivers\; also available by Zoom.\nSource: St.
@@ -291,11 +291,11 @@ DESCRIPTION:Support for caregivers\; also available by Zoom.\nSource: St.
  OAeFu45%2FXMHX4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-45-evead7e37-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-45-evead7e37-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacred Heart Prayer Group at St. Margaret Mary
-DTSTART;TZID=America/New_York:20261224T140000
-DTEND;TZID=America/New_York:20261224T150000
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T150000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
 LOCATION:Church\, St. Margaret Mary\, St. Margaret Mary\, Louisville\, OH
 DESCRIPTION:New Year's Eve prayer group.\nListed on this weekday in more 
@@ -308,7 +308,7 @@ DESCRIPTION:New Year's Eve prayer group.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-fel76d460-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Saturday Morning Men's Group at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
@@ -324,7 +324,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-felebe3d3-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mahjong at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
@@ -340,7 +340,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-45-you79cd80-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Gather the Children at St. Margaret Mary
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000

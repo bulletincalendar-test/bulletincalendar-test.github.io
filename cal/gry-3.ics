@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,103 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-3-lit002d9d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Christmas Flower Memorial intentions.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 20
+ 26\, page 4. https://files.ecatholic.com/35417/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-litf6564a-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of Saint Stephen Mass at St. Mary
+DTSTART;TZID=America/New_York:20261226T163000
+DTEND;TZID=America/New_York:20261226T173000
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Herbert Family intention.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 4.
+  https://files.ecatholic.com/35417/bulletins/20261220.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-deaec3a3a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CSA 2026 Contribution Final Day at St. Mary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Final day for 2026 CSA contributions.\nNo time printed.\nSour
+ ce: St. Mary family bulletin\, Dec 20\, 2026\, page 6. https://files.eca
+ tholic.com/35417/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-eveed9dd7-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:God's Groceries Food Distribution at St. Mary
+DTSTART;TZID=America/New_York:20270116T080000
+DTEND;TZID=America/New_York:20270116T100000
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Food for neighbors\; 755 served last month.\nSource: St. Mary
+  family bulletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/3
+ 5417/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-conbf1c4f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Every Saturday.\nSource: St. Mary family bulletin\, Dec 20\, 
+ 2026\, page 14. https://files.ecatholic.com/35417/bulletins/20261220.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-evecb2953-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary and Chaplet of Mercy at St. Mary
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T140000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Small Christian Community group\; all welcome.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, De
+ c 20\, 2026\, page 11. https://files.ecatholic.com/35417/bulletins/20261
+ 220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-fel3c90ce-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Widows & Widowers Fellowship at St. Mary
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T140000
+RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270324T045959Z
+LOCATION:Double Classroom\, St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 11. https:/
+ /files.ecatholic.com/35417/bulletins/20261220.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-3-fel41cd00-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CWWE Social Gathering at St. Mary
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270323
+LOCATION:St. Mary\, St. Mary\, Crown Point\, OH
+DESCRIPTION:Monthly social gathering\; time not printed.\nNo time printed
+ .\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 11. https://f
+ iles.ecatholic.com/35417/bulletins/20261220.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
 END:VCALENDAR

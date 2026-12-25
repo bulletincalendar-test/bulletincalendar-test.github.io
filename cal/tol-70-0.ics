@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary\, Edgerton (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-70-dea21ba9a-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Early Bulletin Deadline at St. Mary
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:For next week's bulletin.\nSource: St. Mary family bulletin\,
+  Dec 27\, 2026\, page 2. https://files.ecatholic.com/29703/bulletins/202
+ 61227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-litc074ba-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://files
+ .ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://files
+ .ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://fi
+ les.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-deae74b29-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Flower Memorial Listing Deadline at St. Mary
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Poinsettia envelopes due for bulletin listing.\nNo time print
+ ed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://
+ files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Marian Ball Registration Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Register for Marian Ball by this date.\nNo time printed.\nSou
+ rce: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://files.ec
+ atholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-you604d6d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Marian Ball
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T200000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Free\; register by Jan 4\, 2027\; hosted by St. Isidore Paris
+ h.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://f
+ iles.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-feleaefed-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soup Ministry Deliveries
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Confirmation candidates deliver soup\; call Sue Smethurst.\nN
+ o time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page
+  3. https://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-eve9987ef-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Take Down Christmas Decorations at St. Mary
+DTSTART;TZID=America/New_York:20270111T110000
+DTEND;TZID=America/New_York:20270111T120000
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Volunteers welcome\; come when you can.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 
+ 2026\, page 3. https://files.ecatholic.com/29703/bulletins/20261227.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-eve735c73-20270213@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lenten Women's Retreat
+DTSTART;TZID=America/New_York:20270213T083000
+DTEND;TZID=America/New_York:20270213T153000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Theme: Encountering His Love\; $10 at door\; preregister 419-
+ 633-1954.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-con399a37-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Even months only.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-conf953e9-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261227T074500
+DTEND;TZID=America/New_York:20261227T081500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Even months only.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-con771edc-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Even months only.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-con727992-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T083000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Even months only.\nEnd time not printed\, so it is set to 30 
+ minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-dea4ca3c8-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline at St. Mary
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T121500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:Submit bulletin information by noon.\nSource: St. Mary family
+  bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29703/bu
+ lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-eve1ec69f-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CCD Classes Grade 1-12 at St. Mary
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:St. Mary\, St. Mary\, Edgerton\, OH
+DESCRIPTION:No CCD classes Grade 1-12.\nListed on this weekday in more th
+ an one week\, so shown weekly.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https
+ ://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph Cathedral and Holy Cross Church (Bulletin to Cale
- ndar)
+X-WR-CALNAME:St. Joseph Cathedral and Holy Cross Church (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +23,93 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-36-lit344291-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Joseph Cathedr
+ al
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
+DESCRIPTION:Holy Day of Obligation\; intention of Rose Crane.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Joseph Cathedral and H
+ oly Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://files
+ .tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3dx
+ dF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%20
+ sjchcc.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-36-eve585620-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Joseph Cathedral Music Concert with Jim Garvey\, Organist at 
+ St. Joseph Cathedral
+DTSTART;TZID=America/New_York:20270124T150000
+DTEND;TZID=America/New_York:20270124T160000
+LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
+DESCRIPTION:Funded in part by Mirolo Charitable Foundation.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Joseph Cathedral and Hol
+ y Cross Church family bulletin\, Dec 27\, 2026\, page 3. https://files.t
+ ilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3dxdF
+ 8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%20sj
+ chcc.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-36-cona77005-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Joseph Cathedral
+DTSTART;TZID=America/New_York:20261227T091500
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
+DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
+  Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://fil
+ es.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3
+ dxdF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%
+ 20sjchcc.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-36-cona9f860-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Joseph Cathedral
+DTSTART;TZID=America/New_York:20261229T104500
+DTEND;TZID=America/New_York:20261229T114500
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
+DESCRIPTION:Regular weekly confessions.\nSource: St. Joseph Cathedral and
+  Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://fil
+ es.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3
+ dxdF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%
+ 20sjchcc.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-36-adoc1c80d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exposition of the Blessed Sacrament with Confessions at St. Josep
+ h Cathedral
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph Cathedral\, St. Joseph Cathedral\, Columbus\, OH
+DESCRIPTION:Regular weekly exposition.\nSource: St. Joseph Cathedral and 
+ Holy Cross Church family bulletin\, Dec 27\, 2026\, page 2. https://file
+ s.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3d
+ xdF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5wZGYiXV0/2026-12-27%20Bulletin%2
+ 0sjchcc.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-36-ado1c6bcc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration & Confession at Holy Cross
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+EXDATE;VALUE=DATE:20270102
+LOCATION:Holy Cross\, Holy Cross\, Columbus\, OH
+DESCRIPTION:Saturday following Mass\; no Mass Jan 2.\nNo time printed.\nS
+ ource: St. Joseph Cathedral and Holy Cross Church family bulletin\, Dec 
+ 27\, 2026\, page 2. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3dxdF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5
+ wZGYiXV0/2026-12-27%20Bulletin%20sjchcc.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
 END:VCALENDAR

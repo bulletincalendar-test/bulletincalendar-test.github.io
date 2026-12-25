@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Patrick (Bulletin to Calendar)
+X-WR-CALNAME:St. Patrick (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-50-litf2bdaf-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass (Spanish) at St. Patrick
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, OH
+DESCRIPTION:Just added.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Patrick family bulletin\, Dec 20\, 2026\, page 2. https://ww
+ w.stpatrickmtsterling.com/_files/ugd/c5cbd9_d14d0398396e40f58988bad991d7
+ cd9f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-50-litff9699-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Years Mass at St. Patrick
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. Patrick\, St. Patrick\, Mt. Sterling\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
+ atrick family bulletin\, Dec 20\, 2026\, page 2. https://www.stpatrickmt
+ sterling.com/_files/ugd/c5cbd9_d14d0398396e40f58988bad991d7cd9f.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

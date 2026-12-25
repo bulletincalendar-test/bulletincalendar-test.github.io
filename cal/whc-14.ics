@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Blessed Sacrament (Bulletin to Calendar)
+X-WR-CALNAME:Blessed Sacrament (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,239 +24,243 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-14-lit560aae-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page
-  1. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refr
- esh=6b25578249e711797609346\nUnofficial. Check the bulletin before you g
- o.
+UID:WHC-14-lit784235-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass of the Vigil of the Lord
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Cathedral of Saint Joseph
+DESCRIPTION:Bishop Menjivar-Ayala celebrant\; livestreamed.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Blessed Sacrament family bul
+ letin\, Dec 27\, 2026\, page 7. https://blessedsacramentwv.org/download/
+ 12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-lit6d09b1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
+UID:WHC-14-litccc95d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at Blessed Sacrament
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page
-  1. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refr
- esh=6b25578249e711797609346\nUnofficial. Check the bulletin before you g
- o.
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://blessedsacramentwv.org/download/12-27-2026/?wpdmdl=3269&ref
+ resh=6b2d76941f7a21798141588\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-litf7d97b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
+UID:WHC-14-lit7a193a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Misa en Español at Blessed Sacrament
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20261231T230000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page
-  1. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refr
- esh=6b25578249e711797609346\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-14-lit70b378-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page
-  1. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refr
- esh=6b25578249e711797609346\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-14-evec6c93e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Special Collection for Catholic Charities of WV at Blessed Sacram
- ent
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Collected at all diocesan churches.\nNo time printed.\nSource
- : Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 2. https://bl
- essedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6b25578249
- e711797609346\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-14-fel523970-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Brunch at Blessed Sacrament
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Parish Hall\, Blessed Sacrament\, Blessed Sacrament\, South Char
- leston\, OH
-DESCRIPTION:Ham provided\; bring a side dish.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 20
- \, 2026\, page 4. https://blessedsacramentwv.org/download/12-20-2026/?wp
- dmdl=3267&refresh=6b25578249e711797609346\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://blessedsacramentwv.org/download/12-27-2026/?w
+ pdmdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-lit7f759c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at Blessed Sacrament
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6
- b25578249e711797609346\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://blessedsacramentwv.org/download/12-27-2026/?wpdmdl=3269&ref
+ resh=6b2d76941f7a21798141588\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-litb9b991-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany Celebrated at Blessed Sacrament
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
+UID:WHC-14-youe9c919-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Play Rehearsal at Blessed Sacrament
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Celebrated Saturday/Sunday\; times not printed.\nNo time prin
- ted.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 2
- . https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refres
- h=6b25578249e711797609346\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Full rehearsal with drama and music.\nSource: Blessed Sacrame
+ nt family bulletin\, Dec 27\, 2026\, page 2. https://blessedsacramentwv.
+ org/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-14-you6e9fd6-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Play Dress Rehearsal at Blessed Sacrament
+DTSTART;TZID=America/New_York:20270105T175000
+DTEND;TZID=America/New_York:20270105T181500
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:Final run-through with lighting and sound.\nSource: Blessed S
+ acrament family bulletin\, Dec 27\, 2026\, page 2. https://blessedsacram
+ entwv.org/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a217981415
+ 88\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-14-eve824bf2-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Concert Rehearsal at Blessed Sacrament
+DTSTART;TZID=America/New_York:20270105T181500
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:Rehearsal for Epiphany Concert.\nSource: Blessed Sacrament fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://blessedsacramentwv.org/d
+ ownload/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-evede34cf-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Concert at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
-DESCRIPTION:Followed by Cookiepalooza.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026
- \, page 2. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=32
- 67&refresh=6b25578249e711797609346\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Cookiepalooza afterward.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2026\,
+  page 2. https://blessedsacramentwv.org/download/12-27-2026/?wpdmdl=3269
+ &refresh=6b2d76941f7a21798141588\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-eve0ae678-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Cookiepalooza at Blessed Sacrament
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Gathering Space\, Blessed Sacrament\, Blessed Sacrament\, South 
- Charleston\, OH
-DESCRIPTION:Donate cookies\; drop off before the concert.\nNo time printe
- d.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 3. 
- https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=
- 6b25578249e711797609346\nUnofficial. Check the bulletin before you go.
+UID:WHC-14-evec378e1-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at Blessed Sacrament
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:Time not printed.\nNo time printed.\nSource: Blessed Sacramen
+ t family bulletin\, Dec 27\, 2026\, page 2. https://blessedsacramentwv.o
+ rg/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Old Testament Registration Deadline
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-LOCATION:Blessed Sacrament Family of Parishes
-DESCRIPTION:Limited spots\; contact Gerri Wright.\nNo time printed.\nSour
- ce: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 8. https://
- blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6b255782
- 49e711797609346\nUnofficial. Check the bulletin before you go.
+UID:WHC-14-eve616d2e-20270214@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pancakes and More! Breakfast at Blessed Sacrament
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:Time not printed.\nNo time printed.\nSource: Blessed Sacramen
+ t family bulletin\, Dec 27\, 2026\, page 2. https://blessedsacramentwv.o
+ rg/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-eve2c565e-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Old Testament Course
-DTSTART;TZID=America/New_York:20270120T170000
-DTEND;TZID=America/New_York:20270120T183000
-LOCATION:Ascension Parish\, Hurricane\, WV
-DESCRIPTION:Wednesdays Jan 20–Apr 7\; no class Feb 10.\nSource: Blessed S
- acrament family bulletin\, Dec 20\, 2026\, page 8. https://blessedsacram
- entwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6b25578249e7117976093
- 46\nUnofficial. Check the bulletin before you go.
+UID:WHC-14-eve4f6103-20270212@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:2027 Men's Discernment Retreat
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Priest Field Pastoral Center
+DESCRIPTION:Men 18-35 discerning priesthood\; through Feb 14\; register w
+ vpriests.org.\nNo time printed.\nSource: Blessed Sacrament family bullet
+ in\, Dec 27\, 2026\, page 8. https://blessedsacramentwv.org/download/12-
+ 27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-eve307aef-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Old Testament Course
-DTSTART;TZID=America/New_York:20270120T190000
-DTEND;TZID=America/New_York:20270120T203000
-LOCATION:Ascension Parish\, Hurricane\, WV
-DESCRIPTION:Wednesdays Jan 20–Apr 7\; no class Feb 10.\nSource: Blessed S
- acrament family bulletin\, Dec 20\, 2026\, page 8. https://blessedsacram
- entwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6b25578249e7117976093
- 46\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-14-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Silent Directed Retreat
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-LOCATION:West Virginia Institute for Spirituality\, Charleston
-DESCRIPTION:Available Jan 11–18\; 2-\, 3-\, or 5-day retreats.\nNo time p
- rinted.\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, pag
- e 8. https://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&ref
- resh=6b25578249e711797609346\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-14-evea95f08-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:WHC-14-evebba52b-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:The Triumph of Christianity at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270110T101000
 DTEND;TZID=America/New_York:20270110T111500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Parish Hall\, Blessed Sacrament\, Blessed Sacrament\, South Char
  leston\, OH
-DESCRIPTION:Weekly Sundays\; Bart Ehrman video\; facilitator Rick Brennan
- .\nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 5. h
- ttps://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6
- b25578249e711797609346\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Starts Jan 10\, 2027\; Bart Ehrman video series.\nSource: Ble
+ ssed Sacrament family bulletin\, Dec 27\, 2026\, page 4. https://blessed
+ sacramentwv.org/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a217
+ 98141588\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-14-youa5ab1f-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Christmas Play Practice at Blessed Sacrament
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:After 9am Mass\; through Jan 3.\nNo time printed.\nSource: Bl
+ essed Sacrament family bulletin\, Dec 27\, 2026\, page 3. https://blesse
+ dsacramentwv.org/download/12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21
+ 798141588\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve21204c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Bible Sharing at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
 LOCATION:Room 5\, Blessed Sacrament\, Blessed Sacrament\, South Charlesto
  n\, OH
 DESCRIPTION:Men's Bible sharing.\nListed on this weekday in more than one
   week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Blessed Sacrament family bulletin\, Dec 20\, 2026\, page 1. ht
- tps://blessedsacramentwv.org/download/12-20-2026/?wpdmdl=3267&refresh=6b
- 25578249e711797609346\nUnofficial. Check the bulletin before you go.
+ \nSource: Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 1. ht
+ tps://blessedsacramentwv.org/download/12-27-2026/?wpdmdl=3269&refresh=6b
+ 2d76941f7a21798141588\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-con6ee480-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
 LOCATION:Reconciliation Room\, Blessed Sacrament\, Blessed Sacrament\, So
  uth Charleston\, OH
-DESCRIPTION:Weekend reconciliation.\nListed on this weekday in more than 
- one week\, so shown weekly.\nSource: Blessed Sacrament family bulletin\,
-  Dec 20\, 2026\, page 1. https://blessedsacramentwv.org/download/12-20-2
- 026/?wpdmdl=3267&refresh=6b25578249e711797609346\nUnofficial. Check the 
- bulletin before you go.
+DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
+ e printed. Listed on this weekday in more than one week\, so shown weekl
+ y.\nSource: Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 1. 
+ https://blessedsacramentwv.org/download/12-27-2026/?wpdmdl=3269&refresh=
+ 6b2d76941f7a21798141588\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-14-you0bdedd-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Faith Formation for Youth at Blessed Sacrament
+UID:WHC-14-eve15fb4c-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Music Between the Masses at Blessed Sacrament
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T101300
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Blessed Sacrament\, Blessed Sacrament\, South Charleston\, OH
+DESCRIPTION:Between Masses.\nListed on this weekday in more than one week
+ \, so shown weekly.\nSource: Blessed Sacrament family bulletin\, Dec 27\
+ , 2026\, page 1. https://blessedsacramentwv.org/download/12-27-2026/?wpd
+ mdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-14-eveba3095-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation for Adults: History of the Church at Blessed Sacr
+ ament
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
-LOCATION:Various Rooms\, Blessed Sacrament\, Blessed Sacrament\, South Ch
- arleston\, OH
-DESCRIPTION:Youth faith formation.\nListed on this weekday in more than o
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Parish Hall\, Blessed Sacrament\, Blessed Sacrament\, South Char
+ leston\, OH
+DESCRIPTION:Adult faith formation.\nListed on this weekday in more than o
  ne week\, so shown weekly.\nSource: Blessed Sacrament family bulletin\, 
- Dec 20\, 2026\, page 1. https://blessedsacramentwv.org/download/12-20-20
- 26/?wpdmdl=3267&refresh=6b25578249e711797609346\nUnofficial. Check the b
+ Dec 27\, 2026\, page 1. https://blessedsacramentwv.org/download/12-27-20
+ 26/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Check the b
  ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-14-eve787b89-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parkinson's Support Group at Blessed Sacrament
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Parish Hall\, Blessed Sacrament\, Blessed Sacrament\, South Char
+ leston\, OH
+DESCRIPTION:Support group.\nListed on this weekday in more than one week\
+ , so shown weekly.\nSource: Blessed Sacrament family bulletin\, Dec 27\,
+  2026\, page 2. https://blessedsacramentwv.org/download/12-27-2026/?wpdm
+ dl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

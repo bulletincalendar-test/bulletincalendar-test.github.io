@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-58-lit272711-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Joseph\, St. Joseph\, Fort Jennings\, OH
-DESCRIPTION:Children's Christmas Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page
-  4. https://bulletins.discovermass.com/download.php?bulletin=vmWukDKDvD8
- Bjg3Jgnm14drDHVe0Kvi%2FcT7xsckwZRH%2BGl8C92QQ1%2Bs%2FkFXgrHeVgXSxXKtmGyN
- bnyz4fp9mIY7RU0NH3LLz1lmoFqShgUQ%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-58-lit104ba4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:St. Joseph\, St. Joseph\, Fort Jennings\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 4. htt
- ps://bulletins.discovermass.com/download.php?bulletin=vmWukDKDvD8Bjg3Jgn
- m14drDHVe0Kvi%2FcT7xsckwZRH%2BGl8C92QQ1%2Bs%2FkFXgrHeVgXSxXKtmGyNbnyz4fp
- 9mIY7RU0NH3LLz1lmoFqShgUQ%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-58-lit583e48-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -67,7 +39,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-lita3daf4-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Years Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -81,7 +53,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-lit93efa7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Years Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -95,7 +67,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-evef2ff57-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Putnam County Right to Life Meeting
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T203000
@@ -109,7 +81,7 @@ DESCRIPTION:First 2027 meeting\; all are welcome.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -123,7 +95,7 @@ DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-eveaaaeba-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ft Jennings Showmen 4-H First Meeting
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T140000
@@ -137,7 +109,7 @@ DESCRIPTION:Sign-up and officer election\; grades 3-12.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-eve6c3721-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Free Senior Citizens Bingo
 DTSTART;TZID=America/New_York:20270127T130000
 DTEND;TZID=America/New_York:20270127T140000
@@ -150,7 +122,7 @@ DESCRIPTION:Free\; snacks\; RSVP by Jan 25 to parish office.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-eve465f75-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rally for Life
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -163,7 +135,7 @@ DESCRIPTION:Putnam County Right to Life rally.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-litd0f31e-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday at St. Joseph
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -176,11 +148,11 @@ DESCRIPTION:Ash Wednesday.\nNo time printed.\nSource: St. Joseph family b
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-58-dea24f52e-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bulletin Submission Deadline at St. Joseph
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T101500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Fort Jennings\, OH
 DESCRIPTION:Subject to change for holiday additions.\nSource: St. Joseph 
  family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass

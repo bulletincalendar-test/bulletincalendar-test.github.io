@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of the Holy Rosary Parish (Bulletin to Calendar)
+X-WR-CALNAME:Holy Rosary (Lowellville)\, Lowellville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soccer and Spirituality: My Journey to Priesthood
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Christ Our Savior Parish (Struthers) with Holy Rosary (Lowellvil
+ le) and Christ the Good Shepherd (Campbell) Family of Parishes
+DESCRIPTION:Echoing the Call episode with Deacon Arthur.\nNo time printed
+ .\nSource: Christ Our Savior Parish (Struthers) with Holy Rosary (Lowell
+ ville) and Christ the Good Shepherd (Campbell) family bulletin\, Dec 20\
+ , 2026\, page 6. https://files.ecatholic.com/16896/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

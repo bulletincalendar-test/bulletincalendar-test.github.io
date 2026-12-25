@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Carlo Acutis (Bulletin to Calendar)
+X-WR-CALNAME:Carlo Acutis (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-1-lit7d9d3a-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass: Solemnity of Mary\, Mother of God at St. Michael
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -37,7 +37,7 @@ DESCRIPTION:Vigil Mass for Solemnity of Mary\, Mother of God.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lita2b21e-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Feast Day Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -50,7 +50,7 @@ DESCRIPTION:Feast Day Mass\, New Year's Day.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit396fc2-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Feast Day Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -62,7 +62,7 @@ DESCRIPTION:Feast Day Mass\, New Year's Day.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lite37465-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T130000
@@ -74,7 +74,7 @@ DESCRIPTION:Feast of the Epiphany.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litbf90e6-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Mass at St. Michael
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -86,7 +86,7 @@ DESCRIPTION:Feast of the Epiphany.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit6b6be3-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Confirmation
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -98,7 +98,7 @@ DESCRIPTION:Confirmation candidates\; time and church not printed.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve0759cc-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Fatherhood Ministry at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T203000
@@ -111,7 +111,7 @@ DESCRIPTION:Discussion of Magnifica Humanitas\, Chapter 4.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-dead1c13d-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spirited Seniors Registration Deadline at St. John the Evangelist
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -124,7 +124,7 @@ DESCRIPTION:Register by Jan 8 for Jan 13 lunch.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve000ec7-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spirited Seniors Lunch with Lakota West Jazz Band at St. John the
   Evangelist
 DTSTART;TZID=America/New_York:20270113T113000
@@ -138,7 +138,7 @@ DESCRIPTION:Ages 55+\; $15 per person.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-youf546b4-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Boy Scout Troop 940 Open House at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T203000
@@ -151,7 +151,7 @@ DESCRIPTION:Boys ages 10 and older invited.\nSource: Carlo Acutis family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-youd21678-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:KOFC Free Throw Championship at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270118T183000
 DTEND;TZID=America/New_York:20270118T213000
@@ -164,7 +164,7 @@ DESCRIPTION:Local competition for ages 9-14.\nSource: Carlo Acutis family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Boys Volleyball Registration Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -176,7 +176,7 @@ DESCRIPTION:Registration closes\; sign up online.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litcd8370-20270126@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Candlelight Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T200000
@@ -189,7 +189,7 @@ DESCRIPTION:Candlelit Mass for prayer and Eucharistic stillness.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fel1ca5cf-20270128@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Young Adult Social
 DTSTART;TZID=America/New_York:20270128T191500
 DTEND;TZID=America/New_York:20270128T201500
@@ -201,7 +201,7 @@ DESCRIPTION:Ages 18-35\; at Third Eye Brewing.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litd6733d-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -213,7 +213,7 @@ DESCRIPTION:Ash Wednesday\; schedule not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fela8567f-20270212@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Fish Fry
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -225,7 +225,7 @@ DESCRIPTION:Parish fish fry.\nNo time printed.\nSource: Carlo Acutis fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit6e49ad-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T113000
@@ -236,7 +236,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litc1e934-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T113000
@@ -247,7 +247,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit2e5919-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T113000
@@ -258,7 +258,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-liteaafc0-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270117T093000
 DTEND;TZID=America/New_York:20270117T113000
@@ -269,7 +269,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litb4372b-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270124T093000
 DTEND;TZID=America/New_York:20270124T113000
@@ -280,7 +280,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit7c2d84-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270131T093000
 DTEND;TZID=America/New_York:20270131T113000
@@ -291,7 +291,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lite8a0a8-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270207T093000
 DTEND;TZID=America/New_York:20270207T113000
@@ -302,7 +302,7 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litc0521c-20270214@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Deaf Community Mass
 DTSTART;TZID=America/New_York:20270214T093000
 DTEND;TZID=America/New_York:20270214T113000
@@ -312,12 +312,23 @@ DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
  icaoc.org/events\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:S-1-litaf2184-20270221@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Deaf Community Mass
+DTSTART;TZID=America/New_York:20270221T093000
+DTEND;TZID=America/New_York:20270221T113000
+LOCATION:St. Rita School for the Deaf\, Cincinnati
+DESCRIPTION:Weekly Mass and Confessions at St. Rita’s School for the Deaf
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/events\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:S-1-evedc5d7e-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bible Study at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Hospitality Room\, St. John the Evangelist\, 9080 Cincinnati Day
  ton Rd\, West Chester Township\, OH 45069
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
@@ -327,11 +338,11 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve21d1d4-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Fr. Tom DiFolco Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Ministries Room\, St. Michael\, 11144 Spinner Ave\, Cincinnati\,
   OH 45241
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
@@ -341,11 +352,11 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve92d670-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20261226T073000
 DTEND;TZID=America/New_York:20261226T083000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Ministries Room\, St. Michael\, 11144 Spinner Ave\, Cincinnati\,
   OH 45241
 DESCRIPTION:Weekly men's Bible study.\nEnd time not printed\, so it is se
@@ -355,11 +366,11 @@ DESCRIPTION:Weekly men's Bible study.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve72cd12-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women of the Word at St. Michael
 DTSTART;TZID=America/New_York:20261226T094500
 DTEND;TZID=America/New_York:20261226T104500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Cafeteria\, St. Michael\, 11144 Spinner Ave\, Cincinnati\, OH 45
  241
 DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is 
@@ -369,11 +380,11 @@ DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-adobd3f66-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition of the Blessed Sacrament at St. Michael
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Michael\, 11144 Spinner Ave\, Cincinnati\, OH 45241
 DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\
@@ -381,12 +392,12 @@ DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it
  7B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-1-ado588051-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-1-ado588051-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition of the Blessed Sacrament at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. John the Evangelist\, 9080 Cincinnati Dayton Rd\, West Chest
  er Township\, OH 45069
 DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it 
@@ -396,11 +407,11 @@ DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-ado3fce0e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition of the Blessed Sacrament at St. Gabriel
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
 DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it 
  is set to 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\
@@ -409,11 +420,11 @@ DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-cone0bb49-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Michael\, 11144 Spinner Ave\, Cincinnati\, OH 45241
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4
@@ -421,12 +432,12 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-1-cone5855e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-1-cone5855e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. John the Evangelist\, 9080 Cincinnati Dayton Rd\, West Chest
  er Township\, OH 45069
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
@@ -436,11 +447,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-con994b06-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Gabriel
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4
@@ -449,11 +460,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-con9c3d9e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Michael\, 11144 Spinner Ave\, Cincinnati\, OH 45241
 DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4
@@ -462,11 +473,11 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-evebb30cf-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at St. Gabriel
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T133000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
 DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4. https:
@@ -475,11 +486,11 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve1946de-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at St. Michael
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Michael\, 11144 Spinner Ave\, Cincinnati\, OH 45241
 DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4. https:
@@ -488,11 +499,11 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve5958f9-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at St. John the Evangelist
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
 LOCATION:St. John the Evangelist\, 9080 Cincinnati Dayton Rd\, West Chest
  er Township\, OH 45069
 DESCRIPTION:First Sunday\; prior to Mass.\nNo time printed.\nSource: Carl
@@ -502,11 +513,11 @@ DESCRIPTION:First Sunday\; prior to Mass.\nNo time printed.\nSource: Carl
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve8a71fd-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Wednesday Sisters in Faith at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T100000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Hospitality Room\, St. John the Evangelist\, 9080 Cincinnati Day
  ton Rd\, West Chester Township\, OH 45069
 DESCRIPTION:Scripture study for women.\nEnd time not printed\, so it is s
@@ -516,11 +527,11 @@ DESCRIPTION:Scripture study for women.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fel4341ee-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women Together at St. Michael
 DTSTART;TZID=America/New_York:20270107T091500
 DTEND;TZID=America/New_York:20270107T101500
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
 LOCATION:St. Michael Church\, St. Michael\, 11144 Spinner Ave\, Cincinnat
  i\, OH 45241
 DESCRIPTION:Monthly gathering for women.\nEnd time not printed\, so it is
@@ -530,11 +541,11 @@ DESCRIPTION:Monthly gathering for women.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve93260a-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus: Called to Freedom Bible Study
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Spirit House
 DESCRIPTION:Starts Jan 4\; video and discussion series.\nSource: Carlo Ac
  utis family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
@@ -543,11 +554,11 @@ DESCRIPTION:Starts Jan 4\; video and discussion series.\nSource: Carlo Ac
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve90c58a-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus: Called to Freedom Bible Study at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270105T091500
 DTEND;TZID=America/New_York:20270105T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Favret Hall\, St. John the Evangelist\, 9080 Cincinnati Dayton R
  d\, West Chester Township\, OH 45069
 DESCRIPTION:Starts Jan 5\; follows Mass.\nSource: Carlo Acutis family bul
@@ -557,11 +568,11 @@ DESCRIPTION:Starts Jan 5\; follows Mass.\nSource: Carlo Acutis family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve340380-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus: Called to Freedom Bible Study
 DTSTART;TZID=America/New_York:20270107T091500
 DTEND;TZID=America/New_York:20270107T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Spirit House
 DESCRIPTION:Starts Jan 7\; video and discussion series.\nSource: Carlo Ac
  utis family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
@@ -570,11 +581,11 @@ DESCRIPTION:Starts Jan 7\; video and discussion series.\nSource: Carlo Ac
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-felb35b9b-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Motherhood Ministry at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T203000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270324T045959Z
 LOCATION:Hospitality Room\, St. John the Evangelist\, 9080 Cincinnati Day
  ton Rd\, West Chester Township\, OH 45069
 DESCRIPTION:Monthly meeting for moms.\nSource: Carlo Acutis family bullet
@@ -583,7 +594,7 @@ DESCRIPTION:Monthly meeting for moms.\nSource: Carlo Acutis family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-evea93f4d-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Book Club: Living in the Power of the Holy Spirit at St. John the
   Evangelist
 DTSTART;TZID=America/New_York:20270122T091500
@@ -598,11 +609,11 @@ DESCRIPTION:Begins Jan 22 through Mar 19.\nSource: Carlo Acutis family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-evecc3715-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Conversational English Course at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Conference Room\, St. John the Evangelist\, 9080 Cincinnati Dayt
  on Rd\, West Chester Township\, OH 45069
 DESCRIPTION:Hispanic Ministry\; begins Jan 12 through May.\nSource: Carlo

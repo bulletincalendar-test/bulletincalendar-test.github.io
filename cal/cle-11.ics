@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Family\, Stow (Bulletin to Calendar)
+X-WR-CALNAME:Holy Family\, Stow (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,371 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-11-youe0dffa-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No LifeTeen at Holy Family
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:No LifeTeen this Sunday.\nNo time printed.\nSource: Holy Fami
+ ly\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://container.pa
+ rishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-you3c2894-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Edge at Holy Family
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:No Edge for Christmas break.\nNo time printed.\nSource: Holy 
+ Family\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://containe
+ r.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eveaa01ea-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No PSR at Holy Family
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:No PSR for Christmas break.\nNo time printed.\nSource: Holy F
+ amily\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://container
+ .parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve797397-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No OCIA at Holy Family
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:No OCIA on this date.\nNo time printed.\nSource: Holy Family\
+ , Stow family bulletin\, Dec 27\, 2026\, page 2. https://container.paris
+ hesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eveaa2c3f-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:EC Life Group at Holy Family
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Rm 6\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Wednesday EC Life Group.\nNo time printed.\nSource: Holy Fami
+ ly\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://container.pa
+ rishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-lit517c92-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at Holy Family
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Vigil for January 1 solemnity.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Holy Family\, Stow family bulletin\, Dec 27\,
+  2026\, page 6. https://container.parishesonline.com/bulletins/14/1236/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve4cd17f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Office Closed at Holy Family
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:New Year's Eve holiday hours.\nNo time printed.\nSource: Holy
+  Family\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://contain
+ er.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-lit9a2e16-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Morning Mass\, Solemnity of Mary at Holy Family
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Family\, Stow family bulletin\, Dec 
+ 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/12
+ 36/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-lit875b15-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Morning Mass\, Solemnity of Mary at Holy Family
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Family\, Stow family bulletin\, Dec 
+ 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/12
+ 36/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-evea8cb5e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Office Closed at Holy Family
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Parish Office\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:New Year's Day holiday hours.\nNo time printed.\nSource: Holy
+  Family\, Stow family bulletin\, Dec 27\, 2026\, page 2. https://contain
+ er.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve619341-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Scout Troop 177 at Holy Family
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:Rm 2\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Saturday morning meeting.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Family\, Stow family bulletin\, Dec 27\, 2026
+ \, page 2. https://container.parishesonline.com/bulletins/14/1236/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-you0eb880-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exodus at Holy Family
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Rm 4\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Saturday morning meeting.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Holy Family\, Stow family bulletin\, Dec 27\, 2026
+ \, page 2. https://container.parishesonline.com/bulletins/14/1236/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve8ffa41-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany House Blessing Kits at Holy Family
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Kits available after all Masses Jan 2/3.\nNo time printed.\nS
+ ource: Holy Family\, Stow family bulletin\, Dec 27\, 2026\, page 6. http
+ s://container.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve4f5afe-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Drive at Holy Family
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:Lower Church Hall\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Stow-Munroe Falls Lions Club\; RedCrossBlood.org.\nSource: Ho
+ ly Family\, Stow family bulletin\, Dec 27\, 2026\, page 12. https://cont
+ ainer.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve3c1769-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Free Throw Contest
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T190000
+LOCATION:Holy Family School Gymnasium
+DESCRIPTION:Ages 9-14\; registration 5:45 PM.\nSource: Holy Family\, Stow
+  family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
+ ine.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve45ba32-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mission & Ministry Weekend at Holy Family
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Lower Church Hall\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Donut social after Mass.\nNo time printed.\nSource: Holy Fami
+ ly\, Stow family bulletin\, Dec 27\, 2026\, page 7. https://container.pa
+ rishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve07a1bd-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mission & Ministry Weekend at Holy Family
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Lower Church Hall\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Donut social after Mass.\nNo time printed.\nSource: Holy Fami
+ ly\, Stow family bulletin\, Dec 27\, 2026\, page 7. https://container.pa
+ rishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-evec956d4-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:A Theology of Migration Book Study at Holy Family
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Moderated by Bonnie Lass Wojno\; through Feb 3.\nNo time prin
+ ted.\nSource: Holy Family\, Stow family bulletin\, Dec 27\, 2026\, page 
+ 7. https://container.parishesonline.com/bulletins/14/1236/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eveb62ca9-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Life Line Screening at Holy Family
+DTSTART;TZID=America/New_York:20270113T080000
+DTEND;TZID=America/New_York:20270113T170000
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Preventive stroke and heart screenings\; 888-814-0466.\nSourc
+ e: Holy Family\, Stow family bulletin\, Dec 27\, 2026\, page 12. https:/
+ /container.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-dea732bc8-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Adult Retreat Registration Closes at Holy Family
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Registration closes for January 15 retreat.\nNo time printed.
+ \nSource: Holy Family\, Stow family bulletin\, Dec 27\, 2026\, page 12. 
+ https://container.parishesonline.com/bulletins/14/1236/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-evecd20d9-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:ITE Project Young Adult Half-Day Retreat at Holy Family
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T220000
+LOCATION:Lower Church Hall\, Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Free\; dinner\, talk\, Adoration\, Mass.\nSource: Holy Family
+ \, Stow family bulletin\, Dec 27\, 2026\, page 12. https://container.par
+ ishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve13cd06-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Grief Support Group (In-Person)
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+LOCATION:Holy Family\, Stow Family of Parishes
+DESCRIPTION:Free monthly meeting\; Suzi Richter 216-930-4866.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Holy Family\, Stow family 
+ bulletin\, Dec 27\, 2026\, page 12. https://container.parishesonline.com
+ /bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve025b8a-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Grief Support Group (Virtual)
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:Holy Family\, Stow Family of Parishes
+DESCRIPTION:Free monthly meeting\; Suzi Richter 216-930-4866.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Holy Family\, Stow family 
+ bulletin\, Dec 27\, 2026\, page 12. https://container.parishesonline.com
+ /bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-eve4e5035-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kindergarten Round Up
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T193000
+LOCATION:Holy Family Catholic School
+DESCRIPTION:Reservations required\; call 330-688-3816.\nSource: Holy Fami
+ ly\, Stow family bulletin\, Dec 27\, 2026\, page 11. https://container.p
+ arishesonline.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-con746372-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Wednesday evening.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Holy Family\, Stow family bulletin\, Dec 27\, 2026\, 
+ page 1. https://container.parishesonline.com/bulletins/14/1236/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-con2b0eb1-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Or by appointment.\nSource: Holy Family\, Stow family bulleti
+ n\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulleti
+ ns/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-ado347d80-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Eucharistic Adoration at Holy Family
+DTSTART;TZID=America/New_York:20261227T030000
+DTEND;TZID=America/New_York:20261227T040000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Help needed for this hour.\nSource: Holy Family\, Stow family
+  bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com
+ /bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-ado79fb23-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Eucharistic Adoration at Holy Family
+DTSTART;TZID=America/New_York:20261229T020000
+DTEND;TZID=America/New_York:20261229T030000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Help needed for this hour.\nSource: Holy Family\, Stow family
+  bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com
+ /bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-ado267704-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Eucharistic Adoration at Holy Family
+DTSTART;TZID=America/New_York:20261226T130000
+DTEND;TZID=America/New_York:20261226T140000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Help needed for this hour.\nSource: Holy Family\, Stow family
+  bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com
+ /bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-11-dea7e4e69-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Submission Deadline at Holy Family
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T121500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, Stow\, OH
+DESCRIPTION:Email hfbulletin@holyfamilystow.org.\nSource: Holy Family\, S
+ tow family bulletin\, Dec 27\, 2026\, page 2. https://container.parishes
+ online.com/bulletins/14/1236/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
 END:VCALENDAR

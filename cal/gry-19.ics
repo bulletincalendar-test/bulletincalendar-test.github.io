@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,154 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-19-litf7ddb0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+LOCATION:St. John Bosco
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. htt
+ ps://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-lit868278-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. John Bosco
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. htt
+ ps://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-lit703cb0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261225T123000
+DTEND;TZID=America/New_York:20261225T133000
+LOCATION:St. John Bosco
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. htt
+ ps://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-liteb1b0c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar & Rosary Society Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Rosary before 9:00 Mass for living and deceased members.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Joseph family b
+ ulletin\, Dec 20\, 2026\, page 2. https://www.stjoehmd.com/s/St-Joe-Bull
+ etin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-litd5457a-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Name Society Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T093000
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Rosary before 9:00 Mass for living and deceased members.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Joseph family b
+ ulletin\, Dec 20\, 2026\, page 2. https://www.stjoehmd.com/s/St-Joe-Bull
+ etin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-con15c35c-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. John Bosco
+DESCRIPTION:Tuesdays from 4 to 5pm.\nSource: St. Joseph family bulletin\,
+  Dec 20\, 2026\, page 1. https://www.stjoehmd.com/s/St-Joe-Bulletin-12-2
+ 0-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-cona0955d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Monday\, Wednesday & Friday at 9:30am.\nEnd time not printed\
+ , so it is set to 30 minutes.\nSource: St. Joseph family bulletin\, Dec 
+ 20\, 2026\, page 1. https://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-feld78e0b-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Alive After 55 Group at St. Joseph
+DTSTART;TZID=America/New_York:20270112T140000
+DTEND;TZID=America/New_York:20270112T160000
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Games\, fellowship\, conversation and camaraderie.\nSource: S
+ t. Joseph family bulletin\, Dec 20\, 2026\, page 2. https://www.stjoehmd
+ .com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-eve523797-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:STV DePaul at St. Joseph
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T110000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+LOCATION:Education Building\, St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Volunteers for food distribution\; monetary help welcome.\nSo
+ urce: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. https://www.s
+ tjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-eve051bc0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soup Kitchen at St. Joseph
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Open Monday through Friday\; new volunteers needed.\nSource: 
+ St. Joseph family bulletin\, Dec 20\, 2026\, page 2. https://www.stjoehm
+ d.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-eve7571ff-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Group Practice at St. Joseph
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:New members welcome.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-19-lita3016e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Daily Morning Prayer at St. Joseph
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T070000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+LOCATION:Zoom\, St. Joseph\, St. Joseph\, Hammond\, OH
+DESCRIPTION:Also available on YouTube.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page
+  2. https://www.stjoehmd.com/s/St-Joe-Bulletin-12-20-2026.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

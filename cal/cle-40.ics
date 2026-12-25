@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of the Lake (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of the Lake (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,105 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-40-eveab08df-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:American Red Cross Blood Drive at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T140000
+LOCATION:OLL Gym\, Our Lady of the Lake\, Our Lady of the Lake\, Euclid\,
+  OH
+DESCRIPTION:Give the Gift of Life.\nSource: Our Lady of the Lake family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/14/0674/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-lit48309b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Our Lady of the Lake\, Our Lady of the Lake\, Euclid\, OH
+DESCRIPTION:Holy Mother of God.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady of the Lake family bulletin\, Dec 27\, 2026\, p
+ age 3. https://container.parishesonline.com/bulletins/14/0674/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-lit09e508-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lady of the Lake\, Our Lady of the Lake\, Euclid\, OH
+DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Our Lady of the Lake family bulletin\, Dec 27\
+ , 2026\, page 3. https://container.parishesonline.com/bulletins/14/0674/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-deadcf8a9-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:RSVP Deadline for Epiphany Party and Caroling at Our Lady of the 
+ Lake
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Our Lady of the Lake\, Our Lady of the Lake\, Euclid\, OH
+DESCRIPTION:Call Deborah at 216-486-0850 ext. 14.\nNo time printed.\nSour
+ ce: Our Lady of the Lake family bulletin\, Dec 27\, 2026\, page 4. https
+ ://container.parishesonline.com/bulletins/14/0674/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-eve515e13-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Party and Christmas Caroling at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20270103T121500
+DTEND;TZID=America/New_York:20270103T143000
+LOCATION:Church Hall\, Our Lady of the Lake\, Our Lady of the Lake\, Eucl
+ id\, OH
+DESCRIPTION:Caroling at Mount St. Joseph Rehab Center.\nSource: Our Lady 
+ of the Lake family bulletin\, Dec 27\, 2026\, page 4. https://container.
+ parishesonline.com/bulletins/14/0674/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-fel79f348-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Breakfast at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20270130T103000
+DTEND;TZID=America/New_York:20270130T113000
+LOCATION:Rectory\, Our Lady of the Lake\, Our Lady of the Lake\, Euclid\,
+  OH
+DESCRIPTION:No breakfast in December this year.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Our Lady of the Lake family bulletin\, D
+ ec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/14
+ /0674/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Retrouvaille Marriage Program
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Our Lady of the Lake Family of Parishes
+DESCRIPTION:Three-phase program through Jan 31\; call 216.509.0301.\nNo t
+ ime printed.\nSource: Our Lady of the Lake family bulletin\, Dec 27\, 20
+ 26\, page 7. https://container.parishesonline.com/bulletins/14/0674/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-40-con38c491-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Our Lady of the Lake
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Our Lady of the Lake\, Our Lady of the Lake\, Euclid\, OH
+DESCRIPTION:Or by appointment\; call the rectory.\nSource: Our Lady of th
+ e Lake family bulletin\, Dec 27\, 2026\, page 1. https://container.paris
+ hesonline.com/bulletins/14/0674/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
 END:VCALENDAR

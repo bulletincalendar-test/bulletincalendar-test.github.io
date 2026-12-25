@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Francis Xavier\, Willard (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-40-con0a37c4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T103000
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Willard\, OH
+DESCRIPTION:Before 10:30am Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ St. Bernard (New Washington) and St. Francis Xavier (Willard) family bul
+ letin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=xnuNa%2BUQqNtPb9LLfbphbh%2B%2BJQx2FxTz7%2FZx7Ff7A7OvLb2
+ g65sP%2BzGLQXJ68vS3FHb7iALKMN%2BJQqNgbdQPESg%2BsVm9jyq4Gvf9Nxa3KS4%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-40-evedda7ca-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Drive at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T170000
+LOCATION:Gym\, St. Francis Xavier\, St. Francis Xavier\, St. Francis Xavi
+ er\, Willard\, OH
+DESCRIPTION:Blood donation drive.\nSource: St. Bernard (New Washington) a
+ nd St. Francis Xavier (Willard) family bulletin\, Dec 20\, 2026\, page 5
+ . https://bulletins.discovermass.com/download.php?bulletin=xnuNa%2BUQqNt
+ Pb9LLfbphbh%2B%2BJQx2FxTz7%2FZx7Ff7A7OvLb2g65sP%2BzGLQXJ68vS3FHb7iALKMN%
+ 2BJQqNgbdQPESg%2BsVm9jyq4Gvf9Nxa3KS4%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-40-eve146b0d-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CLofC Meeting
+DTSTART;TZID=America/New_York:20270105T130000
+DTEND;TZID=America/New_York:20270105T140000
+LOCATION:Library Annex
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. B
+ ernard (New Washington) and St. Francis Xavier (Willard) family bulletin
+ \, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.p
+ hp?bulletin=xnuNa%2BUQqNtPb9LLfbphbh%2B%2BJQx2FxTz7%2FZx7Ff7A7OvLb2g65sP
+ %2BzGLQXJ68vS3FHb7iALKMN%2BJQqNgbdQPESg%2BsVm9jyq4Gvf9Nxa3KS4%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-40-fel76f219-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:KofC Meeting/Supper
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T190000
+LOCATION:St. Bernard (New Washington) and St. Francis Xavier (Willard) Fa
+ mily of Parishes
+DESCRIPTION:Supper 6pm\, meeting 7pm.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Bernard (New Washington) and St. Francis Xavie
+ r (Willard) family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.
+ discovermass.com/download.php?bulletin=xnuNa%2BUQqNtPb9LLfbphbh%2B%2BJQx
+ 2FxTz7%2FZx7Ff7A7OvLb2g65sP%2BzGLQXJ68vS3FHb7iALKMN%2BJQqNgbdQPESg%2BsVm
+ 9jyq4Gvf9Nxa3KS4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-40-evec208ff-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lenten Mission at St. Francis Xavier
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Willard\, OH
+DESCRIPTION:Runs 2/16-17\; times not printed.\nNo time printed.\nSource: 
+ St. Bernard (New Washington) and St. Francis Xavier (Willard) family bul
+ letin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=xnuNa%2BUQqNtPb9LLfbphbh%2B%2BJQx2FxTz7%2FZx7Ff7A7OvLb2
+ g65sP%2BzGLQXJ68vS3FHb7iALKMN%2BJQqNgbdQPESg%2BsVm9jyq4Gvf9Nxa3KS4%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-40-eve93260a-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pro-Life Meeting
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270126T045959Z
+LOCATION:St. Bernard (New Washington) and St. Francis Xavier (Willard) Fa
+ mily of Parishes
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Bernard 
+ (New Washington) and St. Francis Xavier (Willard) family bulletin\, Dec 
+ 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bull
+ etin=xnuNa%2BUQqNtPb9LLfbphbh%2B%2BJQx2FxTz7%2FZx7Ff7A7OvLb2g65sP%2BzGLQ
+ XJ68vS3FHb7iALKMN%2BJQqNgbdQPESg%2BsVm9jyq4Gvf9Nxa3KS4%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

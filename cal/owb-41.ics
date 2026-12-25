@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Augustine (Bulletin to Calendar)
+X-WR-CALNAME:St. Augustine (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,95 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-41-lit208aae-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Benedict Church
+DESCRIPTION:Deacon T.J. Dennison\, Eucharist.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2
+ 026\, page 2. https://triparishky.org/wp-content/uploads/2026/12/Bulleti
+ n-December-20-2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Anthony Church
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page
+  3. https://triparishky.org/wp-content/uploads/2026/12/Bulletin-December
+ -20-2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-lit984500-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Morning Prayer (Liturgy of the Hours) at St. Augustine
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Augustine\, St. Augustine\, St. Augustine\, Clarkson\, OH
+DESCRIPTION:Liturgy of the Hours.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page 1
+ . https://triparishky.org/wp-content/uploads/2026/12/Bulletin-December-2
+ 0-2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-evef9ada2-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Anthony Church Hall
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ ugustine family bulletin\, Dec 20\, 2026\, page 1. https://triparishky.o
+ rg/wp-content/uploads/2026/12/Bulletin-December-20-2026-.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-eve4fa895-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Anthony Church
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ ugustine family bulletin\, Dec 20\, 2026\, page 1. https://triparishky.o
+ rg/wp-content/uploads/2026/12/Bulletin-December-20-2026-.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-con46580b-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Penance at St. Augustine
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Augustine\, St. Augustine\, St. Augustine\, Clarkson\, OH
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, pag
+ e 1. https://triparishky.org/wp-content/uploads/2026/12/Bulletin-Decembe
+ r-20-2026-.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-41-adod1a18d-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Evening Prayer\, Divine Mercy/Eucharistic Adoration (and Benedict
+ ion) at St. Augustine
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T170000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Augustine\, St. Augustine\, St. Augustine\, Clarkson\, OH
+DESCRIPTION:No Eucharist Adoration this month (January).\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Augustine family bulletin\,
+  Dec 20\, 2026\, page 1. https://triparishky.org/wp-content/uploads/2026
+ /12/Bulletin-December-20-2026-.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:All Saints\, Cincinnati (Bulletin to Calendar)
+X-WR-CALNAME:All Saints\, Cincinnati (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-11-litc882b9-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Innocents Mass at All Saints
 DTSTART;TZID=America/New_York:20261228T064500
 DTEND;TZID=America/New_York:20261228T074500
@@ -39,7 +39,7 @@ DESCRIPTION:Feast of the Holy Innocents\, Martyrs\; special intention.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit17917b-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at All Saints
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -53,7 +53,7 @@ DESCRIPTION:Thursday evening Mass\, December 31.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit65baf2-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at All Saints
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-evec22441-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:MFC Meeting at All Saints
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T160000
@@ -80,7 +80,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit023e18-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Epiphany of the Lord Mass at All Saints
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -94,7 +94,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit4e0dd6-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Epiphany of the Lord Mass at All Saints
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -108,7 +108,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-youb10edc-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confirmation Retreat at All Saints
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -122,7 +122,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-lit1a11c7-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Patronal Feast Day Mass and Light Reception at All Saints
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -137,7 +137,7 @@ DESCRIPTION:Family patronal feast of St. Paul\; special Mass.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Donation Deadline for 2026 Tax Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -151,7 +151,7 @@ DESCRIPTION:Gifts received by December 31 count for 2026.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-dea6d1ce9-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:End-Of-Year School Donations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -165,11 +165,11 @@ DESCRIPTION:Donate by December 31 to count for 2026 taxes.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-cone37495-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at All Saints
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Weekly confession.\nSource: St. Paul the Apostle family bulle
  tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -179,11 +179,11 @@ DESCRIPTION:Weekly confession.\nSource: St. Paul the Apostle family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-adod2568a-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at All Saints
 DTSTART;TZID=America/New_York:20261229T071500
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:All Saints\, 8939 Montgomery Rd\, Cincinnati\, OH 45236
 DESCRIPTION:Weekly adoration.\nSource: St. Paul the Apostle family bullet
  in\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download
@@ -193,7 +193,7 @@ DESCRIPTION:Weekly adoration.\nSource: St. Paul the Apostle family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-fel7a9035-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Fellowship at All Saints
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
@@ -208,7 +208,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:S-11-you13bfdc-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:HighSchoolers of the Well at All Saints
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T203000

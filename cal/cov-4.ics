@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony (Bulletin to Calendar)
+X-WR-CALNAME:St. Anthony (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-4-eve0eeb23-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Caroling at St. Anthony
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
@@ -37,7 +37,7 @@ DESCRIPTION:Sing to elderly and homebound\; cocoa after.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-lit352f97-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spanish Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261231T230000
 DTEND;TZID=America/New_York:20270101T000000
@@ -49,7 +49,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-lit541a4f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Anthony
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,7 +61,7 @@ DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Living Marriage as Sacrament Program
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -73,7 +73,7 @@ DESCRIPTION:One-day program\; space limited\, register early.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -84,12 +84,12 @@ DESCRIPTION:Couples weekend\; apply early\, weekends fill quickly.\nNo ti
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-4-adoaa45c7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:COV-4-adoaa45c7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration of the Blessed Sacrament at St. Anthony
-DTSTART;TZID=America/New_York:20261224T083000
-DTEND;TZID=America/New_York:20261224T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:Benediction at 9:00 p.m.\nSource: St. Anthony family bulletin
  \, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/f0b49fed/files/up
@@ -97,11 +97,11 @@ DESCRIPTION:Benediction at 9:00 p.m.\nSource: St. Anthony family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-con04216a-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Anthony
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Anthony family bulletin\, D
  ec 27\, 2026\, page 1. https://irp.cdn-website.com/f0b49fed/files/upload
@@ -109,11 +109,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Anthony family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-concf3b5a-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Anthony
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:Fr. Ivan hears confessions Sundays.\nSource: St. Anthony fami
  ly bulletin\, Dec 27\, 2026\, page 3. https://irp.cdn-website.com/f0b49f
@@ -122,11 +122,11 @@ DESCRIPTION:Fr. Ivan hears confessions Sundays.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-fel24ef3d-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Group at St. Anthony
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
 LOCATION:Parish Center\, St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:Men's fellowship meeting.\nSource: St. Anthony family bulleti
  n\, Dec 27\, 2026\, page 3. https://irp.cdn-website.com/f0b49fed/files/u
@@ -134,11 +134,11 @@ DESCRIPTION:Men's fellowship meeting.\nSource: St. Anthony family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-feld589d9-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Group at St. Anthony
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
 LOCATION:St. Anthony School Library\, St. Anthony\, St. Anthony\, Taylor 
  Mill\, OH
 DESCRIPTION:Light breakfast\; no January meeting.\nEnd time not printed\,
@@ -148,11 +148,11 @@ DESCRIPTION:Light breakfast\; no January meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-eve7e6f51-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Parish Council Meeting at St. Anthony
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270324T045959Z
 LOCATION:Parish Center\, St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:All welcome\; no January meeting.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 202
@@ -161,11 +161,11 @@ DESCRIPTION:All welcome\; no January meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-evef52087-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Food for the Soul Bible Study
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T143000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
 LOCATION:Parish Kitchen\, Catholic Charities
 DESCRIPTION:Reflect on upcoming Sunday Gospel\; coffee provided.\nSource:
   St. Anthony family bulletin\, Dec 27\, 2026\, page 5. https://irp.cdn-w
@@ -174,11 +174,11 @@ DESCRIPTION:Reflect on upcoming Sunday Gospel\; coffee provided.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-evea1cf84-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Community Hot Meals
 DTSTART;TZID=America/New_York:20261228T173000
 DTEND;TZID=America/New_York:20261228T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270324T045959Z
 LOCATION:Madison Avenue Christian Church\, 1530 Madison Avenue\, Covingto
  n
 DESCRIPTION:Free meals\; St. Anthony Group serves 2nd Wednesdays.\nEnd ti
@@ -189,11 +189,11 @@ DESCRIPTION:Free meals\; St. Anthony Group serves 2nd Wednesdays.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-evef7f33e-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:PAL Support Group (Parents of Addicted Loved-Ones)
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
 LOCATION:Catholic Charities\, 8629 Church Street\, Covington
 DESCRIPTION:Free education and support\; no cost.\nSource: St. Anthony fa
  mily bulletin\, Dec 27\, 2026\, page 4. https://irp.cdn-website.com/f0b4
@@ -202,11 +202,11 @@ DESCRIPTION:Free education and support\; no cost.\nSource: St. Anthony fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-eve4b9900-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Friends & Family of the Incarcerated Support Group
 DTSTART;TZID=America/New_York:20270119T183000
 DTEND;TZID=America/New_York:20270119T193000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270324T045959Z
 LOCATION:Catholic Charities\, 3629 Church Street\, Covington
 DESCRIPTION:Safe\, nonjudgmental support group.\nEnd time not printed\, s
  o it is set to 1 hour.\nSource: St. Anthony family bulletin\, Dec 27\, 2
@@ -215,11 +215,11 @@ DESCRIPTION:Safe\, nonjudgmental support group.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-eved91ac9-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Beginnings: Journey Toward Healing and Hope
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:Catholic Charities\, 3629 Church Street\, Covington
 DESCRIPTION:8-week separation/divorce program\; winter starts Jan 21.\nNo
   time printed.\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, pa
@@ -228,11 +228,11 @@ DESCRIPTION:8-week separation/divorce program\; winter starts Jan 21.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-4-fel246fe4-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee Hour at St. Anthony
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270323
 LOCATION:Fleming Hall\, St. Anthony\, St. Anthony\, Taylor Mill\, OH
 DESCRIPTION:After 8:00 and 10:00 a.m. Masses\; September–May.\nNo time pr
  inted.\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, page 2. ht

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sts. Simon and Jude (Bulletin to Calendar)
+X-WR-CALNAME:Sts. Simon and Jude (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,79 +24,164 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-67-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:2027 Catholic Man of the Year Nominations Due
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:Online Nomination Form
-DESCRIPTION:Submit nominations online by this date.\nNo time printed.\nSo
- urce: Sts. Simon and Jude family bulletin\, Dec 13\, 2026\, page 3. http
- s://files.ecatholic.com/2734/bulletins/20261213.pdf\nUnofficial. Check t
+UID:COL-67-lit6578ca-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T093000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Schedule table says No Mass\; New Year's box says 8:30 a.m.\n
+ End time not printed\, so it is set to 1 hour.\nSource: Sts. Simon and J
+ ude family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.co
+ m/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-litac103c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Holy Day of Obligation\; Adoration follows.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Sts. Simon and Jude family bulle
+ tin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/2734/bulletins
+ /20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-lita75119-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Holy Day of Obligation\; Benediction before Mass.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Sts. Simon and Jude family
+  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/2734/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-ado7a2d8c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Friday Adoration at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T180000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Benediction before 6:00 p.m. Mass\; sign up on Flocknote.\nSo
+ urce: Sts. Simon and Jude family bulletin\, Dec 27\, 2026\, page 3. http
+ s://files.ecatholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check t
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-67-dea6744be-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Columbus Catholic Women's Conference Early-Bird Deadline
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-LOCATION:Columbuscatholicwomen.com
-DESCRIPTION:$50 adults\, $40 students\; conference Feb 20.\nNo time print
- ed.\nSource: Sts. Simon and Jude family bulletin\, Dec 13\, 2026\, page 
- 3. https://files.ecatholic.com/2734/bulletins/20261213.pdf\nUnofficial. 
- Check the bulletin before you go.
+UID:COL-67-fel7a5ccd-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Guild Meeting at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts. 
+ Simon and Jude family bulletin\, Dec 27\, 2026\, page 2. https://files.e
+ catholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-67-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:2027 Catholic Man of the Year Presentation
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-LOCATION:Sts. Simon and Jude Family of Parishes
-DESCRIPTION:Presented by Bishop Earl Fernandes.\nNo time printed.\nSource
- : Sts. Simon and Jude family bulletin\, Dec 13\, 2026\, page 3. https://
- files.ecatholic.com/2734/bulletins/20261213.pdf\nUnofficial. Check the b
- ulletin before you go.
+UID:COL-67-eve2ad8a8-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Informational Session at Sts. Simon and Jude
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Before and after each Mass.\nNo time printed.\nSource: Sts. S
+ imon and Jude family bulletin\, Dec 27\, 2026\, page 2. https://files.ec
+ atholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-eve82b6af-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Informational Session at Sts. Simon and Jude
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Before and after each Mass.\nNo time printed.\nSource: Sts. S
+ imon and Jude family bulletin\, Dec 27\, 2026\, page 2. https://files.ec
+ atholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-eve11aefd-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270112T120000
+DTEND;TZID=America/New_York:20270112T180000
+LOCATION:Social Hall\, Sts. Simon and Jude\, Sts. Simon and Jude\, West J
+ efferson\, OH
+DESCRIPTION:Appointments preferred\; sponsor code stsimon.\nSource: Sts. 
+ Simon and Jude family bulletin\, Dec 27\, 2026\, page 3. https://files.e
+ catholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-eve0f0255-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Sub Sale Orders at Sts. Simon and Jude
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Orders Jan 16–17\; pickup Jan 23–24.\nNo time printed.\nSourc
+ e: Sts. Simon and Jude family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /files.ecatholic.com/2734/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-67-felb9fea0-20270126@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SSJ Catholic Book Club at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
+DESCRIPTION:Discussing "The Proverbs Explained" by Fr. Mitch Pacwa.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Sts. Simon and Jude 
+ family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/27
+ 34/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-con9f97a0-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Penance at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
-  set to 30 minutes.\nSource: Sts. Simon and Jude family bulletin\, Dec 1
- 3\, 2026\, page 1. https://files.ecatholic.com/2734/bulletins/20261213.p
+  set to 30 minutes.\nSource: Sts. Simon and Jude family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://files.ecatholic.com/2734/bulletins/20261227.p
  df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-con7c4549-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Penance at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
-DESCRIPTION:Tuesday confession\, or by appointment.\nSource: Sts. Simon a
- nd Jude family bulletin\, Dec 13\, 2026\, page 1. https://files.ecatholi
- c.com/2734/bulletins/20261213.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:Or by appointment.\nSource: Sts. Simon and Jude family bullet
+ in\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/2734/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-67-ado8d97fb-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration Hour at Sts. Simon and Jude
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+UID:COL-67-evecd3023-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Group at Sts. Simon and Jude
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
-DESCRIPTION:Eucharistic Happy Hour with confession\; Mass follows at 6:00
-  p.m.\nEnd time not printed\, so it is set to 1 hour.\nSource: Sts. Simo
- n and Jude family bulletin\, Dec 13\, 2026\, page 2. https://files.ecath
- olic.com/2734/bulletins/20261213.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Sts. Simon a
+ nd Jude family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholi
+ c.com/2734/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 END:VCALENDAR

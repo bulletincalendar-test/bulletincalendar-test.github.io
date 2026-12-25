@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Louis (Bulletin to Calendar)
+X-WR-CALNAME:St. Louis (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,124 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-65-lit015b9d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Patrick
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 4. http
+ s://www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_colo
+ r__1_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-lit1fe9f7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Louis
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Volunteer signup sheet in Narthex.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026
+ \, page 4. https://www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/
+ 2026-12-20_color__1_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-lit0e644b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Patrick
+DESCRIPTION:Mass at St. Patrick.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 4. htt
+ ps://www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_col
+ or__1_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-ado4d46a4-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Friday Adoration at St. Louis
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:First Friday of January adoration.\nSource: St. Louis family 
+ bulletin\, Dec 20\, 2026\, page 4. https://www.stlouisparishcustar.com/u
+ ploads/4/6/4/6/46465821/2026-12-20_color__1_.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-you2f7195-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Mass & Classes at St. Louis
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Children's Mass\; RE classes\; time not printed.\nNo time pri
+ nted.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 2. https
+ ://www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_color
+ __1_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-youa9ef7d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes at St. Louis
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Classes on Jan 10.\nNo time printed.\nSource: St. Louis famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://www.stlouisparishcustar.com
+ /uploads/4/6/4/6/46465821/2026-12-20_color__1_.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-eve5d3384-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Night of Healing
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T203000
+LOCATION:St. Joseph\, Tiffin
+DESCRIPTION:Night of Healing at St. Joseph.\nSource: St. Louis family bul
+ letin\, Dec 20\, 2026\, page 4. https://www.stlouisparishcustar.com/uplo
+ ads/4/6/4/6/46465821/2026-12-20_color__1_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-you98c6fe-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes at St. Louis
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Classes Jan 24\; no class Jan 17.\nNo time printed.\nSource: 
+ St. Louis family bulletin\, Dec 20\, 2026\, page 2. https://www.stlouisp
+ arishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_color__1_.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-youa8b5a1-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes at St. Louis
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Classes on Jan 31.\nNo time printed.\nSource: St. Louis famil
+ y bulletin\, Dec 20\, 2026\, page 2. https://www.stlouisparishcustar.com
+ /uploads/4/6/4/6/46465821/2026-12-20_color__1_.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-65-lit212510-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Special Mass for School Fund Donors at St. Louis
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:St. Louis\, St. Louis\, Custar\, OH
+DESCRIPTION:Honoring school fund donors\; time not printed.\nNo time prin
+ ted.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 3. https:
+ //www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_color_
+ _1_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

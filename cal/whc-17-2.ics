@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Chapel of the Immaculate Conception\, Williamsburg (Bulletin
-  to Calendar)
+X-WR-CALNAME:Chapel of the Immaculate Conception\, Williamsburg (Mass and
+  More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,18 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-17-eve128dc6-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Knights of Columbus Officers Meeting
+UID:WHC-17-feleb814c-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Officer Meeting
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T160000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270125T045959Z
 LOCATION:St. Charles Borromeo Family of Parishes
-DESCRIPTION:Next officers meeting.\nListed on this weekday in more than o
- ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 2026\, page 
- 2. http://stcharlesborromeowv.org/download/bulletin-12-20-26/?wpdmdl=561
- &refresh=6b2302ff12d881797456639\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Next officer meeting.\nListed on this weekday in more than on
+ e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Charles Borromeo family bulletin\, Dec 27\, 2026\, page 2
+ . http://stcharlesborromeowv.org/download/bulletin-12-27-26/?wpdmdl=563&
+ refresh=6b2d8b923bd431798146962\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Vivian\, Cincinnati (Bulletin to Calendar)
+X-WR-CALNAME:St. Vivian\, Cincinnati (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-7-litc37c8c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass at St. Vivian
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
-DESCRIPTION:Celebrant Fr. Bob Farrell.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
- ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
- ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
- ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-7-lit1cd85e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass at St. Vivian
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -53,7 +39,7 @@ DESCRIPTION:Celebrant Fr. Manahan.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-dead8313f-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Interest Deadline
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -67,7 +53,7 @@ DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve58e35a-20270201@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spiritual Book Club: A Faith Interrupted
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -80,12 +66,12 @@ DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-cone32f26-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-7-cone32f26-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Vivian
-DTSTART;TZID=America/New_York:20261224T120000
-DTEND;TZID=America/New_York:20261224T124500
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T124500
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
 DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  0\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bulle
@@ -94,12 +80,12 @@ DESCRIPTION:Source: Our Lady of Divine Providence family bulletin\, Dec 2
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-7-adoef7e40-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:S-7-adoef7e40-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Vivian
-DTSTART;TZID=America/New_York:20261224T120000
-DTEND;TZID=America/New_York:20261224T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T130000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45224
 DESCRIPTION:Cancels if St. Vivian School cancels.\nSource: Our Lady of Di
  vine Providence family bulletin\, Dec 20\, 2026\, page 2. https://bullet
@@ -109,11 +95,11 @@ DESCRIPTION:Cancels if St. Vivian School cancels.\nSource: Our Lady of Di
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-youd9b045-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Providence Kids at St. Vivian
 DTSTART;TZID=America/New_York:20270103T174500
 DTEND;TZID=America/New_York:20270103T191500
-RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;UNTIL=20270324T045959Z
 LOCATION:Ursuline Hall\, St. Vivian\, 7600 Winton Rd\, Cincinnati\, OH 45
  224
 DESCRIPTION:Faith formation for grades 1-5.\nSource: Our Lady of Divine P

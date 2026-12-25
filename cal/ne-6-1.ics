@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Precious Blood\, Dayton (Bulletin to Calendar)
+X-WR-CALNAME:Precious Blood\, Dayton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,58 +24,128 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-6-lit0aa4dc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Precious Blood
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
+UID:NE-6-lit62525b-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of the Holy Innocents Mass at Precious Blood
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- aspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discov
- ermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjhfs
- JoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virnsvp
- Ec%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Lawrence Kunk.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gL
+ mnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAf
+ uckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit925c65-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Precious Blood
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
+UID:NE-6-litd906a9-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of the Blessed Virgin Mary Mass at Precious Blood
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
- aspar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discov
- ermass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1Dhjhfs
- JoQD8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7Virnsvp
- Ec%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Our Parishioners.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl
+ 0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBd
+ dAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-fel42a8e1-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Donut Sunday at Precious Blood
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
+DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: St. Gaspar fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.co
+ m/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aT
+ quN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve19c878-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Program & Lunch
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T140000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
+  Gaspar family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
+ overmass.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQ
+ SfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomr
+ cY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 LOCATION:St. Gaspar Family of Parishes
-DESCRIPTION:Free\; register through Flocknote or the St. Paul office.\nEn
- d time not printed\, so it is set to 1 hour.\nSource: St. Gaspar family 
- bulletin\, Dec 13\, 2026\, page 8. https://bulletins.discovermass.com/do
- wnload.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQD8G7j82Ff7
- kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%3D\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin
+ \, Dec 27\, 2026\, page 8. https://bulletins.discovermass.com/download.p
+ hp?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2
+ FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con2348e4-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
- ar family bulletin\, Dec 13\, 2026\, page 3. https://bulletins.discoverm
- ass.com/download.php?bulletin=Sqkk%2BnpZfnGCFqhP%2FZqSiJtpgWWV1DhjhfsJoQ
- D8G7j82Ff7kQYiyD37PzXplq9tW4NuSwhYeNTyvsj%2FuXqkkkw5XHjLmhtMZ7VirnsvpEc%
- 3D\nUnofficial. Check the bulletin before you go.
+ ar family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discoverm
+ ass.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%
+ 2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-cona8207a-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Precious Blood
+DTSTART;TZID=America/New_York:20270102T153000
+DTEND;TZID=America/New_York:20270102T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
+DESCRIPTION:Rotates every 4 months\; starting Jan 1.\nSource: St. Gaspar 
+ family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass
+ .com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYEkLje9UyUyhyIRiQSfEe%2Fx
+ 1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOMItCBTHgo8tjuomrcY%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-adof7200a-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Benediction & Adoration at Precious Blood
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T173000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
+DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gLmnl
+ jxHOZYEkLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuck
+ GWbseOMItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve2c1ba9-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Choir Rehearsal at Precious Blood
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20261230T045959Z
+LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nSource: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gLmnljxHOZYE
+ kLje9UyUyhyIRiQSfEe%2Fx1aTquN9Ru6c3M%2FkQaeCrtW5c8M6YtDfjBddAfuckGWbseOM
+ ItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

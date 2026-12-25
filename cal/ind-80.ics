@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of the Most Holy Rosary (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of the Most Holy Rosary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,189 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-80-lit2740eb-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Celebrant's intention\; listed under Christmas Vigil.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Our Lady of the Most H
+ oly Rosary family bulletin\, Dec 20\, 2026\, page 2. https://files.ecath
+ olic.com/39305/bulletins/20261220.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-lit9858ad-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T080000
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-lit2614a0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-lit385b80-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-adoa4855c-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at Holy Rosary
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Follows noon Mass\; Vespers and Benediction at 6:15pm.\nNo ti
+ me printed.\nSource: Our Lady of the Most Holy Rosary family bulletin\, 
+ Dec 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/2026
+ 1220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-adoee9e7a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at Holy Rosary
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Follows morning Mass until 10:00am.\nNo time printed.\nSource
+ : Our Lady of the Most Holy Rosary family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://files.ecatholic.com/39305/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-ado897007-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Friday All-Night Vigil at Holy Rosary
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Following 5:45pm Mass with Benediction.\nNo time printed.\nSo
+ urce: Our Lady of the Most Holy Rosary family bulletin\, Dec 20\, 2026\,
+  page 2. https://files.ecatholic.com/39305/bulletins/20261220.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-con0f6379-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T082500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-cona239de-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T102500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-con690071-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T065000
+DTEND;TZID=America/New_York:20261225T071500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-con12544e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261225T171500
+DTEND;TZID=America/New_York:20261225T174000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Friday evening only.\nSource: Our Lady of the Most Holy Rosar
+ y family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/
+ 39305/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-con4ac0f5-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-cona3801b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261230T171500
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-conf8e550-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T085500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-80-con6bd068-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Rosary
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T162500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Rosary\, Holy Rosary\, Indianapolis\, OH
+DESCRIPTION:Source: Our Lady of the Most Holy Rosary family bulletin\, De
+ c 20\, 2026\, page 2. https://files.ecatholic.com/39305/bulletins/202612
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

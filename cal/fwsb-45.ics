@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Mishawaka (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Mishawaka (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,64 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-45-conc1566a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T080000
-LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
-DESCRIPTION:Extra confessions before Christmas Eve Masses.\nEnd time not 
- printed\, so it is set to 30 minutes.\nSource: St. Joseph\, Mishawaka fa
- mily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.c
- om/download.php?bulletin=FbNAom5ecKk7hpk1gIjBuVFVGk4%2Bfw23G5nwNnzqQKegv
- 7Mw9QklkW2144x%2BfCNayI3b2mm6V%2BXFkVIE3EfjpfXX1LW59QbJiptGjjOiuKI%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-45-con4bd425-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T100000
-LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
-DESCRIPTION:Extra confessions before Christmas Eve Masses.\nEnd time not 
- printed\, so it is set to 30 minutes.\nSource: St. Joseph\, Mishawaka fa
- mily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.c
- om/download.php?bulletin=FbNAom5ecKk7hpk1gIjBuVFVGk4%2Bfw23G5nwNnzqQKegv
- 7Mw9QklkW2144x%2BfCNayI3b2mm6V%2BXFkVIE3EfjpfXX1LW59QbJiptGjjOiuKI%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-45-lit84c319-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Joseph\, Mishawaka family bulletin\, Dec 20\, 2026\, page 1.
-  https://bulletins.discovermass.com/download.php?bulletin=FbNAom5ecKk7hp
- k1gIjBuVFVGk4%2Bfw23G5nwNnzqQKegv7Mw9QklkW2144x%2BfCNayI3b2mm6V%2BXFkVIE
- 3EfjpfXX1LW59QbJiptGjjOiuKI%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-45-lit5a3fd4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Joseph\, Mishawaka family bulletin\, Dec 20\, 2026\, page 1.
-  https://bulletins.discovermass.com/download.php?bulletin=FbNAom5ecKk7hp
- k1gIjBuVFVGk4%2Bfw23G5nwNnzqQKegv7Mw9QklkW2144x%2BfCNayI3b2mm6V%2BXFkVIE
- 3EfjpfXX1LW59QbJiptGjjOiuKI%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-45-litdc3941-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -95,7 +39,7 @@ DESCRIPTION:Mass at Night.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-litf00877-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass at Dawn at St. Joseph
 DTSTART;TZID=America/New_York:20261225T081500
 DTEND;TZID=America/New_York:20261225T091500
@@ -109,7 +53,7 @@ DESCRIPTION:Mass at Dawn.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-lit121e9a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass During the Day at St. Joseph
 DTSTART;TZID=America/New_York:20261225T101500
 DTEND;TZID=America/New_York:20261225T111500
@@ -123,7 +67,7 @@ DESCRIPTION:Mass During the Day.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-eve76c7fd-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:AA Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
@@ -137,7 +81,7 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-litbc8362-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -151,7 +95,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-lit1f829d-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T081500
 DTEND;TZID=America/New_York:20270101T091500
@@ -165,7 +109,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-lit63b3af-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T101500
 DTEND;TZID=America/New_York:20270101T111500
@@ -179,7 +123,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-eve6f6b8d-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mishawaka Catholic Athletic Association las Vegas Night
 DTSTART;TZID=America/New_York:20270130T180000
 DTEND;TZID=America/New_York:20270130T230000
@@ -192,12 +136,12 @@ DESCRIPTION:Reverse Draw and 50/50 tickets\; call Nikki O'Hara 574-229-91
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-45-conb8262c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:FWSB-45-conb8262c-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Regular Monday-Saturday confession.\nEnd time not printed\, s
  o it is set to 30 minutes.\nSource: St. Joseph\, Mishawaka family bullet
@@ -208,11 +152,11 @@ DESCRIPTION:Regular Monday-Saturday confession.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-con929138-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Regular Tuesday confession.\nSource: St. Joseph\, Mishawaka f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
@@ -222,11 +166,11 @@ DESCRIPTION:Regular Tuesday confession.\nSource: St. Joseph\, Mishawaka f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-concd37b9-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Regular Wednesday confession.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Joseph\, Mishawaka family bulletin\, D
@@ -237,11 +181,11 @@ DESCRIPTION:Regular Wednesday confession.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-cond7b708-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Mishawaka 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -250,12 +194,12 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Mishawaka
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-45-ado9fe00f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:FWSB-45-ado9fe00f-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261224T073000
-DTEND;TZID=America/New_York:20261224T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Regular weekday adoration.\nSource: St. Joseph\, Mishawaka fa
  mily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.c
@@ -265,11 +209,11 @@ DESCRIPTION:Regular weekday adoration.\nSource: St. Joseph\, Mishawaka fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-ado9ffba5-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration with Benediction at St. Joseph
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Tuesday evening Benediction.\nSource: St. Joseph\, Mishawaka 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -279,11 +223,11 @@ DESCRIPTION:Tuesday evening Benediction.\nSource: St. Joseph\, Mishawaka
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-you1a82f3-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Junior Legion of Mary at St. Joseph
 DTSTART;TZID=America/New_York:20261230T153000
 DTEND;TZID=America/New_York:20261230T163000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Parish Office Conference Room\, St. Joseph\, St. Joseph\, Mishaw
  aka\, OH
 DESCRIPTION:Ages 8-17\; contact marylorettaball@gmail.com.\nSource: St. J
@@ -293,12 +237,12 @@ DESCRIPTION:Ages 8-17\; contact marylorettaball@gmail.com.\nSource: St. J
  QbJiptGjjOiuKI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-45-youa2b8cd-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:FWSB-45-youa2b8cd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Antioch Adoration
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Monica Catholic Church
 DESCRIPTION:High school teens\; fellowship 7-9pm follows.\nSource: St. Jo
  seph\, Mishawaka family bulletin\, Dec 20\, 2026\, page 4. https://bulle
@@ -308,11 +252,11 @@ DESCRIPTION:High school teens\; fellowship 7-9pm follows.\nSource: St. Jo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-45-felbe2f94-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Lily Guild at St. Joseph
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T100000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
 LOCATION:Cafeteria\, St. Joseph\, St. Joseph\, Mishawaka\, OH
 DESCRIPTION:Mothers' brunch and fellowship\; nursing babies welcome.\nSou
  rce: St. Joseph\, Mishawaka family bulletin\, Dec 20\, 2026\, page 4. ht

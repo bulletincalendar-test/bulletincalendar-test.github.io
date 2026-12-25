@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Vincent de Paul\, New Hope (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-98-litf6a3f8-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Nativity of the Lord Mass at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261225T203000
+DTEND;TZID=America/New_York:20261225T213000
+LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, New Hope\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
+ hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
+ CM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-litee6493-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Immaculate Conception\, St. Catherine and St. Vincent de Paul Fa
+ mily of Parishes
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent d
+ e Paul family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4
+ chptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybas
+ PCM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-lit51dfad-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Saturday Devotions at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T110000
+LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, New Hope\, OH
+DESCRIPTION:Saturday devotions.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discov
+ ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
+ hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
+ CM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-98-conad64be-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261227T081000
+DTEND;TZID=America/New_York:20261227T082500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, New Hope\, OH
+DESCRIPTION:Weekly confession.\nSource: Immaculate Conception\, St. Cathe
+ rine and St. Vincent de Paul family bulletin\, Dec 20\, 2026\, page 7. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn
+ %2BL2vTwzvgt4JyEyFVPs4chptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTy
+ pvVs7vG55NBO5pW7BVybasPCM%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+END:VCALENDAR

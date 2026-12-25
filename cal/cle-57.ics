@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Albert the Great (Bulletin to Calendar)
+X-WR-CALNAME:St. Albert the Great (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,329 +24,396 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-57-litc137c8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Eve at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7
- rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvK
- dznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lit08ba0c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Children's Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Parish Life Center\, St. Albert the Great\, St. Albert the Great
- \, North Royalton\, OH
-DESCRIPTION:Coloring books\, children's homily.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Albert the Great family bulletin\, D
- ec 20\, 2026\, page 8. https://bulletins.discovermass.com/download.php?b
- ulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQ
- HhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lit8084af-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Eve at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7
- rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvK
- dznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lit6d87da-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Eve at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, p
- age 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7
- rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvK
- dznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lit08e77d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Day at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\,
-  page 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lite528cb-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Day at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\,
-  page 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-57-lita11180-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of Christmas Day at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T123000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\,
-  page 1. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-57-lit1609e7-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Vigil at St. Albert the Great
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Albert the 
+ Great
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Holy day vigil\; intention Tony & Jean Fitzgerald.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com
+ /download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4P
+ pocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-lit807fd2-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass at St. Albert the Great
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Mary\, Mother of God.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Holy day of obligation\; intention Paul DeSiscio.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Albert the Great famil
+ y bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/
+ download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4Pp
+ ocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-lit214146-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Ladies Guild January Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20270102T160000
-DTEND;TZID=America/New_York:20270102T170000
-LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
- alton\, OH
-DESCRIPTION:Watch bulletin for changes.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Albert the Great family bulletin\, Dec 20\, 
- 2026\, page 14. https://bulletins.discovermass.com/download.php?bulletin
- =UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakU
- LNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bul
- letin before you go.
+UID:CLE-57-dead80d24-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Family Formed Lesson Due at St. Albert the Great
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Children's Liturgy of the Word family lesson.\nNo time printe
+ d.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page 
+ 12. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuV
+ jQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife
+ 8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-dea064578-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Registration Deadline: Diocesan Youth Conference
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-LOCATION:St. Albert the Great Family of Parishes
-DESCRIPTION:Middle school conference registration closes.\nNo time printe
- d.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, page 
- 9. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7rHni
- 0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvKdznK
- jzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin before 
- you go.
+UID:CLE-57-eve523a04-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kindergarten Kickoff at St. Albert the Great
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Kindergarten registration for Class of 2036.\nNo time printed
+ .\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page 1
+ 7. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuVj
+ QZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8
+ %2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-evedfade3-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vocations in Our Diocese Talk
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T200000
-LOCATION:St. Albert the Great Family of Parishes
-DESCRIPTION:Adults 40+\; $15\; register online.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Albert the Great family bulletin\, D
- ec 20\, 2026\, page 13. https://bulletins.discovermass.com/download.php?
- bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZ
- QHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check
-  the bulletin before you go.
+UID:CLE-57-eve294a36-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Liturgy of the Word at St. Albert the Great
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Children's liturgy class\; ages 3 to Grade 3.\nNo time printe
+ d.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page 
+ 12. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuV
+ jQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife
+ 8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-evedd8c49-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Ministry Meeting at St. Albert the Great
+DTSTAMP:20261225T022040Z
+SUMMARY:Doorways to Compassion at St. Albert the Great
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
-LOCATION:Parish Life Center\, St. Albert the Great\, St. Albert the Great
- \, North Royalton\, OH
-DESCRIPTION:Sanctuary Course on mental health.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Albert the Great family bulletin\, De
- c 20\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bu
- lletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQH
- hGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check t
- he bulletin before you go.
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:Accompaniment group for healthcare and life topics.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 8. https://bulletins.discovermass.co
+ m/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4
+ PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-youe600d1-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Candlelit Event with Taylor Tripodi at St. Albert the Great
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
- H
-DESCRIPTION:After 5:00 PM Mass\; all families welcome.\nNo time printed.\
- nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, page 9. 
- https://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7rHni0Eb
- YCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY
- 6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin before you
-  go.
+UID:CLE-57-eve54da1f-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Awakening Women: SoulCore Rosary at St. Albert the Great
+DTSTART;TZID=America/New_York:20270114T100000
+DTEND;TZID=America/New_York:20270114T110000
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:$10 suggested donation\; RSVP by Jan 7.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Albert the Great family bulletin
+ \, Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/download.p
+ hp?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWr
+ h6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve31abcd-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Awakening Women: SoulCore Rosary at St. Albert the Great
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:$10 suggested donation\; RSVP by Jan 7.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Albert the Great family bulletin
+ \, Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/download.p
+ hp?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWr
+ h6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-dea0f582b-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lights for Lions Drop-Off Ends at St. Albert the Great
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Church Entrances\, St. Albert the Great\, St. Albert the Great\,
+  North Royalton\, OH
+DESCRIPTION:Holiday light donations at Mass through Jan 16-17.\nNo time p
+ rinted.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, 
+ page 18. https://bulletins.discovermass.com/download.php?bulletin=4bdbls
+ 3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIH
+ mlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-evedf1a80-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pilgrimage to Poland & Prague Information Night at St. Albert the
+  Great
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T200000
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:Remote option available\; contact Fr. Rosser.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Albert the Great family bu
+ lletin\, Dec 27\, 2026\, page 16. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocK
+ hGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-evebca388-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Class at St. Albert the Great
 DTSTART;TZID=America/New_York:20270124T130000
 DTEND;TZID=America/New_York:20270124T140000
 LOCATION:Small Hall a\, St. Albert the Great\, St. Albert the Great\, Nor
  th Royalton\, OH
-DESCRIPTION:Required for first-time parents\; no registration.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fami
- ly bulletin\, Dec 20\, 2026\, page 14. https://bulletins.discovermass.co
- m/download.php?bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFu
- pag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUn
- official. Check the bulletin before you go.
+DESCRIPTION:Required for first-time parents\; no registration needed.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Albert the Gre
+ at family bulletin\, Dec 27\, 2026\, page 18. https://bulletins.discover
+ mass.com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZ
+ Iq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4
+ dc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-evec7dfcf-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Candlelit Concert with Taylor Tripodi at St. Albert the Great
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
+ alton\, OH
+DESCRIPTION:After 5pm Mass\; Bible Blessings at Mass precede.\nNo time pr
+ inted.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, p
+ age 13. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3
+ ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHm
+ life8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve2636e6-20270125@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Liturgy of the Word at St. Albert the Great
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Children's liturgy class\; ages 3 to Grade 3.\nNo time printe
+ d.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page 
+ 12. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuV
+ jQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife
+ 8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-lit4766dc-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Opening Mass\, Catholic Medical Association Conference at St. Alb
  ert the Great
 DTSTART;TZID=America/New_York:20270130T080000
 DTEND;TZID=America/New_York:20270130T090000
 LOCATION:Church\, St. Albert the Great\, St. Albert the Great\, North Roy
  alton\, OH
-DESCRIPTION:Bishop Edward Malesic celebrates.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Albert the Great family bulletin\, Dec
-  20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bul
- letin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHh
- GQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check th
- e bulletin before you go.
+DESCRIPTION:Bishop Edward Malesic celebrant.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Albert the Great family bulletin\, Dec 
+ 27\, 2026\, page 18. https://bulletins.discovermass.com/download.php?bul
+ letin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel5
+ 0hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-eve04703b-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Medical Association Conference at St. Albert the Great
 DTSTART;TZID=America/New_York:20270130T091500
 DTEND;TZID=America/New_York:20270130T160000
-LOCATION:Parish Life Center\, St. Albert the Great\, St. Albert the Great
- \, North Royalton\, OH
-DESCRIPTION:In-person and virtual\; 5.25 CME hours.\nSource: St. Albert t
- he Great family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.dis
- covermass.com/download.php?bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSR
- VlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j
- %2BE0%3D\nUnofficial. Check the bulletin before you go.
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:Up to 5.25 CME hours\; in-person and virtual.\nSource: St. Al
+ bert the Great family bulletin\, Dec 27\, 2026\, page 18. https://bullet
+ ins.discovermass.com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt
+ 6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6
+ hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-you1d964b-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Diocesan Youth Conference for Middle School Teens
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:St. Albert the Great Family of Parishes
-DESCRIPTION:Grades 6-8\; scan QR code to register.\nNo time printed.\nSou
- rce: St. Albert the Great family bulletin\, Dec 20\, 2026\, page 9. http
- s://bulletins.discovermass.com/download.php?bulletin=UE3lG7S7rHni0EbYCWC
- l%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seL
- MQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin before you go.
+UID:CLE-57-eved86acf-20270202@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Doorways to Compassion at St. Albert the Great
+DTSTART;TZID=America/New_York:20270202T183000
+DTEND;TZID=America/New_York:20270202T193000
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:February meeting of accompaniment group.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Albert the Great family bulleti
+ n\, Dec 27\, 2026\, page 8. https://bulletins.discovermass.com/download.
+ php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHW
+ rh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-eve2d0b0b-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pre-Cana Retreat Day at St. Albert the Great
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
  H
-DESCRIPTION:For engaged couples\; register with parish office.\nNo time p
- rinted.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, 
- page 14. https://bulletins.discovermass.com/download.php?bulletin=UE3lG7
- S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGW
- vKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:For engaged couples\; call office to register.\nNo time print
+ ed.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page
+  18. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHu
+ VjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlif
+ e8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-57-ado4e3ef3-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-57-eve3cf55d-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Doug and Dave Show: The Faith We Live at St. Albert the Great
+DTSTART;TZID=America/New_York:20270207T183000
+DTEND;TZID=America/New_York:20270207T193000
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Night 1 of 2\; each night different\; all welcome.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discovermass.co
+ m/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4
+ PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve8324d2-20270208@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Doug and Dave Show: The Faith We Live at St. Albert the Great
+DTSTART;TZID=America/New_York:20270208T183000
+DTEND;TZID=America/New_York:20270208T193000
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Night 2 of 2\; each night different\; all welcome.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discovermass.co
+ m/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4
+ PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve701d7c-20270211@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Intro to Parish-Wide Book Read and Church@Home 2027 at St. Albert
+  the Great
+DTSTART;TZID=America/New_York:20270211T183000
+DTEND;TZID=America/New_York:20270211T200000
+LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, North Royalt
+ on\, OH
+DESCRIPTION:Fr. Estok introduces Lenten book read\; all welcome.\nSource:
+  St. Albert the Great family bulletin\, Dec 27\, 2026\, page 11. https:/
+ /bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjis
+ MRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2
+ OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve3ef6b0-20270215@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Crucibles with Dr. Baran at St. Albert the Great
+DTSTART;TZID=America/New_York:20270215T183000
+DTEND;TZID=America/New_York:20270215T193000
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Faith and science talk\; free\; register in advance.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Albert the Great fa
+ mily bulletin\, Dec 27\, 2026\, page 10. https://bulletins.discovermass.
+ com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2B
+ I4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-con2b8477-20270221@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Deanery Week of Confessions at St. Albert the Great
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
+ H
+DESCRIPTION:Week of Feb 21\; times not printed.\nNo time printed.\nSource
+ : St. Albert the Great family bulletin\, Dec 27\, 2026\, page 10. https:
+ //bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqji
+ sMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd
+ 2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-ado4e3ef3-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Albert the Great
-DTSTART;TZID=America/New_York:20261224T080000
-DTEND;TZID=America/New_York:20261224T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
 LOCATION:Adoration Chapel\, St. Albert the Great\, St. Albert the Great\,
   North Royalton\, OH
-DESCRIPTION:Closes at noon Dec 24 and Dec 31.\nSource: St. Albert the Gre
- at family bulletin\, Dec 20\, 2026\, page 16. https://bulletins.discover
- mass.com/download.php?bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwW
- FUAeqFupag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0
- %3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Closes noon Dec 24\, Dec 31\; reopens Dec 28\, Jan 4 at 8am.\
+ nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, page 20.
+  https://bulletins.discovermass.com/download.php?bulletin=4bdbls3ZHuVjQZ
+ xqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2
+ BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-con91a4fe-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Albert the Great
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Albert the Great
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
  H
-DESCRIPTION:Weekly reconciliation.\nSource: St. Albert the Great family b
- ulletin\, Dec 20\, 2026\, page 16. https://bulletins.discovermass.com/do
- wnload.php?bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFupag8
- uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUnoffi
- cial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: St. Albert the Great fami
+ ly bulletin\, Dec 27\, 2026\, page 20. https://bulletins.discovermass.co
+ m/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4
+ PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-57-con085808-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Albert the Great
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Albert the Great
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
 LOCATION:St. Albert the Great\, St. Albert the Great\, North Royalton\, O
  H
-DESCRIPTION:Extended confession time.\nSource: St. Albert the Great famil
- y bulletin\, Dec 20\, 2026\, page 16. https://bulletins.discovermass.com
- /download.php?bulletin=UE3lG7S7rHni0EbYCWCl%2B0Q0q8l%2BHpSRVlbwWFUAeqFup
- ag8uKcHQ388OgZQHhGQakULNUfyGWvKdznKjzY6seLMQvQGYCF8VTx2VA3j%2BE0%3D\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:Monthly extended confession time.\nSource: St. Albert the Gre
+ at family bulletin\, Dec 27\, 2026\, page 20. https://bulletins.discover
+ mass.com/download.php?bulletin=4bdbls3ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZ
+ Iq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHmlife8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4
+ dc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-57-eve0a3cab-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Membership Registration at St. Albert the Great
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323
+LOCATION:Church Hall\, St. Albert the Great\, St. Albert the Great\, Nort
+ h Royalton\, OH
+DESCRIPTION:Meet the pastor to register and learn parish life.\nNo time p
+ rinted.\nSource: St. Albert the Great family bulletin\, Dec 27\, 2026\, 
+ page 6. https://bulletins.discovermass.com/download.php?bulletin=4bdbls3
+ ZHuVjQZxqxTqjisMRGqVkt6MxjIWtejXdZIq%2BI4PpocKhGvQHWrh6bel50hBs6oGjouIHm
+ life8%2BR%2Bbd2OwZGWE6hrWKS%2F5OE4dc%3D\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

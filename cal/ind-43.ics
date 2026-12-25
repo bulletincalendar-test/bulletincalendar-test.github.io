@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of the Springs (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of the Springs (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,68 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-43-lite01a84-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Our Lord Jesus Christ the King\, Paoli
+DESCRIPTION:Christmas Day Mass at CK.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Our Lady of the Springs family bulletin\, Dec 13\,
+  2026\, page 2. https://occ-indy.org/wp-content/uploads/2026/12/December
+ -12-13-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-43-lit2fecfc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Our Lady of the Springs
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Our Lady of the Springs\, Our Lady of the Springs\, French Lick\
+ , OH
+DESCRIPTION:Christmas Day Mass at OLS.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of the Springs family bulletin\, Dec 13\
+ , 2026\, page 2. https://occ-indy.org/wp-content/uploads/2026/12/Decembe
+ r-12-13-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-43-con3cc21b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary or Confession at Our Lady of the Springs
+DTSTART;TZID=America/New_York:20261231T153000
+DTEND;TZID=America/New_York:20261231T160000
+LOCATION:Our Lady of the Springs\, Our Lady of the Springs\, French Lick\
+ , OH
+DESCRIPTION:Before New Year's Eve Mass.\nStart time worked out from the M
+ ass time printed.\nEnd time not printed\, so it is set to 30 minutes.\nS
+ ource: Our Lady of the Springs family bulletin\, Dec 13\, 2026\, page 2.
+  https://occ-indy.org/wp-content/uploads/2026/12/December-12-13-2026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-43-lit3e91d8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at Our Lady of the Springs
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Our Lady of the Springs\, Our Lady of the Springs\, French Lick\
+ , OH
+DESCRIPTION:New Year's Eve Mass at OLS.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Our Lady of the Springs family bulletin\, Dec 13
+ \, 2026\, page 2. https://occ-indy.org/wp-content/uploads/2026/12/Decemb
+ er-12-13-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-43-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Our Lord Jesus Christ the King\, Paoli
+DESCRIPTION:New Year's Day Mass at CK.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady of the Springs family bulletin\, Dec 13\
+ , 2026\, page 2. https://occ-indy.org/wp-content/uploads/2026/12/Decembe
+ r-12-13-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

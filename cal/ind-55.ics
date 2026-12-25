@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Elizabeth Ann Seton (Bulletin to Calendar)
+X-WR-CALNAME:St. Elizabeth Ann Seton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,80 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-55-lit366564-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Mary\, St. Mary\, Richmond\, OH
+DESCRIPTION:New Year's Eve Mass\; intention Charles Smith.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Elizabeth Ann Seton famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/11092/b
+ ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-lit9b3a6a-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Andrew
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Andrew\, St. Andrew\, Richmond\, OH
+DESCRIPTION:Holy day Mass\; time not printed.\nNo time printed.\nSource: 
+ St. Elizabeth Ann Seton family bulletin\, Dec 27\, 2026\, page 2. https:
+ //files.ecatholic.com/11092/bulletins/20261227.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-you532334-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adore-A-Thon 2027 at St. Andrew
+DTSTART;TZID=America/New_York:20270207T080000
+DTEND;TZID=America/New_York:20270207T170000
+LOCATION:St. Andrew Campus\, St. Andrew\, St. Andrew\, Richmond\, OH
+DESCRIPTION:Grades 6-12 invited\; bring a friend.\nSource: St. Elizabeth 
+ Ann Seton family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatho
+ lic.com/11092/bulletins/20261227.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center
+DESCRIPTION:Hubbard Fund covers cost\; promo code registration.\nNo time 
+ printed.\nSource: St. Elizabeth Ann Seton family bulletin\, Dec 27\, 202
+ 6\, page 3. https://files.ecatholic.com/11092/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-ado144b7f-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration & Benediction at Holy Family
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Richmond\, Holy Family\, Holy Family\, Richmond\, 
+ OH
+DESCRIPTION:Also in Holy Family chapel.\nSource: St. Elizabeth Ann Seton 
+ family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/11
+ 092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-con4b33a2-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Richmond\, Holy Family\, Holy Family\, Richmond\, 
+ OH
+DESCRIPTION:Also available by appointment.\nSource: St. Elizabeth Ann Set
+ on family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com
+ /11092/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR

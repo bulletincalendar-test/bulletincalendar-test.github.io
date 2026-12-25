@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary of the Assumption\, Springboro (Bulletin to Calenda
- r)
+X-WR-CALNAME:St. Mary of the Assumption\, Springboro (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -26,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-9-litaaef4d-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -39,7 +38,7 @@ DESCRIPTION:Mass on New Year's Eve.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-lit604445-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -52,7 +51,7 @@ DESCRIPTION:Mass on New Year's Day.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve8a57a3-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary Outside Dayton Surgical Center
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T100000
@@ -65,7 +64,7 @@ DESCRIPTION:Vineyard & Wheatland Rosary Ministry\, outside facility.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-you6d03f3-20270211@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:ScienceFEST
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
@@ -77,7 +76,7 @@ DESCRIPTION:Bishop Leibold School volunteer opportunity.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Manning High School Scholarship Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -89,7 +88,7 @@ DESCRIPTION:Apply at scholarship.kofc14400.org.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fela87a53-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Mary Council #14400 Meeting
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -101,7 +100,7 @@ DESCRIPTION:Following 7:00 PM Mass.\nNo time printed.\nSource: Saint John
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel5110e3-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pint with the Knights
 DTSTART;TZID=America/New_York:20270116T160000
 DTEND;TZID=America/New_York:20270116T170000
@@ -113,7 +112,7 @@ DESCRIPTION:Start the New Year together in fellowship.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve32d9ee-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Hearing God's Voice Workshop at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -126,11 +125,11 @@ DESCRIPTION:Jonna Schuster\; hearing God's voice.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-cona6f875-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mary of the Assumption\, 9579 Yankee Rd\, Springboro\, OH 45
  066
 DESCRIPTION:Confessions by appointment also available.\nSource: Saint Joh
@@ -140,11 +139,11 @@ DESCRIPTION:Confessions by appointment also available.\nSource: Saint Joh
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-con60b426-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Mary of the Assumption\, 9579 Yankee Rd\, Springboro\, OH 45
  066
 DESCRIPTION:Wednesday confession.\nSource: Saint John Paul II family bull
@@ -154,11 +153,11 @@ DESCRIPTION:Wednesday confession.\nSource: Saint John Paul II family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-con0af759-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Saint John Paul II Family of Parishes
 DESCRIPTION:Saturday confession.\nSource: Saint John Paul II family bulle
  tin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulle
@@ -167,11 +166,11 @@ DESCRIPTION:Saturday confession.\nSource: Saint John Paul II family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-eve4061be-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blessings in a Bag
 DTSTART;TZID=America/New_York:20270106T174500
 DTEND;TZID=America/New_York:20270106T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261230T174500
 LOCATION:Saint John Paul II Family of Parishes
 DESCRIPTION:Weekend food for children\; no packing 12/30.\nSource: Saint 
@@ -181,11 +180,11 @@ DESCRIPTION:Weekend food for children\; no packing 12/30.\nSource: Saint
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-9-fel8caa74-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic in Recovery Meeting at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Parish Center\, St. Mary of the Assumption\, 9579 Yankee Rd\, Sp
  ringboro\, OH 45066
 DESCRIPTION:Addiction recovery meeting for Catholics.\nEnd time not print

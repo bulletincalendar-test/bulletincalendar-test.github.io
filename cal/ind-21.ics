@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,294 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-21-eve0b69eb-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Batesville Deanery Christmas Open House
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Self-guided tour of 19 decorated Deanery churches\; open unti
+ l 5:00 pm.\nNo time printed.\nSource: St. Mary family bulletin\, Dec 27\
+ , 2026\, page 5. https://church.stmarysgreensburg.com/wp-content/uploads
+ /2026/12/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-confe57b2-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T183000
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Monday evening confessions.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, p
+ age 3. https://church.stmarysgreensburg.com/wp-content/uploads/2026/12/b
+ ulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-evee4d818-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary's Rosary Warriors at St. Mary
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Rosary for country\, peace\, sick and dying.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 
+ 27\, 2026\, page 3. https://church.stmarysgreensburg.com/wp-content/uplo
+ ads/2026/12/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-lit7bea28-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 4. https://ch
+ urch.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-2
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-lit025f6b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 4. https://ch
+ urch.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-2
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-concfb442-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20270102T151500
+DTEND;TZID=America/New_York:20270102T154500
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Saturday afternoon confessions.\nEnd time not printed\, so it
+  is set to 30 minutes.\nSource: St. Mary family bulletin\, Dec 27\, 2026
+ \, page 3. https://church.stmarysgreensburg.com/wp-content/uploads/2026/
+ 12/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-evea5c15c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Seek 2027: Ever Ancient\, Ever New
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Through Jan 5\; Columbus\, OH and San Antonio\, TX.\nNo time 
+ printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 10. ht
+ tps://church.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2
+ 026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-deacbc116-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Faith Share Sign-Up Deadline at St. Mary
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Call parish office to reserve your space.\nNo time printed.\n
+ Source: St. Mary family bulletin\, Dec 27\, 2026\, page 6. https://churc
+ h.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Retrouvaille Weekend
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Through Jan 10\; Beaver Creek\, OH\; for couples in difficult
+ y.\nNo time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\,
+  page 10. https://church.stmarysgreensburg.com/wp-content/uploads/2026/1
+ 2/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-fel1a6c1b-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee and Donuts at St. Mary
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Large Assembly\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:After the 8:00 am and 10:00 am Masses.\nNo time printed.\nSou
+ rce: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://church.s
+ tmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eved1f691-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vocations Retreat with Fr. Mike Keucher
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:$75 admission\; overnight accommodations available\; Blooming
+ ton\, IN.\nNo time printed.\nSource: St. Mary family bulletin\, Dec 27\,
+  2026\, page 10. https://church.stmarysgreensburg.com/wp-content/uploads
+ /2026/12/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eve1a8977-20270126@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Movie Night at St. Mary
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T193000
+LOCATION:Large Assembly Room\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Ticket\, popcorn and drink $5\; pay night of movie.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin
+ \, Dec 27\, 2026\, page 7. https://church.stmarysgreensburg.com/wp-conte
+ nt/uploads/2026/12/bulletin-2026-12-27.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Come and See Retreat
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Through Feb 7\; Steubenville\, OH\; Daughters of Holy Mary.\n
+ No time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, pag
+ e 10. https://church.stmarysgreensburg.com/wp-content/uploads/2026/12/bu
+ lletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-fel414e37-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lenten Lunch at St. Mary
+DTSTART;TZID=America/New_York:20270216T113000
+DTEND;TZID=America/New_York:20270216T123000
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Lenten lunch.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 7. https://chu
+ rch.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Through Feb 21\; Holy Spirit Center\, Norwood\, OH.\nNo time 
+ printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 10. ht
+ tps://church.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2
+ 026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Lawrenceburg Event Center\, Lawrenceburg\, IN\; tickets limit
+ ed.\nNo time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\
+ , page 10. https://church.stmarysgreensburg.com/wp-content/uploads/2026/
+ 12/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-deadc4814-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Article Deadline at St. Mary
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T111500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Parish Office\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Email or written to parish office by 11:00 am.\nSource: St. M
+ ary family bulletin\, Dec 27\, 2026\, page 2. https://church.stmarysgree
+ nsburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eveb4114d-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary for the Unborn at St. Mary
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Tuesday mornings.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /church.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-1
+ 2-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-ado9e079f-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration Chapel at St. Mary
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T140000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Sunday hour\; substitutes welcome.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 27\, 2026\
+ , page 5. https://church.stmarysgreensburg.com/wp-content/uploads/2026/1
+ 2/bulletin-2026-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-ado2f65f8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Perpetual Adoration Chapel at St. Mary
+DTSTART;TZID=America/New_York:20261231T013000
+DTEND;TZID=America/New_York:20261231T030000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Thursday overnight hour\; substitutes welcome.\nSource: St. M
+ ary family bulletin\, Dec 27\, 2026\, page 5. https://church.stmarysgree
+ nsburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-you27fbb7-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Ministry Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261226T220000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary Adoration Chapel\, St. Mary\, St. Mary\, Greensburg\, O
+ H
+DESCRIPTION:7th-12th graders\; led by Megan Miano.\nSource: St. Mary fami
+ ly bulletin\, Dec 27\, 2026\, page 7. https://church.stmarysgreensburg.c
+ om/wp-content/uploads/2026/12/bulletin-2026-12-27.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-evec76095-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bright Lights Free Christmas Drive-Thru Light Display
+DTSTART;TZID=America/New_York:20261225T180000
+DTEND;TZID=America/New_York:20261225T220000
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA,SU;UNTIL=20270104T045959Z
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Through Jan 3\; 23455 Gavin Lane\, Bright\, IN.\nSource: St. 
+ Mary family bulletin\, Dec 27\, 2026\, page 10. https://church.stmarysgr
+ eensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-21-eve0ab227-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sunday Morning Women's Faith Share at St. Mary
+DTSTART;TZID=America/New_York:20261227T085000
+DTEND;TZID=America/New_York:20261227T095000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+LOCATION:St. Mary\, St. Mary\, Greensburg\, OH
+DESCRIPTION:Jan 17 through Feb 7\; book about $14\, paid first session.\n
+ Source: St. Mary family bulletin\, Dec 27\, 2026\, page 6. https://churc
+ h.stmarysgreensburg.com/wp-content/uploads/2026/12/bulletin-2026-12-27.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

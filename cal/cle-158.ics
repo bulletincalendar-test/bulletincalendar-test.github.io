@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Raphael (Bulletin to Calendar)
+X-WR-CALNAME:St. Raphael (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,404 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-158-lit5915e6-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Raphael
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, p
+ age 2. https://container.parishesonline.com/bulletins/14/1814/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-lit137b84-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Raphael
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 3
+ . https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-lit3f99e6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Raphael
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 3
+ . https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-adoe2285c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Adoration at St. Raphael
+DTSTART;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T160000
+LOCATION:Franciscan Chapel\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Ends Saturday Jan 2 at 4pm.\nSource: St. Raphael family bulle
+ tin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulle
+ tins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-deac9cb5f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Submission Deadline at St. Raphael
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T121500
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Info for January 10 bulletin due.\nSource: St. Raphael family
+  bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com
+ /bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-dea838f1f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Contribution Deadline at St. Raphael
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T121500
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Received at parish office by noon.\nSource: St. Raphael famil
+ y bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.co
+ m/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-dea6e8373-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mitten Tree Donation Drop-Off Ends
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Good Shepherd Square
+DESCRIPTION:New items only\; socks welcome.\nNo time printed.\nSource: St
+ . Raphael family bulletin\, Dec 27\, 2026\, page 6. https://container.pa
+ rishesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-youe8bc01-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Insight Night at St. Raphael
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:High school\; resumes after Christmas break.\nNo time printed
+ .\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 5. https:/
+ /container.parishesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-you218ea5-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Invite Night at St. Raphael
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Middle school\; New Year\, New You.\nNo time printed.\nSource
+ : St. Raphael family bulletin\, Dec 27\, 2026\, page 5. https://containe
+ r.parishesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-you835378-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ignite Night: Unleash Love at St. Raphael
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T183000
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Printed as 2026\; likely Jan 10\, 2027.\nSource: St. Raphael 
+ family bulletin\, Dec 27\, 2026\, page 5. https://container.parishesonli
+ ne.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve1093f4-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Raphael
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
+ l family bulletin\, Dec 27\, 2026\, page 6. https://container.parisheson
+ line.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve7e4b08-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Raphael
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
+ l family bulletin\, Dec 27\, 2026\, page 6. https://container.parisheson
+ line.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve3b5577-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Raphael
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
+ l family bulletin\, Dec 27\, 2026\, page 6. https://container.parisheson
+ line.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve70364d-20270126@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Raphael
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
+ l family bulletin\, Dec 27\, 2026\, page 6. https://container.parisheson
+ line.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve524ad7-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Trivia at St. Raphael
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve43a5d6-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:What We Believe at St. Raphael
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve3f0fd5-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Going Deeper: Jesus in Jewish Tradition at St. Raphael
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve3d5923-20270125@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Evening Bible Study at St. Raphael
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eveea76fb-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Huddle at St. Raphael
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Resumes after Christmas break.\nNo time printed.\nSource: St.
+  Raphael family bulletin\, Dec 27\, 2026\, page 6. https://container.par
+ ishesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve64a93d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exodus 90 Challenge Begins at St. Raphael
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Community Room\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Informational meeting Jan 10.\nNo time printed.\nSource: St. 
+ Raphael family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-evea827c5-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exodus 90 Informational Meeting at St. Raphael
+DTSTART;TZID=America/New_York:20270110T070000
+DTEND;TZID=America/New_York:20270110T080000
+LOCATION:Community Room\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Challenge begins Jan 11.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 
+ 6. https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve68ac3a-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Chosen\, Season 6 at St. Raphael
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T143000
+LOCATION:Community Room\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Freewill offering\; RSVP Dave Volosin 440-871-9029.\nSource: 
+ St. Raphael family bulletin\, Dec 27\, 2026\, page 6. https://container.
+ parishesonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve487754-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Chosen\, Part Three at St. Raphael
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Final part of series.\nNo time printed.\nSource: St. Raphael 
+ family bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonli
+ ne.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-evea9b7bd-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Friday Prayer Hour for Life at St. Raphael
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+LOCATION:Franciscan Chapel\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Moved to second Friday.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 7
+ . https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve231c1d-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:ITE Project: Holy Habits Half-Day Retreat
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T220000
+LOCATION:Holy Family Parish (Lower Hall)\, Stow
+DESCRIPTION:Free\; register by Jan 13.\nSource: St. Raphael family bullet
+ in\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bullet
+ ins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-lit252acf-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Traveling Charismatic Healing Mass
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T200000
+LOCATION:St. Julie Billiart Parish\, North Ridgeville
+DESCRIPTION:Liturgy starts 7:30pm.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 7.
+  https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve81c1db-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Marriage and Family Ministry Dance Night at St. Raphael
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T220000
+LOCATION:PAC\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:$20 admission\; register online.\nSource: St. Raphael family 
+ bulletin\, Dec 27\, 2026\, page 9. https://container.parishesonline.com/
+ bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-evef27a63-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kindergarten and New Family Open House at St. Raphael
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T200000
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Meet teachers\; explore the school.\nSource: St. Raphael fami
+ ly bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonline.c
+ om/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-adofe3fe1-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Raphael
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Franciscan Chapel\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Runs until Saturday 4pm.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 
+ 1. https://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-cona3e77c-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Raphael
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Or by appointment.\nSource: St. Raphael family bulletin\, Dec
+  27\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/1
+ 814/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-fel8fbef4-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Raphael Men's Fellowship at St. Raphael
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+LOCATION:Community Room\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Coffee and donuts\; Scripture discussion.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Raphael family bulletin\, Dec 
+ 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/18
+ 14/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-litb9bbef-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Liturgy of the Hours: Evening Prayer at St. Raphael
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Led by Deacon Larry.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/1814/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-158-eve04e8fe-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ignatian Spiritual Exercises Retreat at St. Raphael
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270210T045959Z
+LOCATION:Community Rooms\, St. Raphael\, St. Raphael\, Bay Village\, OH
+DESCRIPTION:Nine-week series\; free\; Andy Kereky 440-570-8028.\nListed o
+ n this weekday in more than one week\, so shown weekly.\nSource: St. Rap
+ hael family bulletin\, Dec 27\, 2026\, page 7. https://container.parishe
+ sonline.com/bulletins/14/1814/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
 END:VCALENDAR

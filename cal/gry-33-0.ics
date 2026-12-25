@@ -4,7 +4,7 @@ PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Queen of All Saints (parish office at 606 S. Woodland Ave.)\
- , Michigan City (Bulletin to Calendar)
+ , Michigan City (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE

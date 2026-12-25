@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Alexandria (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Alexandria (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,252 +24,172 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-44-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Ambrose\, Anderson
-DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, page 3
- . https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-lit701df8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary\, Alexandria
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
-DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, page 3
- . https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-litd6f282-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Misa de Nochebuena (Spanish)
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, page 3
- . https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Midnight Mass
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Ambrose\, Anderson
-DESCRIPTION:Bilingual Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, page
-  3. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
+UID:LAF-44-lit9233ba-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, Anderson
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 20\, 2026\, page 3. https://files
- .ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. Check the bulle
+ ary\, Alexandria family bulletin\, Dec 27\, 2026\, page 9. https://files
+ .ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulle
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit46a93f-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 20\, 2026\, page 3. https://files
- .ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. Check the bulle
+ ary\, Alexandria family bulletin\, Dec 27\, 2026\, page 9. https://files
+ .ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulle
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-fel2afee2-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:St. Joseph's Helpers Coffee & Trivia
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-LOCATION:St. Mary\, Alexandria Family of Parishes
-DESCRIPTION:Coffee\, doughnuts\, trivia for schoolchildren.\nNo time prin
- ted.\nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, pa
- ge 4. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Vigil Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Ambrose\, Anderson
-DESCRIPTION:Vigil of Mary\, Mother of God.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 2
- 0\, 2026\, page 6. https://files.ecatholic.com/17092/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
+UID:LAF-44-lit0f2a36-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of the Holy Innocents Mass at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Intention: +Clarice & C. Michael Weis.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin
+ \, Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/2
+ 0261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit343627-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Vigil Mass at St. Mary\, Alexandria
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil of Mary\, Mother of God Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
-DESCRIPTION:Vigil of Mary\, Mother of God.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 2
- 0\, 2026\, page 6. https://files.ecatholic.com/17092/bulletins/20261220.
- pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
+DESCRIPTION:Intention: +L. Bernard Barrett.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 
+ 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261227
+ .pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Misa de Vigilia (Spanish)
+UID:LAF-44-lit8dbc3f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil of Mary\, Mother of God Mass (Spanish) at St. Mary\, Anders
+ on
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:Spanish vigil Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, 
- page 6. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary\, Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 20\, 2026\, page 6. https://files
- .ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary\, Alexandria family bulletin\, Dec 27\, 2026\, page 3
+ . https://files.ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit5ad20c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary\, Mother of God Mass at St. Mary\, Alexandria
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 20\, 2026\, page 6. https://files
- .ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial. Check the bulle
- tin before you go.
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
+DESCRIPTION:Intention: +Shirley Thurber.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 27\
+ , 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-evebc3e17-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Knights of Columbus Council Meeting
-DTSTART;TZID=America/New_York:20270118T190000
-DTEND;TZID=America/New_York:20270118T200000
-LOCATION:Ambrosion Hall
-DESCRIPTION:Important discussion on Council and Assembly future.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: St. Mary\, Alexandria f
- amily bulletin\, Dec 20\, 2026\, page 9. https://files.ecatholic.com/170
- 92/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:LAF-44-lit382054-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Intention: All Souls' Day intentions.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\
+ , Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-dea5f7498-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:2026 Giving Statement Deadline
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-LOCATION:Parish Office
-DESCRIPTION:Contributions must be received by this date.\nNo time printed
- .\nSource: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026\, page 
- 11. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUnofficial
- . Check the bulletin before you go.
+UID:LAF-44-lit9de68c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Epiphany of the Lord Mass at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T083000
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Intention: +Dennis Williamson.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, Dec 2
+ 7\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261227.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-con00eb38-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:Source: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026
- \, page 3. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
+UID:LAF-44-lit8c5eb8-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Epiphany of the Lord Mass at St. Mary\, Alexandria
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
+DESCRIPTION:Intention: People of the Pastorate.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Mary\, Alexandria family bulletin\, 
+ Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-conf08f79-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions
+UID:LAF-44-con79f529-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-44-conae69dd-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:Source: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026
- \, page 3. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-con30b41f-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions at St. Mary\, Alexandria
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
-DESCRIPTION:Source: St. Mary\, Alexandria family bulletin\, Dec 20\, 2026
- \, page 3. https://files.ecatholic.com/17092/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
+DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-44-ado109fa5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:St. Mary\, Anderson
-DESCRIPTION:Blessed Sacrament exposition.\nSource: St. Mary\, Alexandria 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/17
- 092/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-44-ado6d3460-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration
-DTSTART;TZID=America/New_York:20270103T103000
-DTEND;TZID=America/New_York:20270103T130000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
-LOCATION:St. Ambrose\, Anderson
-DESCRIPTION:Blessed Sacrament exposition.\nSource: St. Mary\, Alexandria 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/17
- 092/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
+UID:LAF-44-adob4a944-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Mary\, Anderson
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
+DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
+ ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-adof8312c-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270117T093000
 DTEND;TZID=America/New_York:20270117T110000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270323T045959Z
-LOCATION:St. Mary Church\, St. Mary\, Alexandria\, St. Mary\, Alexandria\
- , Alexandria\, OH
-DESCRIPTION:Blessed Sacrament exposition.\nSource: St. Mary\, Alexandria 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/17
- 092/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
+DESCRIPTION:Third Sunday of the month.\nSource: St. Mary\, Alexandria fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

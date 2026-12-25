@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Christ Our Savior Parish (Bulletin to Calendar)
+X-WR-CALNAME:Christ Our Savior Parish (Struthers) with Holy Rosary (Lowel
+ lville) and Christ the Good Shepherd (Campbell) (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,239 +25,228 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-11-lit52aa5c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Christ Our Savior Parish
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Nicholas Church\, Christ Our Savior Parish\, Christ Our Savi
- or Parish\, Struthers\, OH
-DESCRIPTION:People of the Parishes intention.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Christ Our Savior Parish family bulletin\,
-  Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-11-litd6f282-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Our Lady of the Holy Rosary Parish\, Lowellville
-DESCRIPTION:Held at another parish.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, Dec 20\, 
- 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-11-litcc96be-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Christ Our Savior Parish
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-LOCATION:Holy Trinity Church\, Christ Our Savior Parish\, Christ Our Savi
- or Parish\, Struthers\, OH
-DESCRIPTION:People of the Parishes intention.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Christ Our Savior Parish family bulletin\,
-  Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-11-litc64c53-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Nicholas Church\, Christ Our Savior Parish\, Christ Our Savi
- or Parish\, Struthers\, OH
+LOCATION:St. Nicholas Church\, St. Nicholas\, St. Nicholas\, Struthers\, 
+ OH
 DESCRIPTION:People of the Parishes intention.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Christ Our Savior Parish family bulletin\,
-  Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
+ it is set to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with 
+ Holy Rosary (Lowellville) and Christ the Good Shepherd (Campbell) family
+  bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bu
+ lletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-litf62377-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
+UID:YNG-11-lit0bee68-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Christ the Good Shepherd (St. John the Bapt
+ ist Church)
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Christ the Good Shepherd Parish\, Campbell
+LOCATION:Christ the Good Shepherd Parish\, Campbell\, Christ the Good She
+ pherd (St. John the Baptist Church)\, Christ the Good Shepherd (St. John
+  the Baptist Church)\, Campbell\, OH
 DESCRIPTION:Held at another parish.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, Dec 20\, 
- 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
+ to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Holy Rosar
+ y (Lowellville) and Christ the Good Shepherd (Campbell) family bulletin\
+ , Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-lit9a565c-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Mass at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Nicholas Church\, Christ Our Savior Parish\, Christ Our Savi
- or Parish\, Struthers\, OH
+LOCATION:St. Nicholas Church\, St. Nicholas\, St. Nicholas\, Struthers\, 
+ OH
 DESCRIPTION:Mass for New Year's Eve.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, Dec 20\,
-  2026\, page 7. https://files.ecatholic.com/16896/bulletins/20261220.pdf
- \nUnofficial. Check the bulletin before you go.
+  to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Holy Rosa
+ ry (Lowellville) and Christ the Good Shepherd (Campbell) family bulletin
+ \, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/2
+ 0261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass
+UID:YNG-11-litb1ec1a-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at Christ the Good Shepherd (St. John the Bap
+ tist Church)
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Christ the Good Shepherd Parish\, Campbell
+LOCATION:Christ the Good Shepherd Parish\, Campbell\, Christ the Good She
+ pherd (St. John the Baptist Church)\, Christ the Good Shepherd (St. John
+  the Baptist Church)\, Campbell\, OH
 DESCRIPTION:Held at another parish.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, Dec 20\, 
- 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
+ to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Holy Rosar
+ y (Lowellville) and Christ the Good Shepherd (Campbell) family bulletin\
+ , Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20
+ 261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-evef9e36a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Food Pantry Open at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Food Pantry Open at St. Nicholas
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T103000
-LOCATION:Parish Food Pantry\, 764 Fifth St.\, Christ Our Savior Parish\, 
- Christ Our Savior Parish\, Struthers\, OH
-DESCRIPTION:Holy Day holiday hours.\nSource: Christ Our Savior Parish fam
+LOCATION:Parish Food Pantry\, 764 Fifth St.\, St. Nicholas\, St. Nicholas
+ \, Struthers\, OH
+DESCRIPTION:Holy Day holiday hours.\nSource: Christ Our Savior Parish (St
+ ruthers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Ca
+ mpbell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholi
+ c.com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-eve7225ab-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mountaineer Casino Bus Trip at St. Nicholas
+DTSTART;TZID=America/New_York:20270105T083000
+DTEND;TZID=America/New_York:20270105T093000
+LOCATION:Bus Leaves St. Nicholas Church\; Casino\, St. Nicholas\, St. Nic
+ holas\, Struthers\, OH
+DESCRIPTION:$40\; casino departure 4:00pm.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Hol
+ y Rosary (Lowellville) and Christ the Good Shepherd (Campbell) family bu
+ lletin\, Dec 20\, 2026\, page 6. https://files.ecatholic.com/16896/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soccer and Spirituality: My Journey to Priesthood
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Christ Our Savior Parish (Struthers) with Holy Rosary (Lowellvil
+ le) and Christ the Good Shepherd (Campbell) Family of Parishes
+DESCRIPTION:Echoing the Call episode with Deacon Arthur.\nNo time printed
+ .\nSource: Christ Our Savior Parish (Struthers) with Holy Rosary (Lowell
+ ville) and Christ the Good Shepherd (Campbell) family bulletin\, Dec 20\
+ , 2026\, page 6. https://files.ecatholic.com/16896/bulletins/20261220.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-11-eve4c56c9-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bingo at St. Nicholas
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261224T100000
+EXDATE;TZID=America/New_York:20261231T100000
+LOCATION:St. Nicholas Great Hall\, St. Nicholas\, St. Nicholas\, Struther
+ s\, OH
+DESCRIPTION:Doors 8:30am\; no bingo Dec 24 & 31.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Christ Our Savior Parish (Struthers) wi
+ th Holy Rosary (Lowellville) and Christ the Good Shepherd (Campbell) fam
  ily bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896
  /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-eve7225ab-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mountaineer Casino Bus Trip at Christ Our Savior Parish
-DTSTART;TZID=America/New_York:20270105T083000
-DTEND;TZID=America/New_York:20270105T093000
-LOCATION:Bus Leaves St. Nicholas Church\; Casino\, Christ Our Savior Pari
- sh\, Christ Our Savior Parish\, Struthers\, OH
-DESCRIPTION:$40\; casino departure 4:00pm.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, De
- c 20\, 2026\, page 6. https://files.ecatholic.com/16896/bulletins/202612
- 20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Soccer and Spirituality: My Journey to Priesthood
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-LOCATION:Christ Our Savior Parish Family of Parishes
-DESCRIPTION:Echoing the Call episode with Deacon Arthur.\nNo time printed
- .\nSource: Christ Our Savior Parish family bulletin\, Dec 20\, 2026\, pa
- ge 6. https://files.ecatholic.com/16896/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-11-eve4c56c9-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bingo at Christ Our Savior Parish
-DTSTART;TZID=America/New_York:20270107T100000
-DTEND;TZID=America/New_York:20270107T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261224T100000
-EXDATE;TZID=America/New_York:20261231T100000
-LOCATION:St. Nicholas Great Hall\, Christ Our Savior Parish\, Christ Our 
- Savior Parish\, Struthers\, OH
-DESCRIPTION:Doors 8:30am\; no bingo Dec 24 & 31.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Christ Our Savior Parish family bulleti
- n\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/
- 20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-11-eved8f5cc-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Pirohy Sales at Christ Our Savior Parish
+UID:YNG-11-eve0e63c9-20270210@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Sales at Holy Trinity
 DTSTART;TZID=America/New_York:20270210T160000
 DTEND;TZID=America/New_York:20270210T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Christ Our Savior Pari
- sh\, Christ Our Savior Parish\, Struthers\, OH
-DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish famil
- y bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish (Stru
+ thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
+ bell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.
+ com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-eveb03785-20270204@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Pirohy Sales at Christ Our Savior Parish
+UID:YNG-11-evea3c1c8-20270204@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Sales at Holy Trinity
 DTSTART;TZID=America/New_York:20270204T090000
 DTEND;TZID=America/New_York:20270204T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Christ Our Savior Pari
- sh\, Christ Our Savior Parish\, Struthers\, OH
-DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish famil
- y bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Resumes Feb 4\, 2027.\nSource: Christ Our Savior Parish (Stru
+ thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
+ bell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.
+ com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-11-eveb7dc26-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Pirohy Pickup at Christ Our Savior Parish
+UID:YNG-11-eve3531b0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pirohy Pickup at Holy Trinity
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
-LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Christ Our Savior Pari
- sh\, Christ Our Savior Parish\, Struthers\, OH
-DESCRIPTION:Pickup for pirohy orders.\nSource: Christ Our Savior Parish f
- amily bulletin\, Dec 20\, 2026\, page 7. https://files.ecatholic.com/168
- 96/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity Church\, 250 N. Bridge St.\, Holy Trinity\, Holy Tr
+ inity\, Struthers\, OH
+DESCRIPTION:Pickup for pirohy orders.\nSource: Christ Our Savior Parish (
+ Struthers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (
+ Campbell) family bulletin\, Dec 20\, 2026\, page 7. https://files.ecatho
+ lic.com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-eve4ce8e2-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:OCIA Classes at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA Classes at St. Nicholas
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Parish Office Conference Room\, Christ Our Savior Parish\, Chris
- t Our Savior Parish\, Struthers\, OH
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, St. Nicholas\, St. Nicholas\, St
+ ruthers\, OH
 DESCRIPTION:Continues Wednesday nights.\nSource: Christ Our Savior Parish
-  family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/1
- 6896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
- o.
+  (Struthers) with Holy Rosary (Lowellville) and Christ the Good Shepherd
+  (Campbell) family bulletin\, Dec 20\, 2026\, page 5. https://files.ecat
+ holic.com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-fel57617b-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Chapel Crochet & Knitting Group at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Chapel Crochet & Knitting Group at St. Nicholas
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270323T045959Z
-LOCATION:St. Nicholas School Library\, Christ Our Savior Parish\, Christ 
- Our Savior Parish\, Struthers\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+LOCATION:St. Nicholas School Library\, St. Nicholas\, St. Nicholas\, Stru
+ thers\, OH
 DESCRIPTION:All skill levels welcome.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, Dec 20\
- , 2026\, page 5. https://files.ecatholic.com/16896/bulletins/20261220.pd
- f\nUnofficial. Check the bulletin before you go.
+ t to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Holy Ros
+ ary (Lowellville) and Christ the Good Shepherd (Campbell) family bulleti
+ n\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/16896/bulletins/
+ 20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-feleac2cd-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Quo Vadis AA Meetings at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Quo Vadis AA Meetings at St. Nicholas
 DTSTART;TZID=America/New_York:20261225T200000
 DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
-LOCATION:St. Nicholas Lower Church Hall\, Christ Our Savior Parish\, Chri
- st Our Savior Parish\, Struthers\, OH
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Nicholas Lower Church Hall\, St. Nicholas\, St. Nicholas\, S
+ truthers\, OH
 DESCRIPTION:Open to anyone seeking recovery from alcohol.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: Christ Our Savior Parish famil
- y bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/16896/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ rinted\, so it is set to 1 hour.\nSource: Christ Our Savior Parish (Stru
+ thers) with Holy Rosary (Lowellville) and Christ the Good Shepherd (Camp
+ bell) family bulletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.
+ com/16896/bulletins/20261220.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-fel447b85-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Knights of Columbus Council #4471 at Christ Our Savior Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Council #4471 at St. Nicholas
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
-LOCATION:St. Nicholas Lower Church\, Christ Our Savior Parish\, Christ Ou
- r Savior Parish\, Struthers\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270324T045959Z
+LOCATION:St. Nicholas Lower Church\, St. Nicholas\, St. Nicholas\, Struth
+ ers\, OH
 DESCRIPTION:Meets first and third Mondays.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Christ Our Savior Parish family bulletin\, De
- c 20\, 2026\, page 5. https://files.ecatholic.com/16896/bulletins/202612
- 20.pdf\nUnofficial. Check the bulletin before you go.
+ is set to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Hol
+ y Rosary (Lowellville) and Christ the Good Shepherd (Campbell) family bu
+ lletin\, Dec 20\, 2026\, page 5. https://files.ecatholic.com/16896/bulle
+ tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

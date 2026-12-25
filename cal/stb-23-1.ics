@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary of the Immaculate Conception (Morges)\, Waynesburg 
+ (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:STB-23-lit712215-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Mary of the Immaculate Conception (
+ Morges)
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Mary of the Immaculate Conception (Morges)\, St. Mary of the
+  Immaculate Conception (Morges)\, Waynesburg\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Mercy Carrollton and St. Mary Morges fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.
+ com/6/1/2/11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-youacd970-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Dead Theologians Society
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Our Lady of Mercy Carrollton and St. Mary Morges Family of Paris
+ hes
+DESCRIPTION:Next meeting Jan 10\; no meeting Dec 27.\nNo time printed.\nS
+ ource: Our Lady of Mercy Carrollton and St. Mary Morges family bulletin\
+ , Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/115
+ 21216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-fel41675c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee and Donuts
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
+LOCATION:St. Mary's Hall
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mercy Carrollton and St. Mary Morges family bulletin\, Dec 27\, 2
+ 026\, page 1. https://users.neo.registeredsite.com/6/1/2/11521216/assets
+ /Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eveca1553-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eve5b49ca-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-evedaf982-20270125@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eveb8b789-20270208@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eveb6ba83-20270215@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eve5982df-20270222@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Mondays: call or text Jessica 740-457-9213.\nNo time printed.
+ \nSource: Our Lady of Mercy Carrollton and St. Mary Morges family bullet
+ in\, Dec 27\, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/
+ 11521216/assets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eved91ac9-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+EXDATE;VALUE=DATE:20261231
+EXDATE;VALUE=DATE:20270107
+LOCATION:Bible Study
+DESCRIPTION:No Bible Study Dec 31 and Jan 7.\nNo time printed.\nSource: O
+ ur Lady of Mercy Carrollton and St. Mary Morges family bulletin\, Dec 27
+ \, 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/11521216/as
+ sets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-23-eve83a495-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Clothes Sorting
+DTSTART;TZID=America/New_York:20261230T160000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:343 2Nd St SE\, Carrollton\, OH
+DESCRIPTION:Begins January\; call or text Cindy 330-440-4735.\nSource: Ou
+ r Lady of Mercy Carrollton and St. Mary Morges family bulletin\, Dec 27\
+ , 2026\, page 2. https://users.neo.registeredsite.com/6/1/2/11521216/ass
+ ets/Sunday_Bulletin_December_27__2026.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+END:VCALENDAR

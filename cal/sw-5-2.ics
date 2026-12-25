@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Margaret Mary\, North College Hill (Bulletin to Calendar
- )
+X-WR-CALNAME:St. Margaret Mary\, North College Hill (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +23,52 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-5-felbf95fd-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:That Man Is You! Breakfast
+DTSTART;TZID=America/New_York:20270102T064500
+DTEND;TZID=America/New_York:20270102T074500
+LOCATION:Mary\, Queen of Heaven Family of Parishes
+DESCRIPTION:Saturday.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: Mary\, Queen of Heaven family bulletin\, Dec 27\, 2026\, page 8. h
+ ttps://files.ecatholic.com/34184/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-evee2738e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:That Man Is You! Program
+DTSTART;TZID=America/New_York:20270102T071500
+DTEND;TZID=America/New_York:20270102T081500
+LOCATION:Mary\, Queen of Heaven Family of Parishes
+DESCRIPTION:Saturday.\nEnd time not printed\, so it is set to 1 hour.\nSo
+ urce: Mary\, Queen of Heaven family bulletin\, Dec 27\, 2026\, page 8. h
+ ttps://files.ecatholic.com/34184/bulletins/20261227.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-eve836d84-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Groesbeck Discussion Group
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T200000
+LOCATION:Mary\, Queen of Heaven Family of Parishes
+DESCRIPTION:Sunday.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Mary\, Queen of Heaven family bulletin\, Dec 27\, 2026\, page 8. htt
+ ps://files.ecatholic.com/34184/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-you64f236-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Women's Holy Hour and Pizza
+DTSTART;TZID=America/New_York:20270103T163000
+DTEND;TZID=America/New_York:20270103T183000
+LOCATION:St. John the Baptist Church\, 168 E. Lincoln Street
+DESCRIPTION:Sisters of Mercy\; RSVP by QR code.\nSource: Mary\, Queen of 
+ Heaven family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic
+ .com/34184/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

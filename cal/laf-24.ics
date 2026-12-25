@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Elizabeth Seton (Bulletin to Calendar)
+X-WR-CALNAME:St. Elizabeth Seton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,51 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-24-litffbdf4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Nave\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
-DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 2
- 0\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bulle
- tin=ZDytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4
- Ir%2F6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-24-lit74ce0a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Social Hall\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel
- \, OH
-DESCRIPTION:Second Christmas Eve Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 20
- 26\, page 6. https://bulletins.discovermass.com/download.php?bulletin=ZD
- ytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F6
- aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-24-litc7d55f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Elizabeth Seton
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
-DESCRIPTION:Evening Christmas Eve Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Elizabeth Seton family bulletin\, Dec 20\, 2
- 026\, page 6. https://bulletins.discovermass.com/download.php?bulletin=Z
- DytSDr4o1YkU%2Fj9oIlFL5nHAWy4XYGSLiUbeOpeAkG8QncGpTon%2FtUvsEsdWpQ4Ir%2F
- 6aLE3c7KKm3SoHocpE8nxRKjDHDZFv%2Fg7Q6nONrQ%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-24-litd4a2d9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Midnight Mass at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -82,7 +39,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-lit49e36a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -96,7 +53,7 @@ DESCRIPTION:No 8:00 or 10:00 am Mass this year.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-con41d0a4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T100000
@@ -110,7 +67,7 @@ DESCRIPTION:Confessions only at 9:30 am.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-lit30075f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Mary Mother of God at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -124,7 +81,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-lit8c1776-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -138,7 +95,7 @@ DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-liteadb9e-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270101T121500
 DTEND;TZID=America/New_York:20270101T131500
@@ -152,7 +109,7 @@ DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-youdd6846-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Middle & High School Devotion & Game Day at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T120000
@@ -166,7 +123,7 @@ DESCRIPTION:Mass\, Rosary\, Confession\, then games and snacks.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-youf362a3-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adrenaline Family Event
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T170000
@@ -179,7 +136,7 @@ DESCRIPTION:Jump pass\, pizza\; parents must register.\nSource: St. Eliza
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Destination Jesus Early Bird Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -192,7 +149,7 @@ DESCRIPTION:Early bird $50 price ends.\nNo time printed.\nSource: St. Eli
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve67f0a7-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:GLP-1: What's the Buzz? at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
@@ -207,7 +164,7 @@ DESCRIPTION:Dr. Anthony Bashall\; free\, registration advised.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Ignatian 5-Day Silent Retreat
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -220,7 +177,7 @@ DESCRIPTION:Fri-Tue\, Jan 8-12\; $425.\nNo time printed.\nSource: St. Eli
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve832a59-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Community Care Day
 DTSTART;TZID=America/New_York:20270109T084500
 DTEND;TZID=America/New_York:20270109T150000
@@ -233,7 +190,7 @@ DESCRIPTION:Sort and distribute coats for Anderson students.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve943442-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Get Away for a Day
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -246,7 +203,7 @@ DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eveaae8c9-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Infant Baptism Preparation at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270124T133000
 DTEND;TZID=America/New_York:20270124T143000
@@ -261,7 +218,7 @@ DESCRIPTION:Register by emailing Sue Iffert.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-evef8624b-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Silent Day Away
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -274,7 +231,7 @@ DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spirituality of the Liturgy of the Hours
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -287,7 +244,7 @@ DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve1cb959-20270202@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Get Away for a Day
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
@@ -300,7 +257,7 @@ DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eved9aac2-20270203@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Prepare Your Heart for Lent
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
@@ -313,7 +270,7 @@ DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Ignatian-Guided Weekend Silent Retreat
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -326,7 +283,7 @@ DESCRIPTION:Fri-Sun\, Feb 5-7\; $195.\nNo time printed.\nSource: St. Eliz
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve3246cc-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Silent Day Away
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -339,7 +296,7 @@ DESCRIPTION:$25.\nNo time printed.\nSource: St. Elizabeth Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eveb22c01-20270213@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Destination Jesus Overnight Retreat
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -353,7 +310,7 @@ DESCRIPTION:Eucharistic overnight retreat\, Feb 13-14.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve7da4e4-20270216@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Lenten Day of Reflection
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
@@ -365,12 +322,12 @@ DESCRIPTION:$35.\nNo time printed.\nSource: St. Elizabeth Seton family bu
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-24-cona4432a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LAF-24-cona4432a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Elizabeth Seton
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
 LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
 DESCRIPTION:Weekday confessions.\nSource: St. Elizabeth Seton family bull
  etin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downlo
@@ -380,11 +337,11 @@ DESCRIPTION:Weekday confessions.\nSource: St. Elizabeth Seton family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-conbc5f0f-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
 DESCRIPTION:Wednesday evening confessions.\nSource: St. Elizabeth Seton f
  amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
@@ -394,11 +351,11 @@ DESCRIPTION:Wednesday evening confessions.\nSource: St. Elizabeth Seton f
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-con1e3687-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261226T094500
 DTEND;TZID=America/New_York:20261226T101500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
 DESCRIPTION:Page 1 says 9:30 am\; or call for appointment.\nEnd time not 
  printed\, so it is set to 30 minutes.\nSource: St. Elizabeth Seton famil
@@ -408,12 +365,12 @@ DESCRIPTION:Page 1 says 9:30 am\; or call for appointment.\nEnd time not
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-24-ado297c91-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LAF-24-ado297c91-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Exposition at St. Elizabeth Seton
-DTSTART;TZID=America/New_York:20261224T050000
-DTEND;TZID=America/New_York:20261224T060000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T050000
+DTEND;TZID=America/New_York:20261225T060000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
 LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
  Carmel\, OH
 DESCRIPTION:Exposition until midnight\; Runs past midnight\, until 00:00 
@@ -425,11 +382,11 @@ DESCRIPTION:Exposition until midnight\; Runs past midnight\, until 00:00
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-adod1995c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Exposition at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261226T060000
 DTEND;TZID=America/New_York:20261226T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
  Carmel\, OH
 DESCRIPTION:Saturday exposition.\nSource: St. Elizabeth Seton family bull
@@ -440,11 +397,11 @@ DESCRIPTION:Saturday exposition.\nSource: St. Elizabeth Seton family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve0b747d-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:SoulCore Prayer Experience at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270324T045959Z
 LOCATION:Upper Room\, St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\
  , OH
 DESCRIPTION:Rosary with core workout\; contact Kenya Cobb.\nEnd time not 
@@ -456,11 +413,11 @@ DESCRIPTION:Rosary with core workout\; contact Kenya Cobb.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-fel81cddd-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Monday's Catholic Moms at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261228T093000
 DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270324T045959Z
 LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
 DESCRIPTION:Childcare provided.\nSource: St. Elizabeth Seton family bulle
  tin\, Dec 20\, 2026\, page 13. https://bulletins.discovermass.com/downlo
@@ -470,11 +427,11 @@ DESCRIPTION:Childcare provided.\nSource: St. Elizabeth Seton family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve1969c6-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Finding Peace in Grief at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
 LOCATION:St. Elizabeth Seton\, St. Elizabeth Seton\, Carmel\, OH
 DESCRIPTION:Grief support group\; contact Liz Escoffery.\nSource: St. Eli
  zabeth Seton family bulletin\, Dec 20\, 2026\, page 12. https://bulletin
@@ -484,11 +441,11 @@ DESCRIPTION:Grief support group\; contact Liz Escoffery.\nSource: St. Eli
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-24-eve3a4d09-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Millions of Monicas at St. Elizabeth Seton
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Joseph Chapel\, St. Elizabeth Seton\, St. Elizabeth Seton\, 
  Carmel\, OH
 DESCRIPTION:Guided prayer for children who left the faith.\nSource: St. E

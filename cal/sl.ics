@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Luke\, Beavercreek (Bulletin to Calendar)
+X-WR-CALNAME:St. Luke\, Beavercreek (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-eve32af74-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Volleyball at St. Luke
 DTSTART;TZID=America/New_York:20261228T210000
 DTEND;TZID=America/New_York:20261228T220000
@@ -39,7 +39,7 @@ DESCRIPTION:Adult volleyball.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit29a5f6-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at St. Luke
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -53,7 +53,7 @@ DESCRIPTION:New Year's Eve Mass\; Solemnity vigil.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-litcc4e13-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at St. Luke
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit8f66ab-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at St. Luke
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -81,7 +81,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-you4f77aa-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Youth Ministry at St. Luke
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T190000
@@ -96,7 +96,7 @@ DESCRIPTION:Sunday youth ministry.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eve43a7a4-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -110,7 +110,7 @@ DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eve1706f8-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Meal Prep\, Family Promise Shelter at St. Luke
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -124,7 +124,7 @@ DESCRIPTION:Sign up: tinyurl.com/2wwtmzr4.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evea160bd-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Genesis - from Creation to Covenant at St. Luke
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T113000
@@ -138,7 +138,7 @@ DESCRIPTION:Women of Faith Bible Study\; guides $30.\nSource: St. Michael
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-deaa82177-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Trees and Decorations Donation Deadline at St. Luke
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -152,12 +152,12 @@ DESCRIPTION:Call Patti Blakely at 937-545-8954.\nNo time printed.\nSource
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-con0dbe14-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-3-con0dbe14-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Luke
-DTSTART;TZID=America/New_York:20261224T140000
-DTEND;TZID=America/New_York:20261224T143000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. Michael the Archangel family bulletin\, D
@@ -168,11 +168,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con1609d2-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Luke
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
 DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti
@@ -183,11 +183,11 @@ DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con3eec4e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Luke
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Luke\, 1440 N Fairfield Rd\, Beavercreek\, OH 45432
 DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Michael the Archangel family bulleti

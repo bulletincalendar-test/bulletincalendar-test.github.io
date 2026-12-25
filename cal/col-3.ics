@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Hearts (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Hearts (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,177 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-3-litce4a04-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Mary\, Mother of God at Sacred Hearts
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 
+ 2026\, page 2. https://www.sacredheartschurch.org/_api/public/file/downl
+ oad/bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-litfd30b3-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at Sacred Hearts
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026\, page
+  2. https://www.sacredheartschurch.org/_api/public/file/download/bond_38
+ a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Mary\, Mother of God
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary\, Marion
+DESCRIPTION:Bilingual Holy Day vigil Mass.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026
+ \, page 5. https://www.sacredheartschurch.org/_api/public/file/download/
+ bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-lit607b76-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Mary\, Marion
+DESCRIPTION:Bilingual Holy Day Mass.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://www.sacredheartschurch.org/_api/public/file/download/bond_3
+ 8a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-eve280008-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exodus 90 Interest Meeting
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:Moira Hall\, St. Mary
+DESCRIPTION:Breakfast provided\; no commitment needed.\nSource: Sacred He
+ arts family bulletin\, Dec 27\, 2026\, page 5. https://www.sacredheartsc
+ hurch.org/_api/public/file/download/bond_38a27f679a4d43f3b13884a9a1a9087
+ 2\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-con84b44f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Sacred Hearts
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Saturday confession.\nSource: Sacred Hearts family bulletin\,
+  Dec 27\, 2026\, page 1. https://www.sacredheartschurch.org/_api/public/
+ file/download/bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-ado92a87e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Sacred Hearts
+DTSTART;TZID=America/New_York:20270102T091500
+DTEND;TZID=America/New_York:20270102T151500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:First Saturday of every month.\nSource: Sacred Hearts family 
+ bulletin\, Dec 27\, 2026\, page 1. https://www.sacredheartschurch.org/_a
+ pi/public/file/download/bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-eve8601bd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Most Holy Rosary at Sacred Hearts
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:After 8:45 a.m. Mass\; contact Parish Office to lead.\nNo tim
+ e printed.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026\, page
+  2. https://www.sacredheartschurch.org/_api/public/file/download/bond_38
+ a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-evefbe9c4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Most Holy Rosary at Sacred Hearts
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Before 9:00 a.m. Mass\; contact Parish Office to lead.\nNo ti
+ me printed.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://www.sacredheartschurch.org/_api/public/file/download/bond_3
+ 8a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-fel8d543b-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Meeting at Sacred Hearts
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:Foeller Hall\, Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:First Wednesday of each month.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026
+ \, page 2. https://www.sacredheartschurch.org/_api/public/file/download/
+ bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-fele3f729-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Social Gathering at Sacred Hearts
+DTSTART;TZID=America/New_York:20270127T183000
+DTEND;TZID=America/New_York:20270127T193000
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270324T045959Z
+LOCATION:Foeller Hall\, Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Fourth Wednesday of each month.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 202
+ 6\, page 2. https://www.sacredheartschurch.org/_api/public/file/download
+ /bond_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-eveae4dac-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:HOST Guild at Sacred Hearts
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T190000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270324T045959Z
+LOCATION:Foeller Hall\, Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:Second Monday of each month.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Sacred Hearts family bulletin\, Dec 27\, 2026\,
+  page 2. https://www.sacredheartschurch.org/_api/public/file/download/bo
+ nd_38a27f679a4d43f3b13884a9a1a90872\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-3-evee92844-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Legion of Mary at Sacred Hearts
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:Foeller Hall\, Sacred Hearts\, Sacred Hearts\, Cardington\, OH
+DESCRIPTION:After 8:45 a.m. Mass.\nNo time printed.\nSource: Sacred Heart
+ s family bulletin\, Dec 27\, 2026\, page 2. https://www.sacredheartschur
+ ch.org/_api/public/file/download/bond_38a27f679a4d43f3b13884a9a1a90872\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

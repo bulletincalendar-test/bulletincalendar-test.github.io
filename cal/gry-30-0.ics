@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Holy Family Parish church\, LaPorte (Bulletin t
- o Calendar)
+X-WR-CALNAME:St. Joseph\, Holy Family Parish church\, LaPorte (Mass and M
+ ore)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +24,86 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-30-lit596005-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass (Spanish) at St. Joseph\, 
+ Holy Family Parish church
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. Joseph Church\, St. Joseph\, Holy Family Parish church\, St.
+  Joseph\, Holy Family Parish church\, LaPorte\, OH
+DESCRIPTION:Holy Day of Obligation\, in Spanish.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 
+ 2026\, page 6. https://irp.cdn-website.com/c10989a8/files/uploaded/12272
+ 41-4.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-lit6aec48-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of Homes Chalk Pickup
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Pick up blessed chalk Jan 2-3 weekend.\nNo time printed.\nSou
+ rce: Holy Family family bulletin\, Dec 27\, 2026\, page 6. https://irp.c
+ dn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-fel93a4ed-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosca de Reyes Celebration at St. Joseph\, Holy Family Parish chu
+ rch
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Joseph's Cafeteria\, St. Joseph\, Holy Family Parish church\
+ , St. Joseph\, Holy Family Parish church\, LaPorte\, OH
+DESCRIPTION:Rosca de Reyes\, piñatas\; printed year reads 2026.\nNo time 
+ printed.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 6. 
+ https://irp.cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-con895d45-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph\, Holy Family Parish church
+DTSTART;TZID=America/New_York:20261230T181500
+DTEND;TZID=America/New_York:20261230T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, Holy Family Parish church\, St.
+  Joseph\, Holy Family Parish church\, LaPorte\, OH
+DESCRIPTION:Before 7 p.m. Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
+ site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-con08dab7-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph\, Holy Family Parish church
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph Church\, St. Joseph\, Holy Family Parish church\, St.
+  Joseph\, Holy Family Parish church\, LaPorte\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Family family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-web
+ site.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-fele9da09-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Fit Shepherds
+DTSTART;TZID=America/New_York:20261226T063000
+DTEND;TZID=America/New_York:20261226T073000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Men's fitness and prayer\; Boston Middle School track.\nSourc
+ e: Holy Family family bulletin\, Dec 27\, 2026\, page 10. https://irp.cd
+ n-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

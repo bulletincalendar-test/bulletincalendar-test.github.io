@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sts. Joseph & Paul (Bulletin to Calendar)
+X-WR-CALNAME:Sts. Joseph & Paul (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,187 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-28-litd4f1bd-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-lit8e2396-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-feld8c0ca-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Meeting at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+LOCATION:ETC\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Monsignor Braun Council 17247 meeting.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Sts. Joseph & Paul family bulletin\, 
+ Dec 20\, 2026\, page 5. https://stjpc.org/wp-content/uploads/Joseph-Paul
+ -12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-lit441e40-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Vigil Mass at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. htt
+ ps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-ado022e09-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Prayer and Adoration at Sts. Joseph & Paul
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Start time unclear in scan\; Blessed Sacrament.\nNo time prin
+ ted.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 
+ 6. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-lit76f24e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-lit8bd70e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 6. h
+ ttps://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-you6c6f23-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lazarus Retreat
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Gasper River Youth Camp
+DESCRIPTION:High school grades 9-12\; through Feb 7.\nNo time printed.\nS
+ ource: Sts. Joseph & Paul family bulletin\, Dec 20\, 2026\, page 3. http
+ s://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-evea2ae45-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Laughter\, and Holiness Women's Retreat
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T143000
+LOCATION:St. Ann Parish Hall\, 304 S. Church St\, Morganfield
+DESCRIPTION:Cost $30\; pre-registration recommended.\nSource: Sts. Joseph
+  & Paul family bulletin\, Dec 20\, 2026\, page 7. https://stjpc.org/wp-c
+ ontent/uploads/Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-evea8871c-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Men's Conference of Western Kentucky
+DTSTART;TZID=America/New_York:20270206T093000
+DTEND;TZID=America/New_York:20270206T160000
+LOCATION:RiverPark\, Owensboro
+DESCRIPTION:Doors 8:30am\; $40\, $15 student.\nSource: Sts. Joseph & Paul
+  family bulletin\, Dec 20\, 2026\, page 7. https://stjpc.org/wp-content/
+ uploads/Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-felb013e4-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Trivia Night at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20270216T180000
+DTEND;TZID=America/New_York:20270216T190000
+LOCATION:Parish Hall\, Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensbor
+ o\, OH
+DESCRIPTION:Date partly unreadable in scan\; verify.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Sts. Joseph & Paul family bulletin\
+ , Dec 20\, 2026\, page 4. https://stjpc.org/wp-content/uploads/Joseph-Pa
+ ul-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-ado96ce98-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261231T070000
+DTEND;TZID=America/New_York:20261231T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Weekly Thursday adoration.\nSource: Sts. Joseph & Paul family
+  bulletin\, Dec 20\, 2026\, page 1. https://stjpc.org/wp-content/uploads
+ /Joseph-Paul-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-conc87a48-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T123000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Weekly Thursday confession.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\
+ , 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-conadc3f9-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Weekly Thursday confession.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20\
+ , 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-28-ado7e429e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour at Sts. Joseph & Paul
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Sts. Joseph & Paul\, Sts. Joseph & Paul\, Owensboro\, OH
+DESCRIPTION:Spanish.\nSource: Sts. Joseph & Paul family bulletin\, Dec 20
+ \, 2026\, page 1. https://stjpc.org/wp-content/uploads/Joseph-Paul-12-20
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

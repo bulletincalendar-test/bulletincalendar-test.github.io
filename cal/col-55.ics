@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Francis of Assisi (Bulletin to Calendar)
+X-WR-CALNAME:St. Francis of Assisi (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,111 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-55-eve8b6057-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stewardship Council at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 27\, 2026\, page 3. https://files
+ .ecatholic.com/17619/documents/2026/12/12.27.26Bulletin 3.pdf?t=17981250
+ 25000\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-lit3bdbb2-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Columbus\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 202
+ 6\, page 2. https://files.ecatholic.com/17619/documents/2026/12/12.27.26
+ Bulletin 3.pdf?t=1798125025000\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-eved74a0b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Epiphany Christmas Party at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T190000
+LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Columbus\, OH
+DESCRIPTION:Parish supplies entrée and beverages\; White Elephant exchang
+ e.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Francis 
+ of Assisi family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatho
+ lic.com/17619/documents/2026/12/12.27.26Bulletin 3.pdf?t=1798125025000\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-eve094edf-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Rehearsal at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Church\, St. Francis of Assisi\, St. Francis of Assisi\, Columbu
+ s\, OH
+DESCRIPTION:Contact Paula Vasey\, musicdirector@sfacolumbus.org.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Francis of Assisi f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/176
+ 19/documents/2026/12/12.27.26Bulletin 3.pdf?t=1798125025000\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-eve6dc870-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:NNEMAP Spice Packets at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T110000
+LOCATION:Parish Hall\, St. Francis of Assisi\, St. Francis of Assisi\, Co
+ lumbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 27\, 2026\, page 3. https://files
+ .ecatholic.com/17619/documents/2026/12/12.27.26Bulletin 3.pdf?t=17981250
+ 25000\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-con6d86fa-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261225T170000
+DTEND;TZID=America/New_York:20261225T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Columbus\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 2026
+ \, page 1. https://files.ecatholic.com/17619/documents/2026/12/12.27.26B
+ ulletin 3.pdf?t=1798125025000\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-eved650aa-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Parish Hall\, St. Francis of Assisi\, St. Francis of Assisi\, Co
+ lumbus\, OH
+DESCRIPTION:Contact Kathy Dancey\, kathydancey@gmail.com.\nSource: St. Fr
+ ancis of Assisi family bulletin\, Dec 27\, 2026\, page 3. https://files.
+ ecatholic.com/17619/documents/2026/12/12.27.26Bulletin 3.pdf?t=179812502
+ 5000\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-55-eve1d069a-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Breaking Open the Word at St. Francis of Assisi
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Zoom\, St. Francis of Assisi\, St. Francis of Assisi\, Columbus\
+ , OH
+DESCRIPTION:Zoom invite from Kathy Dancey.\nSource: St. Francis of Assisi
+  family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/1
+ 7619/documents/2026/12/12.27.26Bulletin 3.pdf?t=1798125025000\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

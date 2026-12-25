@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Malachi Oratory\, Cleveland (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-148-eveb006e4-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Back Door Ministry
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T130000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eveef3234-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Monday Night Meal
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T180000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Community meal.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-fel3ac8c5-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stella Maris AA
+DTSTART;TZID=America/New_York:20261228T200000
+DTEND;TZID=America/New_York:20261228T210000
+LOCATION:St. Malachi Hall
+DESCRIPTION:AA meeting.\nSource: St. Patrick Bridge Avenue family bulleti
+ n\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulleti
+ ns/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eve1f2b1d-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Back Door Ministry
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T130000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eveb9ac96-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Martha Ministry at St. Malachi Oratory
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
+DESCRIPTION:Ministry gathering.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Patrick Bridge Avenue family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/1905/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eve93975e-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Back Door Ministry
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T130000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eve32a941-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Back Door Ministry
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T130000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-fel5b55c2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Old Angle AA Group
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:St. Malachi Hall
+DESCRIPTION:AA group.\nSource: St. Patrick Bridge Avenue family bulletin\
+ , Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins
+ /14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-litab4927-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Malachi Oratory
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
+DESCRIPTION:Only Mass of the day\; Holy Day of Obligation.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Patrick Bridge Avenue fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.
+ com/bulletins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eve6e5681-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Back Door Ministry
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Malachi Hall
+DESCRIPTION:Ministry hours.\nSource: St. Patrick Bridge Avenue family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-fel637731-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Malachi Runners Breakfast at St. Malachi Oratory
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T103000
+LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
+DESCRIPTION:Breakfast.\nSource: St. Patrick Bridge Avenue family bulletin
+ \, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletin
+ s/14/1905/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-lit9c5a21-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Family Mass at St. Malachi Oratory
+DTSTART;TZID=America/New_York:20270103T163000
+DTEND;TZID=America/New_York:20270103T173000
+LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
+DESCRIPTION:Family Mass.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Patrick Bridge Avenue family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://container.parishesonline.com/bulletins/14/1905/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-dea0ff3aa-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CHRISTLIFE Registration Deadline
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:St. Patrick Bridge Avenue Family of Parishes
+DESCRIPTION:Register for Discovering Christ by Jan 18.\nNo time printed.\
+ nSource: St. Patrick Bridge Avenue family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/1905/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-felcdd179-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee Hour
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Malachi Hall
+DESCRIPTION:Sunday coffee hour.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Patrick Bridge Avenue family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/1905/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-con767560-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Malachi Oratory
+DTSTART;TZID=America/New_York:20261225T123000
+DTEND;TZID=America/New_York:20261225T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Malachi Oratory\, St. Malachi Oratory\, Cleveland\, OH
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: St. Patrick Bridge Avenue family bulletin\, D
+ ec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins/14
+ /1905/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-148-eved9b432-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CHRISTLIFE Celebration: Discovering Christ
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Patrick Bridge Avenue Family of Parishes
+DESCRIPTION:Starts Jan 27\; register by Jan 18.\nSource: St. Patrick Brid
+ ge Avenue family bulletin\, Dec 27\, 2026\, page 3. https://container.pa
+ rishesonline.com/bulletins/14/1905/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+END:VCALENDAR

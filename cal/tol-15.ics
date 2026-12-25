@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Immaculate Conception (Bulletin to Calendar)
+X-WR-CALNAME:Immaculate Conception (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,292 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-15-litfe99e2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Barbara's
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 
+ 2. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-Decemb
+ er27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 
+ 2. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-Decemb
+ er27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve59354a-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Drive (Ottoville HS National Honor Society)
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:Parish Hall
+DESCRIPTION:Sign up on Red Cross website or call school.\nSource: Immacul
+ ate Conception family bulletin\, Dec 27\, 2026\, page 8. https://irp.cdn
+ -website.com/03ee2eea/files/uploaded/December26-December27.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-dea9d6858-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kindergarten Call-In Registration
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T150000
+LOCATION:Elementary Office
+DESCRIPTION:Through Jan 15\, 2027\; call 419-453-3357.\nSource: Immaculat
+ e Conception family bulletin\, Dec 27\, 2026\, page 4. https://irp.cdn-w
+ ebsite.com/03ee2eea/files/uploaded/December26-December27.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-feld8c0f9-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's WELCOME Group at Immaculate Conception
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+LOCATION:Immaculate Conception\, Immaculate Conception\, Ottoville\, OH
+DESCRIPTION:Reconciliation during Adoration if Father's schedule allows.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Immaculate Conc
+ eption family bulletin\, Dec 27\, 2026\, page 8. https://irp.cdn-website
+ .com/03ee2eea/files/uploaded/December26-December27.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eveaf4165-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Springs in the Desert Infertility Support Meeting
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T203000
+LOCATION:St. Joseph\, Fort Jennings Church Basement
+DESCRIPTION:Monthly support meeting\; all welcome.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Immaculate Conception family bulletin
+ \, Dec 27\, 2026\, page 8. https://irp.cdn-website.com/03ee2eea/files/up
+ loaded/December26-December27.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eved1f691-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Free for All Women: Women's Welcome Retreat
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Through Jan 24\, 2027\; register via QR code.\nNo time printe
+ d.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page
+  4. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-Decem
+ ber27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve6c3721-20270127@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Senior Citizens Bingo (Altar Rosary Society)
+DTSTART;TZID=America/New_York:20270127T130000
+DTEND;TZID=America/New_York:20270127T140000
+LOCATION:Ottoville Parish Center - Community Room
+DESCRIPTION:Free\; RSVP by Jan 25\; snow date Feb 3.\nSource: Immaculate 
+ Conception family bulletin\, Dec 27\, 2026\, page 7. https://irp.cdn-web
+ site.com/03ee2eea/files/uploaded/December26-December27.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Retrouvaille: A Lifeline for Marriages
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Adrian\, MI
+DESCRIPTION:Through Jan 31\, 2027\; call 419-481-1116.\nNo time printed.\
+ nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 8.
+  https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-December
+ 27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Welcome Retreat for Men
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:Glandorf St. John's
+DESCRIPTION:Through Jan 31\, 2027\; men 18+\; register via QR code.\nNo t
+ ime printed.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 4. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve100494-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blest Art Olive Wood Display at Immaculate Conception
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Parish Display\, Immaculate Conception\, Immaculate Conception\,
+  Ottoville\, OH
+DESCRIPTION:After each Mass\; Holy Land olive wood art.\nNo time printed.
+ \nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 8
+ . https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-Decembe
+ r27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve59a1e7-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blest Art Olive Wood Display at Immaculate Conception
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Display\, Immaculate Conception\, Immaculate Conception\,
+  Ottoville\, OH
+DESCRIPTION:After each Mass\; Holy Land olive wood art.\nNo time printed.
+ \nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, page 8
+ . https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-Decembe
+ r27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you699609-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:6Th Grade Girls vs Miller City
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you9c88db-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Boys Team 1 vs Miller City Team 2
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T130000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you6df569-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:High School Boys vs Glandorf St. John's Team 1
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you034f76-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Boys Team 2 vs Sts. Peter & Paul Team 1
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-youe5c1f2-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:6Th Grade Girls vs Glandorf
+DTSTART;TZID=America/New_York:20270109T120000
+DTEND;TZID=America/New_York:20270109T130000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you3f012f-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Girls Team 2 vs Glandorf
+DTSTART;TZID=America/New_York:20270109T140000
+DTEND;TZID=America/New_York:20270109T150000
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2
+ 026\, page 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/Decemb
+ er26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eveebcf5e-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Council 2238 Meeting
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T100000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:New members always welcome.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\,
+  2026\, page 9. https://irp.cdn-website.com/03ee2eea/files/uploaded/Dece
+ mber26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-eve8e5576-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Council 2238 Meeting
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T200000
+RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270324T045959Z
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:New members always welcome.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec 27\,
+  2026\, page 9. https://irp.cdn-website.com/03ee2eea/files/uploaded/Dece
+ mber26-December27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you04752f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Girls Team 2 vs Leipsic
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-De
+ cember27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-you628404-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Girls Team 1 vs Leipsic
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-De
+ cember27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-15-youfdb7bb-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Grade Boys Team 2 vs Leipsic
+DTSTART;TZID=America/New_York:20261226T130000
+DTEND;TZID=America/New_York:20261226T140000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Immaculate Conception Family of Parishes
+DESCRIPTION:Upcoming basketball game.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://irp.cdn-website.com/03ee2eea/files/uploaded/December26-De
+ cember27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

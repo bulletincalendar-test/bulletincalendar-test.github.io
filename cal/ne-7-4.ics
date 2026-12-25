@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Dayton (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Dayton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit9fd452-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Mary\, 310 Allen St\, Dayton\, OH 45410
-DESCRIPTION:Carols at 6:30 pm.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 20
- 26\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-eve9c11bf-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T180000
@@ -49,7 +37,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-evea94a9e-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T180000
@@ -61,7 +49,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve52469c-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261228T153000
 DTEND;TZID=America/New_York:20261228T173000

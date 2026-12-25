@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Painesville (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Painesville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,212 +24,116 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-136-litda5dd5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Children's Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Children's Liturgy\; children gather under choir loft before 
- Mass.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary\
- , Painesville family bulletin\, Dec 20\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bj
- eqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkD
- eYLrUoaNDW%2FM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-litd1205c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Spanish Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Spanish Christmas Mass.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=Hj
- EKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCp
- J4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-eve376022-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Carols by Parish Choir at St. Mary
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Carols before Christmas Mass at Night.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Mary\, Painesville family bulleti
- n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
- php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2
- FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-litea5a65-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at Night at St. Mary
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Christmas Mass at Night.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2
- 026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=H
- jEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRC
- pJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-lita73601-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=HjEKLF
- LhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4Pa
- IGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-litb9133e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=HjEKLF
- LhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4Pa
- IGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-cona1d5f8-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T160000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Holiday confession schedule.\nSource: St. Mary\, Painesville 
- family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass
- .com/download.php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrw
- pp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-liteab528-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Saint Stephen Mass at St. Mary
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T170000
-LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Feast of Saint Stephen\, First Martyr.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Mary\, Painesville family bulleti
- n\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.
- php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2
- FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-136-eve1cee55-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bilingual Choir Rehearsal at St. Mary
-DTSTART;TZID=America/New_York:20261227T113000
-DTEND;TZID=America/New_York:20261227T123000
-LOCATION:CHR\, St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Bilingual choir rehearsal.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\,
-  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
- =HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTln
- RCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-136-lit87fdec-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\,
-  2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin
- =HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTln
- RCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the
-  bulletin before you go.
+DESCRIPTION:Holiday office closed Dec 31 and Jan 1.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Mary\, Painesville family bullet
+ in\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=4id8oVaZKXw5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiAT
+ bNcjJTPOcj8HBSIcsOAWZRxa6BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lita16166-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Spanish Mass at St. Mary
+DTSTAMP:20261225T022040Z
+SUMMARY:Spanish Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Spanish New Year's Eve Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20
+DESCRIPTION:New Year's Eve Spanish Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 27
  \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
- in=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoT
- lnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check t
- he bulletin before you go.
+ in=4id8oVaZKXw5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8
+ HBSIcsOAWZRxa6BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-136-lit54f46a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass at St. Mary
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass of Mary\, Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Mary\, Painesville family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=HjEKL
- FLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQV1%2FOyf9ZzVoTlnRCpJ4P
- aIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnofficial. Check the bulle
- tin before you go.
+DESCRIPTION:Holy day Mass\; office closed Jan 1.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary\, Painesville family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=4id8oVaZKXw5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNc
+ jJTPOcj8HBSIcsOAWZRxa6BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-136-conc35977-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261226T150000
-DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+UID:CLE-136-litd01693-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Saturday confession.\nSource: St. Mary\, Painesville family b
- ulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/dow
- nload.php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkc
- GQV1%2FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
+ 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
+ BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-136-conddfd12-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261227T173000
-DTEND;TZID=America/New_York:20261227T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+UID:CLE-136-lit9810e8-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:Sunday confession.\nSource: St. Mary\, Painesville family bul
- letin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/downl
- oad.php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S5zkcGQ
- V1%2FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\nUnoff
- icial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
+ 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
+ BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-136-con622888-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20270101T130000
-DTEND;TZID=America/New_York:20270101T133000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+UID:CLE-136-litbf0e12-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
 LOCATION:St. Mary\, St. Mary\, Painesville\, OH
-DESCRIPTION:First Friday confession.\nSource: St. Mary\, Painesville fami
- ly bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com
- /download.php?bulletin=HjEKLFLhkBdyVJ33ML1iikzBhiP%2Bjeqiupa0gcaztrwpp8S
- 5zkcGQV1%2FOyf9ZzVoTlnRCpJ4PaIGJHVhV%2BaJS%2Fw0qp4gpkDeYLrUoaNDW%2FM%3D\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
+ 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
+ BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-136-lita652e7-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Mary
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:St. Mary\, St. Mary\, Painesville\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw
+ 5GoTw7NwsFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6
+ BlIedjFOHg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-136-eveb8b90f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Clothing Room Volunteers at St. Mary
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mother Teresa Clothing Room\, St. Mary\, St. Mary\, Painesvi
+ lle\, OH
+DESCRIPTION:Volunteers needed\; clothing room full\, no donations.\nSourc
+ e: St. Mary\, Painesville family bulletin\, Dec 27\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=4id8oVaZKXw5GoTw7Nw
+ sFFjV4ztKCnuQOcA7z7v5XPY3QcYt7G9XrtuiATbNcjJTPOcj8HBSIcsOAWZRxa6BlIedjFO
+ Hg8GCyp1X2igimOo%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

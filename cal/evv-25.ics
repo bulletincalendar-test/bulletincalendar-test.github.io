@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:EVV-25-lit3d09a9-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Joseph\, St. Joseph\, Evansville\, OH
+DESCRIPTION:World Day of Prayer for Peace.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
+ page 2. https://irp.cdn-website.com/b7a881f4/files/uploaded/12-27-2026.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-25-lit107ccf-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Joseph\, St. Joseph\, Evansville\, OH
+DESCRIPTION:World Day of Prayer for Peace.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, 
+ page 2. https://irp.cdn-website.com/b7a881f4/files/uploaded/12-27-2026.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Rosary (Bulletin to Calendar)
+X-WR-CALNAME:Holy Rosary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,160 +24,197 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-15-lit9fe2c4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at Holy Rosary
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Christmas Eve special Mass schedule.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20\, 
- 2026\, page 2. https://files.ecatholic.com/5217/bulletins/20261220.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-15-lit4bb96d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass During the Night at Holy Rosary
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Prelude music begins 9:30 p.m.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20\, 2026\,
-  page 2. https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-15-lit3a94b5-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Holy Rosary
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Christmas Day special Mass time.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20\, 2026
- \, page 2. https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-15-felcb7e88-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee Hour at Holy Rosary
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 LOCATION:Church Hall\, Holy Rosary\, Holy Rosary\, Cleveland\, OH
 DESCRIPTION:After 8:30 and 11:00 a.m. Masses.\nNo time printed.\nSource: 
- Holy Rosary family bulletin\, Dec 20\, 2026\, page 2. https://files.ecat
- holic.com/5217/bulletins/20261220.pdf\nUnofficial. Check the bulletin be
+ Holy Rosary family bulletin\, Dec 27\, 2026\, page 2. https://files.ecat
+ holic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-lit3d1f86-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass for the Holy Day at Holy Rosary
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Vigil Mass at Holy Rosary
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20\, 2026\, p
- age 2. https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Special time\; Mary\, Mother of God vigil.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec
+  27\, 2026\, page 2. https://files.ecatholic.com/5217/bulletins/20261227
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-dea4ecca3-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline at Holy Rosary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
+DESCRIPTION:Support Holy Rosary before end of 2026.\nNo time printed.\nSo
+ urce: Holy Rosary family bulletin\, Dec 27\, 2026\, page 5. https://file
+ s.ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-lita3e444-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass for the Solemnity of Mary\, Mother of God at Holy Rosary
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, the Mother of God Holy Day Mass at Holy Rosary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Holy Day Mass\, special time.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20\, 2026\, 
- page 2. https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; special Mass time.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 27\, 20
+ 26\, page 2. https://files.ecatholic.com/5217/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-adoe17f02-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Holy Rosary
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
+DESCRIPTION:One hour after Mass until 11:45 p.m.\nNo time printed.\nSourc
+ e: Holy Rosary family bulletin\, Dec 27\, 2026\, page 2. https://files.e
+ catholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-litf786cd-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Rosary family bulletin\, Dec 27\, 2026\, page 2. https:/
+ /files.ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-litbd0a57-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany Mass at Holy Rosary
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Holy Rosary
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Celebration with the Befana after Mass.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Rosary family bulletin\, Dec 20
- \, 2026\, page 2. https://files.ecatholic.com/5217/bulletins/20261220.pd
- f\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; Befana celebration after Mass.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Holy Rosary family bulletin\,
+  Dec 27\, 2026\, page 2. https://files.ecatholic.com/5217/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-lite6edf7-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Holy Rosary
+DTSTART;TZID=America/New_York:20270103T200000
+DTEND;TZID=America/New_York:20270103T210000
+LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Rosary family bulletin\, Dec 27\, 2026\, page 2. https:/
+ /files.ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-fel9df1e8-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany Reception at Holy Rosary
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee Hour at Holy Rosary
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
+DESCRIPTION:After 8:30 a.m. Mass.\nNo time printed.\nSource: Holy Rosary 
+ family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/52
+ 17/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-fel89b9c7-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reception with the Befana at Holy Rosary
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Church Hall\, Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Finger foods and baked goods needed after 11:00 Mass.\nNo tim
- e printed.\nSource: Holy Rosary family bulletin\, Dec 20\, 2026\, page 3
- . https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnofficial. C
- heck the bulletin before you go.
+DESCRIPTION:After 11:00 a.m. Mass\; families welcome.\nNo time printed.\n
+ Source: Holy Rosary family bulletin\, Dec 27\, 2026\, page 2. https://fi
+ les.ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the bul
+ letin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-eve8110eb-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:March for Life Bus Departure
+DTSTAMP:20261225T022040Z
+SUMMARY:March for Life Bus Trip
 DTSTART;TZID=America/New_York:20270121T070000
 DTEND;TZID=America/New_York:20270121T080000
 LOCATION:St. Anthony's (Parma) Parking Lot
-DESCRIPTION:Bus to March for Life\; $75 fee\, minors 17 and under free.\n
- End time not printed\, so it is set to 1 hour.\nSource: Holy Rosary fami
- ly bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/5217/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Return about 11 p.m. Jan 22\; $75 fee\; call Mike 216-403-248
+ 9.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Rosary 
+ family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/52
+ 17/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-ado277966-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Holy Rosary
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
 DESCRIPTION:Confession available during this time.\nSource: Holy Rosary f
- amily bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/521
- 7/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ amily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/521
+ 7/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-cona38682-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Penance at Holy Rosary
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
 DESCRIPTION:With Eucharistic Adoration.\nSource: Holy Rosary family bulle
- tin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/5217/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
+ tin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/5217/bulletins
+ /20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-conb0d194-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Penance at Holy Rosary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Source: Holy Rosary family bulletin\, Dec 20\, 2026\, page 1.
-  https://files.ecatholic.com/5217/bulletins/20261220.pdf\nUnofficial. Ch
+DESCRIPTION:Source: Holy Rosary family bulletin\, Dec 27\, 2026\, page 1.
+  https://files.ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Ch
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-15-adod1d6ca-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exposition of the Blessed Sacrament at Holy Rosary
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
 LOCATION:Holy Rosary\, Holy Rosary\, Cleveland\, OH
-DESCRIPTION:Begins after 12:15 p.m. Mass.\nNo time printed.\nSource: Holy
-  Rosary family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholi
- c.com/5217/bulletins/20261220.pdf\nUnofficial. Check the bulletin before
-  you go.
+DESCRIPTION:After 12:15 p.m. Mass until 1:45 p.m.\nNo time printed.\nSour
+ ce: Holy Rosary family bulletin\, Dec 27\, 2026\, page 1. https://files.
+ ecatholic.com/5217/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-15-you71651d-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Good Shepherd / PSR at Holy Rosary
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Third Floor\, Parish Center\, Holy Rosary\, Holy Rosary\, Clevel
+ and\, OH
+DESCRIPTION:Religious education session.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nSource: Holy Rosary family bulletin\, 
+ Dec 27\, 2026\, page 2. https://files.ecatholic.com/5217/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

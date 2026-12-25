@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Anthony of Padua\, Youngstown (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-14-litcc5e69-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mother of God Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Youngstown\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Mount Carmel and St. Anthony of Padua Pa
+ rish family bulletin\, Dec 27\, 2026\, page 13. https://olmcsta.com/wp-c
+ ontent/uploads/olmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-deac3961c-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:YSU Scholarship Application Deadline
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Our Lady of Mount Carmel and St. Anthony of Padua Parish Family 
+ of Parishes
+DESCRIPTION:Knights family preference\; minimum 3.0 GPA.\nNo time printed
+ .\nSource: Our Lady of Mount Carmel and St. Anthony of Padua Parish fami
+ ly bulletin\, Dec 27\, 2026\, page 13. https://olmcsta.com/wp-content/up
+ loads/olmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-eve7da4e4-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+LOCATION:Our Lady of Mount Carmel and St. Anthony of Padua Parish Family 
+ of Parishes
+DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
+ ce: Our Lady of Mount Carmel and St. Anthony of Padua Parish family bull
+ etin\, Dec 27\, 2026\, page 13. https://olmcsta.com/wp-content/uploads/o
+ lmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-eveeee550-20270217@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+LOCATION:Our Lady of Mount Carmel and St. Anthony of Padua Parish Family 
+ of Parishes
+DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
+ ce: Our Lady of Mount Carmel and St. Anthony of Padua Parish family bull
+ etin\, Dec 27\, 2026\, page 13. https://olmcsta.com/wp-content/uploads/o
+ lmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Our Lady of Mount Carmel and St. Anthony of Padua Parish Family 
+ of Parishes
+DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
+ ce: Our Lady of Mount Carmel and St. Anthony of Padua Parish family bull
+ etin\, Dec 27\, 2026\, page 13. https://olmcsta.com/wp-content/uploads/o
+ lmcsta_2026-12-25.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-con756e2b-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Youngstown\, OH
+DESCRIPTION:Or call parish office to book.\nSource: Our Lady of Mount Car
+ mel and St. Anthony of Padua Parish family bulletin\, Dec 27\, 2026\, pa
+ ge 14. https://olmcsta.com/wp-content/uploads/olmcsta_2026-12-25.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-14-eve700e37-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spaghetti Dinner Volunteers
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T160000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270215T045959Z
+LOCATION:Our Lady of Mount Carmel and St. Anthony of Padua Parish Family 
+ of Parishes
+DESCRIPTION:Volunteers wanted\; dinner also Feb 14.\nListed on this weekd
+ ay in more than one week\, so shown weekly.\nSource: Our Lady of Mount C
+ armel and St. Anthony of Padua Parish family bulletin\, Dec 27\, 2026\, 
+ page 14. https://olmcsta.com/wp-content/uploads/olmcsta_2026-12-25.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

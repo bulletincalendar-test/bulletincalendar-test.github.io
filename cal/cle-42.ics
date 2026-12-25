@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Queen of Heaven (Bulletin to Calendar)
+X-WR-CALNAME:Queen of Heaven (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-42-lit67e337-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil of the Solemnity of Mary\, Mother of God at Queen of Heaven
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-lit00ac4c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Queen of Heaven
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-lit6750cf-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Queen of Heaven
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-you1eed13-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:PSR at Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -74,7 +74,7 @@ DESCRIPTION:Sunday session.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-you252717-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:High School Youth Ministry at Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T121500
 DTEND;TZID=America/New_York:20270103T131500
@@ -87,7 +87,7 @@ DESCRIPTION:Sunday youth meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-you8b2fb9-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Boy Scout Troop 334 Meeting at Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
@@ -100,7 +100,7 @@ DESCRIPTION:Scout meeting.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-you2d46bf-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Cub Scout Pack 3334 Meeting at Queen of Heaven
 DTSTART;TZID=America/New_York:20270103T183000
 DTEND;TZID=America/New_York:20270103T193000
@@ -113,7 +113,7 @@ DESCRIPTION:Scout meeting.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-eve1a3b3c-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Community of Praise Prayer Group
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T200000
@@ -125,7 +125,7 @@ DESCRIPTION:Praise and sharing on blessings of 2026.\nSource: Queen of He
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-fel1852bf-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Cluster Prayer Shawl Ministry
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T110000
@@ -137,7 +137,7 @@ DESCRIPTION:Bring shawls and works in progress.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-dea6a0e19-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Registration Deadline for Holy Habits Retreat
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -149,7 +149,7 @@ DESCRIPTION:Holy Habits Half-Day Retreat registration ends.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-eve231c1d-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Habits: A Half-Day Retreat
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T220000
@@ -161,7 +161,7 @@ DESCRIPTION:Dinner\, talk\, Adoration and Mass\; free.\nSource: Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-dea98af24-20270215@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:ACME Receipt Collection Ends at Queen of Heaven
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -174,11 +174,11 @@ DESCRIPTION:Scouts collecting ACME receipts through Feb. 15.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-con5e1275-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Queen of Heaven
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T184500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Tuesday evening confessions.\nSource: Queen of Heaven family 
  bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/21865/bul
@@ -186,11 +186,11 @@ DESCRIPTION:Tuesday evening confessions.\nSource: Queen of Heaven family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-con4251e3-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Queen of Heaven
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Friday morning confessions.\nSource: Queen of Heaven family b
  ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/21865/bull
@@ -198,11 +198,11 @@ DESCRIPTION:Friday morning confessions.\nSource: Queen of Heaven family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-con7c9599-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Queen of Heaven
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Saturday afternoon confessions.\nSource: Queen of Heaven fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/21865/
@@ -210,24 +210,24 @@ DESCRIPTION:Saturday afternoon confessions.\nSource: Queen of Heaven fami
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-ado3fe1ce-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary Devotion with Exposition and Benediction at Queen of Heave
  n
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Saturday devotion.\nSource: Queen of Heaven family bulletin\,
   Dec 27\, 2026\, page 5. https://files.ecatholic.com/21865/bulletins/202
  61227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-42-ado52e2a9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-42-ado52e2a9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Queen of Heaven
-DTSTART;TZID=America/New_York:20261224T000000
-DTEND;TZID=America/New_York:20261224T235900
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T235900
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
 LOCATION:Eucharistic Adoration Chapel\, Queen of Heaven\, Queen of Heaven
  \, Uniontown\, OH
 DESCRIPTION:Open 24/7 for prayer.\nSource: Queen of Heaven family bulleti
@@ -236,11 +236,11 @@ DESCRIPTION:Open 24/7 for prayer.\nSource: Queen of Heaven family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-ado78b05b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Fridays Devotion at Queen of Heaven
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Exposition and Benediction.\nSource: Queen of Heaven family b
  ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/21865/bull
@@ -248,11 +248,11 @@ DESCRIPTION:Exposition and Benediction.\nSource: Queen of Heaven family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-adof1d03c-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Saturdays Devotion at Queen of Heaven
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
 LOCATION:Church\, Queen of Heaven\, Queen of Heaven\, Uniontown\, OH
 DESCRIPTION:Rosary\, Exposition and Benediction.\nSource: Queen of Heaven
   family bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/2
@@ -261,7 +261,7 @@ DESCRIPTION:Rosary\, Exposition and Benediction.\nSource: Queen of Heaven
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-eveed32b6-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary Makers at Queen of Heaven
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
@@ -276,7 +276,7 @@ DESCRIPTION:Ministry meeting.\nListed on this weekday in more than one we
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-42-eve1682f8-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Regnum Christi Women's Study at Queen of Heaven
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T100000
@@ -290,11 +290,11 @@ DESCRIPTION:Ministry meeting.\nListed on this weekday in more than one we
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-42-eve29827e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-42-eve29827e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Labre Outreach Ministry at Queen of Heaven
-DTSTART;TZID=America/New_York:20261224T120000
-DTEND;TZID=America/New_York:20261224T130000
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T130000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
 LOCATION:Parish Life Center\, Queen of Heaven\, Queen of Heaven\, Unionto
  wn\, OH

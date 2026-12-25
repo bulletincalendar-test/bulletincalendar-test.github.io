@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Benedict\, Lebanon Junction (Bulletin to Calendar)
+X-WR-CALNAME:St. Benedict\, Lebanon Junction (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,116 +24,95 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-67-eved5902c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Carols at St. Benedict
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-litdeb459-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Benedict
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-eve710908-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Carols at St. Benedict
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-lit0a7d4d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Benedict
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-67-lit6b5cb0-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Holy Day Mass at St. Benedict
+DTSTAMP:20261225T022040Z
+SUMMARY:Mother of God Mass at St. Benedict
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T193000
 LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Aloysius family bulletin\, Dec 20\, 2026\, page 
- 3. https://files.ecatholic.com/39287/bulletins/20261220.pdf\nUnofficial.
-  Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation\; p3 flyer differs.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Aloysius family bulletin\, De
+ c 27\, 2026\, page 4. https://files.ecatholic.com/39287/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-67-eveec008d-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bible Study at St. Benedict
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
-LOCATION:St. Benedict Cafeteria\, St. Benedict\, St. Benedict\, Lebanon J
- unction\, OH
-DESCRIPTION:Following 9:00 AM Mass.\nNo time printed.\nSource: St. Aloysi
- us family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com
- /39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-ado21d282-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Benedict
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270322
+UID:LOU-67-eve3c58ad-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Worship Committee Meeting at St. Benedict
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
 LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:After daily Mass.\nNo time printed.\nSource: St. Aloysius fam
- ily bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/39287
- /bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-67-ado7da1e3-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Benedict
-DTSTART;TZID=America/New_York:20270101T173000
-DTEND;TZID=America/New_York:20270101T183000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
-LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholi
- c.com/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Worship committee meeting.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Aloysius family bulletin\, Dec 27\, 2026\, pa
+ ge 4. https://files.ecatholic.com/39287/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-67-conc8f9a1-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Benedict
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
-DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Aloy
- sius family bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.c
- om/39287/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
+DESCRIPTION:Before 9:00 AM Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
+ St. Aloysius family bulletin\, Dec 27\, 2026\, page 4. https://files.eca
+ tholic.com/39287/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-67-adob13805-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Tuesday Adoration at St. Benedict
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T100000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
+DESCRIPTION:First Tuesday after daily Mass.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Aloysius family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/39287/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-67-ado7da1e3-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Friday Adoration at St. Benedict
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T183000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
+DESCRIPTION:First Friday adoration.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Aloysius family bulletin\, Dec 27\, 2026\, page 
+ 4. https://files.ecatholic.com/39287/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-67-evea1e4df-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bible Study at St. Benedict
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
+LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
+DESCRIPTION:Sunday Bible study.\nListed on this weekday in more than one 
+ week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Aloysius family bulletin\, Dec 27\, 2026\, page 4. https://
+ files.ecatholic.com/39287/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-67-eveb213e7-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting at St. Benedict
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270127T045959Z
+LOCATION:St. Benedict\, St. Benedict\, Lebanon Junction\, OH
+DESCRIPTION:Parish council meeting.\nListed on this weekday in more than 
+ one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Aloysius family bulletin\, Dec 27\, 2026\, page 4. http
+ s://files.ecatholic.com/39287/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

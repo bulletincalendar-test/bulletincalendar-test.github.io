@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. George Parish (Lisbon) and St. Paul Parish (Salem) (Bull
- etin to Calendar)
+X-WR-CALNAME:St. George Parish (Lisbon) and St. Paul Parish (Salem) (Mass
+  and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,51 +25,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-9-litf4b75a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. George Parish
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
-DESCRIPTION:Vigil for the Nativity of the Lord.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul 
- Parish (Salem) family bulletin\, Dec 20\, 2026\, page 2. https://stpauls
- alem.org/wp-content/uploads/2026-12-20.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-9-lit5ade9a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. George Parish
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
-DESCRIPTION:Vigil for the Nativity of the Lord.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul 
- Parish (Salem) family bulletin\, Dec 20\, 2026\, page 2. https://stpauls
- alem.org/wp-content/uploads/2026-12-20.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-9-litbe69ed-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bilingual Christmas Eve Mass at St. George Parish
-DTSTART;TZID=America/New_York:20261224T210000
-DTEND;TZID=America/New_York:20261224T220000
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
-DESCRIPTION:Intention for Christmas Flower Fund donors.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. George Parish (Lisbon) and S
- t. Paul Parish (Salem) family bulletin\, Dec 20\, 2026\, page 2. https:/
- /stpaulsalem.org/wp-content/uploads/2026-12-20.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-9-litd85364-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. George Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. George
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+LOCATION:St. George\, St. George\, Lisbon\, OH
 DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Sa
  lem) family bulletin\, Dec 20\, 2026\, page 2. https://stpaulsalem.org/w
@@ -77,12 +38,12 @@ DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-litdbe821-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. George Parish
+UID:YNG-9-lit8afe27-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Paul
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+LOCATION:St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:Intention for Christmas Flower Fund donors.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. George Parish (Lisbon) and S
  t. Paul Parish (Salem) family bulletin\, Dec 20\, 2026\, page 2. https:/
@@ -91,7 +52,7 @@ DESCRIPTION:Intention for Christmas Flower Fund donors.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-9-lit2f232a-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -104,7 +65,7 @@ DESCRIPTION:Holy Day Mass\; times not printed.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-9-lite7ae4f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -117,25 +78,24 @@ DESCRIPTION:Holy Day Mass\; times not printed.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-9-eve92fc04-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Staff & Committees Christmas Party at St. George Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Staff & Committees Christmas Party at St. George
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
-LOCATION:St. George Parish Hall\, St. George Parish\, St. George Parish\,
-  Salem\, OH
+LOCATION:St. George Parish Hall\, St. George\, St. George\, Lisbon\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  eorge Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\, Dec 
  20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/2026-12-2
  0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-con37b2b5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. George Parish
+UID:YNG-9-cone2f15c-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it 
  is set to 30 minutes.\nSource: St. George Parish (Lisbon) and St. Paul P
  arish (Salem) family bulletin\, Dec 20\, 2026\, page 7. https://stpaulsa
@@ -144,12 +104,12 @@ DESCRIPTION:Also available by appointment.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-9-con4ca7a2-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. George Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. George
 DTSTART;TZID=America/New_York:20270102T130000
 DTEND;TZID=America/New_York:20270102T133000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. George\, St. George\, Lisbon\, OH
 DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. George Parish (Lisbon) and St. Paul Par
  ish (Salem) family bulletin\, Dec 20\, 2026\, page 7. https://stpaulsale
@@ -157,13 +117,13 @@ DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-ado8d899e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration of the Blessed Sacrament at St. George Parish
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+UID:YNG-9-ado50b61d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration of the Blessed Sacrament at St. Paul
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+LOCATION:St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:Starts after 9:00am Mass\; Rosary and Chaplet at 3:00pm.\nNo 
  time printed.\nSource: St. George Parish (Lisbon) and St. Paul Parish (S
  alem) family bulletin\, Dec 20\, 2026\, page 7. https://stpaulsalem.org/
@@ -171,42 +131,40 @@ DESCRIPTION:Starts after 9:00am Mass\; Rosary and Chaplet at 3:00pm.\nNo
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-you15d012-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Religious Education Sessions at St. George Parish
+UID:YNG-9-you587511-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Sessions at St. Paul
 DTSTART;TZID=America/New_York:20261227T095000
 DTEND;TZID=America/New_York:20261227T105000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:St. Paul School\, St. George Parish\, St. George Parish\, Salem\
- , OH
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Paul School\, St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:Weekly sessions.\nSource: St. George Parish (Lisbon) and St. 
  Paul Parish (Salem) family bulletin\, Dec 20\, 2026\, page 6. https://st
  paulsalem.org/wp-content/uploads/2026-12-20.pdf\nUnofficial. Check the b
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-evef7011d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Legion of Mary at St. George Parish
+UID:YNG-9-evefca055-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Legion of Mary at St. Paul
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T133000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
-LOCATION:St. Paul Rectory Meeting Room\, St. George Parish\, St. George P
- arish\, Salem\, OH
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Paul Rectory Meeting Room\, St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
  r.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Salem) famil
  y bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-content/
  uploads/2026-12-20.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-you571a13-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Kid's O.C.I.A. at St. George Parish
+UID:YNG-9-youdaddc8-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kid's O.C.I.A. at St. Paul
 DTSTART;TZID=America/New_York:20261228T163000
 DTEND;TZID=America/New_York:20261228T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
-LOCATION:St. Paul Parish Center Living Room\, St. George Parish\, St. Geo
- rge Parish\, Salem\, OH
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Paul Parish Center Living Room\, St. Paul\, St. Paul\, Salem
+ \, OH
 DESCRIPTION:Weekly children's OCIA.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Sale
  m) family bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-
@@ -214,14 +172,14 @@ DESCRIPTION:Weekly children's OCIA.\nEnd time not printed\, so it is set
  u go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-eveca35ca-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:O.C.I.A. at St. George Parish
+UID:YNG-9-evec0743f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:O.C.I.A. at St. Paul
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. Paul Parish Center Living Room\, St. George Parish\, St. Geo
- rge Parish\, Salem\, OH
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Paul Parish Center Living Room\, St. Paul\, St. Paul\, Salem
+ \, OH
 DESCRIPTION:Weekly OCIA sessions.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Salem)
   family bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-co
@@ -229,14 +187,14 @@ DESCRIPTION:Weekly OCIA sessions.\nEnd time not printed\, so it is set to
  go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-eve0312d2-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Ladies Bible Study at St. George Parish
+UID:YNG-9-eve0e58a6-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies Bible Study at St. Paul
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Paul Parish Center Living Room\, St. George Parish\, St. Geo
- rge Parish\, Salem\, OH
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Paul Parish Center Living Room\, St. Paul\, St. Paul\, Salem
+ \, OH
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
   hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Salem) f
  amily bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-cont
@@ -244,13 +202,13 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-eve1c36e5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Praise the Lord Prayer Group at St. George Parish
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:St. George Parish\, St. George Parish\, Salem\, OH
+UID:YNG-9-eve1c36e5-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Praise the Lord Prayer Group at St. George
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. George\, St. George\, Lisbon\, OH
 DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Salem) 
  family bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-con
@@ -258,14 +216,13 @@ DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-eve64ec44-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Knights of Columbus #1818 Meeting at St. George Parish
+UID:YNG-9-eve6a1140-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus #1818 Meeting at St. Paul
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
-RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270323T045959Z
-LOCATION:St. Paul Rectory Meeting Room\, St. George Parish\, St. George P
- arish\, Salem\, OH
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270324T045959Z
+LOCATION:St. Paul Rectory Meeting Room\, St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  eorge Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\, Dec 
  20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/2026-12-2
@@ -273,27 +230,25 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-9-eve3b0835-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Men's Bible Study at St. George Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Bible Study at St. George
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20270323T045959Z
-LOCATION:St. George Hall\, St. George Parish\, St. George Parish\, Salem\
- , OH
+RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20270324T045959Z
+LOCATION:St. George Hall\, St. George\, St. George\, Lisbon\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  eorge Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\, Dec 
  20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/2026-12-2
  0.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-9-lit8b62d0-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary at St. George Parish
+UID:YNG-9-lit1b525a-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Paul
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
-LOCATION:St. Paul Church\, St. George Parish\, St. George Parish\, Salem\
- , OH
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. Paul Church\, St. Paul\, St. Paul\, Salem\, OH
 DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish 
  (Salem) family bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.or

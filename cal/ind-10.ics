@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Louis (Bulletin to Calendar)
+X-WR-CALNAME:St. Louis (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,249 +24,203 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-10-lit1c3f85-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Louis
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Christmas Eve Mass\, 4:00pm.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-litecb516-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Louis
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Christmas Day Mass\, 12:00am.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-lit78788a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Louis
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Christmas Day Mass\, 8:00am.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-lit072f99-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Louis
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Christmas Day Mass\, 9:30am.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Anthony\, Morris
-DESCRIPTION:Christmas Eve Mass\, 4:00pm.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-lit3b6ad5-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Anthony\, Morris
-DESCRIPTION:Christmas Day Mass\, 8:00am.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pag
- e 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficia
- l. Check the bulletin before you go.
+UID:IND-10-deaaf8955-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:2026 Year End Statement Deadline at St. Louis
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Gifts received or postmarked by Dec 31.\nNo time printed.\nSo
+ urce: St. Louis family bulletin\, Dec 27\, 2026\, page 2. https://files.
+ ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-litc40f6c-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at St. Louis
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:New Year's Eve Holy Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-lited872b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at St. Louis
-DTSTART;TZID=America/New_York:20270101T093000
-DTEND;TZID=America/New_York:20270101T103000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:New Year's Day Holy Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-lit71f132-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at St. Louis
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:New Year's Day Holy Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
+LOCATION:Church\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Anthony\, Morris
-DESCRIPTION:New Year's Eve Holy Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-lit6ce0fd-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Anthony\, Morris
-DESCRIPTION:New Year's Day Holy Day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-10-evec7b10d-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Natural Family Planning Class at St. Louis
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T120000
-LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:$50 materials fee\; register by call or text.\nSource: St. Lo
- uis family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.co
- m/22519/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
- u go.
+UID:IND-10-lited872b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Louis
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Church\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-10-lit71f132-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Louis
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-10-eveb26d3c-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SHE: Ten Virtues of Mary at St. Louis
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270114T103000
+LOCATION:Parish Center\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Thursdays twice monthly\; childcare provided\; register by QR
+  code.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 5. http
+ s://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-eve15a7d2-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Preparation Class at St. Louis
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T200000
 LOCATION:Parish Office\, St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Required before first child's baptism.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 
- 2026\, page 1. https://files.ecatholic.com/22519/bulletins/20261220.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Required before first child's baptism\; register 812-934-3204
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Louis fam
+ ily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/22519
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-10-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Worldwide Marriage Encounter Weekend
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-LOCATION:Holy Spirit Center\, Norwood\, OH
-DESCRIPTION:Weekend Feb 19-21\; apply early.\nNo time printed.\nSource: S
- t. Louis family bulletin\, Dec 20\, 2026\, page 2. https://files.ecathol
- ic.com/22519/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-10-con83037a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Louis
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR;UNTIL=20270322
+UID:IND-10-con83037a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Louis
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR;UNTIL=20270323
 LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Following the 8:10am weekday Mass.\nNo time printed.\nSource:
-  St. Louis family bulletin\, Dec 20\, 2026\, page 1. https://files.ecath
- olic.com/22519/bulletins/20261220.pdf\nUnofficial. Check the bulletin be
- fore you go.
+DESCRIPTION:After 8:10am Mass.\nNo time printed.\nSource: St. Louis famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/22519/b
+ ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-con1ac31d-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Louis
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Louis
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, p
- age 1. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Louis family bulletin\, Dec 27\, 2026\, page 1. https://files.ecathol
+ ic.com/22519/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-conec35c5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Louis
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Louis
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, p
- age 1. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Louis family bulletin\, Dec 27\, 2026\, page 1. https://files.ecathol
+ ic.com/22519/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
+ re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-adod5951b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Prayer Group at St. Louis
 DTSTART;TZID=America/New_York:20261226T080500
 DTEND;TZID=America/New_York:20261226T090500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Adoration Chapel\, St. Louis\, St. Louis\, Batesville\, OH
 DESCRIPTION:Prayer group in Adoration Chapel.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\
- , page 1. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnof
+ it is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\
+ , page 1. https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnof
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-10-eveaf3b9b-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Marian Prayer Group at St. Louis
 DTSTART;TZID=America/New_York:20261228T091500
 DTEND;TZID=America/New_York:20261228T101500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Choir Room\, St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:Marian prayer group.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://files.ecatholic.com/22519/bulletins/20261220.pdf\nUnofficial. Check
-  the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ ouis family bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.c
+ om/22519/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-10-adoe0827a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-10-adoe0827a-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary & Holy Hour at St. Louis
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20270101T180000
+LOCATION:Church\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:No Jan 1 holy hour\; next Feb 5.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 27\, 2026\,
+  page 2. https://files.ecatholic.com/22519/bulletins/20261227.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-10-evee1a15f-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Natural Family Planning Class at St. Louis
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T120000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
 LOCATION:St. Louis\, St. Louis\, Batesville\, OH
-DESCRIPTION:First Friday Rosary and Holy Hour.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026
- \, page 1. https://files.ecatholic.com/22519/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
+DESCRIPTION:$50 materials fee\; no January class\; next Feb 7.\nSource: S
+ t. Louis family bulletin\, Dec 27\, 2026\, page 2. https://files.ecathol
+ ic.com/22519/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-10-felab2206-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Group at St. Louis
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:Parish Center\, St. Louis\, St. Louis\, Batesville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nSource: St. Louis family bulletin\, Dec 27\, 2026\, page 4. https://
+ files.ecatholic.com/22519/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 END:VCALENDAR

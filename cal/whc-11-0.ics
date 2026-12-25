@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Augustine\, Grafton (Bulletin to Calendar)
+X-WR-CALNAME:St. Augustine\, Grafton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,40 +24,41 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-11-lit683a58-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Augustine\, St. Augustine\, Grafton\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page 2. 
- https://staugustinewv.org/download/bulletin-12-20-26/?wpdmdl=301&refresh
- =6b25577b9e4b51797609339\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-11-litdaba6f-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
 LOCATION:St. Augustine\, St. Augustine\, Grafton\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page 2. 
- https://staugustinewv.org/download/bulletin-12-20-26/?wpdmdl=301&refresh
- =6b25577b9e4b51797609339\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Christmas Day Mass\, Friday.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Augustine family bulletin\, Dec 27\, 2026\,
+  page 2. https://staugustinewv.org/download/bulletin-12-27-26/?wpdmdl=30
+ 2&refresh=6b2d7676b7f291798141558\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-11-lit89408f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Augustine
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T093000
+LOCATION:St. Augustine\, St. Augustine\, Grafton\, OH
+DESCRIPTION:Thursday weekday Mass.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Augustine family bulletin\, Dec 27\, 2026\, page 
+ 2. https://staugustinewv.org/download/bulletin-12-27-26/?wpdmdl=302&refr
+ esh=6b2d7676b7f291798141558\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-11-lit26fc5b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at St. Augustine
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Augustine
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Augustine\, St. Augustine\, Grafton\, OH
-DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page
-  2. https://staugustinewv.org/download/bulletin-12-20-26/?wpdmdl=301&ref
- resh=6b25577b9e4b51797609339\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Augustine family bulletin\, Dec 27\, 2026\, page 2. https
+ ://staugustinewv.org/download/bulletin-12-27-26/?wpdmdl=302&refresh=6b2d
+ 7676b7f291798141558\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Basilica of St. Mary of the Assumption Marietta (Bulletin to
-  Calendar)
+X-WR-CALNAME:Basilica of St. Mary of the Assumption Marietta (Mass and Mo
+ re)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE

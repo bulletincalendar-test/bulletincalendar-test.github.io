@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Nicholas\, Osgood (Bulletin to Calendar)
+X-WR-CALNAME:St. Nicholas\, Osgood (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-lit3ddfd1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Nicholas
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: NWV family bulletin\, Dec 20\, 2026\, page 6. https://files.cdn-
- files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-lit57f41b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -49,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit9b8c50-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -61,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eve747818-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Welcome Retreat at St. Nicholas
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T090000
@@ -74,7 +62,7 @@ DESCRIPTION:Through Jan 10 at 4:00 p.m.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-felfba740-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Parish Appreciation Dinner and Dance at St. Nicholas
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T180000
@@ -87,11 +75,11 @@ DESCRIPTION:Social hour 5-6 p.m.\; dinner 6 p.m.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0ca415-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Nicholas
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
 DESCRIPTION:Starting Jan 2-3 weekend.\nSource: NWV family bulletin\, Dec 
  20\, 2026\, page 10. https://files.cdn-files-a.com/uploads/10753125/norm

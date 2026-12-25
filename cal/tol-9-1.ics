@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Sandusky (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Sandusky (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-9-lit4f23e4-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-felcfb0ac-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee and Donuts at St. Mary
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -50,7 +50,7 @@ DESCRIPTION:Following the 9 AM Mass.\nNo time printed.\nSource: Holy Ange
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Begins
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -63,7 +63,7 @@ DESCRIPTION:Men's spiritual exercise\; contact Mark Farrar Jr.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve95f3e3-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:January Game Night at St. Mary
 DTSTART;TZID=America/New_York:20270123T170000
 DTEND;TZID=America/New_York:20270123T180000
@@ -75,7 +75,7 @@ DESCRIPTION:Young adult game night.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lite5ee48-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass with Blessing for Married Couples at St. Mary
 DTSTART;TZID=America/New_York:20270130T160000
 DTEND;TZID=America/New_York:20270130T170000
@@ -88,7 +88,7 @@ DESCRIPTION:"I Still Do" evening for married couples.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve5b4752-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:"I Still Do" Evening for Married Couples at St. Mary
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T180000
@@ -101,7 +101,7 @@ DESCRIPTION:Registration opens Jan 4\; $50 per couple.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-adoc512f0-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Day of Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270205T090000
 DTEND;TZID=America/New_York:20270205T100000
@@ -114,7 +114,7 @@ DESCRIPTION:Ends Saturday\, Feb 6 at 7:45 AM with Benediction\; Runs past
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve7d40cc-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Tri-Parish Lenten Mission at St. Mary
 DTSTART;TZID=America/New_York:20270207T183000
 DTEND;TZID=America/New_York:20270207T193000
@@ -127,7 +127,7 @@ DESCRIPTION:Forgiveness talk\; Fr. Monte Hoyles speaks.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lit6d2062-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at St. Mary
 DTSTART;TZID=America/New_York:20270210T060000
 DTEND;TZID=America/New_York:20270210T070000
@@ -139,7 +139,7 @@ DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lit06863e-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at St. Mary
 DTSTART;TZID=America/New_York:20270210T173000
 DTEND;TZID=America/New_York:20270210T183000
@@ -151,11 +151,11 @@ DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-con5a05a5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Mary
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Regular Saturday confessions.\nSource: Holy Angels\, St. Mary
   and Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 1. https
@@ -164,11 +164,11 @@ DESCRIPTION:Regular Saturday confessions.\nSource: Holy Angels\, St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-evee252c5-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Bible Study at St. Mary
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20270102T070000
 LOCATION:Lower Room\, St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Canceled Jan 2\; otherwise weekly.\nSource: Holy Angels\, St.
@@ -178,11 +178,11 @@ DESCRIPTION:Canceled Jan 2\; otherwise weekly.\nSource: Holy Angels\, St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-ado80cea0-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration After Dark at St. Mary
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T190000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270324T045959Z
 LOCATION:St. Mary\, St. Mary\, Sandusky\, OH
 DESCRIPTION:Eucharistic Holy Hour.\nSource: Holy Angels\, St. Mary and St
  s. Peter and Paul family bulletin\, Dec 27\, 2026\, page 5. https://file
@@ -191,7 +191,7 @@ DESCRIPTION:Eucharistic Holy Hour.\nSource: Holy Angels\, St. Mary and St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve240c86-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Chosen Season 6 Viewing at St. Mary
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T193000
@@ -206,7 +206,7 @@ DESCRIPTION:Episodes 1 and 2\; bring a lawn chair.\nListed on this weekda
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve7b170d-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Chosen Season 6 Viewing at St. Mary
 DTSTART;TZID=America/New_York:20261229T140000
 DTEND;TZID=America/New_York:20261229T150000

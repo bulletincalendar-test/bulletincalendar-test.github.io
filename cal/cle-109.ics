@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John Cantius (Bulletin to Calendar)
+X-WR-CALNAME:St. John Cantius (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,65 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-109-ado32447c-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exposition/Benediction/Novena at St. John Cantius
+DTSTART;TZID=America/New_York:20261228T173000
+DTEND;TZID=America/New_York:20261228T183000
+LOCATION:St. John Cantius\, St. John Cantius\, Cleveland\, OH
+DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. John Cantius family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/1130/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-109-lit5b6f65-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve (Vigil Mass) at St. John Cantius
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. John Cantius\, St. John Cantius\, Cleveland\, OH
+DESCRIPTION:Vigil for New Year's Day Holy Day of Obligation.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. John Cantius family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1130/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-109-litf55399-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass (Polish/Latin) at St. John Cantius
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. John Cantius\, St. John Cantius\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. John Cantius family bulletin\, Dec 27\, 2026\, p
+ age 2. https://container.parishesonline.com/bulletins/14/1130/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-109-lita89294-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass (English) at St. John Cantius
+DTSTART;TZID=America/New_York:20270101T113000
+DTEND;TZID=America/New_York:20270101T123000
+LOCATION:St. John Cantius\, St. John Cantius\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. John Cantius family bulletin\, Dec 27\, 2026\, p
+ age 2. https://container.parishesonline.com/bulletins/14/1130/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-109-fel09e85e-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies Guild Post-Holiday Meeting
+DTSTART;TZID=America/New_York:20270121T130000
+DTEND;TZID=America/New_York:20270121T140000
+LOCATION:Pierogi House\, Parma Hts.
+DESCRIPTION:Planning projects and events for 2027.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. John Cantius family bulletin\, De
+ c 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/
+ 1130/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

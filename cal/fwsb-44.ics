@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, LaGrange (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, LaGrange (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,289 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-44-lit7589c6-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Regular English Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T103000
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Followed by Eucharistic Adoration until 6:15 p.m.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Joseph\, LaGrange fami
+ ly bulletin\, Dec 27\, 2026\, page 6. https://www.saintjosephlagrange.or
+ g/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-adoa0c860-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:After Mass\; regular schedule.\nNo time printed.\nSource: St.
+  Joseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 6. https://www
+ .saintjosephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9
+ afe.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lit73dc3b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God (Spanish Mass) at St. Jose
+ ph
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 202
+ 6\, page 3. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90
+ 501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lit60d005-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Benediction with Blessed Sacrament (Spanish) at St. Joseph
+DTSTART;TZID=America/New_York:20261231T181500
+DTEND;TZID=America/New_York:20261231T191500
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 7. https://www.s
+ aintjosephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9af
+ e.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lite32dc7-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God (English Mass) at St. Jose
+ ph
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 202
+ 6\, page 3. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90
+ 501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lit077a1b-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Religious Services at St. Joseph
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Priests out of town\; parish office closed Dec 31-Jan 4.\nNo 
+ time printed.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 
+ 2026\, page 6. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7
+ d90501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lit8f27b4-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Religious Services at St. Joseph
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Priests out of town.\nNo time printed.\nSource: St. Joseph\, 
+ LaGrange family bulletin\, Dec 27\, 2026\, page 6. https://www.saintjose
+ phlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9afe.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baby Bottle Distribution
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Christ Child Society Baby Bottle Fundraiser 2027.\nNo time pr
+ inted.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026\, 
+ page 5. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90501f
+ cd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-evee6832e-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baby Bottle Distribution
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Christ Child Society Baby Bottle Fundraiser 2027.\nNo time pr
+ inted.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026\, 
+ page 5. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90501f
+ cd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-dea18d8a1-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Return Baby Bottles
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Return filled bottles with spare change\; also Feb 7.\nNo tim
+ e printed.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 202
+ 6\, page 5. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90
+ 501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-deaf9e6f3-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Return Baby Bottles
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Return filled bottles with spare change.\nNo time printed.\nS
+ ource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 5. h
+ ttps://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0
+ da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-deae9dbd7-20270213@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Return Baby Bottles
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Alternate return dates\; also Feb 14.\nNo time printed.\nSour
+ ce: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 5. http
+ s://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6
+ 292a3b9afe.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-deac79b73-20270214@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Return Baby Bottles
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Christ Child Society of Fort Wayne
+DESCRIPTION:Alternate return dates.\nNo time printed.\nSource: St. Joseph
+ \, LaGrange family bulletin\, Dec 27\, 2026\, page 5. https://www.saintj
+ osephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9afe.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-conb02d86-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261226T181500
+DTEND;TZID=America/New_York:20261226T184500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:From 6:15 p.m. until last penitent.\nEnd time not printed\, s
+ o it is set to 30 minutes.\nSource: St. Joseph\, LaGrange family bulleti
+ n\, Dec 27\, 2026\, page 1. https://www.saintjosephlagrange.org/_files/u
+ gd/4d9236_8e7d90501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-con2c719e-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261227T114500
+DTEND;TZID=America/New_York:20261227T121500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
+ \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
+ 01fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-con4a469b-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T092000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
+ \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
+ 01fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-con0c3a37-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261231T101500
+DTEND;TZID=America/New_York:20261231T104500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
+ \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
+ 01fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-con2efe94-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
+ \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
+ 01fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-adoff0e29-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
+ \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
+ 01fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lit0d96d4-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:English Mass with Anointing of the Sick at St. Joseph
+DTSTART;TZID=America/New_York:20270106T093000
+DTEND;TZID=America/New_York:20270106T103000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:With Litany to St. Joseph.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 
+ 2026\, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7
+ d90501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-lita0d694-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spanish Mass with Anointing of the Sick at St. Joseph
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 1. https://www.s
+ aintjosephlagrange.org/_files/ugd/4d9236_8e7d90501fcd41b1ab0da6292a3b9af
+ e.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-44-litc15e95-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:English Mass Dedicated to the Sacred Heart of Jesus at St. Joseph
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
+DESCRIPTION:With litany at the end.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 202
+ 6\, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d90
+ 501fcd41b1ab0da6292a3b9afe.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
 END:VCALENDAR

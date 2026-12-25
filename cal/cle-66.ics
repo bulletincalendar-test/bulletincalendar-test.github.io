@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony of Padua\, Lorain (Bulletin to Calendar)
+X-WR-CALNAME:St. Anthony of Padua\, Lorain (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,118 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-66-lit5d6184-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Lorain\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Anthony of Padua\, Lorain family bulletin\, Dec 20
+ \, 2026\, page 3. https://www.stanthonylorain.org/wp-content/uploads/202
+ 6/12/Dec-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-lit015b9d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. Teresa of Avila\, Sheffield Village
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Anthony of Padua\, Lorain family bulletin\, Dec 20
+ \, 2026\, page 4. https://www.stanthonylorain.org/wp-content/uploads/202
+ 6/12/Dec-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-litf62377-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Teresa of Avila\, Sheffield Village
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Anthony of Padua\, Lorain family bulletin\, Dec 20
+ \, 2026\, page 4. https://www.stanthonylorain.org/wp-content/uploads/202
+ 6/12/Dec-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-evef22529-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies' Retreat: Eucharistic Adoration
+DTSTART;TZID=America/New_York:20270117T120000
+DTEND;TZID=America/New_York:20270117T130000
+LOCATION:St. Anthony of Padua\, Lorain Family of Parishes
+DESCRIPTION:Lunch\, rosary\, talk by Fr. Thomas Sanders\, OSB.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Anthony of Padua\, Lo
+ rain family bulletin\, Dec 20\, 2026\, page 6. https://www.stanthonylora
+ in.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-eved63e56-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mardi Gras Dinner & Raffle at St. Anthony of Padua
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Lorain\, OH
+DESCRIPTION:Dinner and raffle after Mass.\nNo time printed.\nSource: St. 
+ Anthony of Padua\, Lorain family bulletin\, Dec 20\, 2026\, page 7. http
+ s://www.stanthonylorain.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-ado654d68-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T140000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:St. Anthony Adoration Chapel\, St. Anthony of Padua\, St. Anthon
+ y of Padua\, Lorain\, OH
+DESCRIPTION:Adoration chapel open Monday through Friday.\nSource: St. Ant
+ hony of Padua\, Lorain family bulletin\, Dec 20\, 2026\, page 3. https:/
+ /www.stanthonylorain.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-con1eccc1-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Lorain\, OH
+DESCRIPTION:Also available by appointment.\nSource: St. Anthony of Padua\
+ , Lorain family bulletin\, Dec 20\, 2026\, page 3. https://www.stanthony
+ lorain.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-ado1c30dc-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T130000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Teresa of Avila Church\, Sheffield Village
+DESCRIPTION:Wednesday adoration at St. Teresa.\nSource: St. Anthony of Pa
+ dua\, Lorain family bulletin\, Dec 20\, 2026\, page 4. https://www.stant
+ honylorain.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-66-con8848f0-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Teresa of Avila Church\, Sheffield Village
+DESCRIPTION:Also available by appointment.\nSource: St. Anthony of Padua\
+ , Lorain family bulletin\, Dec 20\, 2026\, page 4. https://www.stanthony
+ lorain.org/wp-content/uploads/2026/12/Dec-20.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

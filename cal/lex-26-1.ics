@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Perryville (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Perryville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,54 +24,28 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-26-litb1242e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Mary\, St. Mary\, Perryville\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Andrew family bulletin\, Nov 22\, 2026\, page 2. htt
- ps://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.13.26+%282%
- 29.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-26-litb1b948-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LEX-26-litd093a6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year Mass at St. Mary
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T083000
 LOCATION:St. Mary\, St. Mary\, Perryville\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Andrew family bulletin\, Nov 22\, 2026\, page 6. ht
- tps://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.13.26+%282
- %29.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 6. https://
+ irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-26-eve8bf8cb-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Dr. Everett McCorvey with Friends Concert
-DTSTART;TZID=America/New_York:20270109T190000
-DTEND;TZID=America/New_York:20270109T200000
-LOCATION:Cathedral of Christ the King\, Lexington
-DESCRIPTION:Proceeds benefit St. Peter Catholic Church restoration.\nEnd 
- time not printed\, so it is set to 1 hour.\nSource: St. Andrew family bu
- lletin\, Nov 22\, 2026\, page 6. https://irp.cdn-website.com/df3bd759/fi
- les/uploaded/Bulletin+12.13.26+%282%29.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-26-evef52662-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish Council Meeting at St. Mary
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+UID:LEX-26-eve3c9995-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council at St. Mary
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
 LOCATION:St. Mary's Hall\, St. Mary\, St. Mary\, Perryville\, OH
-DESCRIPTION:First Tuesday of odd months.\nListed on this weekday in more 
- than one week\, so shown weekly.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Andrew family bulletin\, Nov 22\, 2026\, page 8. h
- ttps://irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.13.26+%28
- 2%29.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Odd months only.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Andrew family bulletin\, Dec 27\, 2026\, page 3. https:
+ //irp.cdn-website.com/df3bd759/files/uploaded/Bulletin+12.27.26.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

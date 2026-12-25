@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Peter\, LaPorte (Bulletin to Calendar)
+X-WR-CALNAME:St. Peter\, LaPorte (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,120 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-30-lit5928f2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Peter Church\, St. Peter\, St. Peter\, LaPorte\, OH
+DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 20
+ 26\, page 6. https://irp.cdn-website.com/c10989a8/files/uploaded/1227241
+ -4.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-lit6aec48-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of Homes Chalk Pickup
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Pick up blessed chalk Jan 2-3 weekend.\nNo time printed.\nSou
+ rce: Holy Family family bulletin\, Dec 27\, 2026\, page 6. https://irp.c
+ dn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-eve180fed-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kingdom Builders: Called to Dance at St. Peter
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T193000
+LOCATION:Holy Family Parish\, St. Peter Ministry Center\, St. Peter\, St.
+  Peter\, LaPorte\, OH
+DESCRIPTION:Presentation 6 p.m.\; adoration and benediction 6:45 p.m.\nSo
+ urce: Holy Family family bulletin\, Dec 27\, 2026\, page 7. https://irp.
+ cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-evee22d23-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:For Life at St. Peter
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T190000
+LOCATION:St. Peter's Church\, St. Peter\, St. Peter\, LaPorte\, OH
+DESCRIPTION:Jan 16 through Jan 24\, nightly at 6 p.m.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 
+ 27\, 2026\, page 7. https://irp.cdn-website.com/c10989a8/files/uploaded/
+ 1227241-4.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-conaab349-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Peter
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Peter Church\, St. Peter\, St. Peter\, LaPorte\, OH
+DESCRIPTION:Source: Holy Family family bulletin\, Dec 27\, 2026\, page 2.
+  https://irp.cdn-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-eve89cd07-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Explore the Word of God at St. Peter
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Mother Theresa Room\, Ministry Center\, St. Peter\, St. Peter\, 
+ LaPorte\, OH
+DESCRIPTION:Read and discuss the Gospel of Matthew.\nSource: Holy Family 
+ family bulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/c
+ 10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-evef60f96-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Explore the Word of God at St. Peter
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Mother Theresa Room\, Ministry Center\, St. Peter\, St. Peter\, 
+ LaPorte\, OH
+DESCRIPTION:Read and discuss next Sunday's readings.\nSource: Holy Family
+  family bulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/
+ c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-fele9da09-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Fit Shepherds
+DTSTART;TZID=America/New_York:20261226T063000
+DTEND;TZID=America/New_York:20261226T073000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Holy Family Family of Parishes
+DESCRIPTION:Men's fitness and prayer\; Boston Middle School track.\nSourc
+ e: Holy Family family bulletin\, Dec 27\, 2026\, page 10. https://irp.cd
+ n-website.com/c10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-30-fel47e812-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Fiat Fitness at St. Peter
+DTSTART;TZID=America/New_York:20261226T071500
+DTEND;TZID=America/New_York:20261226T081500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Peter Ministry Resource Center\, St. Peter\, St. Peter\, LaP
+ orte\, OH
+DESCRIPTION:Women's exercise\, prayer\, fellowship.\nSource: Holy Family 
+ family bulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/c
+ 10989a8/files/uploaded/1227241-4.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Precious Blood (Bulletin to Calendar)
+X-WR-CALNAME:Precious Blood (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-33-lit73414c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Eve Mass at Precious Blood
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Precious Blood\, Precious Blood\, Jasper\, OH
-DESCRIPTION:Youth choir and youth solos\; prelude at 3:30 p.m.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: Precious Blood family bul
- letin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downl
- oad.php?bulletin=iuznwqDP%2Bb%2BUFmqgBeKeRTuXCRJz2CE0bsr7bYtzHK5katU8bFf
- JDveYoQ%2Bsg86N9wzCh0rWBimJ%2FFgQ03cIIfuRBVn685kfHW2MfUr%2BGSc%3D\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-33-litae33f3-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Precious Blood
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Precious Blood\, Precious Blood\, Jasper\, OH
-DESCRIPTION:Adult Choir\; crib blessing procession\; music from 9:30 p.m.
- \nEnd time not printed\, so it is set to 1 hour.\nSource: Precious Blood
-  family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermas
- s.com/download.php?bulletin=iuznwqDP%2Bb%2BUFmqgBeKeRTuXCRJz2CE0bsr7bYtz
- HK5katU8bFfJDveYoQ%2Bsg86N9wzCh0rWBimJ%2FFgQ03cIIfuRBVn685kfHW2MfUr%2BGS
- c%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-33-eve280c1a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Music on WITZ Radio
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Precious Blood Family of Parishes
-DESCRIPTION:Precious Blood Adult Choir\; 30 minutes of Christmas music.\n
- Source: Precious Blood family bulletin\, Dec 27\, 2026\, page 7. https:/
- /bulletins.discovermass.com/download.php?bulletin=iuznwqDP%2Bb%2BUFmqgBe
- KeRTuXCRJz2CE0bsr7bYtzHK5katU8bFfJDveYoQ%2Bsg86N9wzCh0rWBimJ%2FFgQ03cIIf
- uRBVn685kfHW2MfUr%2BGSc%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-33-lit1c998c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Precious Blood
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -81,7 +39,7 @@ DESCRIPTION:Cantor Jennifer Kluemper\; carols from 8:40 a.m.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-litb50e4e-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at Precious Blood
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -95,7 +53,7 @@ DESCRIPTION:Cantors Brenda Erny\, Janet Rydberg\, Mary Jo Streicher\; pre
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-lit9caf56-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at Precious Blood
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -109,7 +67,7 @@ DESCRIPTION:Cantor Dave Kunkel\; organ prelude music.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-dea6e8373-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:RSVP Deadline for Women's Retreat
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -122,7 +80,7 @@ DESCRIPTION:RSVP by Dec. 30 to 812-827-1273.\nNo time printed.\nSource: P
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-eve0f6b47-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Retreat
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -136,7 +94,7 @@ DESCRIPTION:Sister Joseph Andrew Bogdanowicz\; Dominican Sisters of Mary.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Challenge Begins
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -150,7 +108,7 @@ DESCRIPTION:Sign up on Exodus 90 sheet in gathering area.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-dea33830b-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Preschool Registration: Current KG-8th Grade Families
 DTSTART;TZID=America/New_York:20270112T070000
 DTEND;TZID=America/New_York:20270112T150000
@@ -163,7 +121,7 @@ DESCRIPTION:Registration link emailed at 7:00 a.m.\nSource: Precious Bloo
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-deaf7463b-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Preschool Registration: Current Preschool/Prekindergarten Familie
  s
 DTSTART;TZID=America/New_York:20270113T070000
@@ -177,7 +135,7 @@ DESCRIPTION:Registration link emailed at 7:00 a.m.\nSource: Precious Bloo
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-dea1e5686-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Preschool Registration: New Catholic Supporting Parish Families
 DTSTART;TZID=America/New_York:20270114T070000
 DTEND;TZID=America/New_York:20270114T150000
@@ -190,7 +148,7 @@ DESCRIPTION:Link on Facebook and holytrinitysaints.com at 7:00 a.m.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-dea93ff7c-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Preschool Registration: New Non-Catholic/Non-Supporting Families
 DTSTART;TZID=America/New_York:20270115T070000
 DTEND;TZID=America/New_York:20270115T150000
@@ -203,7 +161,7 @@ DESCRIPTION:Link on Facebook and holytrinitysaints.com at 7:00 a.m.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-eveb96eb2-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Trotter House Evening of Giving Dinner Fundraiser
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T193000
@@ -217,7 +175,7 @@ DESCRIPTION:Dinner fundraiser\; reservations 812-683-2111.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-eve6f6b8d-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Saints Social
 DTSTART;TZID=America/New_York:20270130T180000
 DTEND;TZID=America/New_York:20270130T220000
@@ -230,11 +188,11 @@ DESCRIPTION:Doors 5:30 p.m.\; $60 per person\; must be 21.\nSource: Preci
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-eve05e939-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Wednesday Night Rosary at Precious Blood
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, Precious Blood\, Precious Blood\, Jasper\, OH
 DESCRIPTION:Everyone welcome\; pray for families and parish.\nSource: Pre
  cious Blood family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.
@@ -244,11 +202,11 @@ DESCRIPTION:Everyone welcome\; pray for families and parish.\nSource: Pre
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-con171691-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Precious Blood
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Precious Blood\, Precious Blood\, Jasper\, OH
 DESCRIPTION:Or by appointment anytime.\nSource: Precious Blood family bul
  letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
@@ -258,11 +216,11 @@ DESCRIPTION:Or by appointment anytime.\nSource: Precious Blood family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-adod892c7-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T150000
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO,5MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO,5MO;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -273,11 +231,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-ado479649-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20270105T030000
 DTEND;TZID=America/New_York:20270105T040000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,2TU,3TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,2TU,3TU;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -288,11 +246,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-adod90715-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU,5TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU,5TU;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -303,11 +261,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-ado983cb8-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20270127T100000
 DTEND;TZID=America/New_York:20270127T110000
-RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -318,11 +276,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-ado13eb9e-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20270121T150000
 DTEND;TZID=America/New_York:20270121T160000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -333,11 +291,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-ado1554f1-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -348,11 +306,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-adoadda05-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -363,11 +321,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-adoa04484-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20270115T130000
 DTEND;TZID=America/New_York:20270115T140000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec
@@ -378,11 +336,11 @@ DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-33-ado6a3d4f-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration
 DTSTART;TZID=America/New_York:20261226T230000
 DTEND;TZID=America/New_York:20261227T000000
-RRULE:FREQ=MONTHLY;BYDAY=3SA,4SA,5SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SA,4SA,5SA;UNTIL=20270324T045959Z
 LOCATION:Divine Providence Perpetual Eucharistic Adoration Chapel
 DESCRIPTION:Subs and adorers needed to share hours.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec

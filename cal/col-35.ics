@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Francis de Sales (Bulletin to Calendar)
+X-WR-CALNAME:St. Francis de Sales (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,258 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-35-lit2f39dc-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptisms at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261228T123000
+DTEND;TZID=America/New_York:20261228T133000
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Baptisms in church.\nSource: St. Francis de Sales family bull
+ etin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/system/re
+ sources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5w
+ ZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-adoef6e98-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261229T050000
+DTEND;TZID=America/New_York:20261229T220000
+LOCATION:Chapel\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Chapel adoration hours.\nSource: St. Francis de Sales family 
+ bulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/syste
+ m/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRp
+ bi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-con511735-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Weekly Reconciliations at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T174500
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Weekly reconciliation.\nSource: St. Francis de Sales family b
+ ulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/system
+ /resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpb
+ i5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eve922f62-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Recitation at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T175000
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Weekly rosary recitation.\nSource: St. Francis de Sales famil
+ y bulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/sys
+ tem/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZX
+ Rpbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eve3033cf-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Boy Scouts at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Scout Room\, St. Francis de Sales\, St. Francis de Sales\, Newar
+ k\, OH
+DESCRIPTION:Boy Scouts meeting.\nSource: St. Francis de Sales family bull
+ etin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/system/re
+ sources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5w
+ ZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-ado31ff86-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T050000
+DTEND;TZID=America/New_York:20261230T220000
+LOCATION:Chapel\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Chapel adoration hours.\nSource: St. Francis de Sales family 
+ bulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/syste
+ m/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRp
+ bi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-con41eb45-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Weekly Reconciliations at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T114500
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:Weekly reconciliation.\nSource: St. Francis de Sales family b
+ ulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/system
+ /resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpb
+ i5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-you314122-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Forge Young Adult Men's Group at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:FFC/St. Francis Room\, St. Francis de Sales\, St. Francis de Sal
+ es\, Newark\, OH
+DESCRIPTION:Young adult men's group.\nSource: St. Francis de Sales family
+  bulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/syst
+ em/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXR
+ pbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eve93dd96-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Fruit of the Vine Prayer Meeting at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:Johnson Hall\, St. Francis de Sales\, St. Francis de Sales\, New
+ ark\, OH
+DESCRIPTION:Prayer meeting.\nSource: St. Francis de Sales family bulletin
+ \, Dec 27\, 2026\, page 4. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYi
+ XV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-litfa85c8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:9am Mass cancelled Dec 31\; Lopez anniversary intention.\nSou
+ rce: St. Francis de Sales family bulletin\, Dec 27\, 2026\, page 2. http
+ s://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZ
+ oNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eved49453-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Rehearsal at St. Francis de Sales
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:Choir Loft\, St. Francis de Sales\, St. Francis de Sales\, Newar
+ k\, OH
+DESCRIPTION:Choir rehearsal on New Year's Eve.\nSource: St. Francis de Sa
+ les family bulletin\, Dec 27\, 2026\, page 4. https://files.tilmaplatfor
+ m.com/system/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yN
+ l9CdWxsZXRpbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-deaa3bd17-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Emmaus Road Scholarship Fund Deadline at St. Francis de Sales
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Giveandgetback.com\, St. Francis de Sales\, St. Francis de Sales
+ \, Newark\, OH
+DESCRIPTION:Designate SFDS before Dec 31 for Ohio tax credit.\nNo time pr
+ inted.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, p
+ age 5. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYv
+ MTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYiXV0/12.27.26%20Bulle
+ tin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-deaca95fb-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Endowment Gift Deadline at St. Francis de Sales
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:The Catholic Foundation\, St. Francis de Sales\, St. Francis de 
+ Sales\, Newark\, OH
+DESCRIPTION:Contribute before Dec 31 for 2026 tax benefits.\nNo time prin
+ ted.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, pag
+ e 8. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvMT
+ IvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYiXV0/12.27.26%20Bulleti
+ n.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-lit4e435d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Francis de Sales
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
+ OH
+DESCRIPTION:9am Mass cancelled Jan 1.\nSource: St. Francis de Sales famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://files.tilmaplatform.com/sys
+ tem/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZX
+ Rpbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relic veneration at Maria Stein Shrine.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Francis de Sales family bulletin
+ \, Dec 27\, 2026\, page 9. https://files.tilmaplatform.com/system/resour
+ ces/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYi
+ XV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-you922646-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Annual Youth Ministry New Year Kickoff
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:Altitude Trampoline Park
+DESCRIPTION:More info to come.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Francis de Sales family bulletin\, Dec 27\, 2026\, pa
+ ge 5. https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjYvM
+ TIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXRpbi5wZGYiXV0/12.27.26%20Bullet
+ in.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eve3c6e8c-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Alpha at St. Francis de Sales
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T190000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Francis de Sales\, St. Francis de Sales\, Newark\, OH
+DESCRIPTION:Begins Jan 17\; free childcare with registration.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Francis de Sales famil
+ y bulletin\, Dec 27\, 2026\, page 6. https://files.tilmaplatform.com/sys
+ tem/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZX
+ Rpbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-35-eve523e81-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Discernment Monthly Group at St. Francis de Sales
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T193000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+LOCATION:St. Francis Room\, Faith and Family Center\, St. Francis de Sale
+ s\, St. Francis de Sales\, Newark\, OH
+DESCRIPTION:First meeting in new year\; getting-to-know-you.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Francis de Sales family
+  bulletin\, Dec 27\, 2026\, page 6. https://files.tilmaplatform.com/syst
+ em/resources/W1siZiIsIjIwMjYvMTIvMjIvOTZoNHN0MXg4aF8xMi4yNy4yNl9CdWxsZXR
+ pbi5wZGYiXV0/12.27.26%20Bulletin.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
 END:VCALENDAR

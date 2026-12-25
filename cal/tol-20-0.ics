@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Most Pure Heart of Mary\, Shelby (Bulletin to Calendar)
+X-WR-CALNAME:Most Pure Heart of Mary\, Shelby (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-20-litfbf817-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass of the Day at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-lit0689ab-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Mass of the Day at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261225T200000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy Day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-lit53d476-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of the Day at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-litca5d75-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of the Day at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -81,11 +81,11 @@ DESCRIPTION:Holy Day schedule.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-con272557-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Most Pure Heart of Mary\, Most Pure Heart of Mary\, Shelby\, OH
 DESCRIPTION:Also available anytime by request.\nSource: Most Pure Heart o
  f Mary and St. Joseph family bulletin\, Dec 27\, 2026\, page 7. https://
@@ -95,7 +95,7 @@ DESCRIPTION:Also available anytime by request.\nSource: Most Pure Heart o
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-eve3ebfe0-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Open Gym for Adults at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261229T203000
 DTEND;TZID=America/New_York:20261229T213000
@@ -111,11 +111,11 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
  .
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-20-eve641853-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:TOL-20-eve641853-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Al-Anon Meeting at Most Pure Heart of Mary
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
 LOCATION:LLMR\, Most Pure Heart of Mary\, Most Pure Heart of Mary\, Shelb
  y\, OH
@@ -129,7 +129,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-eve20330c-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Walking with Purpose at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T190000
@@ -146,7 +146,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-20-evec9315f-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Group at Most Pure Heart of Mary
 DTSTART;TZID=America/New_York:20261227T193000
 DTEND;TZID=America/New_York:20261227T203000

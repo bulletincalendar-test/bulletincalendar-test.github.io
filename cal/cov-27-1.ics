@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Ann Mission\, Covington (Bulletin to Calendar)
+X-WR-CALNAME:St. Ann Mission\, Covington (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,90 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-27-litd29831-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Ann Mission
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\
+ , page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-litb3f918-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at St. Ann Mission
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-eve6f6152-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+LOCATION:St. John the Evangelist Family of Parishes
+DESCRIPTION:Next meeting\; contact a member with concerns.\nNo time print
+ ed.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\, p
+ age 3. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-con5522ab-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Ann Mission
+DTSTART;TZID=America/New_York:20261229T081500
+DTEND;TZID=America/New_York:20261229T084500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-con3c71d2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Ann Mission
+DTSTART;TZID=America/New_York:20261231T081500
+DTEND;TZID=America/New_York:20261231T084500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 2. https://files.ecatholic.com/35785/bulletins/20261220.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-conc771a6-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Ann Mission
+DTSTART;TZID=America/New_York:20270102T081500
+DTEND;TZID=America/New_York:20270102T084500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:First Saturday\; Mass at 9:00AM.\nSource: St. John the Evange
+ list family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholic.c
+ om/35785/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-27-adoab1ed2-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Ann Mission
+DTSTART;TZID=America/New_York:20270102T081500
+DTEND;TZID=America/New_York:20270102T084500
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. Ann Mission\, St. Ann Mission\, Covington\, OH
+DESCRIPTION:First Saturday\; same time as confession.\nSource: St. John t
+ he Evangelist family bulletin\, Dec 20\, 2026\, page 2. https://files.ec
+ atholic.com/35785/bulletins/20261220.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Catherine\, Lake Milton (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-17-litc3ca83-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Catherine
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Catherine Church\, Lake Milton\, St. Catherine\, St. Catheri
+ ne\, Lake Milton\, OH
+DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Mahoning River Catholic Pastorate (St
+ . Joseph\, Newton Falls\, and Our Lady of the Lakes\, Lake Milton) famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://www.mahoningriverpastorate.
+ com/_files/ugd/c44f36_ba361107f38b45edb4a8952e4aa97c8b.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-17-fel1dd72c-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OLoL Women's Guild Meeting at St. Catherine
+DTSTART;TZID=America/New_York:20270106T103000
+DTEND;TZID=America/New_York:20270106T113000
+LOCATION:St. Catherine's Hall\, St. Catherine\, St. Catherine\, Lake Milt
+ on\, OH
+DESCRIPTION:Next OLoL Women's Guild meeting.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Mahoning River Catholic Pastorate (St. Jose
+ ph\, Newton Falls\, and Our Lady of the Lakes\, Lake Milton) family bull
+ etin\, Dec 27\, 2026\, page 1. https://www.mahoningriverpastorate.com/_f
+ iles/ugd/c44f36_ba361107f38b45edb4a8952e4aa97c8b.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-17-eveb1b7e4-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:American Red Cross Blood Drive
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Mary's Social Hall
+DESCRIPTION:Notices posted at all church entrances.\nNo time printed.\nSo
+ urce: Mahoning River Catholic Pastorate (St. Joseph\, Newton Falls\, and
+  Our Lady of the Lakes\, Lake Milton) family bulletin\, Dec 27\, 2026\, 
+ page 2. https://www.mahoningriverpastorate.com/_files/ugd/c44f36_ba36110
+ 7f38b45edb4a8952e4aa97c8b.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-17-con89dae0-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Catherine
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Catherine Church\, St. Catherine\, St. Catherine\, Lake Milt
+ on\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: M
+ ahoning River Catholic Pastorate (St. Joseph\, Newton Falls\, and Our La
+ dy of the Lakes\, Lake Milton) family bulletin\, Dec 27\, 2026\, page 1.
+  https://www.mahoningriverpastorate.com/_files/ugd/c44f36_ba361107f38b45
+ edb4a8952e4aa97c8b.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-17-lit793dcd-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at Diocesan Cemeteries
+DTSTART;TZID=America/New_York:20270106T100000
+DTEND;TZID=America/New_York:20270106T110000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:All Four Diocesan Cemeteries\, in the Chapel
+DESCRIPTION:First Wednesday monthly\; all are welcome.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Mahoning River Catholic Pastorate
+  (St. Joseph\, Newton Falls\, and Our Lady of the Lakes\, Lake Milton) f
+ amily bulletin\, Dec 27\, 2026\, page 2. https://www.mahoningriverpastor
+ ate.com/_files/ugd/c44f36_ba361107f38b45edb4a8952e4aa97c8b.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

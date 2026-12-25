@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. John the Evangelist Parish and St. Agatha Mission\, Summ
+ itville (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-7-fel2afee2-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Luncheon Following Mass
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. John the Evangelist Church\, Summitville
+DESCRIPTION:Feast of St. John the Evangelist.\nNo time printed.\nSource: 
+ Holy Trinity Parish (with St. John the Evangelist and St. Agatha Mission
+ ) family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discoverma
+ ss.com/download.php?bulletin=HPdjT1CDU8kP7URu19Z8H2oFkX9kMJFK8csyaM1N%2B
+ Uyr1K0DyjhGQ6BlLcsRv9GAYH5CZWHATlg6VHsG5enUAdlyB6%2FxITtWyBPWTj5Hgrs%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass (Intention Bob Moledar)
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Agatha Church\, West Point
+DESCRIPTION:Mass intention: Bob Moledar\, by Friends.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Trinity Parish (with St. John
+  the Evangelist and St. Agatha Mission) family bulletin\, Dec 27\, 2026\
+ , page 7. https://bulletins.discovermass.com/download.php?bulletin=HPdjT
+ 1CDU8kP7URu19Z8H2oFkX9kMJFK8csyaM1N%2BUyr1K0DyjhGQ6BlLcsRv9GAYH5CZWHATlg
+ 6VHsG5enUAdlyB6%2FxITtWyBPWTj5Hgrs%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-lit8a9ebf-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass of Feast of St. John the Evangelist\, Mary\, Mother of God
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:St. John the Evangelist Church\, Summitville
+DESCRIPTION:Mass intention: All Souls.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Holy Trinity Parish (with St. John the Evangelist
+  and St. Agatha Mission) family bulletin\, Dec 27\, 2026\, page 6. https
+ ://bulletins.discovermass.com/download.php?bulletin=HPdjT1CDU8kP7URu19Z8
+ H2oFkX9kMJFK8csyaM1N%2BUyr1K0DyjhGQ6BlLcsRv9GAYH5CZWHATlg6VHsG5enUAdlyB6
+ %2FxITtWyBPWTj5Hgrs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-lite69606-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass (Intention Sam Kirwan)
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:St. Agatha Church\, West Point
+DESCRIPTION:Mass intention: Sam Kirwan\, by Laura Miller.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Holy Trinity Parish (with St. 
+ John the Evangelist and St. Agatha Mission) family bulletin\, Dec 27\, 2
+ 026\, page 7. https://bulletins.discovermass.com/download.php?bulletin=H
+ PdjT1CDU8kP7URu19Z8H2oFkX9kMJFK8csyaM1N%2BUyr1K0DyjhGQ6BlLcsRv9GAYH5CZWH
+ ATlg6VHsG5enUAdlyB6%2FxITtWyBPWTj5Hgrs%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-eve5eb4c0-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar and Rosary Meeting
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T193000
+LOCATION:St. John the Evangelist Church\, Summitville
+DESCRIPTION:Election of officers.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Trinity Parish (with St. John the Evangelist and 
+ St. Agatha Mission) family bulletin\, Dec 27\, 2026\, page 6. https://bu
+ lletins.discovermass.com/download.php?bulletin=HPdjT1CDU8kP7URu19Z8H2oFk
+ X9kMJFK8csyaM1N%2BUyr1K0DyjhGQ6BlLcsRv9GAYH5CZWHATlg6VHsG5enUAdlyB6%2FxI
+ TtWyBPWTj5Hgrs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-lit7b6e95-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass (Moved Due to Youth Retreat)
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T190000
+LOCATION:St. John the Evangelist Church\, Summitville
+DESCRIPTION:No Mass Sunday Feb 7.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Holy Trinity Parish (with St. John the Evangelist and 
+ St. Agatha Mission) family bulletin\, Dec 27\, 2026\, page 6. https://bu
+ lletins.discovermass.com/download.php?bulletin=HPdjT1CDU8kP7URu19Z8H2oFk
+ X9kMJFK8csyaM1N%2BUyr1K0DyjhGQ6BlLcsRv9GAYH5CZWHATlg6VHsG5enUAdlyB6%2FxI
+ TtWyBPWTj5Hgrs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-7-you1d964b-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. John's Youth Retreat
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:St. John the Evangelist Church\, Summitville
+DESCRIPTION:Mass moved to 6pm that day.\nNo time printed.\nSource: Holy T
+ rinity Parish (with St. John the Evangelist and St. Agatha Mission) fami
+ ly bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.com
+ /download.php?bulletin=HPdjT1CDU8kP7URu19Z8H2oFkX9kMJFK8csyaM1N%2BUyr1K0
+ DyjhGQ6BlLcsRv9GAYH5CZWHATlg6VHsG5enUAdlyB6%2FxITtWyBPWTj5Hgrs%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

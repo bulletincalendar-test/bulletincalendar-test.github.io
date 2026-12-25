@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Pius X\, Sycamore (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-63-litbc125b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:St. Pius X\, St. Pius X\, Sycamore\, OH
+DESCRIPTION:Nativity Presentation at 9:15 AM before Mass.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Joseph and St. Pius X fami
+ ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
+ /download.php?bulletin=HdyRhD%2FY%2FDZWAFE9JJV4Dx%2FdvHjplPPga0SYLyDHark
+ dsK%2FAPqJ2Pf5WB95LXEuK3ImMNnfv5sYzAe%2FtSXMk1F9JWJhs7K3YCj2K%2B1x8xAg%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-63-evebc96e3-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Community Christmas Day Dinner
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T133000
+LOCATION:Camden Falls\, 2460 S. State Route 231\, Tiffin
+DESCRIPTION:Free\; reservations 419-455-4569.\nSource: St. Joseph and St.
+  Pius X family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.disc
+ overmass.com/download.php?bulletin=HdyRhD%2FY%2FDZWAFE9JJV4Dx%2FdvHjplPP
+ ga0SYLyDHarkdsK%2FAPqJ2Pf5WB95LXEuK3ImMNnfv5sYzAe%2FtSXMk1F9JWJhs7K3YCj2
+ K%2B1x8xAg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-63-fel5c407f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:That Man Is You Men's Meeting
+DTSTART;TZID=America/New_York:20261226T063000
+DTEND;TZID=America/New_York:20261226T080000
+LOCATION:Room 22\, St. Mary School\, Tiffin
+DESCRIPTION:Tiffin Catholic Men's Group.\nSource: St. Joseph and St. Pius
+  X family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=HdyRhD%2FY%2FDZWAFE9JJV4Dx%2FdvHjplPPga0SY
+ LyDHarkdsK%2FAPqJ2Pf5WB95LXEuK3ImMNnfv5sYzAe%2FtSXMk1F9JWJhs7K3YCj2K%2B1
+ x8xAg%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-63-fel7f008a-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Calvert Class of 1960 Lunch
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T120000
+LOCATION:Xcaret Mexican Restaurant\, Tiffin Mall
+DESCRIPTION:Class lunch.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Joseph and St. Pius X family bulletin\, Dec 20\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=HdyRhD%2FY
+ %2FDZWAFE9JJV4Dx%2FdvHjplPPga0SYLyDHarkdsK%2FAPqJ2Pf5WB95LXEuK3ImMNnfv5s
+ YzAe%2FtSXMk1F9JWJhs7K3YCj2K%2B1x8xAg%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+END:VCALENDAR

@@ -4,7 +4,7 @@ PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:St. Elizabeth (mission\, listed on the parish website)\, St.
-  Paul (Bulletin to Calendar)
+  Paul (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE

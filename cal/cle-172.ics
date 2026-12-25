@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Vitus in Cleveland (Bulletin to Calendar)
+X-WR-CALNAME:St. Vitus in Cleveland (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-172-lit5ffaf2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass at St. Vitus in Cleveland
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleve
- land\, OH
-DESCRIPTION:Liv. & Dec. Parishioners & Benefactors.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Vitus in Cleveland family bullet
- in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=fz1hpDjUXjeXbCG179iMp%2BBdg6abHRNcBrF5hj%2FEnCxuTDsG94FAte
- zOLqhHVWGvGAXpVLRaI8Fwf5EUjH3IBa4fuaO76NR3qGkcsdAqOrt4OdPcs1ODF0DmCf1cNG
- dd\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-172-litfc41ff-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass – Polnočnica at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20261225T120000
 DTEND;TZID=America/New_York:20261225T130000
@@ -55,7 +40,7 @@ DESCRIPTION:Liv. & Dec. Members of St. Vitus Altar Society.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-lit5ec9c2-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -70,7 +55,7 @@ DESCRIPTION:Liv. & Dec. Parishioners & Benefactors.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-eve363c9b-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Concert of Sacred Christmas Music at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T123000
@@ -85,7 +70,7 @@ DESCRIPTION:Annual St. Vitus Christmas Choir concert\; free-will offering
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-evea7c840-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Slovenska Pristava's Pristavska Noč 2027
 DTSTART;TZID=America/New_York:20270123T173000
 DTEND;TZID=America/New_York:20270123T183000
@@ -99,11 +84,11 @@ DESCRIPTION:Reservations required\; $65 per person.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-con5b8270-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
@@ -113,11 +98,11 @@ DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-172-con3f5add-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Vitus in Cleveland
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Vitus in Cleveland\, St. Vitus in Cleveland\, Cleveland\, OH
 DESCRIPTION:Regular weekly confessions.\nSource: St. Vitus in Cleveland f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.

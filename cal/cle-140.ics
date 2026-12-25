@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Matthew (Bulletin to Calendar)
+X-WR-CALNAME:St. Matthew (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,129 +24,142 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-140-litf7e25c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Matthew
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. ht
- tps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJn
- Hw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gna
- HsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-140-litd45550-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T174500
-DTEND;TZID=America/New_York:20261224T184500
-LOCATION:Our Lady of Victory\, Tallmadge
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. ht
- tps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJn
- Hw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gna
- HsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-140-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Our Lady of Victory\, Tallmadge
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. ht
- tps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJn
- Hw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gna
- HsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-140-lit36b1f3-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Matthew
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. ht
- tps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJn
- Hw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gna
- HsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-140-fela07eab-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Coffee and Donuts at St. Matthew
-DTSTART;TZID=America/New_York:20261227T113000
-DTEND;TZID=America/New_York:20261227T123000
+UID:CLE-140-you795ed9-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Scout Troop 310/7310 at St. Matthew
+DTSTART;TZID=America/New_York:20261228T184500
+DTEND;TZID=America/New_York:20261228T194500
 LOCATION:Silva Center\, St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:Coffee and donuts.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 4. htt
- ps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJnH
- w8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gnaH
- sYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ atthew family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disco
+ vermass.com/download.php?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxj
+ DqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit14ae43-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Mass at St. Matthew
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass for the Solemnity at St. Matthew
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 2026\, page 7. h
- ttps://bulletins.discovermass.com/download.php?bulletin=bVSTvKQXJxs0M6OJ
- nHw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIYdyWKdUIIiPn8gn
- aHsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Holy day vigil for Mary\, Mother of God\; intention People of
+  the Parish.\nEnd time not printed\, so it is set to 1 hour.\nSource: St
+ . Matthew family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.di
+ scovermass.com/download.php?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncG
+ uxjDqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y
+ %3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass for the Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-LOCATION:Our Lady of Victory\, Tallmadge
-DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 20\, 20
- 26\, page 7. https://bulletins.discovermass.com/download.php?bulletin=bV
- STvKQXJxs0M6OJnHw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2Bv%2FopWIY
- dyWKdUIIiPn8gnaHsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check the bullet
- in before you go.
+LOCATION:Our Lady of Victory
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=aGl617kXTV2kh
+ jLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7
+ H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-140-you880086-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR at St. Matthew
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Classrooms\, Silva Center\, St. Matthew\, St. Matthew\, Akron\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ atthew family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disco
+ vermass.com/download.php?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxj
+ DqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-140-evea32cb4-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at St. Matthew
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:Silva Center\, St. Matthew\, St. Matthew\, Akron\, OH
+DESCRIPTION:No reservations needed.\nSource: St. Matthew family bulletin\
+ , Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/download.ph
+ p?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5LSAEzYOmFpivwO
+ hj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-140-dea1d2b1e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Tax-Deductible Donation Deadline at St. Matthew
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
+DESCRIPTION:Gifts must be received by Dec 31\; mailed gifts postmarked by
+  then.\nNo time printed.\nSource: St. Matthew family bulletin\, Dec 27\,
+  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
+ =aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ
+ 0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-140-eveafa129-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Chosen Study Group at St. Matthew
+DTSTART;TZID=America/New_York:20270119T100000
+DTEND;TZID=America/New_York:20270119T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Conference Room\, St. Matthew\, St. Matthew\, Akron\, OH
+DESCRIPTION:Begins Tuesday\, January 19.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, p
+ age 5. https://bulletins.discovermass.com/download.php?bulletin=aGl617kX
+ TV2khjLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6
+ W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-con2781ef-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Matthew
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. Matthew
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T093000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
-DESCRIPTION:Saturday confession.\nSource: St. Matthew family bulletin\, D
- ec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
- ulletin=bVSTvKQXJxs0M6OJnHw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2
- Bv%2FopWIYdyWKdUIIiPn8gnaHsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check 
- the bulletin before you go.
+DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5
+ LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-con5d2d07-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270323T045959Z
-LOCATION:Our Lady of Victory\, Tallmadge
-DESCRIPTION:Saturday confession.\nSource: St. Matthew family bulletin\, D
- ec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?b
- ulletin=bVSTvKQXJxs0M6OJnHw8A49YN0WTXVkvp31BOdsmpKM28CyTPLW0t35JiRj3oW%2
- Bv%2FopWIYdyWKdUIIiPn8gnaHsYzchyeHp%2FamEmuwXu8ac%3D\nUnofficial. Check 
- the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+LOCATION:Our Lady of Victory
+DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=aGl617kXTV2khjLFjhUjTfPXTkcDG6vhncGuxjDqrrTyla5
+ LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3uxbgHoXiUmkPMlR8Y%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-140-felcc5f45-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee and Donuts at St. Matthew
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T123000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Silva Center\, St. Matthew\, St. Matthew\, Akron\, OH
+DESCRIPTION:Sunday coffee and donuts.\nListed on this weekday in more tha
+ n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, page 4. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=aGl617kXTV2khjLFjh
+ UjTfPXTkcDG6vhncGuxjDqrrTyla5LSAEzYOmFpivwOhj9t4M2VUJ0wYUT7LD6W68n7H0sC3
+ uxbgHoXiUmkPMlR8Y%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

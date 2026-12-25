@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Patrick-St. Hedwig (Bulletin to Calendar)
+X-WR-CALNAME:St. Patrick-St. Hedwig (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,193 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-63-lit82b240-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass\, Solemnity of Mary\, Mother of God at St. Pa
+ trick-St. Hedwig
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
+ wig\, South Bend\, OH
+DESCRIPTION:Holy day Mass\; parish offices closed Dec 31 and Jan 1.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Patrick-St. Hedw
+ ig family bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com
+ /86a4e3e2/files/uploaded/12-27-2026-1143.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-litc1dbce-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
+ wig\, South Bend\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec 27\, 20
+ 26\, page 2. https://irp.cdn-website.com/86a4e3e2/files/uploaded/12-27-2
+ 026-1143.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-litbe5b92-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Holy day of obligation\; no 5:30 pm Mass.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Patrick-St. Hedwig family bull
+ etin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/86a4e3e2/file
+ s/uploaded/12-27-2026-1143.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-lit2dc09e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Intentions of the celebrant\; first Saturday.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Patrick-St. Hedwig family 
+ bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/86a4e3e2/
+ files/uploaded/12-27-2026-1143.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-you03c589-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Adult Meeting at St. Patrick-St. Hedwig
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:St. Patrick-St. Hedwig\, St. Patrick-St. Hedwig\, South Bend\, O
+ H
+DESCRIPTION:No Young Adult meeting Dec 29.\nNo time printed.\nSource: St.
+  Patrick-St. Hedwig family bulletin\, Dec 27\, 2026\, page 3. https://ir
+ p.cdn-website.com/86a4e3e2/files/uploaded/12-27-2026-1143.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-dea690899-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Hat and Mitten Tree Donations Deadline at St. Patrick-St. Hedwig
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Donations to Catholic Charities until Epiphany.\nNo time prin
+ ted.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec 27\, 2026\, p
+ age 3. https://irp.cdn-website.com/86a4e3e2/files/uploaded/12-27-2026-11
+ 43.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-eveac8390-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blest Art Religious Items Sale at St. Patrick-St. Hedwig
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:St. Patrick-St. Hedwig\, St. Patrick-St. Hedwig\, South Bend\, O
+ H
+DESCRIPTION:Holy Land religious items\; after all Masses.\nNo time printe
+ d.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://irp.cdn-website.com/86a4e3e2/files/uploaded/12-27-2026-1143
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-eve51575a-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blest Art Religious Items Sale at St. Patrick-St. Hedwig
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Patrick-St. Hedwig\, St. Patrick-St. Hedwig\, South Bend\, O
+ H
+DESCRIPTION:Holy Land religious items\; after all Masses.\nNo time printe
+ d.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://irp.cdn-website.com/86a4e3e2/files/uploaded/12-27-2026-1143
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-eve7aa523-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choral Evensong at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20270216T190000
+DTEND;TZID=America/New_York:20270216T200000
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Free evening prayer\, choral music\; book launch for Andrew G
+ oldstein.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. P
+ atrick-St. Hedwig family bulletin\, Dec 27\, 2026\, page 3. https://irp.
+ cdn-website.com/86a4e3e2/files/uploaded/12-27-2026-1143.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-conf24f68-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20261225T114500
+DTEND;TZID=America/New_York:20261225T121000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Tuesday-Friday.\nSource: St. Patrick-St. Hedwig family bullet
+ in\, Dec 27\, 2026\, page 1. https://irp.cdn-website.com/86a4e3e2/files/
+ uploaded/12-27-2026-1143.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-con492ff2-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
+ wig\, South Bend\, OH
+DESCRIPTION:Saturday.\nSource: St. Patrick-St. Hedwig family bulletin\, D
+ ec 27\, 2026\, page 1. https://irp.cdn-website.com/86a4e3e2/files/upload
+ ed/12-27-2026-1143.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-conb42ee1-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T085000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
+ wig\, South Bend\, OH
+DESCRIPTION:Sunday.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec
+  27\, 2026\, page 1. https://irp.cdn-website.com/86a4e3e2/files/uploaded
+ /12-27-2026-1143.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-conf72477-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Patrick-St. Hedwig
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:After 10:30 am Mass.\nNo time printed.\nSource: St. Patrick-S
+ t. Hedwig family bulletin\, Dec 27\, 2026\, page 1. https://irp.cdn-webs
+ ite.com/86a4e3e2/files/uploaded/12-27-2026-1143.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-63-conba59c8-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Patrick-St. Hedwig
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T172000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
+ dwig\, South Bend\, OH
+DESCRIPTION:Sunday.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec
+  27\, 2026\, page 1. https://irp.cdn-website.com/86a4e3e2/files/uploaded
+ /12-27-2026-1143.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

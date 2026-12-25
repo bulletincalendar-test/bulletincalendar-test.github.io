@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Sylvester\, Zaleski (Bulletin to Calendar)
+X-WR-CALNAME:St. Sylvester\, Zaleski (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-25-eveccac29-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Complete Rosary Devotion Prayer Group at St. Sylvester
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Sylvester\, St. Sylvester\, Zaleski\, OH
+DESCRIPTION:Starting Dec 2\; meditates on all 20 decades.\nSource: Divine
+  Mercy Parish family bulletin\, Dec 6\, 2026\, page 3. https://files.til
+ maplatform.com/system/resources/W1siZiIsIjIwMjYvMTIvMDkvMzN4bHRuMDBmbF9i
+ dWxsZXRpbl8yMDI2XzEyXzA2LnBkZiJdXQ/bulletin-2026-12-06.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary\, Richmond (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary\, Richmond (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,28 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-55-lit366564-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Mary\, St. Mary\, Richmond\, OH
+DESCRIPTION:New Year's Eve Mass\; intention Charles Smith.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Elizabeth Ann Seton famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/11092/b
+ ulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-55-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center
+DESCRIPTION:Hubbard Fund covers cost\; promo code registration.\nNo time 
+ printed.\nSource: St. Elizabeth Ann Seton family bulletin\, Dec 27\, 202
+ 6\, page 3. https://files.ecatholic.com/11092/bulletins/20261227.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

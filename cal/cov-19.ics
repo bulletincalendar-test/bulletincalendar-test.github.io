@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Henry (Bulletin to Calendar)
+X-WR-CALNAME:St. Henry (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,95 +24,87 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-19-lit528241-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-LOCATION:St. Henry Family of Parishes
-DESCRIPTION:Priest's intention.\nNo time printed.\nSource: St. Henry fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZz5nQgd5BsNSM2MbayH
- 106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZqDZkmc%3D\nUnoffic
- ial. Check the bulletin before you go.
+UID:COV-19-eve00eaff-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bingo at St. Henry
+DTSTART;TZID=America/New_York:20261228T164500
+DTEND;TZID=America/New_York:20261228T174500
+LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
+DESCRIPTION:Doors open at 4:45 PM.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=O8850%2FhcNudbYk
+ f0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2FPjHowzvy
+ WjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-19-lit0f8a1a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-LOCATION:St. Henry Family of Parishes
-DESCRIPTION:Priest's intention.\nNo time printed.\nSource: St. Henry fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZz5nQgd5BsNSM2MbayH
- 106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZqDZkmc%3D\nUnoffic
- ial. Check the bulletin before you go.
+UID:COV-19-lit35552a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Henry
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
+DESCRIPTION:Intention: Souls in Purgatory.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=O8850%2F
+ hcNudbYkf0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2F
+ PjHowzvyWjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-19-lit0f8a1a-2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-LOCATION:St. Henry Family of Parishes
-DESCRIPTION:Priest's intention.\nNo time printed.\nSource: St. Henry fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZz5nQgd5BsNSM2MbayH
- 106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZqDZkmc%3D\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-19-lit950b79-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-LOCATION:St. Henry Family of Parishes
-DESCRIPTION:Intention: Gary & Diana Burns.\nNo time printed.\nSource: St.
-  Henry family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
- vermass.com/download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZz5nQgd5
- BsNSM2MbayH106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZqDZkmc%
- 3D\nUnofficial. Check the bulletin before you go.
+UID:COV-19-lit2a3287-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Henry
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
+DESCRIPTION:Intention: Bruce Biedenharn.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://bulletins.discovermass.com/download.php?bulletin=O8850%2Fhc
+ NudbYkf0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2FPj
+ HowzvyWjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-19-deaf1d6f6-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Year-End Giving Deadline at St. Henry
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
-DESCRIPTION:Complete gift by Dec 31 through DPAA.\nNo time printed.\nSour
- ce: St. Henry family bulletin\, Dec 20\, 2026\, page 4. https://bulletin
- s.discovermass.com/download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZ
- z5nQgd5BsNSM2MbayH106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZ
- qDZkmc%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Complete year-end gift\, QCD or DPAA\, by Dec 31.\nNo time pr
+ inted.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, page 4. http
+ s://bulletins.discovermass.com/download.php?bulletin=O8850%2FhcNudbYkf0V
+ xaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2FPjHowzvyWjL
+ k%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-19-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany Epilogue Concert
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-LOCATION:Cathedral Basilica of the Assumption\, Covington
-DESCRIPTION:Open to public\; no admission\; freewill offering.\nNo time p
- rinted.\nSource: St. Henry family bulletin\, Dec 20\, 2026\, page 4. htt
- ps://bulletins.discovermass.com/download.php?bulletin=dhCkOMD8AW2%2Bdppy
- MtOy4YKGfEepZz5nQgd5BsNSM2MbayH106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52t
- nzhhKjNa9N3pZqDZkmc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-19-ado9b3846-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:First Friday Adoration at St. Henry
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T130000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+UID:COV-19-litd91692-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Henry
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
-DESCRIPTION:Holy Hour suggested during First Friday adoration.\nSource: S
- t. Henry family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.dis
- covermass.com/download.php?bulletin=dhCkOMD8AW2%2BdppyMtOy4YKGfEepZz5nQg
- d5BsNSM2MbayH106CGwM6tYZ91P2aROvCH8AEcWk08cAY7Ng3fu52tnzhhKjNa9N3pZqDZkm
- c%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Intention: Joseph & Patricia Lauer.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=O88
+ 50%2FhcNudbYkf0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFR
+ df%2FPjHowzvyWjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-19-lit6ff7f6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Henry
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Henry\, St. Henry\, Elsmere\, OH
+DESCRIPTION:Intention: Kevin Rymarquis.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Henry family bulletin\, Dec 27\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=O8850%2FhcN
+ udbYkf0VxaBIU9AsRe4Vy8K8UgG18so21HS2LtPG%2FjKcVITrduXEd2%2BPRPFRdf%2FPjH
+ owzvyWjLk%2Bt0ewutziq2%2B0gvzT3cvJag%3D\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 END:VCALENDAR

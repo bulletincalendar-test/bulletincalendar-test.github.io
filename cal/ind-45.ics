@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Agnes (Bulletin to Calendar)
+X-WR-CALNAME:St. Agnes (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,163 +24,391 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-45-lit76d49e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Pageant and Mass at St. Agnes
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Agnes family bulletin\, Dec 20\, 2026\, page 1. https://file
- s.ecatholic.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-45-lite834d7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Mass During the Night at St. Agnes
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:With incense\; choir and carols.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\,
-  page 1. https://files.ecatholic.com/25694/bulletins/20261220.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-45-lit2bee8b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass for the Nativity of Our Lord at St. Agnes
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Agnes family bulletin\, Dec 20\, 2026\, page 1. https://file
- s.ecatholic.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-45-litd2cde8-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Agnes
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass for Solemnity of Mother of God at St. Agnes
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:Celebrated by Msgr. Easton.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page
-  2. https://files.ecatholic.com/25694/bulletins/20261220.pdf\nUnofficial
- . Check the bulletin before you go.
+DESCRIPTION:Holy Day Mass\; Msgr. Easton.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, pag
+ e 1. https://files.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-felcd0fb4-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-45-eve05a5c5-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:PLC Open House at St. Agnes
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:After Mass\; food\, drinks\, brunch-style.\nNo time printed.\
- nSource: St. Agnes family bulletin\, Dec 20\, 2026\, page 2. https://fil
- es.ecatholic.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bul
- letin before you go.
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:PLC House\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Brunch-style\, after Mass\; bring food optional.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\,
+  Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694/bulletins/2026
+ 1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bible in a Year: Family Edition Begins
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:St. Agnes Family of Parishes
-DESCRIPTION:Video or podcast by Ascension Press.\nNo time printed.\nSourc
- e: St. Agnes family bulletin\, Dec 20\, 2026\, page 2. https://files.eca
- tholic.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
- before you go.
+UID:IND-45-eve4beab8-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Decoration Donations for Bazaar at St. Agnes
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Lower Level of Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Donations accepted from Jan 2\; call Pam Tyree.\nNo time prin
+ ted.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 2. https:/
+ /files.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-lit66dc87-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Agnes
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T173000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  Agnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.
+ com/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-litc5be1c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Feast of the Epiphany at St. Agnes
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 1. https://fi
+ les.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-lit36b33b-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Feast of the Epiphany at St. Agnes
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 1. https://fi
+ les.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evea97fac-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Staff Meeting at St. Agnes
+DTSTART;TZID=America/New_York:20270106T103000
+DTEND;TZID=America/New_York:20270106T113000
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-lit664293-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Agnes
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:Youth Barn\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-fel764931-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Endow Ladies Group at St. Agnes
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-ado68bcdb-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Agnes
+DTSTART;TZID=America/New_York:20270106T193000
+DTEND;TZID=America/New_York:20270106T203000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve6a3a6b-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Burger-Brown Wedding Rehearsal at St. Agnes
+DTSTART;TZID=America/New_York:20270108T170000
+DTEND;TZID=America/New_York:20270108T180000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evef34fa2-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Burger-Brown Wedding at St. Agnes
+DTSTART;TZID=America/New_York:20270109T140000
+DTEND;TZID=America/New_York:20270109T150000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evef3f6d7-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Pressures at St. Agnes
+DTSTART;TZID=America/New_York:20270109T180000
+DTEND;TZID=America/New_York:20270109T190000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evef5efab-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Pressures at St. Agnes
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T100000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve8f6ffe-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Pressures at St. Agnes
+DTSTART;TZID=America/New_York:20270110T113000
+DTEND;TZID=America/New_York:20270110T123000
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-you5224dc-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Youth Lock-In
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Lock-In (March for Life Rally)
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T180000
 LOCATION:St. Agnes Family of Parishes
-DESCRIPTION:Middle and high school students\; rally before march.\nEnd ti
- me not printed\, so it is set to 1 hour.\nSource: St. Agnes family bulle
- tin\, Dec 20\, 2026\, page 2. https://files.ecatholic.com/25694/bulletin
- s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Middle and high school students.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, 
+ page 1. https://files.ecatholic.com/25694/bulletins/20261227.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-you37eb6e-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:March for Life Departure
+UID:IND-45-you858bd2-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:March for Life Departure at St. Agnes
 DTSTART;TZID=America/New_York:20270120T073000
 DTEND;TZID=America/New_York:20270120T083000
-LOCATION:Indianapolis
-DESCRIPTION:Depart St. Agnes\; excused absence note provided.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\
- , Dec 20\, 2026\, page 2. https://files.ecatholic.com/25694/bulletins/20
- 261220.pdf\nUnofficial. Check the bulletin before you go.
+LOCATION:Indianapolis\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Excused absence note\; text Adrianne if attending.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin
+ \, Jan 3\, 2027\, page 2. https://files.ecatholic.com/25694/bulletins/20
+ 261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center
+DESCRIPTION:Theme: Broken to Blessed\; Dec discount code CHRISTMAS.\nNo t
+ ime printed.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 2.
+  https://files.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-cone61287-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Agnes
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
-DESCRIPTION:Regular Saturday confessions.\nSource: St. Agnes family bulle
- tin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/25694/bulletin
- s/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular Saturday confession.\nSource: St. Agnes family bullet
+ in\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694/bulletins/
+ 20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-dea0cc1c5-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Deadline
-DTSTART;TZID=America/New_York:20261229T170000
-DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. Agnes Family of Parishes
-DESCRIPTION:Send to bulletin@stagnescatholicnashville.org.\nSource: St. A
- gnes family bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.c
- om/25694/bulletins/20261220.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-45-eve58f97c-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mother's Cupboard Serving
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270322
-LOCATION:Mother's Cupboard
-DESCRIPTION:St. Agnes serves at Mother's Cupboard.\nNo time printed.\nSou
- rce: St. Agnes family bulletin\, Dec 20\, 2026\, page 2. https://files.e
- catholic.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bulleti
- n before you go.
+UID:IND-45-lit3adbed-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Morning Prayer at St. Agnes
+DTSTART;TZID=America/New_York:20270104T080000
+DTEND;TZID=America/New_York:20270104T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:No Morning Prayer until Jan 4\; resumes Jan 4.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, J
+ an 3\, 2027\, page 1. https://files.ecatholic.com/25694/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evebafd9b-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mother's Cupboard Serving
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=MONTHLY;BYDAY=4FR;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=4FR;UNTIL=20270323
 LOCATION:Mother's Cupboard
-DESCRIPTION:Begins 2027\; St. Agnes serves.\nNo time printed.\nSource: St
- . Agnes family bulletin\, Dec 20\, 2026\, page 2. https://files.ecatholi
- c.com/25694/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
+DESCRIPTION:Starts 2027\; also second Wednesday of month.\nNo time printe
+ d.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 2. https://f
+ iles.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-dea2066a5-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline at St. Agnes
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T171500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Send to bulletin@stagnescatholicnashville.org.\nSource: St. A
+ gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
+ m/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-ado932fa6-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Hour for Vocations at St. Agnes
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Prayer for vocations.\nListed on this weekday in more than on
+ e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 1. https://fi
+ les.ecatholic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve0a535b-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Teacher Meeting at St. Agnes
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270117T045959Z
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:No Religious Education Classes that day.\nListed on this week
+ day in more than one week\, so shown weekly.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\,
+  page 1. https://files.ecatholic.com/25694/bulletins/20261227.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eveb0f6be-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Children's Choir Practice at St. Agnes
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T123000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270117T045959Z
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Also Jan 10.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
+ : St. Agnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecath
+ olic.com/25694/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evefd38ce-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Liturgy Meeting at St. Agnes
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270117T045959Z
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
 DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
  y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
- mily bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/2569
- 4/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve86fc9d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SoulCore at St. Agnes
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-you5fff32-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Group at St. Agnes
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Youth Barn\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve415d83-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Rehearsal at St. Agnes
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270117T045959Z
+LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-evec3be89-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ladies Bible Study at St. Agnes
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270117T045959Z
+LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-45-eve3e7869-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Ministry at St. Agnes
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T130000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270117T045959Z
+LOCATION:PLC House\, St. Agnes\, St. Agnes\, Nashville\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Agnes fa
+ mily bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694
+ /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

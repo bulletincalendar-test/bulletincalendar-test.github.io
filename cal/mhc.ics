@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mary\, Help of Christians\, Fairborn (Bulletin to Calendar)
+X-WR-CALNAME:Mary\, Help of Christians\, Fairborn (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-3-eve3dfcfe-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Consecration to the Holy Family at Mary\, Help of Christians
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -40,7 +40,7 @@ DESCRIPTION:Knights of Columbus Council 3724 family consecration.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-litedb969-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -55,7 +55,7 @@ DESCRIPTION:New Year's Eve Mass\; Solemnity vigil.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-lit5e95aa-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -70,7 +70,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; holy day.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-you1184e3-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Play at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20270103T104000
 DTEND;TZID=America/New_York:20270103T114000
@@ -85,7 +85,7 @@ DESCRIPTION:PSR youth play\; all welcome.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evee33a3e-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptismal Preparation Class at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
@@ -100,11 +100,11 @@ DESCRIPTION:For parents of young children\; RSVP 937-878-8353.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-ado059214-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Exposition at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
@@ -115,11 +115,11 @@ DESCRIPTION:Benediction at 8 p.m.\nSource: St. Michael the Archangel fami
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-con8e6b88-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261228T081500
 DTEND;TZID=America/New_York:20261228T084500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -131,11 +131,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-conb5a104-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
@@ -147,11 +147,11 @@ DESCRIPTION:Saturday confession as printed.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-eve2480f7-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
@@ -163,11 +163,11 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evefa5b28-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Mary\, Help of Christians\, 954 N Maple Ave\, Fairborn\, OH 4532
  4
 DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
@@ -178,12 +178,12 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-3-fele3af57-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-3-fele3af57-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:JOY Club at Mary\, Help of Christians
-DTSTART;TZID=America/New_York:20261224T120000
-DTEND;TZID=America/New_York:20261224T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270114T120000
+DTEND;TZID=America/New_York:20270114T140000
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270324T045959Z
 LOCATION:St. Francis Hall\, Mary\, Help of Christians\, 954 N Maple Ave\,
   Fairborn\, OH 45324
 DESCRIPTION:Games\, fellowship\, refreshments\; September through June.\n
@@ -195,7 +195,7 @@ DESCRIPTION:Games\, fellowship\, refreshments\; September through June.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-3-evee6f014-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Faith/Bible Study at Mary\, Help of Christians
 DTSTART;TZID=America/New_York:20261229T140000
 DTEND;TZID=America/New_York:20261229T150000

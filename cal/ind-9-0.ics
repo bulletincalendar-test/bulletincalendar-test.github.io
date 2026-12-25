@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Lawrence\, Lawrenceburg (Bulletin to Calendar)
+X-WR-CALNAME:St. Lawrence\, Lawrenceburg (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,148 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-9-eve7ccf76-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bright Lights Extended Hours
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Teresa\, Bright
-DESCRIPTION:Christmas Eve extended display hours\; Runs past midnight\, u
- ntil 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 5. https:/
- /bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyEP
- ADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zxf
- IjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:ASP-St. Joseph
-DESCRIPTION:Last year attendance 493.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litb61450-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Teresa
-DESCRIPTION:Last year attendance 265.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litb61450-2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Mary
-DESCRIPTION:Moved from St. Lawrence\; last year 440.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 
- 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bull
- etin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3N
- TnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litc84d5a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T193000
-DTEND;TZID=America/New_York:20261224T203000
-LOCATION:ASP-St. Martin
-DESCRIPTION:Last year attendance 308.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litc4cc75-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T193000
-DTEND;TZID=America/New_York:20261224T203000
-LOCATION:St. Mary
-DESCRIPTION:Last year attendance 312.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litade0a5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:ASP-St. Paul
-DESCRIPTION:Last year attendance 394.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litcdcfdd-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:St. Teresa
-DESCRIPTION:Moved from St. Lawrence\; last year 235.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 
- 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bull
- etin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3N
- TnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-conefa55f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Last Chance Confessions
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T113000
-LOCATION:St. Mary
-DESCRIPTION:Continues until everyone in line is heard.\nEnd time not prin
- ted\, so it is set to 30 minutes.\nSource: St. Lawrence family bulletin\
- , Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.ph
- p?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1
- zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-con9eea4c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Last Chance Confessions
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T113000
-LOCATION:ASP-St. Joseph
-DESCRIPTION:Continues until everyone in line is heard.\nEnd time not prin
- ted\, so it is set to 30 minutes.\nSource: St. Lawrence family bulletin\
- , Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.ph
- p?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1
- zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (Midnight)
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -179,21 +39,7 @@ DESCRIPTION:Last year attendance 336.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-litf7ddb0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-LOCATION:St. Mary
-DESCRIPTION:Last year attendance 217.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lit8f9fdd-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T073000
 DTEND;TZID=America/New_York:20261225T083000
@@ -207,21 +53,7 @@ DESCRIPTION:Last year attendance 202.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-litbdc91d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T091500
-DTEND;TZID=America/New_York:20261225T101500
-LOCATION:St. Teresa
-DESCRIPTION:Last year attendance 166.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=GecqudVzlA
- 9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2
- B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lit15f605-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass
 DTSTART;TZID=America/New_York:20261225T091500
 DTEND;TZID=America/New_York:20261225T101500
@@ -234,22 +66,8 @@ DESCRIPTION:Last year attendance 234.\nEnd time not printed\, so it is se
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit15f605-2-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T091500
-DTEND;TZID=America/New_York:20261225T101500
-LOCATION:St. Mary
-DESCRIPTION:Moved from St. Lawrence\; last year 226.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 
- 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bull
- etin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3N
- TnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-eve7b3b86-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Batesville Deanery Open House
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T170000
@@ -261,50 +79,8 @@ DESCRIPTION:All churches open for Lights of Christmas tour.\nSource: St.
  WGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-eve7f555f-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Cincinnati Symphony Ensemble Christmas Concert
-DTSTART;TZID=America/New_York:20261227T170000
-DTEND;TZID=America/New_York:20261227T180000
-LOCATION:St. Teresa
-DESCRIPTION:Free concert closing Lights of Christmas tour.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\
- , Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.ph
- p?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1
- zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lite33a2d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass of the Holy Innocents
-DTSTART;TZID=America/New_York:20261228T174500
-DTEND;TZID=America/New_York:20261228T184500
-LOCATION:St. Teresa
-DESCRIPTION:For families who lost a child\; ornament provided.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Lawrence family bulle
- tin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downloa
- d.php?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9C
- jzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-lit78fff6-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Weekday Mass Moved to St. Mary
-DTSTART;TZID=America/New_York:20261229T084500
-DTEND;TZID=America/New_York:20261229T094500
-LOCATION:St. Mary
-DESCRIPTION:Renovation: St. Lawrence weekday Mass relocated.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: St. Lawrence family bulleti
- n\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.
- php?bulletin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9Cjz
- H1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-deadd4061-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Last Parish Office Day for Year-End Donations at St. Lawrence
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T120000
@@ -318,7 +94,7 @@ DESCRIPTION:Last office day before New Year closure.\nSource: St. Lawrenc
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary Mother of God Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -330,34 +106,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
  fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit63b9aa-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary Mother of God Mass
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. Teresa
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-9-litcee4c0-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary Mother of God Mass
-DTSTART;TZID=America/New_York:20261231T173000
-DTEND;TZID=America/New_York:20261231T183000
-LOCATION:St. Mary
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lit948f32-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -369,21 +119,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
  fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit3ec905-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T073000
-DTEND;TZID=America/New_York:20270101T083000
-LOCATION:St. Mary
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lita36f15-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -395,22 +132,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
  fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit1c3bca-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T091500
-DTEND;TZID=America/New_York:20270101T101500
-LOCATION:St. Teresa
-DESCRIPTION:Holy Day Mass\; moved from St. Lawrence.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Lawrence family bulletin\, Dec 
- 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bull
- etin=GecqudVzlA9QcLHDVmpyEPADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3N
- TnXYsCuIKijxz%2B5jkzbJJ3ZxfIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -422,21 +145,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
  fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-9-lit4dacb8-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mary Mother of God Mass
-DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T120000
-LOCATION:St. Teresa
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 6. https:
- //bulletins.discovermass.com/download.php?bulletin=GecqudVzlA9QcLHDVmpyE
- PADcw%2FrB2cyqXtVolbhhHI3VHDn3mPOF9CjzH1zcHP3NTnXYsCuIKijxz%2B5jkzbJJ3Zx
- fIjmNkKQhVg2idhWGs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-9-lit874ce5-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:No Daily Mass (Jan 5 and 6)
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -449,11 +159,11 @@ DESCRIPTION:Both priests attending SEEK 2027 in Columbus.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve6373b9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Friday Rosary Walk at St. Lawrence
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Outside St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrencebur
  g\, OH
 DESCRIPTION:Praying for closure of Concepts Gentlemen's Club.\nEnd time n
@@ -465,11 +175,11 @@ DESCRIPTION:Praying for closure of Concepts Gentlemen's Club.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-eve39615b-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Community Prayer Day
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T180000
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
  d time not printed\, so it is set to 1 hour.\nSource: St. Lawrence famil
@@ -480,11 +190,11 @@ DESCRIPTION:Aurora Churches Association\; colder months at City Hall.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
  eserve.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, page 9. 
@@ -495,11 +205,11 @@ DESCRIPTION:Sympto-Thermal method\; $40 materials fee\; call or text to r
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con92a370-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Dearborn County Confession (12 Hours)
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
   Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.ph
@@ -509,11 +219,11 @@ DESCRIPTION:At St. Martin church.\nSource: St. Lawrence family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-con666315-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Dearborn County Confession (12 Hours)
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T210000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
  \, Dec 20\, 2026\, page 10. https://bulletins.discovermass.com/download.
@@ -523,11 +233,11 @@ DESCRIPTION:At St. Mary's\, Aurora.\nSource: St. Lawrence family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-conff75bd-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Dearborn County Confession
 DTSTART;TZID=America/New_York:20261227T123000
 DTEND;TZID=America/New_York:20261227T130000
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence Family of Parishes
 DESCRIPTION:At St. Teresa until people stop coming.\nEnd time not printed
  \, so it is set to 30 minutes.\nSource: St. Lawrence family bulletin\, D
@@ -538,11 +248,11 @@ DESCRIPTION:At St. Teresa until people stop coming.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-concd543c-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261229T081500
 DTEND;TZID=America/New_York:20261229T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrenceburg\, OH
 DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, p
@@ -553,11 +263,11 @@ DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-9-cona5f306-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261225T081500
 DTEND;TZID=America/New_York:20261225T084500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence\, St. Lawrence\, St. Lawrence\, Lawrenceburg\, OH
 DESCRIPTION:30 minutes before Mass.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. Lawrence family bulletin\, Dec 20\, 2026\, p

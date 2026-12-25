@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Queen of the Holy Rosary Parish (Bulletin to Calendar)
+X-WR-CALNAME:Queen of the Holy Rosary Parish (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,406 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-51-lit4aea1b-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Innocents\, Martyrs Mass at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Queen of the Holy Rosary Parish family bulletin
+ \, Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c
+ 8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-litd66e1d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Octave of the Nativity Holy Day Mass at Queen of the Holy Rosary 
+ Parish
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Queen of the Holy Rosary Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/
+ ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-litd306c3-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Octave of the Nativity Sung Mass at Queen of the Holy Rosary Pari
+ sh
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Queen of the Holy Rosary Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/
+ ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit0c0034-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Octave of the Nativity Mass at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Holy Day of Obligation\; no 6:00pm Mass.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Queen of the Holy Rosary Parish fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/
+ ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit8a7ba8-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blessing of Epiphany Water at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Bring labeled bottle after 11:00am Mass.\nNo time printed.\nS
+ ource: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2026\,
+  page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01
+ 636f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-dea3bd2f3-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Hearts for Music Sign-Up Deadline at Queen of the Holy Rosary Par
+ ish
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Participants sign up\; contact Mitzi Madej.\nNo time printed.
+ \nSource: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 202
+ 6\, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87
+ a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-evedc73d5-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Hearts for Music Christmas Concert at Queen of the Holy Rosary Pa
+ rish
+DTSTART;TZID=America/New_York:20270110T130000
+DTEND;TZID=America/New_York:20270110T140000
+LOCATION:Parish Hall\, Queen of the Holy Rosary Parish\, Queen of the Hol
+ y Rosary Parish\, Vienna\, OH
+DESCRIPTION:Children and teens may participate\; contact Mitzi Madej.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: Queen of the Holy 
+ Rosary Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.qhrp
+ arish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con1393ee-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261228T073000
+DTEND;TZID=America/New_York:20261228T075000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con05ce46-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261229T063000
+DTEND;TZID=America/New_York:20261229T065000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con063d35-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T075000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con205ac7-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261225T173000
+DTEND;TZID=America/New_York:20261225T175000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Source: Queen of the Holy Rosary Parish family bulletin\, Dec
+  27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6
+ d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-confa44f8-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T085000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Printed as "8:30-8:50am and following".\nSource: Queen of the
+  Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https://ww
+ w.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-con7ed149-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Printed as 3:30-3:50pm\; layout unclear.\nSource: Queen of th
+ e Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https://w
+ ww.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-adocd057f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T085000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Weekly Holy Hour.\nSource: Queen of the Holy Rosary Parish fa
+ mily bulletin\, Dec 27\, 2026\, page 1. https://www.qhrparish.com/_files
+ /ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-ado9ef281-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Benediction of the Most Blessed Sacrament at Queen of the Holy Ro
+ sary Parish
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Follows all Masses.\nNo time printed.\nSource: Queen of the H
+ oly Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https://www.
+ qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-ado9c0786-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Benediction of the Most Blessed Sacrament at Queen of the Holy Ro
+ sary Parish
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Follows all Masses or by request.\nNo time printed.\nSource: 
+ Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1
+ . https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f2
+ 4a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit8e53ee-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Miraculous Medal Novena at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Following Wednesday Mass.\nNo time printed.\nSource: Queen of
+  the Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https:
+ //www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit0ea4ae-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Infant of Prague Novena at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Following Thursday Mass.\nNo time printed.\nSource: Queen of 
+ the Holy Rosary Parish family bulletin\, Dec 27\, 2026\, page 1. https:/
+ /www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit43f7cb-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stations of the Cross at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261225T084000
+DTEND;TZID=America/New_York:20261225T094000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Printed as Fridays during Lent.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Queen of the Holy Rosary Parish family bulle
+ tin\, Dec 27\, 2026\, page 1. https://www.qhrparish.com/_files/ugd/d6e79
+ 6_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-lit06e97e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Litany of Loreto and Act of Consecration to Blessed Virgin Mary a
+ t Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Before Mass.\nNo time printed.\nSource: Queen of the Holy Ros
+ ary Parish family bulletin\, Dec 27\, 2026\, page 1. https://www.qhrpari
+ sh.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-litd0feb3-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mothers of Lu Prayers at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Publicly prayed after morning Masses.\nNo time printed.\nSour
+ ce: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636
+ f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-fel07f5e4-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Group at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Time and place set monthly via Signal App.\nNo time printed.\
+ nSource: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2026
+ \, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a
+ 01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-evec07c9e-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Legion of Mary at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Last Classroom on Left\, Queen of the Holy Rosary Parish\, Queen
+  of the Holy Rosary Parish\, Vienna\, OH
+DESCRIPTION:Contact Fr. Fongemie or Mollie Baker.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Queen of the Holy Rosary Parish family
+  bulletin\, Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/ugd
+ /d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-eve606546-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Making Group at Queen of the Holy Rosary Parish
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T113000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Parish Hall\, Queen of the Holy Rosary Parish\, Queen of the Hol
+ y Rosary Parish\, Vienna\, OH
+DESCRIPTION:Materials and instructions provided.\nSource: Queen of the Ho
+ ly Rosary Parish family bulletin\, Dec 27\, 2026\, page 2. https://www.q
+ hrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-you0aac30-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Little Flowers Girls' Club at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Girls ages 5-11\; after 8:00am Mass\; January canceled.\nNo t
+ ime printed.\nSource: Queen of the Holy Rosary Parish family bulletin\, 
+ Dec 27\, 2026\, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c3
+ 8f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-fel1855e0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:QHR Homeschool Social Group at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+LOCATION:Parish Hall\, Queen of the Holy Rosary Parish\, Queen of the Hol
+ y Rosary Parish\, Vienna\, OH
+DESCRIPTION:After 8:00am Mass\; January canceled.\nNo time printed.\nSour
+ ce: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e87a01636
+ f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-youfd44c4-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Little Women Hospitality Program at Queen of the Holy Rosary Pari
+ sh
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T110000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270324T045959Z
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Girls ages 8+\; contact Mitzi Madej for location.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Queen of the Holy Rosary P
+ arish family bulletin\, Dec 27\, 2026\, page 2. https://www.qhrparish.co
+ m/_files/ugd/d6e796_c8c38f6d7d234e87a01636f9f24a0648.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-51-you12e7a0-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Group at Queen of the Holy Rosary Parish
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270323
+LOCATION:Queen of the Holy Rosary Parish\, Queen of the Holy Rosary Paris
+ h\, Vienna\, OH
+DESCRIPTION:Ages 13-17\; talk by Fr. Kick\, food\, games.\nNo time printe
+ d.\nSource: Queen of the Holy Rosary Parish family bulletin\, Dec 27\, 2
+ 026\, page 2. https://www.qhrparish.com/_files/ugd/d6e796_c8c38f6d7d234e
+ 87a01636f9f24a0648.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. George\, Lisbon (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-9-litd85364-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. George
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. George\, St. George\, Lisbon\, OH
+DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Sa
+ lem) family bulletin\, Dec 20\, 2026\, page 2. https://stpaulsalem.org/w
+ p-content/uploads/2026-12-20.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-lit2f232a-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. George Parish (Lisbon) and St. Paul Parish (Salem) Family of
+  Parishes
+DESCRIPTION:Holy Day Mass\; times not printed.\nNo time printed.\nSource:
+  St. George Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\
+ , Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/202
+ 6-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-lite7ae4f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Day Mass
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. George Parish (Lisbon) and St. Paul Parish (Salem) Family of
+  Parishes
+DESCRIPTION:Holy Day Mass\; times not printed.\nNo time printed.\nSource:
+  St. George Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\
+ , Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/202
+ 6-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-eve92fc04-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Staff & Committees Christmas Party at St. George
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:St. George Parish Hall\, St. George\, St. George\, Lisbon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ eorge Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\, Dec 
+ 20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/2026-12-2
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-con4ca7a2-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. George
+DTSTART;TZID=America/New_York:20270102T130000
+DTEND;TZID=America/New_York:20270102T133000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. George\, St. George\, Lisbon\, OH
+DESCRIPTION:First Saturday of the month.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. George Parish (Lisbon) and St. Paul Par
+ ish (Salem) family bulletin\, Dec 20\, 2026\, page 7. https://stpaulsale
+ m.org/wp-content/uploads/2026-12-20.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-eve1c36e5-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Praise the Lord Prayer Group at St. George
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. George\, St. George\, Lisbon\, OH
+DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. George Parish (Lisbon) and St. Paul Parish (Salem) 
+ family bulletin\, Dec 20\, 2026\, page 6. https://stpaulsalem.org/wp-con
+ tent/uploads/2026-12-20.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-9-eve3b0835-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Bible Study at St. George
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20270324T045959Z
+LOCATION:St. George Hall\, St. George\, St. George\, Lisbon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ eorge Parish (Lisbon) and St. Paul Parish (Salem) family bulletin\, Dec 
+ 20\, 2026\, page 6. https://stpaulsalem.org/wp-content/uploads/2026-12-2
+ 0.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

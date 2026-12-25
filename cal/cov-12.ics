@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Catherine of Siena (Bulletin to Calendar)
+X-WR-CALNAME:St. Catherine of Siena (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,150 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-12-ado75e65d-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exposition of the Blessed Sacrament at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261229T080000
+DTEND;TZID=America/New_York:20261229T090000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Following 8:00 a.m. Mass.\nStart time worked out from the Mas
+ s time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 2. https:
+ //www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-con09a901-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 2. https://
+ www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-ado7cc87f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Benediction at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261229T184500
+DTEND;TZID=America/New_York:20261229T194500
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ atherine of Siena family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-eve60ecf8-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ atherine of Siena family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-deab6bac1-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Gift Donations Deadline at St. Catherine of Siena
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Gifts for Fr. Stef and Deacon Barry Henry\; checks made to in
+ dividuals.\nNo time printed.\nSource: St. Catherine of Siena family bull
+ etin\, Dec 27\, 2026\, page 3. https://www.stcky.org/_files/ugd/b0bde5_2
+ 94f7cf71bb94b318c5aedc73996866a.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-lit02f92e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Holy day Mass\; no 8:00 a.m. Mass Thursday.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Catherine of Siena family bu
+ lletin\, Dec 27\, 2026\, page 2. https://www.stcky.org/_files/ugd/b0bde5
+ _294f7cf71bb94b318c5aedc73996866a.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-lit2455c6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Holy day Mass\; no 8:00 a.m. Mass Friday.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Catherine of Siena family bull
+ etin\, Dec 27\, 2026\, page 2. https://www.stcky.org/_files/ugd/b0bde5_2
+ 94f7cf71bb94b318c5aedc73996866a.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-dea9f8412-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Preschool Registration Opens at St. Catherine of Siena
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Full day preschool 2027/28\; aftercare until 5:30 p.m.\nNo ti
+ me printed.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2
+ 026\, page 3. https://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c
+ 5aedc73996866a.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-con9c7725-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Catherine of Siena
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Immediately following 8:00 a.m. Mass.\nNo time printed.\nSour
+ ce: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc73996866a.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-lit2acdb4-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of the Epiphany Mass at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ft. Thomas\, O
+ H
+DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 27\,
+  2026\, page 2. https://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b31
+ 8c5aedc73996866a.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-12-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Catherine of Siena Family of Parishes
+DESCRIPTION:Theme: Broken to Blessed\; tickets at e6cmc.com.\nNo time pri
+ nted.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2026\, 
+ page 3. https://www.stcky.org/_files/ugd/b0bde5_294f7cf71bb94b318c5aedc7
+ 3996866a.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

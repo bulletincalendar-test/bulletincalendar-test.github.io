@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary Magdalene Parish (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary Magdalene Parish (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,126 +24,72 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-23-lit8cbe6b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
- wn\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 20\, 202
- 6\, page 5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads
- /12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+UID:YNG-23-evefbe262-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Dinner and a Movie at St. Mary Magdalene Parish
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:PC AB Side\, St. Mary Magdalene Parish\, St. Mary Magdalene Pari
+ sh\, Youngstown\, OH
+DESCRIPTION:Dinner and movie evening.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 27
+ \, 2026\, page 3. https://www.stmarymagdaleneyoungstown.org/wp-content/u
+ ploads/12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:YNG-23-lit9de47d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
- wn\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 20\, 202
- 6\, page 5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads
- /12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-23-lite335ca-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
- wn\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 20\, 202
- 6\, page 5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads
- /12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-23-litb2140a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
- wn\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 20\, 202
- 6\, page 5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads
- /12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+UID:YNG-23-lit15b471-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Mary Magdalene Parish
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:CH\, St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, You
+ ngstown\, OH
+DESCRIPTION:Saturday morning rosary.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 27\
+ , 2026\, page 3. https://www.stmarymagdaleneyoungstown.org/wp-content/up
+ loads/12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-lit3f06d7-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at St. Mary Magdalen
- e Parish
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Mary Magdal
+ ene Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
  wn\, OH
-DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Mary Magdalene Parish family bulletin\, Dec 20\, 2026\, page
-  5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads/12-20-2
- 026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 27\, 20
+ 26\, page 4. https://www.stmarymagdaleneyoungstown.org/wp-content/upload
+ s/12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-litc7ac22-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary Magdalene Pari
  sh
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
  wn\, OH
-DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Mary Magdalene Parish family bulletin\, Dec 20\, 2026\, 
- page 5. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads/12-
- 20-2026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary Magdalene Parish family bulletin\, Dec 27\, 2026\, p
+ age 4. https://www.stmarymagdaleneyoungstown.org/wp-content/uploads/12-2
+ 7-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-23-conb39ca6-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Mary Magdalene Parish
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Mary Magdalene Parish\, St. Mary Magdalene Parish\, Youngsto
  wn\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Mary Magdalene Parish family bulletin\
- , Dec 20\, 2026\, page 1. https://www.stmarymagdaleneyoungstown.org/wp-c
- ontent/uploads/12-20-2026.pdf\nUnofficial. Check the bulletin before you
+ , Dec 27\, 2026\, page 1. https://www.stmarymagdaleneyoungstown.org/wp-c
+ ontent/uploads/12-27-2026.pdf\nUnofficial. Check the bulletin before you
   go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-23-eve324926-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Scrip Card Sales at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261229T160000
-DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:Parish Center\, St. Mary Magdalene Parish\, St. Mary Magdalene P
- arish\, Youngstown\, OH
-DESCRIPTION:St. Christine School scrip sales.\nSource: St. Mary Magdalene
-  Parish family bulletin\, Dec 20\, 2026\, page 5. https://www.stmarymagd
- aleneyoungstown.org/wp-content/uploads/12-20-2026.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-23-eve6d120d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Scrip Card Sales at St. Mary Magdalene Parish
-DTSTART;TZID=America/New_York:20261224T090000
-DTEND;TZID=America/New_York:20261224T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:Parish Center\, St. Mary Magdalene Parish\, St. Mary Magdalene P
- arish\, Youngstown\, OH
-DESCRIPTION:St. Christine School scrip sales.\nSource: St. Mary Magdalene
-  Parish family bulletin\, Dec 20\, 2026\, page 5. https://www.stmarymagd
- aleneyoungstown.org/wp-content/uploads/12-20-2026.pdf\nUnofficial. Check
-  the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

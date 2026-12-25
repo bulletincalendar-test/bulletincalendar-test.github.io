@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Trinity (Bulletin to Calendar)
+X-WR-CALNAME:Holy Trinity (Bucyrus) and St. Joseph (Galion) (Mass and Mor
+ e)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,241 +26,250 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-13-lit56dd51-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Innocents Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
 LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
 DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, 
+  set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) 
+ family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass
+ .com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2
+ FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-lit6606df-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at Holy Trinity
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
+DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Josep
+ h (Galion) family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaft
+ ukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAV
+ XflRE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-lit3177e7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at St. Joseph
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Josep
+ h (Galion) family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaft
+ ukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAV
+ XflRE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-lit502a81-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
+DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Josep
+ h (Galion) family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaft
+ ukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAV
+ XflRE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-litea46e9-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vocation Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Special intention Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
+ download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie
+ 1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-litc7bf59-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
+DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Josep
+ h (Galion) family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaft
+ ukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAV
+ XflRE%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-lit429bd9-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bulleti
+ n\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A
+ 9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-lit1fa9dd-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Joseph
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Rosary.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bulletin\, Dec
+  27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bul
+ letin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680
+ k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-eve14fdea-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Catholic Schools Week
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Our Catholic School
+DESCRIPTION:Runs through Feb 6.\nNo time printed.\nSource: Holy Trinity (
+ Bucyrus) and St. Joseph (Galion) family bulletin\, Dec 27\, 2026\, page 
+ 11. https://bulletins.discovermass.com/download.php?bulletin=pDvAVwSrE26
+ 7oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I
+ 2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-conc61229-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323
+LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
+DESCRIPTION:After each morning Mass.\nNo time printed.\nSource: Holy Trin
+ ity (Bucyrus) and St. Joseph (Galion) family bulletin\, Dec 27\, 2026\, 
  page 3. https://bulletins.discovermass.com/download.php?bulletin=pDvAVwS
  rE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboR
  PI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-lit6606df-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at Holy Trinity
-DTSTART;TZID=America/New_York:20261231T163000
-DTEND;TZID=America/New_York:20261231T173000
+UID:TOL-13-con17abcc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
 LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
-DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 2
+DESCRIPTION:Half hour before Saturday evening Mass.\nNo time printed.\nSo
+ urce: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bulletin\, D
+ ec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz6
+ 80k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-13-conc3109b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:Before Wednesday Mass.\nStart time worked out from the Mass t
+ ime printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource
+ : Holy Trinity (Bucyrus) and St. Joseph (Galion) family bulletin\, Dec 2
  7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
  tin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2
  j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bu
  lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-litee6493-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass\, Solemnity of Mary
-DTSTART;TZID=America/New_York:20261231T183000
-DTEND;TZID=America/New_York:20261231T193000
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 2
- 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2
- j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bu
- lletin before you go.
+UID:TOL-13-cone6807b-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T113000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:When available.\nSource: Holy Trinity (Bucyrus) and St. Josep
+ h (Galion) family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaft
+ ukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAV
+ XflRE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-lit502a81-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
-DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 2
- 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2
- j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bu
- lletin before you go.
+UID:TOL-13-con787b45-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270323
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
+DESCRIPTION:After Mass\, first Wednesday.\nNo time printed.\nSource: Holy
+  Trinity (Bucyrus) and St. Joseph (Galion) family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=pD
+ vAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBu
+ SFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-lit237724-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vocation Mass
-DTSTART;TZID=America/New_York:20270102T090000
-DTEND;TZID=America/New_York:20270102T100000
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:Special intention Mass.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, page 
- 3. https://bulletins.discovermass.com/download.php?bulletin=pDvAVwSrE267
- oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2
- gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin before yo
- u go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-litc7bf59-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany of the Lord Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20270103T083000
-DTEND;TZID=America/New_York:20270103T093000
-LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
-DESCRIPTION:Holy Trinity & St. Joseph parishioners.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 2
- 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2
- j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-litbe498e-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Epiphany of the Lord Mass
-DTSTART;TZID=America/New_York:20270103T103000
-DTEND;TZID=America/New_York:20270103T113000
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, page 3. https:
- //bulletins.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2
- BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgt
- EY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-litdd2e8a-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T110000
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:Rosary.\nEnd time not printed\, so it is set to 1 hour.\nSour
- ce: Holy Trinity family bulletin\, Dec 27\, 2026\, page 5. https://bulle
- tins.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSkt
- ObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLy
- gBjAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Catholic Schools Week
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-LOCATION:Our Catholic School
-DESCRIPTION:Runs through Feb 6.\nNo time printed.\nSource: Holy Trinity f
- amily bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discovermass
+UID:TOL-13-evec616ab-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Alternates Holy Trinity & St. Joseph
+DESCRIPTION:Location alternates monthly.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) 
+ family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass
  .com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2
  FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-conc61229-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at Holy Trinity
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270322
-LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
-DESCRIPTION:After each morning Mass.\nNo time printed.\nSource: Holy Trin
- ity family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discover
- mass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI
- 3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3
- D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-con17abcc-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at Holy Trinity
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
-LOCATION:Holy Trinity\, Holy Trinity\, Bucyrus\, OH
-DESCRIPTION:Half hour before Saturday evening Mass.\nNo time printed.\nSo
- urce: Holy Trinity family bulletin\, Dec 27\, 2026\, page 3. https://bul
- letins.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpS
- ktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1Qy
- LygBjAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-con68efcb-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261230T163000
-DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:Before Wednesday Mass.\nStart time worked out from the Mass t
- ime printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource
- : Holy Trinity family bulletin\, Dec 27\, 2026\, page 3. https://bulleti
- ns.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktOb
- XaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygB
- jAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-con940c0b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
-DTSTART;TZID=America/New_York:20261226T110000
-DTEND;TZID=America/New_York:20261226T113000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:When available.\nSource: Holy Trinity family bulletin\, Dec 2
- 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2
- j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-con69d65e-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270322
-LOCATION:St. Joseph\, Galion
-DESCRIPTION:After Mass\, first Wednesday.\nNo time printed.\nSource: Holy
-  Trinity family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.dis
- covermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftuk
- pyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXf
- lRE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-evec616ab-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:OCIA
-DTSTART;TZID=America/New_York:20261230T183000
-DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Alternates Holy Trinity & St. Joseph
-DESCRIPTION:Location alternates monthly.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, 
- page 5. https://bulletins.discovermass.com/download.php?bulletin=pDvAVwS
- rE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboR
- PI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-13-eve0af236-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary for Peace
+UID:TOL-13-eve4e4816-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary for Peace at St. Joseph
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T133000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:St. Joseph\, Galion
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
 DESCRIPTION:Rosary for Peace.\nListed on this weekday in more than one we
  ek\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nS
- ource: Holy Trinity family bulletin\, Dec 27\, 2026\, page 5. https://bu
- lletins.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZp
- SktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1Q
- yLygBjAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
+ ource: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bulletin\, 
+ Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?
+ bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz
+ 680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-13-eve8fe135-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Men's Scripture Study
+UID:TOL-13-eve6e2a4a-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Scripture Study at St. Joseph
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
-LOCATION:St. Joseph\, Galion
+LOCATION:St. Joseph\, St. Joseph\, Galion\, OH
 DESCRIPTION:Men's Scripture Study.\nListed on this weekday in more than o
  ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Holy Trinity family bulletin\, Dec 27\, 2026\, page 5. https
- ://bulletins.discovermass.com/download.php?bulletin=pDvAVwSrE267oM2Dm2G%
- 2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11A9Rkz680k2j6xCBuSFboRPI8I2gS59liNg
- tEY1QyLygBjAAVXflRE%3D\nUnofficial. Check the bulletin before you go.
+ r.\nSource: Holy Trinity (Bucyrus) and St. Joseph (Galion) family bullet
+ in\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/download
+ .php?bulletin=pDvAVwSrE267oM2Dm2G%2BxZpSktObXaftukpyWcI3r%2FJNie1BQHBu11
+ A9Rkz680k2j6xCBuSFboRPI8I2gS59liNgtEY1QyLygBjAAVXflRE%3D\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

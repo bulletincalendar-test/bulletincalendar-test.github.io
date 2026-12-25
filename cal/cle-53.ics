@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Adalbert\, Berea (Bulletin to Calendar)
+X-WR-CALNAME:St. Adalbert\, Berea (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,204 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-53-lit31d5c8-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Mercy Chaplet & Rosary at St. Adalbert
+DTSTART;TZID=America/New_York:20261229T175000
+DTEND;TZID=America/New_York:20261229T185000
+LOCATION:Church\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Tuesday devotion.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/0090/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit522222-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Our Lady of Perpetual Help Devotion at St. Adalbert
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Church\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Tuesday devotion.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/0090/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-evefcca65-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice at St. Adalbert
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:Church\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Wednesday practice.\nSource: St. Adalbert\, Berea family bull
+ etin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bull
+ etins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit964b95-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Adalbert
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Celebrant's intention.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\
+ , page 3. https://container.parishesonline.com/bulletins/14/0090/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-cona7962f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Confessions at St. Adalbert
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:No confessions on this day.\nNo time printed.\nSource: St. Ad
+ albert\, Berea family bulletin\, Dec 27\, 2026\, page 3. https://contain
+ er.parishesonline.com/bulletins/14/0090/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-ado512be8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour at St. Adalbert
+DTSTART;TZID=America/New_York:20261231T220000
+DTEND;TZID=America/New_York:20261231T230000
+LOCATION:Church\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Enter Keller Hallway doors\; front doors locked\; Runs past m
+ idnight\, until 00:00 the next day.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 202
+ 6\, page 3. https://container.parishesonline.com/bulletins/14/0090/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit3698f0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Adalbert
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Holy Day\; Mary\, Mother of God.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 
+ 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/00
+ 90/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit7f13e4-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Adalbert
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Holy Day\; Mary\, Mother of God.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 
+ 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/00
+ 90/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit0ad707-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Devotion at St. Adalbert
+DTSTART;TZID=America/New_York:20270102T082000
+DTEND;TZID=America/New_York:20270102T092000
+LOCATION:Church\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Before First Saturday Mass.\nStart time worked out from the M
+ ass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSourc
+ e: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\, page 3. https:
+ //container.parishesonline.com/bulletins/14/0090/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit0d5b3e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass at St. Adalbert
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/14/0090/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-youa71dff-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation Session at St. Adalbert
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T193000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Grades 1-8\; monthly in person\, online alternate weeks.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Adalbert\, Bere
+ a family bulletin\, Dec 27\, 2026\, page 4. https://container.parisheson
+ line.com/bulletins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-lit85e30c-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rite of Welcome Mass at St. Adalbert
+DTSTART;TZID=America/New_York:20270110T113000
+DTEND;TZID=America/New_York:20270110T123000
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:OCIA Rite of Welcome.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Adalbert\, Berea family bulletin\, Dec 27\, 2026\,
+  page 4. https://container.parishesonline.com/bulletins/14/0090/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-ado6b40c4-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Adalbert
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Regular weekly adoration hours.\nSource: St. Adalbert\, Berea
+  family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonl
+ ine.com/bulletins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-con736874-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Adalbert
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Adalbert\, Berea fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.c
+ om/bulletins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-con4e2e1d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Adalbert
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Adalbert\, Berea fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.c
+ om/bulletins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-53-you5dd717-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sunday School at St. Adalbert
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:JPII\, St. Adalbert\, St. Adalbert\, Berea\, OH
+DESCRIPTION:Two Sundays monthly\; register online.\nListed on this weekda
+ y in more than one week\, so shown weekly.\nSource: St. Adalbert\, Berea
+  family bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonl
+ ine.com/bulletins/14/0090/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
 END:VCALENDAR

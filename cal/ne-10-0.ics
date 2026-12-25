@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Peter\, Huber Heights (Bulletin to Calendar)
+X-WR-CALNAME:St. Peter\, Huber Heights (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-10-evec268b0-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Party at St. Peter
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T150000
@@ -38,7 +38,7 @@ DESCRIPTION:Hosted by Knights of Columbus #4424.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-eved6284f-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Visio Divina at St. Peter
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T113000
@@ -51,7 +51,7 @@ DESCRIPTION:Free\; RSVP APARKER@SGFP.ORG\; St. Hildegard art.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-fel2f12a4-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pancake Breakfast at St. Peter
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -64,7 +64,7 @@ DESCRIPTION:After 8:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-evecc3478-20270130@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blood Drive at St. Peter
 DTSTART;TZID=America/New_York:20270130T083000
 DTEND;TZID=America/New_York:20270130T120000
@@ -77,7 +77,7 @@ DESCRIPTION:Hoodie for donors Dec 27-Jan 30\; while supplies last.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-fel5874ce-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee and Donuts at St. Peter
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -90,7 +90,7 @@ DESCRIPTION:Hosted by Early Childhood Center\; after Masses.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-lit6bacc6-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Vigil Mass in Spanish at St. Peter
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -102,7 +102,7 @@ DESCRIPTION:Vigil Mass in Spanish.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-litfe69ea-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, the Holy Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -114,7 +114,7 @@ DESCRIPTION:New Year's Day Mass\; livestreamed.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-lit18b1d9-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, the Holy Mother of God Mass in Spanish at St. Peter
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -126,11 +126,11 @@ DESCRIPTION:New Year's Day Mass in Spanish.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-eveae39c3-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Springs in the Desert Catholic Small Group
 DTSTART;TZID=America/New_York:20270116T093000
 DTEND;TZID=America/New_York:20270116T110000
-RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270324T045959Z
 LOCATION:Sacred Heart Rectory\, New Carlisle
 DESCRIPTION:Women's infertility small group\; begins Jan 16\, 2027\; brea
  kfast provided.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, p
@@ -139,11 +139,11 @@ DESCRIPTION:Women's infertility small group\; begins Jan 16\, 2027\; brea
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado4fadc2-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration with Shepherds of Christ at St. Peter
 DTSTART;TZID=America/New_York:20261230T133000
 DTEND;TZID=America/New_York:20261230T143000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  abriel family bulletin\, Dec 27\, 2026\, page 8. https://container.paris
@@ -152,23 +152,23 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-adoeeb2cf-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T181500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-10-ado336570-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-10-ado336570-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration in Spanish at St. Peter
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
  abriel family bulletin\, Dec 27\, 2026\, page 8. https://container.paris
@@ -177,11 +177,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado395838-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T140000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
@@ -189,11 +189,11 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-ado10e602-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Noon Prayers for Priests at St. Peter
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T130000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Third Friday\; part of Friday adoration.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 2
@@ -202,11 +202,11 @@ DESCRIPTION:Third Friday\; part of Friday adoration.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-conba0529-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession in Spanish at St. Peter
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
@@ -214,11 +214,11 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-coneea580-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Peter
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:After 6:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
  ily bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonline.
@@ -227,23 +227,23 @@ DESCRIPTION:After 6:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con65e22a-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T181500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-10-con4b3983-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-10-con4b3983-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession in Spanish at St. Peter
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
@@ -251,11 +251,11 @@ DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con43df3d-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T181500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:First Friday.\nSource: St. Gabriel family bulletin\, Dec 27\,
   2026\, page 8. https://container.parishesonline.com/bulletins/14/1804/2
@@ -263,11 +263,11 @@ DESCRIPTION:First Friday.\nSource: St. Gabriel family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-con2a0432-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Peter
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:After 8:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
  ily bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonline.
@@ -276,11 +276,11 @@ DESCRIPTION:After 8:30am Mass.\nNo time printed.\nSource: St. Gabriel fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-10-cone8814e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Peter\, 6161 Chambersburg Rd\, Huber Heights\, OH 45424
 DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
   https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU

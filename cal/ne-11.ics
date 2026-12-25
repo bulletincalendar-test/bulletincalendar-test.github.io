@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Family (Bulletin to Calendar)
+X-WR-CALNAME:Holy Family (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-11-con32e9d5-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Family
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA,SU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA,SU;UNTIL=20270323
 LOCATION:Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:1/2 hour before Mass\; also by appointment.\nNo time printed.
  \nSource: Holy Family family bulletin\, Dec 6\, 2026\, page 1. https://w
@@ -38,11 +38,11 @@ DESCRIPTION:1/2 hour before Mass\; also by appointment.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-eve44425c-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Gregorian Chant Learning with Choir Director at Holy Family
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:Contact Amanda Gulick: 174gulick@gmail.com.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Holy Family family bulletin\, De
@@ -51,11 +51,11 @@ DESCRIPTION:Contact Amanda Gulick: 174gulick@gmail.com.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-eveb40bef-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Thursday Night Catechism Class at Holy Family
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
 LOCATION:Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:No classes until Jan 7th.\nNo time printed.\nSource: Holy Fam
  ily family bulletin\, Dec 6\, 2026\, page 1. https://www.daytonlatinmass
@@ -64,11 +64,11 @@ DESCRIPTION:No classes until Jan 7th.\nNo time printed.\nSource: Holy Fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-fel75a9f8-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Knights of Columbus
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
 LOCATION:Naz Center
 DESCRIPTION:Grand Knight: robertjhoward73@gmail.com.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 6
@@ -77,11 +77,11 @@ DESCRIPTION:Grand Knight: robertjhoward73@gmail.com.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-11-feldcb826-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Altar Rosary Society at Holy Family
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T200000
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270324T045959Z
 LOCATION:Church\, Holy Family\, 140 S Findlay St\, Dayton\, OH 45403
 DESCRIPTION:ARSHolyFamily@gmail.com.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: Holy Family family bulletin\, Dec 6\, 2026\, page 1

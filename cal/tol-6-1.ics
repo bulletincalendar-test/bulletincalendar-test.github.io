@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Divine Mercy - Payne\, Payne (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-6-lit93ec36-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at Divine Mercy - Payne
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Divine Mercy - Payne\, Divine Mercy - Payne\, Payne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=PH8Z8paP0NrLyw6K5K75PpKKx8v5IQpkNwwo9
+ vX5H8sZEqstgCYb0XHKUFSV3KQ3LEnBQGjwraGaHvv27b%2FJBQgkprlRSgRw6BmMGje%2BB
+ AY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-6-con0256c6-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at Divine Mercy - Payne
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Divine Mercy - Payne\, Divine Mercy - Payne\, Payne\, OH
+DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
+  Divine Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletin
+ s.discovermass.com/download.php?bulletin=PH8Z8paP0NrLyw6K5K75PpKKx8v5IQp
+ kNwwo9vX5H8sZEqstgCYb0XHKUFSV3KQ3LEnBQGjwraGaHvv27b%2FJBQgkprlRSgRw6BmMG
+ je%2BBAY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

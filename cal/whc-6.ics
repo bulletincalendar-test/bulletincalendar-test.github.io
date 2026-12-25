@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony (Bulletin to Calendar)
+X-WR-CALNAME:St. Anthony (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-6-lit5e61d9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Anthony
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
-DESCRIPTION:Carols begin at 5:00 p.m.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Anthony family bulletin\, Dec 13\, 2026\, page
-  3. https://stanthonywv.com/download/2026-12-13-third-sunday-of-advent/?
- wpdmdl=3227&refresh=6b2302ce9a5931797456590\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-6-lit1827f0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Anthony
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -46,33 +33,33 @@ LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
 DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
   hour.\nSource: St. Anthony family bulletin\, Dec 13\, 2026\, page 3. ht
  tps://stanthonywv.com/download/2026-12-13-third-sunday-of-advent/?wpdmdl
- =3227&refresh=6b2302ce9a5931797456590\nUnofficial. Check the bulletin be
+ =3227&refresh=6b2d8b8d9d2db1798146957\nUnofficial. Check the bulletin be
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-6-coned8bd3-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Anthony
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Anthony family bull
  etin\, Dec 13\, 2026\, page 1. https://stanthonywv.com/download/2026-12-
- 13-third-sunday-of-advent/?wpdmdl=3227&refresh=6b2302ce9a5931797456590\n
+ 13-third-sunday-of-advent/?wpdmdl=3227&refresh=6b2d8b8d9d2db1798146957\n
  Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-6-adoa948ab-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Anthony
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:St. Anthony\, St. Anthony\, Charleston\, OH
 DESCRIPTION:First Friday of the month.\nSource: St. Anthony family bullet
  in\, Dec 13\, 2026\, page 1. https://stanthonywv.com/download/2026-12-13
- -third-sunday-of-advent/?wpdmdl=3227&refresh=6b2302ce9a5931797456590\nUn
+ -third-sunday-of-advent/?wpdmdl=3227&refresh=6b2d8b8d9d2db1798146957\nUn
  official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

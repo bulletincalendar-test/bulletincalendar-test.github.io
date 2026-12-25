@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Francis Xavier (Bulletin to Calendar)
+X-WR-CALNAME:St. Francis Xavier (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,140 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LAF-26-lit9093c1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil for Solemnity of Mary Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:Intention: +Doris Victor.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\, 2026
+ \, page 2. https://files.ecatholic.com/19921/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-litee6493-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil for Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St Joseph\, Covington
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Francis Xavier family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://files.ecatholic.com/19921/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-lit5f0c75-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:Intention: +Brian Welsch.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\, 2026
+ \, page 2. https://files.ecatholic.com/19921/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-ado8932a4-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Eucharistic Adoration at St. Francis Xavier
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:No adoration this Friday.\nNo time printed.\nSource: St. Fran
+ cis Xavier family bulletin\, Dec 27\, 2026\, page 1. https://files.ecath
+ olic.com/19921/bulletins/20261227.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-lit5bb31b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil for Epiphany of the Lord Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:Intention: +Jim and Maxine Fix.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\
+ , 2026\, page 2. https://files.ecatholic.com/19921/bulletins/20261227.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-litbce28e-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:Intention: +Keith Schideler.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 27\, 2
+ 026\, page 2. https://files.ecatholic.com/19921/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-lit329d31-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T130000
+LOCATION:St Joseph\, Covington
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Francis Xavier family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://files.ecatholic.com/19921/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-felb89860-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Dinner
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St Joseph\, Covington
+DESCRIPTION:Immediately follows NOON Mass.\nNo time printed.\nSource: St.
+  Francis Xavier family bulletin\, Dec 27\, 2026\, page 1. https://files.
+ ecatholic.com/19921/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-youffe322-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CCD Epiphany Play
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St Joseph\, Covington
+DESCRIPTION:Follows Epiphany dinner\; play: Christmas at St Joseph in 186
+ 7.\nNo time printed.\nSource: St. Francis Xavier family bulletin\, Dec 2
+ 7\, 2026\, page 1. https://files.ecatholic.com/19921/bulletins/20261227.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-cone08728-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Francis Xavier\, St. Francis Xavier\, Attica\, OH
+DESCRIPTION:Before Saturday vigil Mass.\nStart time worked out from the M
+ ass time printed.\nEnd time not printed\, so it is set to 30 minutes.\nS
+ ource: St. Francis Xavier family bulletin\, Dec 27\, 2026\, page 1. http
+ s://files.ecatholic.com/19921/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LAF-26-cone24347-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T073000
+DTEND;TZID=America/New_York:20261227T080000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St Joseph\, Covington
+DESCRIPTION:Before 8:00am Mass.\nStart time worked out from the Mass time
+  printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Francis Xavier family bulletin\, Dec 27\, 2026\, page 1. https://file
+ s.ecatholic.com/19921/bulletins/20261227.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph (Maximo)\, Maximo (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:YNG-19-eve23a31c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar & Rosary Meeting at St. Joseph (Maximo)
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Joseph (Maximo)\, St. Joseph (Maximo)\, Maximo\, OH
+DESCRIPTION:Cancelled for today.\nNo time printed.\nSource: Catholic Comm
+ unity Serving Alliance\, Maximo and Sebring family bulletin\, Dec 20\, 2
+ 026\, page 9. https://bulletins.discovermass.com/download.php?bulletin=j
+ HNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvU
+ D%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-lit568add-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Prayer Service for Vocations at St. Joseph (Maximo)
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:St. Joseph (Maximo)\, St. Joseph (Maximo)\, Maximo\, OH
+DESCRIPTION:Prayer service for vocations.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo a
+ nd Sebring family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.d
+ iscovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69PDdIaj%2Ba
+ YdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilgX9HzAmSIX
+ zdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-eve8a093f-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar & Rosary Meeting at St. Joseph (Maximo)
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Joseph (Maximo)\, St. Joseph (Maximo)\, Maximo\, OH
+DESCRIPTION:Held after Mass.\nNo time printed.\nSource: Catholic Communit
+ y Serving Alliance\, Maximo and Sebring family bulletin\, Dec 20\, 2026\
+ , page 9. https://bulletins.discovermass.com/download.php?bulletin=jHNn%
+ 2BJ4cX%2FWQ%2BJIH69PDdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2B
+ qfz8pYB935bg7eZs8ilgX9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-19-ado2e6a70-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Joseph (Maximo)
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Joseph (Maximo)\, St. Joseph (Maximo)\, Maximo\, OH
+DESCRIPTION:First Fridays.\nSource: Catholic Community Serving Alliance\,
+  Maximo and Sebring family bulletin\, Dec 20\, 2026\, page 1. https://bu
+ lletins.discovermass.com/download.php?bulletin=jHNn%2BJ4cX%2FWQ%2BJIH69P
+ DdIaj%2BaYdzT%2FremQjPm6B1Q%2Fy8ELku0BYU%2BtFWvUD%2Bqfz8pYB935bg7eZs8ilg
+ X9HzAmSIXzdHcSO0V%2BMuwtchMM%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+END:VCALENDAR

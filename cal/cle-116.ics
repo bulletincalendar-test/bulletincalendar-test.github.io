@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Avon Lake (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Avon Lake (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,221 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-116-lit8d66d9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T081500
+DTEND;TZID=America/New_York:20261225T091500
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026
+ \, page 10. https://container.parishesonline.com/bulletins/14/0138/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-lit823261-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T111500
+DTEND;TZID=America/New_York:20261225T121500
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026
+ \, page 10. https://container.parishesonline.com/bulletins/14/0138/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-litf5f0b1-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Mother of God vigil Mass.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 
+ 2026\, page 10. https://container.parishesonline.com/bulletins/14/0138/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-litfd195d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Mother of God.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page
+  10. https://container.parishesonline.com/bulletins/14/0138/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-dea25bd37-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:In person before 3:00 PM\; mail postmarked.\nNo time printed.
+ \nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page 
+ 4. https://container.parishesonline.com/bulletins/14/0138/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-dea7f7e8d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Preschool Enrollment Inquiry Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Preschool Director\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Contact Lori Foutz for Fall 2027 openings.\nNo time printed.\
+ nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page 8
+ . https://container.parishesonline.com/bulletins/14/0138/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-eve526d90-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:sALt and sALt Lite Meeting at St. Joseph
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Next regular meeting.\nNo time printed.\nSource: St. Joseph\,
+  Avon Lake family bulletin\, Dec 27\, 2026\, page 9. https://container.p
+ arishesonline.com/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T203000
+LOCATION:Westside Irish American Club\, Olmsted Township
+DESCRIPTION:Adults 40+\; vocations talk with Fr. Eric Garris\; $15.\nSour
+ ce: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page 7. htt
+ ps://container.parishesonline.com/bulletins/14/0138/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-lit58ec39-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Traveling Healing Mass
+DTSTART;TZID=America/New_York:20270115T193000
+DTEND;TZID=America/New_York:20270115T203000
+LOCATION:St. Julie Billiart Parish
+DESCRIPTION:Praise 7:00 PM\; healing prayer after Mass.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Joseph\, Avon Lake family bu
+ lletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bu
+ lletins/14/0138/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-conb862d9-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261229T180000
+LOCATION:Holy Spirit Parish
+DESCRIPTION:No confession Dec 29 at Holy Spirit.\nSource: St. Joseph\, Av
+ on Lake family bulletin\, Dec 27\, 2026\, page 1. https://container.pari
+ shesonline.com/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-con9feef8-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261230T084500
+DTEND;TZID=America/New_York:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Before First Friday only.\nStart time worked out from the Mas
+ s time printed.\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27
+ \, 2026\, page 1. https://container.parishesonline.com/bulletins/14/0138
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-con225139-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:In the Confessional\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Avon Lake fa
+ mily bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline
+ .com/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-adofe9bc8-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Weekly adoration in the chapel.\nSource: St. Joseph\, Avon La
+ ke family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheso
+ nline.com/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-ado24b262-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Runs until Saturday 9:00 AM\; Runs past midnight\, until 09:0
+ 0 the next day.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page 1. https:
+ //container.parishesonline.com/bulletins/14/0138/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-youb4a055-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR Faith Formation at St. Joseph
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+EXDATE;VALUE=DATE:20261227
+EXDATE;VALUE=DATE:20270103
+LOCATION:St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:No classes Dec 27 and Jan 3\; resume Jan 10.\nNo time printed
+ .\nSource: St. Joseph\, Avon Lake family bulletin\, Dec 27\, 2026\, page
+  9. https://container.parishesonline.com/bulletins/14/0138/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-you030979-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Life Teen Middle School at St. Joseph
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Social Hall\, St. Joseph\, St. Joseph\, Avon Lake\, OH
+DESCRIPTION:Grades 6-8\; sign up via newsletter.\nSource: St. Joseph\, Av
+ on Lake family bulletin\, Dec 27\, 2026\, page 9. https://container.pari
+ shesonline.com/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-116-youc6a9a5-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Life Teen High School
+DTSTART;TZID=America/New_York:20261227T181500
+DTEND;TZID=America/New_York:20261227T201500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Fr. Mosovsky Hall\, Holy Spirit Parish
+DESCRIPTION:Sign up via newsletter.\nSource: St. Joseph\, Avon Lake famil
+ y bulletin\, Dec 27\, 2026\, page 9. https://container.parishesonline.co
+ m/bulletins/14/0138/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

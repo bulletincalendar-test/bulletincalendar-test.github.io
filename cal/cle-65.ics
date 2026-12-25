@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Anthony of Padua\, Fairport Harbor (Bulletin to Calendar
- )
+X-WR-CALNAME:St. Anthony of Padua\, Fairport Harbor (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +23,103 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-65-liteaf1d5-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Fairport Harbor\, 
+ OH
+DESCRIPTION:Office closed Dec 24-25.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Anthony of Padua\, Fairport Harbor family bulle
+ tin\, Dec 13\, 2026\, page 7. https://irp.cdn-website.com/84cb86df/files
+ /uploaded/12.13.26+bulletin.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-lit41e671-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Fairport Harbor\, 
+ OH
+DESCRIPTION:Office closed Jan 1.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Anthony of Padua\, Fairport Harbor family bulletin\
+ , Dec 13\, 2026\, page 7. https://irp.cdn-website.com/84cb86df/files/upl
+ oaded/12.13.26+bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-lit47eb43-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Fairport Harbor\, 
+ OH
+DESCRIPTION:Office closed Jan 1.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Anthony of Padua\, Fairport Harbor family bulletin\
+ , Dec 13\, 2026\, page 7. https://irp.cdn-website.com/84cb86df/files/upl
+ oaded/12.13.26+bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-ado57acba-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Fairport Harbor\, 
+ OH
+DESCRIPTION:Weekly eucharistic adoration.\nSource: St. Anthony of Padua\,
+  Fairport Harbor family bulletin\, Dec 13\, 2026\, page 1. https://irp.c
+ dn-website.com/84cb86df/files/uploaded/12.13.26+bulletin.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-conc735f8-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Fairport Harbor\, 
+ OH
+DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Anthony of Padua\, Fairport Harbor family bulleti
+ n\, Dec 13\, 2026\, page 1. https://irp.cdn-website.com/84cb86df/files/u
+ ploaded/12.13.26+bulletin.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-fela80fc9-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Daughters in Faith at St. Anthony of Padua
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T130000
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
+LOCATION:Room 102\, St. Anthony of Padua\, St. Anthony of Padua\, Fairpor
+ t Harbor\, OH
+DESCRIPTION:Meets 4th Sunday of every month.\nSource: St. Anthony of Padu
+ a\, Fairport Harbor family bulletin\, Dec 13\, 2026\, page 7. https://ir
+ p.cdn-website.com/84cb86df/files/uploaded/12.13.26+bulletin.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-65-eve6ac2ad-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Grief Support Group
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+LOCATION:Catholic Cemeteries Association
+DESCRIPTION:Free\; virtual option at 5 PM\; next Dec 20.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Anthony of Padua\, Fairport
+  Harbor family bulletin\, Dec 13\, 2026\, page 6. https://irp.cdn-websit
+ e.com/84cb86df/files/uploaded/12.13.26+bulletin.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
 END:VCALENDAR

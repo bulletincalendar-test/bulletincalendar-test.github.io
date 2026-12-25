@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Hilary (Bulletin to Calendar)
+X-WR-CALNAME:St. Hilary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,298 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-104-you1e5f13-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Teen Choir Practice at St. Hilary
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T171500
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Teen choir practice in church.\nSource: St. Hilary family bul
+ letin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bul
+ letins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve144834-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:K of C Free Throw Contest at St. Hilary
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T120000
+LOCATION:Horning Hall\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Ages 9-14\; parent must stay during contest.\nSource: St. Hil
+ ary family bulletin\, Dec 27\, 2026\, page 5. https://container.parishes
+ online.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve475a4d-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Basketball at St. Hilary
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Horning Hall\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Men's basketball in Horning Hall.\nSource: St. Hilary family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve98d9d8-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Caring and Sharing Session
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+LOCATION:St. Hilary Family of Parishes
+DESCRIPTION:Separation/divorce support\, free\; Marlene 330-607-6284.\nSo
+ urce: St. Hilary family bulletin\, Dec 27\, 2026\, page 5. https://conta
+ iner.parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-deaa68c9e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kids Care Club Proof Deadline at St. Hilary
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Welcome Desk Basket\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Submit December task proof to welcome desk basket.\nNo time p
+ rinted.\nSource: St. Hilary family bulletin\, Dec 27\, 2026\, page 4. ht
+ tps://container.parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-lit1aaf13-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Hilary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:New Year's Eve Mass\; St. Sylvester I feast.\nSource: St. Hil
+ ary family bulletin\, Dec 27\, 2026\, page 2. https://container.parishes
+ online.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-lit9f0cf8-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Holy Mother of God Mass at St. Hilary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Holy Day of Obligation\; New Year's Day.\nSource: St. Hilary 
+ family bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonli
+ ne.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-lite64841-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Holy Mother of God Mass at St. Hilary
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Holy Day of Obligation\; New Year's Day.\nSource: St. Hilary 
+ family bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonli
+ ne.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve80e5a3-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:K of C Free Throw Contest at St. Hilary
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T150000
+LOCATION:Horning Hall\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Ages 9-14\; parent must stay during contest.\nSource: St. Hil
+ ary family bulletin\, Dec 27\, 2026\, page 6. https://container.parishes
+ online.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-deac325ae-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:January 24 Bulletin Deadline at St. Hilary
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Ministry submissions due for January 24 bulletin.\nNo time pr
+ inted.\nSource: St. Hilary family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://container.parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-youddb821-20270117@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Night: God's Beauty in Creation at St. Hilary
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T203000
+LOCATION:Lower Level\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Hallowed Moments youth night.\nSource: St. Hilary family bull
+ etin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bull
+ etins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-youfc440d-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Night: Make Room for the Miraculous at St. Hilary
+DTSTART;TZID=America/New_York:20270124T183000
+DTEND;TZID=America/New_York:20270124T203000
+LOCATION:Lower Level\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Hallowed Moments youth night.\nSource: St. Hilary family bull
+ etin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bull
+ etins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-felf7b5db-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Member Meal at St. Hilary
+DTSTART;TZID=America/New_York:20270124T120000
+DTEND;TZID=America/New_York:20270124T133000
+LOCATION:Gathering Area\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Sign up by email to Christina Cheyney.\nSource: St. Hilary fa
+ mily bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline
+ .com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-you023101-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Night: What Makes a Moment Hallowed? at St. Hilary
+DTSTART;TZID=America/New_York:20270131T183000
+DTEND;TZID=America/New_York:20270131T203000
+LOCATION:Lower Level\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Hallowed Moments youth night.\nSource: St. Hilary family bull
+ etin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bull
+ etins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve8e545b-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Hilary School Open House at St. Hilary
+DTSTART;TZID=America/New_York:20270131T120000
+DTEND;TZID=America/New_York:20270131T140000
+LOCATION:St. Hilary School\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Tours and classroom visits\; all welcome.\nSource: St. Hilary
+  family bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonl
+ ine.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve231c1d-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:ITE Project Holy Habits Half-Day Retreat
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T220000
+LOCATION:St. Hilary Family of Parishes
+DESCRIPTION:Free half-day retreat\; registration ends Jan 13.\nSource: St
+ . Hilary family bulletin\, Dec 27\, 2026\, page 5. https://container.par
+ ishesonline.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-feld0a921-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Caregivers Support Group at St. Hilary
+DTSTART;TZID=America/New_York:20270128T093000
+DTEND;TZID=America/New_York:20270128T110000
+LOCATION:Spiritual Center Lower Level Conference Room\, St. Hilary\, St. 
+ Hilary\, Fairlawn\, OH
+DESCRIPTION:Bulletin says 4th Wednesday\; contact Mickey Rhoades.\nSource
+ : St. Hilary family bulletin\, Dec 27\, 2026\, page 4. https://container
+ .parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-dea41e5a1-20270201@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Kindergarten and Grades 1-8 Registration Deadline at St. Hilary
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+LOCATION:St. Hilary School\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Register by Feb 1 for screening and shadow visit.\nNo time pr
+ inted.\nSource: St. Hilary family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://container.parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-you1d7106-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Game Night & Scripture at St. Hilary
+DTSTART;TZID=America/New_York:20270207T183000
+DTEND;TZID=America/New_York:20270207T203000
+LOCATION:Lower Level\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Hallowed Moments youth night.\nSource: St. Hilary family bull
+ etin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bull
+ etins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-youaa4137-20270221@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Youth Night: Christ Is Among Us at St. Hilary
+DTSTART;TZID=America/New_York:20270221T183000
+DTEND;TZID=America/New_York:20270221T203000
+LOCATION:Lower Level\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Hallowed Moments youth night.\nSource: St. Hilary family bull
+ etin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bull
+ etins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-ado3ccb80-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Hilary
+DTSTART;TZID=America/New_York:20261230T073000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Wednesdays 7:30 AM to 7:00 PM.\nSource: St. Hilary family bul
+ letin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bul
+ letins/14/0599/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-fel726a3c-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Card Party Wednesday at St. Hilary
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T153000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Vincent (1)\, St. Katharine (2)\, St. Hilary\, St. Hilary\, 
+ Fairlawn\, OH
+DESCRIPTION:Euchre and Pinochle\; coffee and snacks\; new players welcome
+ .\nSource: St. Hilary family bulletin\, Dec 27\, 2026\, page 4. https://
+ container.parishesonline.com/bulletins/14/0599/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-con952f49-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Hilary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:Or by appointment.\nSource: St. Hilary family bulletin\, Dec 
+ 27\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/05
+ 99/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-104-eve054bae-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Healing Rosary at St. Hilary
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+EXDATE;VALUE=DATE:20270101
+LOCATION:St. Hilary\, St. Hilary\, Fairlawn\, OH
+DESCRIPTION:No Jan 1 rosary\; resumes Jan 8.\nNo time printed.\nSource: S
+ t. Hilary family bulletin\, Dec 27\, 2026\, page 5. https://container.pa
+ rishesonline.com/bulletins/14/0599/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

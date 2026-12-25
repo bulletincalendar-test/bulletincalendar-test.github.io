@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,116 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-39-eve1988ce-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stowe Mission Community Kitchen Lunch Volunteers
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:888 Parsons Avenue\, Stowe Mission
+DESCRIPTION:Arrive 9:30 a.m.\; serves about 300 meals.\nSource: St. Mary 
+ family bulletin\, Dec 13\, 2026\, page 4. https://files.tilmaplatform.co
+ m/system/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX
+ 1ZpbGxhZ2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-ado479283-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration and Confession at St. Mary
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T181500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:From Dec 1\; Mass at 6:30 pm follows.\nSource: St. Mary famil
+ y bulletin\, Dec 13\, 2026\, page 5. https://files.tilmaplatform.com/sys
+ tem/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1ZpbG
+ xhZ2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-con7858f3-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
+ 13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1ZpbGxhZ2VfMTJfMTMucGR
+ mIl1d/Mary%20German%20Village%2012-13.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-con103f12-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261227T081500
+DTEND;TZID=America/New_York:20261227T084500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
+ 13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1ZpbGxhZ2VfMTJfMTMucGR
+ mIl1d/Mary%20German%20Village%2012-13.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-confc676a-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261227T101500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
+ 13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1ZpbGxhZ2VfMTJfMTMucGR
+ mIl1d/Mary%20German%20Village%2012-13.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-con2eafbc-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confesión (en Español) at St. Mary
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T122000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:Spanish confession\; also by appointment.\nSource: St. Mary f
+ amily bulletin\, Dec 13\, 2026\, page 3. https://files.tilmaplatform.com
+ /system/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1
+ ZpbGxhZ2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-ado8d39c6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Exposition and Benediction at St. Mary
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
+DESCRIPTION:Follows 8:30 a.m. Mass.\nNo time printed.\nSource: St. Mary f
+ amily bulletin\, Dec 13\, 2026\, page 3. https://files.tilmaplatform.com
+ /system/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1
+ ZpbGxhZ2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-39-evebb51fe-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Stowe Mission Community Kitchen Lunch Volunteers
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T130000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270101T045959Z
+LOCATION:888 Parsons Avenue\, Stowe Mission
+DESCRIPTION:Arrive 9:30 a.m.\; serves about 300 meals.\nListed on this we
+ ekday in more than one week\, so shown weekly.\nSource: St. Mary family 
+ bulletin\, Dec 13\, 2026\, page 4. https://files.tilmaplatform.com/syste
+ m/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX1ZpbGxh
+ Z2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Spirit (Bulletin to Calendar)
+X-WR-CALNAME:Holy Spirit (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-8-evebc8b04-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Queen of Martyrs Bible Study at Queen of Martyrs
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -38,7 +38,7 @@ DESCRIPTION:Bible study.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-eve17c5d9-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Benedict Rosary at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T120000
@@ -50,7 +50,7 @@ DESCRIPTION:Call-in available.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-eve2ea3eb-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Augustine Rosary at St. Augustine
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T173000
@@ -62,7 +62,7 @@ DESCRIPTION:Rosary.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lite09357-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -74,7 +74,7 @@ DESCRIPTION:With Adoration.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit8b1d10-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Augustine
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -86,7 +86,7 @@ DESCRIPTION:With Adoration.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit6b8194-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -98,7 +98,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-litacf3c0-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Monday Mass at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270104T114000
 DTEND;TZID=America/New_York:20270104T124000
@@ -110,7 +110,7 @@ DESCRIPTION:With Adoration\; adoration starts 9:00 AM.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bulletin Deadline for January 10 Issue
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -122,7 +122,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bulletin Deadline for January 17 Issue
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -134,7 +134,7 @@ DESCRIPTION:Submissions to ethan@holyspiritdayton.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-eve151ee5-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mardi Gras Dance at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T210000
@@ -146,7 +146,7 @@ DESCRIPTION:Knights of Peter Claver\; $25 tickets\; 21+.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit5bb2af-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blessing of the Throats
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -158,7 +158,7 @@ DESCRIPTION:All regular weekend Masses\; St. Blaise feast.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-litd96027-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at Queen of Martyrs
 DTSTART;TZID=America/New_York:20270210T113000
 DTEND;TZID=America/New_York:20270210T123000
@@ -170,7 +170,7 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit5be408-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at St. Benedict the Moor
 DTSTART;TZID=America/New_York:20270210T183000
 DTEND;TZID=America/New_York:20270210T193000
@@ -182,7 +182,7 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-lit6b33cc-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at St. Augustine
 DTSTART;TZID=America/New_York:20270210T190000
 DTEND;TZID=America/New_York:20270210T200000
@@ -194,11 +194,11 @@ DESCRIPTION:Ash Wednesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-8-cona7fd42-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Benedict the Moor
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
 LOCATION:St. Benedict the Moor\, 519 Liscum Dr\, Dayton\, OH 45417
 DESCRIPTION:Before Saturday Mass\; also by appointment.\nNo time printed.
  \nSource: Holy Spirit family bulletin\, Dec 27\, 2026\, page 2. https://

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Francis Xavier\, Malvern (Bulletin to Calendar)
+X-WR-CALNAME:St. Francis Xavier\, Malvern (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,112 +24,101 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-12-litbc00f1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Malvern\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Gabriel Minerva and St. Francis Xavier Malvern famil
- y bulletin\, Dec 20\, 2026\, page 1. http://www.stgabriel-stfrancis.org/
- s/Bulletin-December-20-2026.pdf\nUnofficial. Check the bulletin before y
- ou go.
+UID:STB-12-con8ac357-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
+ ishes
+DESCRIPTION:No Confessions Saturday Dec 26.\nNo time printed.\nSource: St
+ . Gabriel Minerva and St. Francis Xavier Malvern family bulletin\, Dec 2
+ 7\, 2026\, page 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bulletin
+ -Christmas-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-lit0eec65-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Malvern\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Gabriel Minerva and St. Francis Xavier Malvern fami
- ly bulletin\, Dec 20\, 2026\, page 1. http://www.stgabriel-stfrancis.org
- /s/Bulletin-December-20-2026.pdf\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-12-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish Share Giving Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
- ishes
-DESCRIPTION:Last day to give to 2026 Parish Share.\nNo time printed.\nSou
- rce: St. Gabriel Minerva and St. Francis Xavier Malvern family bulletin\
- , Dec 20\, 2026\, page 1. http://www.stgabriel-stfrancis.org/s/Bulletin-
- December-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-12-deacfa5fb-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Ministry Schedule Exceptions Deadline
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
- ishes
-DESCRIPTION:Submit unavailable dates to church office.\nNo time printed.\
- nSource: St. Gabriel Minerva and St. Francis Xavier Malvern family bulle
- tin\, Dec 20\, 2026\, page 1. http://www.stgabriel-stfrancis.org/s/Bulle
- tin-December-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-12-you911919-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish School of Religion Resumes
-DTSTART;TZID=America/New_York:20270103T090000
-DTEND;TZID=America/New_York:20270103T101500
-LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
- ishes
-DESCRIPTION:Regular Sunday PSR sessions resume.\nSource: St. Gabriel Mine
- rva and St. Francis Xavier Malvern family bulletin\, Dec 20\, 2026\, pag
- e 1. http://www.stgabriel-stfrancis.org/s/Bulletin-December-20-2026.pdf\
- nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Living and Deceased of Our Parishes.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Gabriel Minerva and St. Francis Xav
+ ier Malvern family bulletin\, Dec 27\, 2026\, page 2. http://www.stgabri
+ el-stfrancis.org/s/Holiday-Bulletin-Christmas-2026.pdf\nUnofficial. Chec
+ k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-feld990a2-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish Epiphany Pot Luck
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Christmas–Epiphany Party (Pot Luck)
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
-LOCATION:Good Shepherd Hall
-DESCRIPTION:Pot luck for both parishes\; all invited.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Gabriel Minerva and St. Franci
- s Xavier Malvern family bulletin\, Dec 20\, 2026\, page 1. http://www.st
- gabriel-stfrancis.org/s/Bulletin-December-20-2026.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-12-conaabe7c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Francis Xavier
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Malvern\, OH
-DESCRIPTION:30 minutes before 5pm Mass when time allows.\nNo time printed
- .\nSource: St. Gabriel Minerva and St. Francis Xavier Malvern family bul
- letin\, Dec 20\, 2026\, page 2. http://www.stgabriel-stfrancis.org/s/Bul
- letin-December-20-2026.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-12-evedd789d-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:OCIA Meeting
-DTSTART;TZID=America/New_York:20270105T190000
-DTEND;TZID=America/New_York:20270105T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261222T190000
-EXDATE;TZID=America/New_York:20261229T190000
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
-DESCRIPTION:No sessions December 22 and 29.\nEnd time not printed\, so it
+DESCRIPTION:Pot luck\; bring side dish or dessert\; sign-up sheets in gat
+ hering space.\nEnd time not printed\, so it is set to 1 hour.\nSource: S
+ t. Gabriel Minerva and St. Francis Xavier Malvern family bulletin\, Dec 
+ 27\, 2026\, page 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bulleti
+ n-Christmas-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-12-fel625f36-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Francis CWC Meeting at St. Francis Xavier
+DTSTART;TZID=America/New_York:20270106T140000
+DTEND;TZID=America/New_York:20270106T150000
+LOCATION:Church Narthex\, St. Francis Xavier\, St. Francis Xavier\, Malve
+ rn\, OH
+DESCRIPTION:Rosary 2:00pm\, meeting 2:30pm.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: St. Gabriel Minerva and St. Francis Xavier M
- alvern family bulletin\, Dec 20\, 2026\, page 1. http://www.stgabriel-st
- francis.org/s/Bulletin-December-20-2026.pdf\nUnofficial. Check the bulle
- tin before you go.
+ alvern family bulletin\, Dec 27\, 2026\, page 2. http://www.stgabriel-st
+ francis.org/s/Holiday-Bulletin-Christmas-2026.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-12-felf19e52-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Senior Center Dinner
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T180000
+LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
+ ishes
+DESCRIPTION:Meat loaf dinner\; reservations Norma (330) 771-2152 by 7pm d
+ ay before.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
+ Gabriel Minerva and St. Francis Xavier Malvern family bulletin\, Dec 27\
+ , 2026\, page 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bulletin-C
+ hristmas-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-12-youed97f0-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR Classes
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T101500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261220T090000
+EXDATE;TZID=America/New_York:20261227T090000
+LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
+ ishes
+DESCRIPTION:No classes Dec 20 and 27\; resume Jan 3.\nSource: St. Gabriel
+  Minerva and St. Francis Xavier Malvern family bulletin\, Dec 27\, 2026\
+ , page 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bulletin-Christma
+ s-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:STB-12-eve22ee0b-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Order of Christian Initiation of Adults (OCIA)
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
+ ishes
+DESCRIPTION:Resumes Jan 5 after Christmas break.\nNo time printed.\nSourc
+ e: St. Gabriel Minerva and St. Francis Xavier Malvern family bulletin\, 
+ Dec 27\, 2026\, page 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bul
+ letin-Christmas-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

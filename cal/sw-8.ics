@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Ignatius Loyola (Bulletin to Calendar)
+X-WR-CALNAME:St. Ignatius Loyola (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-8-lit9f60b3-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Innocents Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -40,7 +40,7 @@ DESCRIPTION:Feast of the Holy Innocents\; Fr. Dorn.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit732f14-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T080000
@@ -55,7 +55,7 @@ DESCRIPTION:Fr. Dorn.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit3929e7-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T091500
 DTEND;TZID=America/New_York:20261231T101500
@@ -70,7 +70,7 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit947346-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -85,7 +85,7 @@ DESCRIPTION:Fr. Bolte.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-deaba815b-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Double Your Impact Matching Ends at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -99,7 +99,7 @@ DESCRIPTION:Donor matches gifts up to $15\,000.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-litd198e4-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -114,7 +114,7 @@ DESCRIPTION:Fr. Dorn.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit148dac-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -129,7 +129,7 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit29071f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -144,7 +144,7 @@ DESCRIPTION:Fr. Umberg.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit861329-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Saturday Devotion at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -159,7 +159,7 @@ DESCRIPTION:Prayed before Holy Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-eve863542-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Blessing Bags Pickup at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -173,7 +173,7 @@ DESCRIPTION:Pick up after Mass.\nNo time printed.\nSource: St. Ignatius L
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-eve2161f3-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Blessing Bags Pickup at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -187,7 +187,7 @@ DESCRIPTION:Pick up after Mass.\nNo time printed.\nSource: St. Ignatius L
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-litdd527d-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass with Healing Service at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T203000
@@ -202,7 +202,7 @@ DESCRIPTION:Praise at 7:15\; Eucharistic Exposition\; prayer ministry.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -216,7 +216,7 @@ DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-fel3c2502-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Donut Sunday at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -231,7 +231,7 @@ DESCRIPTION:After 8:30\, 10:15\, 12:00 Masses\; La Salle Knights.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-dea2334fc-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Retreat Registration Deadline at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -245,7 +245,7 @@ DESCRIPTION:Register by January 17\; $190 fee.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-eve75f075-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Women's Retreat at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -260,7 +260,7 @@ DESCRIPTION:Fr. Bob Farrell\; ends Jan 31 around noon.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-felf44489-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Volunteer Appreciation Party at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -275,7 +275,7 @@ DESCRIPTION:After 4:30 p.m. Mass\; sign up online.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-eve5118c8-20270211@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:REBOOT with Chris Stefanick at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
@@ -289,7 +289,7 @@ DESCRIPTION:Tickets available now\; time not printed.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-evee3fcd6-20270220@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Welcome/Christ Renews Weekend at St. Ignatius of Loyola
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -302,12 +302,12 @@ DESCRIPTION:Printed "February 2021\, 2027"\; verify date.\nNo time printe
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-8-conf4829c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:SW-8-conf4829c-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T185000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T185000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261231T170000
 LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
  OH 45247
@@ -318,12 +318,12 @@ DESCRIPTION:Not held Dec 31.\nSource: St. Ignatius Loyola family bulletin
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-8-ado4da198-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:SW-8-ado4da198-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Ignatius of Loyola
-DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261231T100000
 LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
  OH 45247
@@ -335,11 +335,11 @@ DESCRIPTION:Not held Dec 31.\nSource: St. Ignatius Loyola family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-adod14790-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
  OH 45247
 DESCRIPTION:Saturday adoration.\nSource: St. Ignatius Loyola family bulle
@@ -350,11 +350,11 @@ DESCRIPTION:Saturday adoration.\nSource: St. Ignatius Loyola family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-8-cona5a9ae-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Ignatius of Loyola
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Ignatius of Loyola\, 5222 N Bend Rd\, Cincinnati\, 
  OH 45247
 DESCRIPTION:Saturday afternoon confession.\nSource: St. Ignatius Loyola f

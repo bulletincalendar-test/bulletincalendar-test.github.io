@@ -4,7 +4,7 @@ PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Holy Trinity (Avon)\, St. Mary of the Immaculate Conception\
- , Avon (Bulletin to Calendar)
+ , Avon (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE

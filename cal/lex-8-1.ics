@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Lawrence Mission\, Greenup (Bulletin to Calendar)
+X-WR-CALNAME:St. Lawrence Mission\, Greenup (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,15 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-8-lit998ab9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Lawrence Mission
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
+UID:LEX-8-litd26faa-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Lawrence Mission
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Lawrence Mission\, St. Lawrence Mission\, Greenup\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Family\, Ashland family bulletin\, Dec 13\, 2026\, page 6. https://hfchu
- rchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_bulletin_12-13-2
- 6.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Holy Family\, Ashland family bulletin\, Dec 27\, 2026\, page 
+ 3. https://hfchurchashland.weebly.com/uploads/5/3/5/3/5353064/hf_church_
+ bulletin_12-27-26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Thomas (Bulletin to Calendar)
+X-WR-CALNAME:St. Thomas (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,141 +24,165 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-46-lit3d66ff-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Children's Choir provides music.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\
- , page 2. https://bulletins.discovermass.com/download.php?bulletin=LouMW
- uhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIlud
- B%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-lit1c6fd1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Liturgical Ensemble provides music.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 20
- 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=Lo
- uMWuhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBI
- ludB%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-litf728c8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Adult Choir provides music.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, pag
- e 2. https://bulletins.discovermass.com/download.php?bulletin=LouMWuhnlo
- wNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIludB%2BW
- O5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-lit6abb88-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Cantor provides music.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page 2. 
- https://bulletins.discovermass.com/download.php?bulletin=LouMWuhnlowNjxt
- WgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIludB%2BWO5goY
- BzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-46-con00a503-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions at St. Thomas
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T193000
-LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Feast of the Holy Family weekend.\nEnd time not printed\, so 
- it is set to 30 minutes.\nSource: St. Thomas family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- LouMWuhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQ
- BIludB%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-46-lit621a75-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Vigil Mass at St. Thomas
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 202
- 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=Lou
- MWuhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIl
- udB%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bulleti
- n before you go.
+DESCRIPTION:No 8:15 AM Mass Dec 31.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7ic
+ Jo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N
+ 0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you 
+ go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-lit53da6d-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:New Year's Day holy day Mass.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, p
- age 2. https://bulletins.discovermass.com/download.php?bulletin=LouMWuhn
- lowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIludB%2
- BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bulletin bef
- ore you go.
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 2. https://
+ bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qu
+ rI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBveta
+ yA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-eveb648fe-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Info Session at St. Thomas
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Undercroft\, St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:After 8:30 AM and 10:30 AM Masses.\nNo time printed.\nSource:
-  St. Thomas family bulletin\, Dec 20\, 2026\, page 12. https://bulletins
- .discovermass.com/download.php?bulletin=LouMWuhnlowNjxtWgR7crs9W6EIaLstX
- lqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2BmoQBIludB%2BWO5goYBzCett9YFtL1Mv7ea
- NxQCsFo4s%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 8:30 and 10:30 AM Masses.\nNo time printed.\nSource: St
+ . Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bulletins.di
+ scovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt8wdqEV6
+ 5AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pmd1C9Cng
+ 8jlI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-46-lit98ea8c-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass & Confessions at St. Thomas
-DTSTART;TZID=America/New_York:20270105T183000
-DTEND;TZID=America/New_York:20270105T193000
+UID:COV-46-deae81df0-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Priority Registration Opens for Current School Families at St. Th
+ omas
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:Weekday evening Mass with confessions.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 20\,
-  2026\, page 10. https://bulletins.discovermass.com/download.php?bulleti
- n=LouMWuhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0GjkDfr1Yyk%2BZDaunwue%2Bm
- oQBIludB%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Forms go home\; runs Jan 5 to Jan 22.\nNo time printed.\nSour
+ ce: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bullet
+ ins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt8
+ wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pmd
+ 1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-lit433df9-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:8:15 AM Communion Service at St. Thomas
+DTSTART;TZID=America/New_York:20270105T081500
+DTEND;TZID=America/New_York:20270105T091500
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Pastor out of town Jan 1 to 10.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\,
+  page 11. https://bulletins.discovermass.com/download.php?bulletin=eB14K
+ LiN6pP7icJo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUb
+ OybQrZT5N0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-lit5870c2-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:6:15 AM Communion Service at St. Thomas
+DTSTART;TZID=America/New_York:20270106T061500
+DTEND;TZID=America/New_York:20270106T071500
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Deacon Charlie leads communion service.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Thomas family bulletin\, Dec 27\
+ , 2026\, page 11. https://bulletins.discovermass.com/download.php?bullet
+ in=eB14KLiN6pP7icJo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKY
+ it0rqDUbOybQrZT5N0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-litaead3d-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany of the Lord Mass at St. Thomas
+DTSTART;TZID=America/New_York:20270106T081500
+DTEND;TZID=America/New_York:20270106T091500
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 11. https:/
+ /bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8q
+ urI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvet
+ ayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-eved0fc4a-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Pre-Launch Meeting at St. Thomas
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 LOCATION:Providence Center\, St. Thomas\, St. Thomas\, Fort Thomas\, OH
-DESCRIPTION:After 10:30 AM Mass.\nNo time printed.\nSource: St. Thomas fa
- mily bulletin\, Dec 20\, 2026\, page 12. https://bulletins.discovermass.
- com/download.php?bulletin=LouMWuhnlowNjxtWgR7crs9W6EIaLstXlqrANSTURZlL0G
- jkDfr1Yyk%2BZDaunwue%2BmoQBIludB%2BWO5goYBzCett9YFtL1Mv7eaNxQCsFo4s%3D\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:After 10:30 AM Mass\; program runs Jan 11 to Easter.\nNo time
+  printed.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12.
+  https://bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7ic
+ Jo%2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N
+ 0RsTBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-dea08cd2b-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Priority Registration Ends at St. Thomas
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Forms and fees must both be turned in.\nNo time printed.\nSou
+ rce: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https://bulle
+ tins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8qurI4nt
+ 8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvetayA0pm
+ d1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-dea134af8-20270205@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parishioner Registration Ends at St. Thomas
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Non-school parishioners register Jan 23 to Feb 5.\nNo time pr
+ inted.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%
+ 2Fl8qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0Rs
+ TBvetayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-eve78fea2-20270207@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Open House at St. Thomas
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:For prospective families\; open registration.\nNo time printe
+ d.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 12. https:
+ //bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8
+ qurI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBve
+ tayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-46-cona625ae-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation (Confession) at St. Thomas
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
+DESCRIPTION:Tuesday evening\, following the 6:30 PM Mass.\nNo time printe
+ d.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 2. https:/
+ /bulletins.discovermass.com/download.php?bulletin=eB14KLiN6pP7icJo%2Fl8q
+ urI4nt8wdqEV65AowxhSuuU4S4yRh7eJB6%2FjQS6IPWyKYit0rqDUbOybQrZT5N0RsTBvet
+ ayA0pmd1C9Cng8jlI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

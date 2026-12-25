@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Martin of Tours Mission\, LaCrosse (Bulletin to Calendar
- )
+X-WR-CALNAME:St. Martin of Tours Mission\, LaCrosse (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-28-lit08625c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Martin of Tours Mission
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Martin of Tours Mission\, St. Martin of Tours Mission\, LaCr
- osse\, OH
-DESCRIPTION:For All Who Serve In Our Parish.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 202
- 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=nVN
- x4yfRtLy2sOpPLOViwodh%2B2x9auNmOrkRCKTBpAgHdYeoE8Ka01TqAXm4cVK%2BgFPDcuS
- o%2FvVwPRNMWgoeANvOWW%2FayyOtLrX%2FNM5D6QI%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-28-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Service Appeal Payment Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -54,11 +38,11 @@ DESCRIPTION:Payments must be sent in before this date.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-felde9663-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee & Donuts at St. Martin of Tours Mission
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323
 LOCATION:St. Martin of Tours Mission\, St. Martin of Tours Mission\, LaCr
  osse\, OH
 DESCRIPTION:Hosted by Parishioners of St. Martin.\nNo time printed.\nSour
@@ -69,11 +53,11 @@ DESCRIPTION:Hosted by Parishioners of St. Martin.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-eve4580cf-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bowls of Plenty
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270323
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
  d Heart family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.disc
@@ -83,11 +67,11 @@ DESCRIPTION:No meal January or February.\nNo time printed.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-28-dea1537c7-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bulletin Submission Deadline
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Sacred Heart Family of Parishes
 DESCRIPTION:Bulletin information due Monday noon.\nSource: Sacred Heart f
  amily bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.

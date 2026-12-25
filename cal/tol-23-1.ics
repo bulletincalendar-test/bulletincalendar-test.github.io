@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Boniface\, Oak Harbor (Bulletin to Calendar)
+X-WR-CALNAME:St. Boniface\, Oak Harbor (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-23-lit53b342-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Holy Day Mass at St. Boniface
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-fel715af2-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee and Donuts at St. Boniface
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -53,7 +53,7 @@ DESCRIPTION:Sunday fellowship after Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-ado15c42c-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Monthly All-Day Adoration at St. Boniface
 DTSTART;TZID=America/New_York:20270108T093000
 DTEND;TZID=America/New_York:20270108T190000
@@ -66,7 +66,7 @@ DESCRIPTION:First Friday all-day adoration.\nSource: Our Lady of Lourdes
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-dea7f9962-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:RSVP Deadline: Nourish Body and Soul at St. Boniface
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -80,7 +80,7 @@ DESCRIPTION:Text Sarah at 419-707-1781.\nNo time printed.\nSource: Our La
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-eveab5a83-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Nourish Body and Soul Family Adoration at St. Boniface
 DTSTART;TZID=America/New_York:20270108T150000
 DTEND;TZID=America/New_York:20270108T160000
@@ -95,11 +95,11 @@ DESCRIPTION:Families adore\, then assemble take-home pizzas.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-con49adf8-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Boniface
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
  ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
@@ -109,11 +109,11 @@ DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-con27d68e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Boniface
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T085000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
  ace family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discover
@@ -123,11 +123,11 @@ DESCRIPTION:Weekly confession.\nSource: Our Lady of Lourdes and St. Bonif
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-ado8517bd-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Boniface
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Weekly adoration.\nSource: Our Lady of Lourdes and St. Bonifa
  ce family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverm
@@ -137,11 +137,11 @@ DESCRIPTION:Weekly adoration.\nSource: Our Lady of Lourdes and St. Bonifa
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-evecd7e7d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Vocations at St. Boniface
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
@@ -152,11 +152,11 @@ DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-eve682a01-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary for Vocations at St. Boniface
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Our Lady of Lourdes and St. Boniface family bul
@@ -167,11 +167,11 @@ DESCRIPTION:Rosary prayed for vocations.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-23-fel941222-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Fellowship at St. Boniface
 DTSTART;TZID=America/New_York:20261225T063000
 DTEND;TZID=America/New_York:20261225T073000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. Boniface\, St. Boniface\, Oak Harbor\, OH
 DESCRIPTION:Prayer and reflection for men.\nSource: Our Lady of Lourdes a
  nd St. Boniface family bulletin\, Dec 27\, 2026\, page 4. https://bullet

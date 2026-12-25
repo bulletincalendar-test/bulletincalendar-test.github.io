@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Vincent de Paul\, Wheeling (Bulletin to Calendar)
+X-WR-CALNAME:St. Vincent de Paul\, Wheeling (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,34 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-78-lit935505-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
-DESCRIPTION:Christmas pageant during this Mass.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Vincent de Paul family bulletin\, De
- c 20\, 2026\, page 5. https://saintvincentparish.org/download/svdp-bulle
- tin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6b29ac08c1
- 6c61797893128\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-78-litf67cfb-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
- incent de Paul family bulletin\, Dec 20\, 2026\, page 5. https://saintvi
- ncentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-adve
- nt/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-78-lit1a3619-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
+DESCRIPTION:Intention: † Robert Strong.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Vincent de Paul family bulletin\, Dec 20\, 2
+ 026\, page 3. https://saintvincentparish.org/download/svdp-bulletin-2026
+ -12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6b2d8ba1c009c17981
+ 46977\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-lit07e725-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -59,25 +46,12 @@ LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
  incent de Paul family bulletin\, Dec 20\, 2026\, page 5. https://saintvi
  ncentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-adve
- nt/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the 
+ nt/?wpdmdl=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-78-eve08cede-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Small Group (Drnach)
-DTSTART;TZID=America/New_York:20261227T101000
-DTEND;TZID=America/New_York:20261227T112000
-LOCATION:St. Vincent de Paul Family of Parishes
-DESCRIPTION:Cradle Catholicism with Fr John Ricardo.\nSource: St. Vincent
-  de Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentp
- arish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wp
- dmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-78-litcba02d-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -85,12 +59,12 @@ LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
  incent de Paul family bulletin\, Dec 20\, 2026\, page 5. https://saintvi
  ncentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-adve
- nt/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the 
+ nt/?wpdmdl=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-78-lit3b2d38-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -98,25 +72,12 @@ LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
  incent de Paul family bulletin\, Dec 20\, 2026\, page 5. https://saintvi
  ncentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-adve
- nt/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the 
+ nt/?wpdmdl=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the 
  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-78-eveb1b7e4-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Wednesday Night Bingo
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:St. Vincent de Paul Family of Parishes
-DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
-  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
- sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
- l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-78-fel4ff159-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Altar Society Christmas Party
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T130000
@@ -125,11 +86,37 @@ DESCRIPTION:Covered dish\; call Mary K Bell to attend.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Vincent de Paul family bullet
  in\, Dec 20\, 2026\, page 5. https://saintvincentparish.org/download/svd
  p-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6b2
- 9ac08c16c61797893128\nUnofficial. Check the bulletin before you go.
+ d8ba1c009c1798146977\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eve08cede-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Small Group (Drnach)
+DTSTART;TZID=America/New_York:20261227T101000
+DTEND;TZID=America/New_York:20261227T112000
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Cradle Catholicism with Fr John Ricardo.\nSource: St. Vincent
+  de Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentp
+ arish.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wp
+ dmdl=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-eveb1b7e4-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Wednesday Night Bingo
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Vincent de Paul Family of Parishes
+DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
+  Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
+ sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
+ l=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the bulletin 
+ before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-78-eve9a98d0-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Wednesday Night Bingo
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -137,12 +124,12 @@ LOCATION:St. Vincent de Paul Family of Parishes
 DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
   Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
  sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
- l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ l=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the bulletin 
  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-78-evefbeb02-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Wednesday Night Bingo
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -150,12 +137,12 @@ LOCATION:St. Vincent de Paul Family of Parishes
 DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
   Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
  sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
- l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ l=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the bulletin 
  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-78-evef8624b-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Wednesday Night Bingo
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -163,48 +150,48 @@ LOCATION:St. Vincent de Paul Family of Parishes
 DESCRIPTION:Weather permitting.\nNo time printed.\nSource: St. Vincent de
   Paul family bulletin\, Dec 20\, 2026\, page 6. https://saintvincentpari
  sh.org/download/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmd
- l=14768&refresh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin 
+ l=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. Check the bulletin 
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-78-ado3e287c-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261229T100000
-DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
-DESCRIPTION:Adoration\; Mass follows.\nSource: St. Vincent de Paul family
-  bulletin\, Dec 20\, 2026\, page 4. https://saintvincentparish.org/downl
- oad/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refr
- esh=6b29ac08c16c61797893128\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-78-con86bf85-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Vincent de Paul family bull
  etin\, Dec 20\, 2026\, page 1. https://saintvincentparish.org/download/s
  vdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refresh=6
- b29ac08c16c61797893128\nUnofficial. Check the bulletin before you go.
+ b2d8ba1c009c1798146977\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-78-con3beae9-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Vincent de Paul
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270322
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
 DESCRIPTION:After morning Mass on first Saturday.\nNo time printed.\nSour
  ce: St. Vincent de Paul family bulletin\, Dec 20\, 2026\, page 1. https:
  //saintvincentparish.org/download/svdp-bulletin-2026-12-20-the-4th-sunda
- y-of-advent/?wpdmdl=14768&refresh=6b29ac08c16c61797893128\nUnofficial. C
+ y-of-advent/?wpdmdl=14768&refresh=6b2d8ba1c009c1798146977\nUnofficial. C
  heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-78-ado3e287c-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Vincent de Paul
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T173000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Wheeling\, OH
+DESCRIPTION:Adoration\; Mass follows.\nSource: St. Vincent de Paul family
+  bulletin\, Dec 20\, 2026\, page 4. https://saintvincentparish.org/downl
+ oad/svdp-bulletin-2026-12-20-the-4th-sunday-of-advent/?wpdmdl=14768&refr
+ esh=6b2d8ba1c009c1798146977\nUnofficial. Check the bulletin before you g
+ o.
 END:VEVENT
 END:VCALENDAR

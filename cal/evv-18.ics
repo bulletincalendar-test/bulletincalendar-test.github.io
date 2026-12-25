@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Blessed Sacrament (Bulletin to Calendar)
+X-WR-CALNAME:Blessed Sacrament (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-18-lit905844-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Nativity of the Lord\, Vigil) at Blessed Sacr
- ament
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
-DESCRIPTION:Central time.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Blessed Sacrament family bulletin\, Dec 13\, 2026\, page 2. ht
- tps://bulletins.discovermass.com/download.php?bulletin=8vyx%2BgYLxmMP12w
- 6h0VQJXSt5HTL%2BjeleJDNVmjeaKTy1679u7mDrXB9UQe6EkvoRn145cAJ8PoseaqqjakE8
- PcavBwGfIyeEwBd8LlpOdw%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:EVV-18-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Nativity of the Lord\, Vigil)
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Blessed Sacrament Family of Parishes
-DESCRIPTION:Sts. Peter & Paul\; Eastern time.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: Blessed Sacrament family bulletin\, Dec 13
- \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
- in=8vyx%2BgYLxmMP12w6h0VQJXSt5HTL%2BjeleJDNVmjeaKTy1679u7mDrXB9UQe6EkvoR
- n145cAJ8PoseaqqjakE8PcavBwGfIyeEwBd8LlpOdw%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-18-lit5e21dc-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (Nativity of the Lord)
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -67,7 +39,7 @@ DESCRIPTION:Sts. Peter & Paul\; Eastern time\; Holy Day of Obligation.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-litfb7a69-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass (Solemnity of Mary\, Vigil) at Blessed Sacram
  ent
 DTSTART;TZID=America/New_York:20261231T163000
@@ -81,7 +53,7 @@ DESCRIPTION:Central time.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-lit6b880d-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -95,11 +67,11 @@ DESCRIPTION:Sts. Peter & Paul\; Eastern time\; Holy Day of Obligation.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-confc8215-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Individual Confessions at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Oakland City\, OH
 DESCRIPTION:30 min before Sunday Mass.\nSource: Blessed Sacrament family 
  bulletin\, Dec 13\, 2026\, page 2. https://bulletins.discovermass.com/do
@@ -109,11 +81,11 @@ DESCRIPTION:30 min before Sunday Mass.\nSource: Blessed Sacrament family
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Individual Confessions
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Blessed Sacrament Family of Parishes
 DESCRIPTION:Sts. Peter & Paul\; 30 min before Saturday Mass.\nSource: Ble
  ssed Sacrament family bulletin\, Dec 13\, 2026\, page 3. https://bulleti
@@ -123,11 +95,11 @@ DESCRIPTION:Sts. Peter & Paul\; 30 min before Saturday Mass.\nSource: Ble
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-18-con03f4ac-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Individual Confessions
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Blessed Sacrament Family of Parishes
 DESCRIPTION:Sts. Peter & Paul\; 30 min before Sunday Mass.\nSource: Bless
  ed Sacrament family bulletin\, Dec 13\, 2026\, page 3. https://bulletins

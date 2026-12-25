@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Patrick\, Arcola (Bulletin to Calendar)
+X-WR-CALNAME:St. Patrick\, Arcola (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,144 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-64-eve836d84-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Concert at St. Therese
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T210000
+LOCATION:St. Therese\, 2304 Lower Huntington Rd
+DESCRIPTION:Free\; David Ling violin\, Allen Goebbert organ.\nSource: St.
+  Patrick\, Arcola family bulletin\, Jan 3\, 2027\, page 3. https://stpat
+ rickarcola.org/wp-content/uploads/2026/12/bulletin01032027.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-youa47375-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Young Adult Bible Study (18-35) at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T200000
+LOCATION:Conference Room\, St. Patrick Church of Arcola\, St. Patrick Chu
+ rch of Arcola\, Arcola\, OH
+DESCRIPTION:Ages 18-35.\nSource: St. Patrick\, Arcola family bulletin\, J
+ an 3\, 2027\, page 3. https://stpatrickarcola.org/wp-content/uploads/202
+ 6/12/bulletin01032027.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-adof214bc-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration and Confessions at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Followed by 6:00pm Mass.\nSource: St. Patrick\, Arcola family
+  bulletin\, Jan 3\, 2027\, page 2. https://stpatrickarcola.org/wp-conten
+ t/uploads/2026/12/bulletin01032027.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-ado9b9de4-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Holy Hour at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T093000
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Holy Hour.\nSource: St. Patrick\, Arcola family bulletin\, Ja
+ n 3\, 2027\, page 2. https://stpatrickarcola.org/wp-content/uploads/2026
+ /12/bulletin01032027.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-adod97dad-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration and Confessions at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270107T083000
+DTEND;TZID=America/New_York:20270107T093000
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Adoration with confessions.\nSource: St. Patrick\, Arcola fam
+ ily bulletin\, Jan 3\, 2027\, page 2. https://stpatrickarcola.org/wp-con
+ tent/uploads/2026/12/bulletin01032027.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-adod0bfb3-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration and Confessions at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270109T153000
+DTEND;TZID=America/New_York:20270109T163000
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Adoration with confessions.\nSource: St. Patrick\, Arcola fam
+ ily bulletin\, Jan 3\, 2027\, page 2. https://stpatrickarcola.org/wp-con
+ tent/uploads/2026/12/bulletin01032027.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-fel361112-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sunday Breakfast Sandwiches at St. Patrick Church of Arcola
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Parish Hall\, St. Patrick Church of Arcola\, St. Patrick Church 
+ of Arcola\, Arcola\, OH
+DESCRIPTION:Sausage\, egg\, cheese\; free will offering.\nNo time printed
+ .\nSource: St. Patrick\, Arcola family bulletin\, Jan 3\, 2027\, page 3.
+  https://stpatrickarcola.org/wp-content/uploads/2026/12/bulletin01032027
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-eveb12c3a-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes Resume at St. Patrick Church of Arcol
+ a
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Classes resume Jan 10\, 2027.\nNo time printed.\nSource: St. 
+ Patrick\, Arcola family bulletin\, Jan 3\, 2027\, page 3. https://stpatr
+ ickarcola.org/wp-content/uploads/2026/12/bulletin01032027.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-eve768135-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pro-Life Meeting at St. Patrick Church of Arcola
+DTSTART;TZID=America/New_York:20270111T183000
+DTEND;TZID=America/New_York:20270111T193000
+LOCATION:St. Patrick Church of Arcola\, St. Patrick Church of Arcola\, Ar
+ cola\, OH
+DESCRIPTION:Held at St. Patrick's.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Patrick\, Arcola family bulletin\, Jan 3\, 2027\,
+  page 3. https://stpatrickarcola.org/wp-content/uploads/2026/12/bulletin
+ 01032027.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-evebc3e17-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith and Mental Health Integration
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:St. Therese\, Lower Huntington Rd
+DESCRIPTION:Karen Campbell\, Catholic Charities\; all welcome.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Patrick\, Arcola fami
+ ly bulletin\, Jan 3\, 2027\, page 3. https://stpatrickarcola.org/wp-cont
+ ent/uploads/2026/12/bulletin01032027.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-64-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rekindle the Fire Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Fort Wayne
+DESCRIPTION:One-day event\; tickets at rekindlethefire.net.\nNo time prin
+ ted.\nSource: St. Patrick\, Arcola family bulletin\, Jan 3\, 2027\, page
+  3. https://stpatrickarcola.org/wp-content/uploads/2026/12/bulletin01032
+ 027.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

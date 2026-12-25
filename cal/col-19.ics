@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement (Bul
- letin to Calendar)
+X-WR-CALNAME:St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement (Mas
+ s and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,114 +25,61 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-19-eve8a695a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Carols at St. Mary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Mary\, St. Mary\, Nashport (diocese says Mattingly Settlemen
- t)\, OH
-DESCRIPTION:Choir carols start 30 minutes before Mass.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\
- , Mattingly Settlement family bulletin\, Dec 20\, 2026\, page 3. https:/
- /files.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-lit2c315c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:St. Mary\, St. Mary\, Nashport (diocese says Mattingly Settlemen
- t)\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/19
- 998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-evefdd1fa-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Carols at St. Ann
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-LOCATION:St. Ann\, St. Ann\, Dresden\, OH
-DESCRIPTION:Choir carols start 30 minutes before Mass.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\
- , Mattingly Settlement family bulletin\, Dec 20\, 2026\, page 3. https:/
- /files.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-lit9289d5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Ann
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:St. Ann\, St. Ann\, Dresden\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/19
- 998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-lit2d0d3e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Ann
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Ann\, St. Ann\, Dresden\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement 
- family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/19
- 998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go
- .
+UID:COL-19-you9234ac-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:PSR
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T114500
+LOCATION:St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement Family o
+ f Parishes
+DESCRIPTION:No PSR on Dec. 27th.\nSource: St. Ann\, Dresden\, and St. Mar
+ y\, Mattingly Settlement family bulletin\, Dec 27\, 2026\, page 3. https
+ ://files.ecatholic.com/19998/bulletins/20261227.pdf\nUnofficial. Check t
+ he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-lit4807b4-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Mass at St. Mary
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Mary\, St. Mary\, Nashport (diocese says Mattingly Settlemen
  t)\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement
-  family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/1
- 9998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
- o.
+DESCRIPTION:New Year's Eve Mass for living and deceased parishioners.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Ann\, Dresden\
+ , and St. Mary\, Mattingly Settlement family bulletin\, Dec 27\, 2026\, 
+ page 2. https://files.ecatholic.com/19998/bulletins/20261227.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-lit372f19-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass at St. Ann
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Ann\, St. Ann\, Dresden\, OH
 DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement
-  family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/1
- 9998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you g
+  family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/1
+ 9998/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you g
  o.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-felb89860-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Epiphany Party
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Kempf Hall
-DESCRIPTION:After 9 am Mass\; bring covered brunch dish.\nNo time printed
- .\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement famil
- y bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/19998/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 9:00 am Mass\; bring covered brunch dish\; PSR saint ta
+ lks.\nNo time printed.\nSource: St. Ann\, Dresden\, and St. Mary\, Matti
+ ngly Settlement family bulletin\, Dec 27\, 2026\, page 3. https://files.
+ ecatholic.com/19998/bulletins/20261227.pdf\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-lit7b0a31-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Divine Mercy Devotions at St. Mary
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -140,143 +87,59 @@ LOCATION:St. Mary\, St. Mary\, Nashport (diocese says Mattingly Settlemen
  t)\, OH
 DESCRIPTION:Divine Mercy devotions.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlem
- ent family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.co
- m/19998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before yo
+ ent family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.co
+ m/19998/bulletins/20261227.pdf\nUnofficial. Check the bulletin before yo
  u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-adof061b5-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Ann
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
 LOCATION:St. Ann\, St. Ann\, Dresden\, OH
 DESCRIPTION:Eucharistic adoration.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settleme
- nt family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com
- /19998/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
+ nt family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com
+ /19998/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
   go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-evec5349c-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:K of C Meeting at St. Ann
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
 LOCATION:St. Ann\, St. Ann\, Dresden\, OH
 DESCRIPTION:Knights of Columbus meeting.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Se
- ttlement family bulletin\, Dec 20\, 2026\, page 3. https://files.ecathol
- ic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the bulletin befo
+ ttlement family bulletin\, Dec 27\, 2026\, page 3. https://files.ecathol
+ ic.com/19998/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
  re you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-eve48d30a-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:CWA Meeting
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
 LOCATION:Kempf Hall
 DESCRIPTION:CWA meeting.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement family 
- bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/19998/bul
- letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+ bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/19998/bul
+ letins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-19-eve66bc40-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:4Th Degree Knights of Columbus at St. Ann
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T190000
 LOCATION:St. Ann\, St. Ann\, Dresden\, OH
 DESCRIPTION:4th Degree Knights of Columbus meeting.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, M
- attingly Settlement family bulletin\, Dec 20\, 2026\, page 3. https://fi
- les.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the bu
+ attingly Settlement family bulletin\, Dec 27\, 2026\, page 3. https://fi
+ les.ecatholic.com/19998/bulletins/20261227.pdf\nUnofficial. Check the bu
  lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-you3f277d-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:PSR Sundays
-DTSTART;TZID=America/New_York:20270103T100000
-DTEND;TZID=America/New_York:20270103T114500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-EXDATE;TZID=America/New_York:20261227T100000
-LOCATION:St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement Family o
- f Parishes
-DESCRIPTION:No PSR on Dec 27.\nSource: St. Ann\, Dresden\, and St. Mary\,
-  Mattingly Settlement family bulletin\, Dec 20\, 2026\, page 3. https://
- files.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-you4f8070-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish School of Religion
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T114500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:Kempf Hall
-DESCRIPTION:September-May sessions.\nSource: St. Ann\, Dresden\, and St. 
- Mary\, Mattingly Settlement family bulletin\, Dec 20\, 2026\, page 1. ht
- tps://files.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-dea8a97b1-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Submissions Deadline
-DTSTART;TZID=America/New_York:20261227T180000
-DTEND;TZID=America/New_York:20261227T181500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement Family o
- f Parishes
-DESCRIPTION:Email woytko@frontier.com or text 740-260-3304.\nSource: St. 
- Ann\, Dresden\, and St. Mary\, Mattingly Settlement family bulletin\, De
- c 20\, 2026\, page 1. https://files.ecatholic.com/19998/bulletins/202612
- 20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-ado61f2a2-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at St. Mary
-DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
-LOCATION:St. Mary\, St. Mary\, Nashport (diocese says Mattingly Settlemen
- t)\, OH
-DESCRIPTION:First Friday of the month.\nSource: St. Ann\, Dresden\, and S
- t. Mary\, Mattingly Settlement family bulletin\, Dec 20\, 2026\, page 1.
-  https://files.ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-eve9a2305-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Knights of Columbus Meeting at St. Ann
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T200000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270323T045959Z
-LOCATION:St. Ann\, St. Ann\, Dresden\, OH
-DESCRIPTION:November-April meetings at St. Ann.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Matti
- ngly Settlement family bulletin\, Dec 20\, 2026\, page 1. https://files.
- ecatholic.com/19998/bulletins/20261220.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-19-fel478085-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Women's Association Meeting
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270126T045959Z
-LOCATION:Parish Hall
-DESCRIPTION:Last Monday of the month.\nListed on this weekday in more tha
- n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Ann\, Dresden\, and St. Mary\, Mattingly Settlement f
- amily bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/199
- 98/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

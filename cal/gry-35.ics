@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Thomas More (Bulletin to Calendar)
+X-WR-CALNAME:St. Thomas More (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,257 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-35-lit866d85-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil of Mary\, Mother of God Mass at St. Thomas More
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Lois Strain by Susan Strain & Family.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Thomas More family bulletin\, Dec 
+ 27\, 2026\, page 3. https://irp.cdn-website.com/7d79b069/files/uploaded/
+ 20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-lita47dcd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Thomas More
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Irene Renwald (Anniv.) by Family & Friends.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin\
+ , Dec 27\, 2026\, page 3. https://irp.cdn-website.com/7d79b069/files/upl
+ oaded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-lit602d74-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary\, Mother of God Mass at St. Thomas More
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Holy day\; For Our Parish Family Living & Deceased.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Thomas More family b
+ ulletin\, Dec 27\, 2026\, page 3. https://irp.cdn-website.com/7d79b069/f
+ iles/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-deadc951f-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Five Gifts One Body Registration Deadline at St. Thomas More
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Register by January 4\, 2027.\nNo time printed.\nSource: St. 
+ Thomas More family bulletin\, Dec 27\, 2026\, page 7. https://irp.cdn-we
+ bsite.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-evec8d663-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:More in Motion Class - Tabata at St. Thomas More
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Thomas More 
+ family bulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com/7
+ d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-fel7052d1-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Seniors New Year Gathering at St. Thomas More
+DTSTART;TZID=America/New_York:20270120T130000
+DTEND;TZID=America/New_York:20270120T140000
+LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Holiday stories and update\; all 55+ welcome.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Thomas More family bulleti
+ n\, Dec 27\, 2026\, page 16. https://irp.cdn-website.com/7d79b069/files/
+ uploaded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eved6e35c-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Movies at More Night at St. Thomas More
+DTSTART;TZID=America/New_York:20270121T183000
+DTEND;TZID=America/New_York:20270121T203000
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:More information in future bulletins.\nSource: St. Thomas Mor
+ e family bulletin\, Dec 27\, 2026\, page 10. https://irp.cdn-website.com
+ /7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve03b8a7-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sip\, Paint & Flow at St. Thomas More
+DTSTART;TZID=America/New_York:20270128T180000
+DTEND;TZID=America/New_York:20270128T210000
+LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:$30 per person\; supplies and snacks included.\nSource: St. T
+ homas More family bulletin\, Dec 27\, 2026\, page 9. https://irp.cdn-web
+ site.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve03df4f-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Small Groups Information Session at St. Thomas More
+DTSTART;TZID=America/New_York:20270130T100000
+DTEND;TZID=America/New_York:20270130T110000
+LOCATION:Weis Center Main Hall\, St. Thomas More\, St. Thomas More\, Muns
+ ter\, OH
+DESCRIPTION:Learn about the new Small-Groups Initiative.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin
+ \, Dec 27\, 2026\, page 15. https://irp.cdn-website.com/7d79b069/files/u
+ ploaded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-fel73178f-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ushers Club Pancake Breakfast at St. Thomas More
+DTSTART;TZID=America/New_York:20270131T073000
+DTEND;TZID=America/New_York:20270131T113000
+LOCATION:STM School Gym\, St. Thomas More\, St. Thomas More\, Munster\, O
+ H
+DESCRIPTION:Donation\; sign up to usher at the breakfast.\nSource: St. Th
+ omas More family bulletin\, Dec 27\, 2026\, page 8. https://irp.cdn-webs
+ ite.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve181fcd-20270202@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Dymphna Discussion Group at St. Thomas More
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T210000
+LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Topic: Resentment\; refreshments served.\nSource: St. Thomas 
+ More family bulletin\, Dec 27\, 2026\, page 14. https://irp.cdn-website.
+ com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-adob073ee-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Thomas More
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Parish Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Weekly adoration.\nSource: St. Thomas More family bulletin\, 
+ Dec 27\, 2026\, page 2. https://irp.cdn-website.com/7d79b069/files/uploa
+ ded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-ado59a53f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Thomas More
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:Parish Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:First Friday of the month.\nSource: St. Thomas More family bu
+ lletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/7d79b069/fi
+ les/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-con8e16d5-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Thomas More
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Also First Friday after 8:30 am Mass or by appointment.\nSour
+ ce: St. Thomas More family bulletin\, Dec 27\, 2026\, page 2. https://ir
+ p.cdn-website.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve1469d0-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Five Gifts One Body at St. Thomas More
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Family dinner 5:30 PM\; starting Jan 6\; through Feb 3.\nSour
+ ce: St. Thomas More family bulletin\, Dec 27\, 2026\, page 7. https://ir
+ p.cdn-website.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-evec29637-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Five Gifts One Body at St. Thomas More
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T103000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270205T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Coffee 9:15 AM\; starting Jan 7\; through Feb 4.\nSource: St.
+  Thomas More family bulletin\, Dec 27\, 2026\, page 7. https://irp.cdn-w
+ ebsite.com/7d79b069/files/uploaded/20261220B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-youe26102-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rainbows Grief Support Group at St. Thomas More
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:For elementary-aged children who have experienced loss.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Thomas More fami
+ ly bulletin\, Dec 27\, 2026\, page 14. https://irp.cdn-website.com/7d79b
+ 069/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-fel8e2f3e-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Widow's Ministry at St. Thomas More
+DTSTART;TZID=America/New_York:20270114T130000
+DTEND;TZID=America/New_York:20270114T140000
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Friendship and support for women\; meets 2nd Thursday.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Thomas More famil
+ y bulletin\, Dec 27\, 2026\, page 12. https://irp.cdn-website.com/7d79b0
+ 69/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve41da65-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Millions of Monicas at St. Thomas More
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270114T100000
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Prayer and faith sharing after 8:30 AM Mass.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin
+ \, Dec 27\, 2026\, page 14. https://irp.cdn-website.com/7d79b069/files/u
+ ploaded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-35-eve900450-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pre-Baptism Class at St. Thomas More
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T190000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
+DESCRIPTION:Parents must call Parish Office to schedule.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin
+ \, Dec 27\, 2026\, page 18. https://irp.cdn-website.com/7d79b069/files/u
+ ploaded/20261220B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

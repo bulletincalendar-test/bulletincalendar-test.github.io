@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Trinity (Bulletin to Calendar)
+X-WR-CALNAME:Holy Trinity (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,129 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-120-lit7c65cb-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Mass in English at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:Intention: Matthew Long.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\, page
+  3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d
+ 3/20261220Bulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-litcf7c85-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Mass in Spanish at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\, page
+  3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d
+ 3/20261220Bulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-con9f301c-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T183000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Trinity family bulletin\, Dec 20\, 2026\, page 3. https://img1.wsimg
+ .com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-cone03f96-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T093000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Trinity family bulletin\, Dec 20\, 2026\, page 3. https://img1.wsimg
+ .com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-felda95af-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee and Donuts at Holy Trinity
+DTSTART;TZID=America/New_York:20261227T101500
+DTEND;TZID=America/New_York:20261227T111500
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:Before 10:45 Faith Formation\, which has no class.\nStart tim
+ e worked out from the Mass time printed.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\,
+  page 3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c
+ 6bd5d3/20261220Bulletin.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-con152476-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T120000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
+ oly Trinity family bulletin\, Dec 20\, 2026\, page 3. https://img1.wsimg
+ .com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-lit12b8d8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in English at Holy Tr
+ inity
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Trinity family bulletin\, Dec 20\, 2026\, page 2. https://img1.wsimg.com
+ /blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-litb200f7-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in English at Holy Tr
+ inity
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Trinity family bulletin\, Dec 20\, 2026\, page 2. https://img1.wsimg.com
+ /blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-litf79fd4-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in Spanish at Holy Tr
+ inity
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Trinity family bulletin\, Dec 20\, 2026\, page 2. https://img1.wsimg.com
+ /blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261220Bulletin.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-120-eve4ebe6c-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Family Game Night at Holy Trinity
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
+DESCRIPTION:Leader needed\; contact Amalia or Deacon Jorge.\nNo time prin
+ ted.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\, page 2. htt
+ ps://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d3/20261
+ 220Bulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

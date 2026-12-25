@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Ambrose (Bulletin to Calendar)
+X-WR-CALNAME:St. Ambrose (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,207 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-59-lit995e7c-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Midnight Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Church\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ mbrose family bulletin\, Dec 20\, 2026\, page 2. https://stambrose.us/wp
+ -content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-litdfe5e0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Church\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ mbrose family bulletin\, Dec 20\, 2026\, page 2. https://stambrose.us/wp
+ -content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-lit3ff267-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Church\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ mbrose family bulletin\, Dec 20\, 2026\, page 2. https://stambrose.us/wp
+ -content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-litf5a0e2-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Hilkert Hall\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ mbrose family bulletin\, Dec 20\, 2026\, page 2. https://stambrose.us/wp
+ -content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-litef14fe-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Ambrose
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T130000
+LOCATION:Church\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
+ mbrose family bulletin\, Dec 20\, 2026\, page 2. https://stambrose.us/wp
+ -content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-lit6ad666-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of the Holy Family Blessing at St. Ambrose
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:Blessing at all weekend Masses Dec 26-27.\nNo time printed.\n
+ Source: St. Ambrose family bulletin\, Dec 20\, 2026\, page 11. https://s
+ tambrose.us/wp-content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-fel7129ce-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Noon Year's Eve Social at St. Ambrose
+DTSTART;TZID=America/New_York:20261231T113000
+DTEND;TZID=America/New_York:20261231T123000
+LOCATION:Mother Teresa Room\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:$5 per person\; space limited\; register online or at Parish 
+ Office.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Amb
+ rose family bulletin\, Dec 20\, 2026\, page 7. https://stambrose.us/wp-c
+ ontent/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-eve55a700-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Disney's Aladdin Jr. at St. Ambrose
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:Hilkert Hall\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:Free admission\; doors open 6:30 pm.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Ambrose family bulletin\, Dec 20\, 
+ 2026\, page 16. https://stambrose.us/wp-content/uploads/2026/12/20261220
+ B-Web-Under4MB.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-eveb54745-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Disney's Aladdin Jr. at St. Ambrose
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T200000
+LOCATION:Hilkert Hall\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:Free admission\; doors open 6:30 pm.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Ambrose family bulletin\, Dec 20\, 
+ 2026\, page 16. https://stambrose.us/wp-content/uploads/2026/12/20261220
+ B-Web-Under4MB.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-litbe8041-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass Intention Scheduling Opens at St. Ambrose
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:Parish Office\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:$10 per Mass\; in person\; up to seven Masses.\nNo time print
+ ed.\nSource: St. Ambrose family bulletin\, Dec 20\, 2026\, page 6. https
+ ://stambrose.us/wp-content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-dea1c3f52-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptism Photo Submission Deadline at St. Ambrose
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:Online via QR Code\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:Photos for Jan 10 baptism celebration video.\nNo time printed
+ .\nSource: St. Ambrose family bulletin\, Dec 20\, 2026\, page 12. https:
+ //stambrose.us/wp-content/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-fel27b21f-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee & Donut Social at St. Ambrose
+DTSTART;TZID=America/New_York:20270108T084500
+DTEND;TZID=America/New_York:20270108T094500
+LOCATION:Mother Teresa Room\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:After morning Mass\; RSVP by email or phone.\nStart time work
+ ed out from the Mass time printed.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Ambrose family bulletin\, Dec 20\, 2026\, page 7
+ . https://stambrose.us/wp-content/uploads/2026/12/20261220B-Web-Under4MB
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-fel1f4076-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Diabetes Support at St. Ambrose
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:Lehner Center Matthew\, St. Ambrose\, St. Ambrose\, Brunswick\, 
+ OH
+DESCRIPTION:Faith\, fellowship and practical support for parishioners.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Ambrose famil
+ y bulletin\, Dec 20\, 2026\, page 10. https://stambrose.us/wp-content/up
+ loads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-feld6cfbf-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Diabetes Support at St. Ambrose
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T200000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270324T045959Z
+LOCATION:Lehner Center Matthew\, St. Ambrose\, St. Ambrose\, Brunswick\, 
+ OH
+DESCRIPTION:Faith\, fellowship and practical support for parishioners.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Ambrose famil
+ y bulletin\, Dec 20\, 2026\, page 10. https://stambrose.us/wp-content/up
+ loads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-eve46b48f-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Chosen\, Season 6 at St. Ambrose
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T120000
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270324T045959Z
+LOCATION:LC Father McGivney Room\, St. Ambrose\, St. Ambrose\, Brunswick\
+ , OH
+DESCRIPTION:Begins January\; free\, or $10 with book.\nSource: St. Ambros
+ e family bulletin\, Dec 20\, 2026\, page 16. https://stambrose.us/wp-con
+ tent/uploads/2026/12/20261220B-Web-Under4MB.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-59-evebdf065-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Strength & Stretch at St. Ambrose
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Mother Teresa Room\, St. Ambrose\, St. Ambrose\, Brunswick\, OH
+DESCRIPTION:Wednesdays\; see page 2 for any changes.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Ambrose family bulletin\, Dec 2
+ 0\, 2026\, page 7. https://stambrose.us/wp-content/uploads/2026/12/20261
+ 220B-Web-Under4MB.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

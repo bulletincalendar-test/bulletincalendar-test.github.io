@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Peter\, Lorain (Bulletin to Calendar)
+X-WR-CALNAME:St. Peter\, Lorain (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,42 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-155-lit981105-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Cantor and Organ.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Peter\, Lorain family bulletin\, Dec 13\, 2026\, page 
+ 9. https://files.ecatholic.com/29676/bulletins/20261213.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-fela404e3-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ministry and Fellowship at St. Peter
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T193000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
+LOCATION:Parish Center\, St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Ministry and fellowship gathering.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Peter\, Lorain family bulletin\, Dec 
+ 13\, 2026\, page 9. https://files.ecatholic.com/29676/bulletins/20261213
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-155-eve9cbda6-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Serra Club Meeting at St. Peter
+DTSTART;TZID=America/New_York:20270118T173000
+DTEND;TZID=America/New_York:20270118T183000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
+LOCATION:St. Peter\, St. Peter\, Lorain\, OH
+DESCRIPTION:Mass\, meeting and dinner\; prays for vocations.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Peter\, Lorain family b
+ ulletin\, Dec 13\, 2026\, page 11. https://files.ecatholic.com/29676/bul
+ letins/20261213.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

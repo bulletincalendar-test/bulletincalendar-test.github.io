@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mother of God (Bulletin to Calendar)
+X-WR-CALNAME:Mother of God (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-35-lit7f9dc7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Mother of God
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Mother of God\, Mother of God\, Covington\, OH
-DESCRIPTION:Readings from the Mass at Night.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 20
- 26\, page 3. https://storage1.snappages.site/W5H47M/assets/files/Bulleti
- n-12-20-26.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-35-lit1257dc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:Our Savior Church
-DESCRIPTION:Readings from the Mass at Night.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 20
- 26\, page 3. https://storage1.snappages.site/W5H47M/assets/files/Bulleti
- n-12-20-26.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-35-lit33a9a5-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Mother of God
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -61,7 +37,7 @@ DESCRIPTION:Christmas morning Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-lit659550-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Mother of God
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
@@ -73,7 +49,7 @@ DESCRIPTION:Christmas morning Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-litca5e82-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Eve Mass at Mother of God
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -85,7 +61,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-lited2efc-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass at Mother of God
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -97,7 +73,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -109,7 +85,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-dea1e1148-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Giving Tree Envelope Deadline at Mother of God
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -121,7 +97,7 @@ DESCRIPTION:Pre-addressed envelopes available until this date.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-eve304b07-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:New Beginnings Winter Session
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -133,11 +109,11 @@ DESCRIPTION:Thursdays Jan 21 to Mar 18\; eight weeks\; register online.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-con1b1260-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Mother of God
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU,SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;UNTIL=20270324T045959Z
 LOCATION:In Church\, Mother of God\, Mother of God\, Covington\, OH
 DESCRIPTION:Also available during Tuesday adoration.\nEnd time not printe
  d\, so it is set to 30 minutes.\nSource: Mother of God family bulletin\,
@@ -147,11 +123,11 @@ DESCRIPTION:Also available during Tuesday adoration.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-adoc18c94-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Mother of God
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T114500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Mother of God\, Mother of God\, Covington\, OH
 DESCRIPTION:Reconciliation also available at this time.\nSource: Mother o
  f God family bulletin\, Dec 20\, 2026\, page 4. https://storage1.snappag
@@ -160,11 +136,11 @@ DESCRIPTION:Reconciliation also available at this time.\nSource: Mother o
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-fel9f8e09-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Al-Anon Meetings at Mother of God
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Undercroft\, Mother of God\, Mother of God\, Covington\, OH
 DESCRIPTION:Enter through courtyard\, go down steps.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec
@@ -173,11 +149,11 @@ DESCRIPTION:Enter through courtyard\, go down steps.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-eved01120-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Survivors of Suicide Loss Support Group at Mother of God
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
 LOCATION:St. Aloysius Conference Room\, Mother of God\, Mother of God\, C
  ovington\, OH
 DESCRIPTION:Next meeting Jan 6\, 2027.\nSource: Mother of God family bull
@@ -187,11 +163,11 @@ DESCRIPTION:Next meeting Jan 6\, 2027.\nSource: Mother of God family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-35-evef7f33e-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:PAL Support Group for Parents of Addicted Loved-Ones
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T200000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
 LOCATION:Catholic Charities\, 3629 Church Street\, Covington\, KY
 DESCRIPTION:Free support for parents\; no cost.\nSource: Mother of God fa
  mily bulletin\, Dec 20\, 2026\, page 4. https://storage1.snappages.site/

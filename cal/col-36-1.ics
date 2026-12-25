@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Cross\, Columbus (Bulletin to Calendar)
+X-WR-CALNAME:Holy Cross\, Columbus (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-36-ado1c6bcc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration & Confession at Holy Cross
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+EXDATE;VALUE=DATE:20270102
+LOCATION:Holy Cross\, Holy Cross\, Columbus\, OH
+DESCRIPTION:Saturday following Mass\; no Mass Jan 2.\nNo time printed.\nS
+ ource: St. Joseph Cathedral and Holy Cross Church family bulletin\, Dec 
+ 27\, 2026\, page 2. https://files.tilmaplatform.com/system/resources/W1s
+ iZiIsIjIwMjYvMTIvMjIvNjFoM3c2a3dxdF8yMDI2XzEyXzI3X0J1bGxldGluX3NqY2hjYy5
+ wZGYiXV0/2026-12-27%20Bulletin%20sjchcc.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
 END:VCALENDAR

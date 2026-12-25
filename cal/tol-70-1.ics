@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Joseph\, Blakeslee (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-70-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://files
+ .ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 2. https://fi
+ les.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Marian Ball Registration Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Register for Marian Ball by this date.\nNo time printed.\nSou
+ rce: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://files.ec
+ atholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-you604d6d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Marian Ball
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T200000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Free\; register by Jan 4\, 2027\; hosted by St. Isidore Paris
+ h.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. https://f
+ iles.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-feleaefed-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Soup Ministry Deliveries
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Confirmation candidates deliver soup\; call Sue Smethurst.\nN
+ o time printed.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page
+  3. https://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-70-eve735c73-20270213@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Lenten Women's Retreat
+DTSTART;TZID=America/New_York:20270213T083000
+DTEND;TZID=America/New_York:20270213T153000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Theme: Encountering His Love\; $10 at door\; preregister 419-
+ 633-1954.\nSource: St. Mary family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://files.ecatholic.com/29703/bulletins/20261227.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

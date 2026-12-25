@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Angela Merici (Bulletin to Calendar)
+X-WR-CALNAME:St. Angela Merici (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,127 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-62-lit381009-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Angela Meri
+ ci
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Holy day of obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Angela Merici family bulletin\, Dec 27\, 20
+ 26\, page 2. https://container.parishesonline.com/bulletins/14/1060/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-lit9267b5-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, New Year's Eve at St. Angela Merici
+DTSTART;TZID=America/New_York:20261231T203000
+DTEND;TZID=America/New_York:20261231T213000
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Printed as 8:30pm in intentions.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Angela Merici family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/1060/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-lit9b5f52-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Angela Merici
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Angela Merici family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1060/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-litc4afee-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Angela Merici
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Angela Merici family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/1060/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-dea744cfd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Gift Postmark Deadline at St. Angela Merici
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Mailed gifts postmarked by Dec 31 count for 2026.\nNo time pr
+ inted.\nSource: St. Angela Merici family bulletin\, Dec 27\, 2026\, page
+  5. https://container.parishesonline.com/bulletins/14/1060/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-dea7bd6dd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Angel Scholarship Drawing Deadline at St. Angela Merici
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Minimum $750 contribution to enter $500 drawing.\nNo time pri
+ nted.\nSource: St. Angela Merici family bulletin\, Dec 27\, 2026\, page 
+ 5. https://container.parishesonline.com/bulletins/14/1060/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-feld018f4-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Faithsharing Group at St. Angela Merici
+DTSTART;TZID=America/New_York:20270102T073000
+DTEND;TZID=America/New_York:20270102T083000
+LOCATION:Community Room\, St. Angela Merici\, St. Angela Merici\, Fairvie
+ w Park\, OH
+DESCRIPTION:Meets first Saturday of each month.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Angela Merici family bulletin\, Dec 
+ 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/10
+ 60/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-felcd23d2-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Donut Sunday at St. Angela Merici
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Not held Dec 27\; rejoin Jan 3.\nNo time printed.\nSource: St
+ . Angela Merici family bulletin\, Dec 27\, 2026\, page 3. https://contai
+ ner.parishesonline.com/bulletins/14/1060/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-eveaf6bef-20270119@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Virtus Training Session at St. Angela Merici
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T190000
+LOCATION:Centennial Hall\, St. Angela Merici\, St. Angela Merici\, Fairvi
+ ew Park\, OH
+DESCRIPTION:Required for anyone volunteering with youth.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Angela Merici family bullet
+ in\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bullet
+ ins/14/1060/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-62-eveb690d0-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:2027 Pre-Cana Retreat at St. Angela Merici
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:St. Angela Merici\, St. Angela Merici\, Fairview Park\, OH
+DESCRIPTION:Register online at samparish.org.\nNo time printed.\nSource: 
+ St. Angela Merici family bulletin\, Dec 27\, 2026\, page 3. https://cont
+ ainer.parishesonline.com/bulletins/14/1060/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

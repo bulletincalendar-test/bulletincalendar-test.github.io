@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Spirit Parish at Geist (Bulletin to Calendar)
+X-WR-CALNAME:Holy Spirit Parish at Geist (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,61 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-5-litccbe3b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass at Holy Spirit Parish at Geist
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, Holy Spirit Parish at Geist\, Holy Spirit Parish at Gei
- st\, Fishers\, OH
-DESCRIPTION:Busiest Mass\; arrive early.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Holy Spirit Parish at Geist family bulletin\, D
- ec 20\, 2026\, page 4. https://files.ecatholic.com/30592/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-5-lit7c81f4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass with Children's Choir at Holy Spirit Parish 
- at Geist
-DTSTART;TZID=America/New_York:20261224T161500
-DTEND;TZID=America/New_York:20261224T171500
-LOCATION:Parish Life Center Main Gym\, Holy Spirit Parish at Geist\, Holy
-  Spirit Parish at Geist\, Fishers\, OH
-DESCRIPTION:Features children's choir.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Holy Spirit Parish at Geist family bulletin\, Dec
-  20\, 2026\, page 4. https://files.ecatholic.com/30592/bulletins/2026122
- 0.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-5-lit4bbf2f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass at Holy Spirit Parish at Geist
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
-LOCATION:Church\, Holy Spirit Parish at Geist\, Holy Spirit Parish at Gei
- st\, Fishers\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Spirit Parish at Geist family bulletin\, Dec 20\, 2026\, page 3. https:/
- /files.ecatholic.com/30592/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-5-litf5f7b7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Vigil Mass at Holy Spirit Parish at Geist
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
-LOCATION:Church\, Holy Spirit Parish at Geist\, Holy Spirit Parish at Gei
- st\, Fishers\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Spirit Parish at Geist family bulletin\, Dec 20\, 2026\, page 3. https:/
- /files.ecatholic.com/30592/bulletins/20261220.pdf\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-5-lit90a562-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Midnight Mass at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -91,7 +38,7 @@ DESCRIPTION:Carols begin 11:30 PM.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-lit4f38df-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -104,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-litb026cf-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Mary Mother of God at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -117,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-lit163953-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass\, Mary Mother of God at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -130,7 +77,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-deab3f451-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Year-End Giving Deadline at Holy Spirit Parish at Geist
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -143,7 +90,7 @@ DESCRIPTION:Gifts counted for 2026 must be made by Dec 31.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-feld45e64-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Winter Social at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20270206T173000
 DTEND;TZID=America/New_York:20270206T183000
@@ -157,7 +104,7 @@ DESCRIPTION:Texas Hold'em 6pm\, Euchre 7pm\; limited space.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-you266443-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Senior Retreat
 DTSTART;TZID=America/New_York:20270115T170000
 DTEND;TZID=America/New_York:20270115T180000
@@ -169,7 +116,7 @@ DESCRIPTION:Through Mon Jan 18\, 6:30 PM\; $200.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-you56ca8d-20270213@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:ARISE Youth Weekend
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -181,11 +128,11 @@ DESCRIPTION:Feb 13–14\; high school students\; $100.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-eve8bf22d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Monday Morning Bible Study at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261228T093000
 DTEND;TZID=America/New_York:20261228T103000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:PLC 55\, Holy Spirit Parish at Geist\, Holy Spirit Parish at Gei
  st\, Fishers\, OH
 DESCRIPTION:Weekly Monday morning Bible study.\nEnd time not printed\, so
@@ -195,11 +142,11 @@ DESCRIPTION:Weekly Monday morning Bible study.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-eveae3abb-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:S.O.U.L. Kitchen at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:PLC Gym\, Holy Spirit Parish at Geist\, Holy Spirit Parish at Ge
  ist\, Fishers\, OH
 DESCRIPTION:Prepare food or sort clothing for homeless.\nSource: Holy Spi
@@ -209,11 +156,11 @@ DESCRIPTION:Prepare food or sort clothing for homeless.\nSource: Holy Spi
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-felf356e8-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Moms Group at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20270107T091500
 DTEND;TZID=America/New_York:20270107T104500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Religious Education Pod\, Enter Door 4\, Holy Spirit Parish at G
  eist\, Holy Spirit Parish at Geist\, Fishers\, OH
 DESCRIPTION:Morning session\; resumes Jan 7.\nSource: Holy Spirit Parish 
@@ -223,11 +170,11 @@ DESCRIPTION:Morning session\; resumes Jan 7.\nSource: Holy Spirit Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-fel8470da-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Moms Group at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Religious Education Pod\, Enter Door 4\, Holy Spirit Parish at G
  eist\, Holy Spirit Parish at Geist\, Fishers\, OH
 DESCRIPTION:Evening session\; resumes Jan 7.\nSource: Holy Spirit Parish 
@@ -237,11 +184,11 @@ DESCRIPTION:Evening session\; resumes Jan 7.\nSource: Holy Spirit Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-you05ed94-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Little Champs Basketball at Holy Spirit Parish at Geist
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
 LOCATION:Holy Spirit Parish at Geist\, Holy Spirit Parish at Geist\, Fish
  ers\, OH
 DESCRIPTION:Grades K-3\; Feb 13–Mar 20\; $85.\nNo time printed.\nSource: 
@@ -251,11 +198,11 @@ DESCRIPTION:Grades K-3\; Feb 13–Mar 20\; $85.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-conb89fbc-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T201500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Spirit Parish at Geist\, Holy Spirit Parish at Geist\, Fish
  ers\, OH
 DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
@@ -264,11 +211,11 @@ DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-conb40e15-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261226T084500
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Holy Spirit Parish at Geist\, Holy Spirit Parish at Geist\, Fish
  ers\, OH
 DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
@@ -277,11 +224,11 @@ DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-ado3572f8-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Holy Spirit Parish at Geist\, Holy Spirit Parish at Geist\, Fish
  ers\, OH
 DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
@@ -290,11 +237,11 @@ DESCRIPTION:Source: Holy Spirit Parish at Geist family bulletin\, Dec 20\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-ado99da21-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20270120T090000
 DTEND;TZID=America/New_York:20270120T201500
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
 LOCATION:Holy Spirit Parish at Geist\, Holy Spirit Parish at Geist\, Fish
  ers\, OH
 DESCRIPTION:Third Wednesday\; 12-hour adoration\; volunteers needed.\nSou
@@ -304,7 +251,7 @@ DESCRIPTION:Third Wednesday\; 12-hour adoration\; volunteers needed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-felf18da3-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Cursillo Women at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
@@ -319,7 +266,7 @@ DESCRIPTION:Cursillo women's meeting.\nListed on this weekday in more tha
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-eve3586c9-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:OCIA at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
@@ -334,7 +281,7 @@ DESCRIPTION:Journey of faith for those exploring Catholicism.\nListed on
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-eve5fda1d-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:CHRP Bible Study at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -349,7 +296,7 @@ DESCRIPTION:CHRP Bible study.\nListed on this weekday in more than one we
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-5-con2a4923-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at Holy Spirit Parish at Geist
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000

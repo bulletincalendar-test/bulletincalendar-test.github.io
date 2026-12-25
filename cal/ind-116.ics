@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary-of-the-Knobs (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary-of-the-Knobs (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,67 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-116-evea006b8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Choir at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:Church\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
- Knobs\, OH
-DESCRIPTION:Children's choir practice.\nSource: St. Mary-of-the-Knobs fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.co
- m/download.php?bulletin=%2FdJLrWw0aMQxgHPS8dQ1yRbK93Up9mk5unXuizYZpv%2FB
- knqBN4xOsI11tgfw4eOC5SWhLm4d%2FwGQO4wnDvLrTMWtS5rG8XH8nfXqUEqTYUg%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-116-lit1e0055-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Chapel\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
- Knobs\, OH
-DESCRIPTION:Fr. Steve Banet\; prelude music begins 3:30.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Mary-of-the-Knobs family bu
- lletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/down
- load.php?bulletin=%2FdJLrWw0aMQxgHPS8dQ1yRbK93Up9mk5unXuizYZpv%2FBknqBN4
- xOsI11tgfw4eOC5SWhLm4d%2FwGQO4wnDvLrTMWtS5rG8XH8nfXqUEqTYUg%3D\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-116-lit5b1bfc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
- Knobs\, OH
-DESCRIPTION:Fr. Bill Marks\; prelude by Cherub & Youth Choir.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: St. Mary-of-the-Knobs fami
- ly bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com
- /download.php?bulletin=%2FdJLrWw0aMQxgHPS8dQ1yRbK93Up9mk5unXuizYZpv%2FBk
- nqBN4xOsI11tgfw4eOC5SWhLm4d%2FwGQO4wnDvLrTMWtS5rG8XH8nfXqUEqTYUg%3D\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-116-lit2cb63f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Night Mass at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
- Knobs\, OH
-DESCRIPTION:Fr. Bill Marks\; prelude by Adult Choir at 9:30pm.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Mary-of-the-Knobs fam
- ily bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.co
- m/download.php?bulletin=%2FdJLrWw0aMQxgHPS8dQ1yRbK93Up9mk5unXuizYZpv%2FB
- knqBN4xOsI11tgfw4eOC5SWhLm4d%2FwGQO4wnDvLrTMWtS5rG8XH8nfXqUEqTYUg%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-116-lit2aa0f0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20261225T103000
 DTEND;TZID=America/New_York:20261225T113000
@@ -99,7 +40,7 @@ DESCRIPTION:Fr. Steve Banet.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-conff7840-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
@@ -113,7 +54,7 @@ DESCRIPTION:Saturday confessions before 4:30pm Mass.\nSource: St. Mary-of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-deaab5a76-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Transportation Requests Due for Legacy Gala at St. Mary of the Kn
  obs
 DTSTART;VALUE=DATE:20261231
@@ -129,7 +70,7 @@ DESCRIPTION:Bus transportation to and from the Gala.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-litdbe695-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -144,7 +85,7 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-lit91ffee-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -159,7 +100,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Archdiocese of Indianapolis Legacy Gala
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -172,12 +113,12 @@ DESCRIPTION:Supports Catholic Charities\, schools\, and seminary.\nNo tim
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-116-adob1e75b-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-116-adob1e75b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration W/Divine Mercy at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261224T145000
-DTEND;TZID=America/New_York:20261224T155000
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T145000
+DTEND;TZID=America/New_York:20261225T155000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
 LOCATION:Chapel\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
  Knobs\, OH
 DESCRIPTION:Daily adoration with Divine Mercy.\nEnd time not printed\, so

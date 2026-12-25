@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of Perpetual Help (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of Perpetual Help (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-27-litf07dbc-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Family Mass at Our Lady of Perpetual Help
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
- \, OH
-DESCRIPTION:Christmas Eve family Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Our Lady of Perpetual Help family bulletin\, Dec 
- 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
- etin=FbG8vKYNPuJ4nowxYgG5oyQGx4LKSievqkbZt4%2FV2tDWvv9VwtVBbbLY4AXeo%2FO
- Pz3PbUsbaRI4cJmOAJ7Vi%2BMGGynpOLauHhVfrJSzXscw%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-27-lit48a0ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at Our Lady of Perpetual Help
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
- \, OH
-DESCRIPTION:Christmas Eve vigil Mass.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Our Lady of Perpetual Help family bulletin\, Dec 2
- 0\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=FbG8vKYNPuJ4nowxYgG5oyQGx4LKSievqkbZt4%2FV2tDWvv9VwtVBbbLY4AXeo%2FOP
- z3PbUsbaRI4cJmOAJ7Vi%2BMGGynpOLauHhVfrJSzXscw%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-27-litdcefb1-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Our Lady of Perpetual Help
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -69,22 +39,8 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
  in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-27-fele5468f-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Donut Sunday at Our Lady of Perpetual Help
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
- \, OH
-DESCRIPTION:After 9am & 11am Masses.\nNo time printed.\nSource: Our Lady 
- of Perpetual Help family bulletin\, Dec 20\, 2026\, page 3. https://bull
- etins.discovermass.com/download.php?bulletin=FbG8vKYNPuJ4nowxYgG5oyQGx4L
- KSievqkbZt4%2FV2tDWvv9VwtVBbbLY4AXeo%2FOPz3PbUsbaRI4cJmOAJ7Vi%2BMGGynpOL
- auHhVfrJSzXscw%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-27-dea6c3cb4-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Last Day for 2026 Contribution Postings at Our Lady of Perpetual 
  Help
 DTSTART;VALUE=DATE:20261231
@@ -100,7 +56,7 @@ DESCRIPTION:No 2026 contributions posted after this date.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-27-eve0f54a0-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reverse Raffle and Silent Auction at Our Lady of Perpetual Help
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T190000
@@ -115,11 +71,11 @@ DESCRIPTION:Dinner included\; drawing 7pm\; $50/ticket.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-27-con7af878-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at Our Lady of Perpetual Help
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
  \, OH
 DESCRIPTION:Anytime by appointment also available.\nSource: Our Lady of P
@@ -129,12 +85,12 @@ DESCRIPTION:Anytime by appointment also available.\nSource: Our Lady of P
  VfrJSzXscw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-27-evedfa193-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:TOL-27-evedfa193-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at Our Lady of Perpetual Help
-DTSTART;TZID=America/New_York:20261224T080000
-DTEND;TZID=America/New_York:20261224T090000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
 LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
  \, OH
 DESCRIPTION:Tuesday through Saturday.\nEnd time not printed\, so it is se
@@ -146,11 +102,11 @@ DESCRIPTION:Tuesday through Saturday.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-27-eve0540a0-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:St. Vincent de Paul Meeting at Our Lady of Perpetual Help
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Teachers Lounge\, Our Lady of Perpetual Help\, Our Lady of Perpe
  tual Help\, Toledo\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
@@ -161,11 +117,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-27-adodc21ab-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Soup & Adoration at Our Lady of Perpetual Help
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Our Lady of Perpetual Help\, Our Lady of Perpetual Help\, Toledo
  \, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
@@ -176,11 +132,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-27-fel4b3cfe-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Donuts and Coffee at Our Lady of Perpetual Help
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
 LOCATION:Narthex\, Our Lady of Perpetual Help\, Our Lady of Perpetual Hel
  p\, Toledo\, OH
 DESCRIPTION:After 9am & 11am Masses.\nNo time printed.\nSource: Our Lady 
@@ -190,13 +146,13 @@ DESCRIPTION:After 9am & 11am Masses.\nNo time printed.\nSource: Our Lady
  auHhVfrJSzXscw%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-27-eve9ebd7f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:TOL-27-eve9ebd7f-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Knights of Columbus Council 3904 Meeting at Our Lady of Perpetual
   Help
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270114T200000
+DTEND;TZID=America/New_York:20270114T210000
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270324T045959Z
 LOCATION:Conference Room\, Our Lady of Perpetual Help\, Our Lady of Perpe
  tual Help\, Toledo\, OH
 DESCRIPTION:Open to parishioners interested in serving.\nSource: Our Lady

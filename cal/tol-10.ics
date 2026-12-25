@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Family and St. Nicholas (Bulletin to Calendar)
+X-WR-CALNAME:Holy Family and St. Nicholas (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,208 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-10-felc0c888-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Family Feast Day Brunch at Holy Family
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Holy Family Parish Hall\, Holy Family\, Holy Family\, New Clevel
+ and (Ottawa)\, OH
+DESCRIPTION:Breakfast after 8:30 am Mass.\nNo time printed.\nSource: Holy
+  Family and St. Nicholas family bulletin\, Dec 27\, 2026\, page 7. https
+ ://stnicholasholyfamily.org/wp-content/uploads/2026/12/combinepdf-2026-1
+ 2-24T102523.436.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-eve6a6529-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Play at Holy Family
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Holy Family Church\, Holy Family\, Holy Family\, New Cleveland (
+ Ottawa)\, OH
+DESCRIPTION:Reception to follow in HFPH.\nSource: Holy Family and St. Nic
+ holas family bulletin\, Dec 27\, 2026\, page 4. https://stnicholasholyfa
+ mily.org/wp-content/uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-eveba37d8-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Red Cross Blood Drive at St. Nicholas
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:St. Nicholas Parish Hall\, St. Nicholas\, St. Nicholas\, Miller 
+ City\, OH
+DESCRIPTION:Sign up at Redcross.org.\nSource: Holy Family and St. Nichola
+ s family bulletin\, Dec 27\, 2026\, page 7. https://stnicholasholyfamily
+ .org/wp-content/uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-litae2bf2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Vigil of Solemnity of Mary at Holy Family
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
+DESCRIPTION:Vigil of Solemnity of Mary\, Holy Mother of God.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Family and St. Nichola
+ s family bulletin\, Dec 27\, 2026\, page 4. https://stnicholasholyfamily
+ .org/wp-content/uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-lit90a3a8-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary at Holy Family
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
+DESCRIPTION:Holy Day of Obligation\; for peace in the world.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Family and St. Nichola
+ s family bulletin\, Dec 27\, 2026\, page 4. https://stnicholasholyfamily
+ .org/wp-content/uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-litb18491-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary at St. Nicholas
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Family and St. Nicholas family bulletin\, Dec 2
+ 7\, 2026\, page 4. https://stnicholasholyfamily.org/wp-content/uploads/2
+ 026/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-evee78b06-20270222@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission: Overwhelmed by Darkness at St. Nicholas
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T201500
+LOCATION:St. Nicholas Catholic Church\, St. Nicholas\, St. Nicholas\, Mil
+ ler City\, OH
+DESCRIPTION:Through the Darkness\, into the Light\; speaker Pat Oedy-Murr
+ ay.\nSource: Holy Family and St. Nicholas family bulletin\, Dec 27\, 202
+ 6\, page 5. https://stnicholasholyfamily.org/wp-content/uploads/2026/12/
+ combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-ado00231b-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Nicholas
+DTSTART;TZID=America/New_York:20261229T083000
+DTEND;TZID=America/New_York:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
+DESCRIPTION:Evening Prayer & Benediction\; canceled for funerals\, school
+  delays.\nSource: Holy Family and St. Nicholas family bulletin\, Dec 27\
+ , 2026\, page 2. https://stnicholasholyfamily.org/wp-content/uploads/202
+ 6/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-ado5f8f28-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at Holy Family
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T184000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
+DESCRIPTION:Evening Prayer & Benediction\; canceled for funerals\, school
+  delays.\nSource: Holy Family and St. Nicholas family bulletin\, Dec 27\
+ , 2026\, page 2. https://stnicholasholyfamily.org/wp-content/uploads/202
+ 6/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-con45d878-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Nicholas
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Nicholas\, St. Nicholas\, Miller City\, OH
+DESCRIPTION:Before Saturday 4:00 pm Mass.\nStart time worked out from the
+  Mass time printed.\nSource: Holy Family and St. Nicholas family bulleti
+ n\, Dec 27\, 2026\, page 2. https://stnicholasholyfamily.org/wp-content/
+ uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-conb3837b-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Holy Family
+DTSTART;TZID=America/New_York:20261231T174500
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Holy Family\, Holy Family\, New Cleveland (Ottawa)\, OH
+DESCRIPTION:Before Thursday 6:30 pm Mass.\nStart time worked out from the
+  Mass time printed.\nSource: Holy Family and St. Nicholas family bulleti
+ n\, Dec 27\, 2026\, page 2. https://stnicholasholyfamily.org/wp-content/
+ uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-you693dd1-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Live Jesus Youth Night
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270121T045959Z
+LOCATION:Holy Family and St. Nicholas Family of Parishes
+DESCRIPTION:Live Jesus small groups.\nListed on this weekday in more than
+  one week\, so shown weekly.\nSource: Holy Family and St. Nicholas famil
+ y bulletin\, Dec 27\, 2026\, page 6. https://stnicholasholyfamily.org/wp
+ -content/uploads/2026/12/combinepdf-2026-12-24T102523.436.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-you2932a7-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:GYO Boys a Basketball vs Ottawa
+DTSTART;TZID=America/New_York:20261227T141500
+DTEND;TZID=America/New_York:20261227T151500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
+LOCATION:Holy Family and St. Nicholas Family of Parishes
+DESCRIPTION:Home game.\nListed on this weekday in more than one week\, so
+  shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Holy Family and St. Nicholas family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://stnicholasholyfamily.org/wp-content/uploads/2026/12/combinepdf-20
+ 26-12-24T102523.436.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-you38b596-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:GYO Boys B Basketball vs Columbus Grove
+DTSTART;TZID=America/New_York:20261227T153000
+DTEND;TZID=America/New_York:20261227T163000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270118T045959Z
+LOCATION:Holy Family and St. Nicholas Family of Parishes
+DESCRIPTION:Home game.\nListed on this weekday in more than one week\, so
+  shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Holy Family and St. Nicholas family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://stnicholasholyfamily.org/wp-content/uploads/2026/12/combinepdf-20
+ 26-12-24T102523.436.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-10-you029ed3-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:GYO Varsity Girls Basketball vs Ottoville
+DTSTART;TZID=America/New_York:20261227T143000
+DTEND;TZID=America/New_York:20261227T153000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270201T045959Z
+LOCATION:Holy Family and St. Nicholas Family of Parishes
+DESCRIPTION:Home game.\nListed on this weekday in more than one week\, so
+  shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Holy Family and St. Nicholas family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://stnicholasholyfamily.org/wp-content/uploads/2026/12/combinepdf-20
+ 26-12-24T102523.436.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

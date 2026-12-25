@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Trinity\, Jackson (Bulletin to Calendar)
+X-WR-CALNAME:Holy Trinity\, Jackson (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,32 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COL-25-ado302f3a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T123000
+DTEND;TZID=America/New_York:20261225T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity\, Holy Trinity\, Jackson\, OH
+DESCRIPTION:Weekly Friday adoration.\nSource: Divine Mercy Parish family 
+ bulletin\, Dec 6\, 2026\, page 1. https://files.tilmaplatform.com/system
+ /resources/W1siZiIsIjIwMjYvMTIvMDkvMzN4bHRuMDBmbF9idWxsZXRpbl8yMDI2XzEyX
+ zA2LnBkZiJdXQ/bulletin-2026-12-06.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-25-eve2b7309-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at Holy Trinity
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity\, Holy Trinity\, Jackson\, OH
+DESCRIPTION:Weekly Rosary every Tuesday.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Divine Mercy Parish family bulletin\, Dec 6\, 2
+ 026\, page 2. https://files.tilmaplatform.com/system/resources/W1siZiIsI
+ jIwMjYvMTIvMDkvMzN4bHRuMDBmbF9idWxsZXRpbl8yMDI2XzEyXzA2LnBkZiJdXQ/bullet
+ in-2026-12-06.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

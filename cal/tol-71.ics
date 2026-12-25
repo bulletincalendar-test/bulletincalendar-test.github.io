@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,93 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-71-lit705698-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass (Nativity of the Lord) at St. Mary
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Mass intention: Everardo 'Lalo' Hernandez.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20
+ \, 2026\, page 2. https://www.leipsicstmaryparish.org/s/Mary-Lepseic-12-
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-litcf2ed0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Nativity of the Lord (Christmas) Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Mass intention: Bob Schroeder.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 2. https://www.leipsicstmaryparish.org/s/Mary-Lepseic-12-20.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-conf506cf-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+LOCATION:St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Saturday before Holy Family Sunday Mass.\nEnd time not printe
+ d\, so it is set to 30 minutes.\nSource: St. Mary family bulletin\, Dec 
+ 20\, 2026\, page 2. https://www.leipsicstmaryparish.org/s/Mary-Lepseic-1
+ 2-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-dea975837-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:RSVP Deadline: Volunteer Appreciation Luncheon at St. Mary
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Parish Office or Sign-Up Sheet in Back of Church\, St. Mary\, St
+ . Mary\, Leipsic\, OH
+DESCRIPTION:Sign up on back sheet or call Parish Office.\nNo time printed
+ .\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 4. https://ww
+ w.leipsicstmaryparish.org/s/Mary-Lepseic-12-20.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-eve8d2da4-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Volunteer Appreciation Luncheon at St. Mary
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:St. Mary Gym\, St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Volunteers and spouses invited\; RSVP by Monday\, December 28
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary fami
+ ly bulletin\, Dec 20\, 2026\, page 4. https://www.leipsicstmaryparish.or
+ g/s/Mary-Lepseic-12-20.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-eve17cbd2-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Barrels & Brotherhood: Being a Man of Courage in Today's Culture 
+ at St. Mary
+DTSTART;TZID=America/New_York:20270121T200000
+DTEND;TZID=America/New_York:20270121T210000
+LOCATION:Parish Life Center\, St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Men 21 and over\; talk\, bourbon tasting\, fellowship.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Mary family bulle
+ tin\, Dec 20\, 2026\, page 4. https://www.leipsicstmaryparish.org/s/Mary
+ -Lepseic-12-20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-71-youec8ee5-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:High School Youth Night (Grades 9-12) at St. Mary
+DTSTART;TZID=America/New_York:20261227T193000
+DTEND;TZID=America/New_York:20261227T203000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270208T045959Z
+LOCATION:Parish Life Center\, St. Mary\, St. Mary\, Leipsic\, OH
+DESCRIPTION:Dates: Jan 3\, Feb 7\, Mar 7\, Apr 4.\nListed on this weekday
+  in more than one week\, so shown weekly.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, pa
+ ge 4. https://www.leipsicstmaryparish.org/s/Mary-Lepseic-12-20.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

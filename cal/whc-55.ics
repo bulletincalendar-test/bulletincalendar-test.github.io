@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Michael (Bulletin to Calendar)
+X-WR-CALNAME:St. Michael (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,152 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-55-litd2e036-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Michael
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael family bulletin\, Dec 27\, 2026\, page 2. https://container.paris
+ hesonline.com/bulletins/14/1740/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-evee38a40-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Wheeling Heritage Church Tour at St. Michael
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T170000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:Source: St. Michael family bulletin\, Dec 27\, 2026\, page 2.
+  https://container.parishesonline.com/bulletins/14/1740/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-litcc888e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary the Mother of God at St. Michael
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2
+ . https://container.parishesonline.com/bulletins/14/1740/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-lit411fed-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary the Mother of God at St. Michael
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2
+ . https://container.parishesonline.com/bulletins/14/1740/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-you62d5aa-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish School of Religion Resumes at St. Michael
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:No time printed.\nSource: St. Michael family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/174
+ 0/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-evec2fa1d-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Directory Photo Sessions at St. Michael
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T203000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:January 5 to 9 by appointment (Tue to Fri 2 to 8:30 PM\, Sat 
+ 10 AM to 4 PM)\, sign up at ucdir.com.\nSource: St. Michael family bulle
+ tin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bulle
+ tins/14/1740/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-eve99347c-20270114@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Directory Photo Sessions at St. Michael
+DTSTART;TZID=America/New_York:20270114T140000
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:January 14 to 16 by appointment (Tue to Fri 2 to 8:30 PM\, Sa
+ t 10 AM to 4 PM)\, sign up at ucdir.com.\nSource: St. Michael family bul
+ letin\, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bul
+ letins/14/1740/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-eve5aadea-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Finance Council Meeting at St. Michael
+DTSTART;TZID=America/New_York:20270128T160000
+DTEND;TZID=America/New_York:20270128T170000
+LOCATION:Parish Office\, St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ichael family bulletin\, Dec 27\, 2026\, page 2. https://container.paris
+ hesonline.com/bulletins/14/1740/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-con2050aa-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:Penance and Reconciliation\, or by appointment.\nSource: St. 
+ Michael family bulletin\, Dec 27\, 2026\, page 2. https://container.pari
+ shesonline.com/bulletins/14/1740/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-conb6dafd-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T083000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:First Saturdays.\nEnd time not printed\, so it is set to 30 m
+ inutes.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://container.parishesonline.com/bulletins/14/1740/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-ado473786-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Michael
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:After the 7:30 AM Mass.\nStart time worked out from the Mass 
+ time printed.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://container.parishesonline.com/bulletins/14/1740/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-55-lit941131-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Michael
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Angelus Center\, St. Michael\, St. Michael\, Wheeling\, OH
+DESCRIPTION:Tuesday evenings.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2. http
+ s://container.parishesonline.com/bulletins/14/1740/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

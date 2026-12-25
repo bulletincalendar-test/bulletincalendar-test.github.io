@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Lawrence\, Rhine (Bulletin to Calendar)
+X-WR-CALNAME:St. Lawrence\, Rhine (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,67 +24,91 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-4-lit798e38-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Lawrence
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T163000
-LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:Intention: Lindsey Platfoot.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec
-  20\, 2026\, page 3. https://holyfaceparish.org/wp-content/uploads/2026/
- 12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-4-litc00303-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God at St. Lawrence
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass: Mary\, Mother of God at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 20\,
+ to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 27\,
   2026\, page 5. https://holyfaceparish.org/wp-content/uploads/2026/12/Ho
- ly-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bulletin before you go
+ ly-Face-of-Jesus-12-27.pdf\nUnofficial. Check the bulletin before you go
  .
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
-LOCATION:Palazzo (309 S. Main Street\, Botkins)
+LOCATION:The Palazzo\, 309 S. Main St.\, Botkins
 DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
- oly Face of Jesus Parish family bulletin\, Dec 20\, 2026\, page 9. https
+ oly Face of Jesus Parish family bulletin\, Dec 27\, 2026\, page 9. https
  ://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-2
- 0.pdf\nUnofficial. Check the bulletin before you go.
+ 7.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evef6a371-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pregnancy Loss and Infertility Small Group
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:New Carlisle
+DESCRIPTION:First meeting\; contact Christen and Sydney.\nNo time printed
+ .\nSource: Holy Face of Jesus Parish family bulletin\, Dec 27\, 2026\, p
+ age 8. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Face-o
+ f-Jesus-12-27.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
+DTSTART;TZID=America/New_York:20270213T183000
+DTEND;TZID=America/New_York:20270213T193000
+LOCATION:The Palazzo\, 309 S. Main St.\, Botkins
+DESCRIPTION:$85/couple\; doors open 6:30pm.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, 
+ Dec 27\, 2026\, page 8. https://holyfaceparish.org/wp-content/uploads/20
+ 26/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-4-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Holy Spirit Center\, Norwood\, OH
+DESCRIPTION:Feb 19–21\; apply early\, weekends fill quickly.\nNo time pri
+ nted.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 27\, 2026
+ \, page 7. https://holyfaceparish.org/wp-content/uploads/2026/12/Holy-Fa
+ ce-of-Jesus-12-27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con7d8b93-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation at St. Lawrence
 DTSTART;TZID=America/New_York:20261227T074500
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:Sunday confession before Mass.\nSource: Holy Face of Jesus Pa
- rish family bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.or
- g/wp-content/uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. C
- heck the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
+  family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
+ -content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-cone95308-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NW-4-cone95308-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation at St. Lawrence
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Lawrence\, 16053 Botkins Rd\, Botkins\, OH 45306
-DESCRIPTION:Weekly confession.\nSource: Holy Face of Jesus Parish family 
- bulletin\, Dec 20\, 2026\, page 3. https://holyfaceparish.org/wp-content
- /uploads/2026/12/Holy-Face-of-Jesus-12-20.pdf\nUnofficial. Check the bul
- letin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
+  family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
+ -content/uploads/2026/12/Holy-Face-of-Jesus-12-27.pdf\nUnofficial. Check
+  the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

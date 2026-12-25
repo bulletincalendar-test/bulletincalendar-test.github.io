@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Rosary Chapel (Bulletin to Calendar)
+X-WR-CALNAME:Rosary Chapel (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,67 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-58-litd9d80f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Rosary Chapel
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Rosary Chapel family bulletin\, Dec 27\, 2026\, page 4.
+  https://rosarychapel.org/wp-content/uploads/2026/12/12-24-2026-3-Bullet
+ in.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-58-fel7b8d3b-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Epiphany Brunch at Rosary Chapel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, OH
+DESCRIPTION:Following Mass\; church provides everything.\nNo time printed
+ .\nSource: Rosary Chapel family bulletin\, Dec 27\, 2026\, page 4. https
+ ://rosarychapel.org/wp-content/uploads/2026/12/12-24-2026-3-Bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-58-concda58f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Rosary Chapel
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T153000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Rosary Chapel family bulletin\, Dec 27\, 2026\, page 
+ 1. https://rosarychapel.org/wp-content/uploads/2026/12/12-24-2026-3-Bull
+ etin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-58-ado78cd21-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Rosary Chapel
+DTSTART;TZID=America/New_York:20270105T150000
+DTEND;TZID=America/New_York:20270105T160000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+LOCATION:Rosary Chapel\, Rosary Chapel\, Paducah\, OH
+DESCRIPTION:First Tuesday of the month.\nSource: Rosary Chapel family bul
+ letin\, Dec 27\, 2026\, page 1. https://rosarychapel.org/wp-content/uplo
+ ads/2026/12/12-24-2026-3-Bulletin.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-58-eved5d0fb-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith in Action Ministry Meeting at Rosary Chapel
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270323
+LOCATION:Activity Hall\, Rosary Chapel\, Rosary Chapel\, Paducah\, OH
+DESCRIPTION:Meets immediately following Mass.\nNo time printed.\nSource: 
+ Rosary Chapel family bulletin\, Dec 27\, 2026\, page 3. https://rosarych
+ apel.org/wp-content/uploads/2026/12/12-24-2026-3-Bulletin.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

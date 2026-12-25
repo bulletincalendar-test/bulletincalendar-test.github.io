@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Pius X\, Toledo (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-8-litb188d6-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=uj7v4KwDh
+ sGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM
+ 6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-lit35ae2c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Pius X
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\, 2026\, p
+ age 4. https://bulletins.discovermass.com/download.php?bulletin=uj7v4KwD
+ hsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3py
+ M6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eve803c9d-20270116@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Storms of Life at St. Pius X
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:Lial Retreat Center\, St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Retreat.\nSource: Gesu and St. Pius X family bulletin\, Dec 2
+ 0\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bulle
+ tin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSm
+ lBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-lit0a1949-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Feast of St. Francis de Sales at St. Pius X
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Feast day.\nNo time printed.\nSource: Gesu and St. Pius X fam
+ ily bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz
+ 3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eved93d8d-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Trivia Night at St. Pius X
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Trivia night at SPX.\nNo time printed.\nSource: Gesu and St. 
+ Pius X family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.disco
+ vermass.com/download.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnH
+ HJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-lit5d5748-20270210@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ash Wednesday at St. Pius X
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Ash Wednesday.\nNo time printed.\nSource: Gesu and St. Pius X
+  family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermas
+ s.com/download.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF
+ 2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eve61e604-20270211@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Four Seasons of Marriage at St. Pius X
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+LOCATION:Lial Retreat Center\, St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Retreat.\nNo time printed.\nSource: Gesu and St. Pius X famil
+ y bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/
+ download.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3E
+ plKUQIrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eve14e063-20270216@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Not So Known Characters of Lent at St. Pius X
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+LOCATION:Lial Retreat Center\, St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Lent series begins Feb 16.\nNo time printed.\nSource: Gesu an
+ d St. Pius X family bulletin\, Dec 20\, 2026\, page 5. https://bulletins
+ .discovermass.com/download.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpUL
+ kLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxL
+ CC4G8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-con74c504-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Pius X
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\
+ , 2026\, page 2. https://bulletins.discovermass.com/download.php?bulleti
+ n=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlB
+ BMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eve06bde6-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pickleball at St. Pius X
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T190000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:Family Life Center\, St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Family Life Center calendar.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nSource: Gesu and St. Pius X family bul
+ letin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQ
+ IrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-8-eve84446e-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Basketball at St. Pius X
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270103T045959Z
+LOCATION:Family Life Center\, St. Pius X\, St. Pius X\, Toledo\, OH
+DESCRIPTION:Family Life Center calendar.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nSource: Gesu and St. Pius X family bul
+ letin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=uj7v4KwDhsGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQ
+ IrUDKBPd%2BSmlBBMqchRW3pyM6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

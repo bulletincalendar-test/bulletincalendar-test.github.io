@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of Hope (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of Hope (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,56 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-3-litf46a93-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https
- ://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-
- of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-lita57990-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
-DESCRIPTION:No incense.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https
- ://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-
- of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-litc31abf-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
- rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-litc73dbf-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Francis de Sales
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45036
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
- rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:C-3-lit0fc0ef-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Midnight Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -85,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-lit96b521-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -97,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-lit13616a-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -109,7 +61,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-lit6ee63c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (Spanish) at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261225T133000
 DTEND;TZID=America/New_York:20261225T143000
@@ -121,7 +73,7 @@ DESCRIPTION:Misa en Español.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-eve6cfb6e-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Preparation Class at St. Francis de Sales
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -133,7 +85,7 @@ DESCRIPTION:Call the office to schedule.\nNo time printed.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-dead67841-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Little Miami Food Pantry Donation Deadline at St. Philip the Apos
  tle
 DTSTART;VALUE=DATE:20270102
@@ -147,7 +99,7 @@ DESCRIPTION:Non-perishable food drop-off.\nNo time printed.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-eve147f5c-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:OLOH Silent Retreat
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
@@ -159,11 +111,11 @@ DESCRIPTION:With Fr. Jesus Salinas.\nNo time printed.\nSource: Our Lady o
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-conb70896-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
  ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
@@ -172,11 +124,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-con949f1d-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T083000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
@@ -186,11 +138,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-con69bb86-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T100000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261224T093000
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
@@ -201,11 +153,11 @@ DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-con0a8f38-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20261224T173000
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
@@ -217,11 +169,11 @@ DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-conbfc5cb-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
  ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
@@ -230,11 +182,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-conce19d4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
@@ -244,11 +196,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-confbffed-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
@@ -258,11 +210,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-con9b8ff2-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
  ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
@@ -271,11 +223,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-conbe33a9-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession (Spanish) at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261227T123000
 DTEND;TZID=America/New_York:20261227T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:Confesiones en Español.\nSource: Our Lady of Hope family bull
@@ -284,12 +236,12 @@ DESCRIPTION:Confesiones en Español.\nSource: Our Lady of Hope family bull
  he bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado7518d9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:C-3-ado7518d9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Perpetual Eucharistic Adoration at St. Francis de Sales
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270322
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:Continuous from Monday 8 a.m. to Saturday 7 a.m.\nNo time pri
@@ -299,23 +251,23 @@ DESCRIPTION:Continuous from Monday 8 a.m. to Saturday 7 a.m.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-adof5e7aa-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
  ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
  ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-ado59f240-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:C-3-ado59f240-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:24-Hour Eucharistic Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:Ends 8:30 a.m. Friday.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
@@ -324,11 +276,11 @@ DESCRIPTION:Ends 8:30 a.m. Friday.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-ado7ad517-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Friday Adoration at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T150000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
  ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
@@ -336,11 +288,11 @@ DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-lite2df74-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Prayer for Souls in Purgatory (Spanish) at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
@@ -350,11 +302,11 @@ DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-lit48db1b-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary (Spanish)
 DTSTART;TZID=America/New_York:20261230T191500
 DTEND;TZID=America/New_York:20261230T201500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:St. Mark Room\, Pastoral Center
 DESCRIPTION:Santo Rosario.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. h
@@ -363,11 +315,11 @@ DESCRIPTION:Santo Rosario.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-evedd789d-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Lectio Divina (Spanish)
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. John Room\, Pastoral Center
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  ady of Hope family bulletin\, Dec 13\, 2026\, page 12. https://www.olohp
@@ -376,11 +328,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-eve0a28ef-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Encuentro Matrimonial (Spanish)
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T190000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
 LOCATION:De Sales Room\, Pastoral Center
 DESCRIPTION:For couples.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. htt
@@ -389,11 +341,11 @@ DESCRIPTION:For couples.\nEnd time not printed\, so it is set to 1 hour.\
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-fel982a49-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Apostles of Friendship at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:De Sales Room\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\
  , OH 45036
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
@@ -403,11 +355,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-youa09459-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Youth Faith Formation at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:School\, St. Francis de Sales\, 20 Desales Ave\, Lebanon\, OH 45
  036
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
@@ -417,11 +369,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-youcbbd3f-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Youth Faith Formation at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
@@ -431,11 +383,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:C-3-youabe466-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:High School Youth Ministry at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T193000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L

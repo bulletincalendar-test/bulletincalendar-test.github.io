@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Good Shepherd\, Frankfort (Bulletin to Calendar)
+X-WR-CALNAME:Good Shepherd\, Frankfort (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-3-litc23a4f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass in English at Good Shepherd
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:Good Shepherd\, Good Shepherd\, Frankfort\, OH
-DESCRIPTION:Musical prelude at 4:45pm.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Good Shepherd\, Frankfort family bulletin\, Dec 2
- 0\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
- tin=dNlD58xByobpiEyC6vsDzGyz%2FqANEvDS0q1RMQaUU836KJlj1CgjbSdrwUJ%2BEfrA
- gafA%2FCrGKtsIdPbQljTRO7LLO1njv8GkBVf3mGrKtio%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-3-litd8f3fd-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass in English at Good Shepherd
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:Good Shepherd\, Good Shepherd\, Frankfort\, OH
-DESCRIPTION:Musical prelude at 10:30pm.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: Good Shepherd\, Frankfort family bulletin\, Dec 
- 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
- etin=dNlD58xByobpiEyC6vsDzGyz%2FqANEvDS0q1RMQaUU836KJlj1CgjbSdrwUJ%2BEfr
- AgafA%2FCrGKtsIdPbQljTRO7LLO1njv8GkBVf3mGrKtio%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-3-lita42531-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass in English at Good Shepherd
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -67,7 +39,7 @@ DESCRIPTION:Christmas Day\, Holy Day of Obligation.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-litedd829-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass in Spanish at Good Shepherd
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
@@ -81,7 +53,7 @@ DESCRIPTION:Christmas Day\, Holy Day of Obligation.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-conb49762-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions Before Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
@@ -95,7 +67,7 @@ DESCRIPTION:Saturday confessions before the 4:00pm Mass.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-litc7a6b8-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Evening Prayer at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -109,7 +81,7 @@ DESCRIPTION:Followed by all night adoration.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-ado3223e8-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:All Night Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -124,7 +96,7 @@ DESCRIPTION:Continues until Friday\, Jan 1 at 9:00am\; Runs past midnight
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-dea53a88f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Year-End Gift Deadline at Good Shepherd
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -138,7 +110,7 @@ DESCRIPTION:Gifts dated by Dec 31\, 2026\, received by Jan 10\, 2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-lit5f2c0c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary Mass in English at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -152,7 +124,7 @@ DESCRIPTION:Mother of God\, Holy Day of Obligation.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-3-lit500ed7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary Mass in Spanish at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sts. Peter and Paul\, Sandusky (Bulletin to Calendar)
+X-WR-CALNAME:Sts. Peter and Paul\, Sandusky (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-9-litbe37ab-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Mary Mother of God at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -38,7 +38,7 @@ DESCRIPTION:Vigil Mass\; People of the Sandusky Catholic Parishes.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-fel16770e-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Coffee and Donuts at Sts. Peter and Paul
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -51,7 +51,7 @@ DESCRIPTION:Following the 10 AM Mass.\nNo time printed.\nSource: Holy Ang
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Exodus 90 Begins
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -64,7 +64,7 @@ DESCRIPTION:Men's spiritual exercise\; contact Mark Farrar Jr.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eveb1d457-20270208@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Tri-Parish Lenten Mission at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270208T183000
 DTEND;TZID=America/New_York:20270208T193000
@@ -77,7 +77,7 @@ DESCRIPTION:Forgiveness talk\; Fr. Monte Hoyles speaks.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lit988196-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270210T120000
 DTEND;TZID=America/New_York:20270210T130000
@@ -89,7 +89,7 @@ DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-lit6c6c3f-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday Mass at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270210T183000
 DTEND;TZID=America/New_York:20270210T193000
@@ -100,12 +100,12 @@ DESCRIPTION:Beginning of Lent.\nEnd time not printed\, so it is set to 1
  ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-con8dfa7f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:TOL-9-con8dfa7f-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
 LOCATION:Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, 
  OH
 DESCRIPTION:Regular Tuesday and Thursday confessions.\nSource: Holy Angel
@@ -114,12 +114,12 @@ DESCRIPTION:Regular Tuesday and Thursday confessions.\nSource: Holy Angel
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-9-eve80cb17-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:TOL-9-eve80cb17-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Seasons of Hope (Winter) at Sts. Peter and Paul
-DTSTART;TZID=America/New_York:20261224T093000
-DTEND;TZID=America/New_York:20261224T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T093000
+DTEND;TZID=America/New_York:20261231T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Gathering Space\, Sts. Peter and Paul\, Sts. Peter and Paul\, Sa
  ndusky\, OH
 DESCRIPTION:Grief support\; Jan 7 to Feb 11 only.\nSource: Holy Angels\, 
@@ -129,11 +129,11 @@ DESCRIPTION:Grief support\; Jan 7 to Feb 11 only.\nSource: Holy Angels\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-9-eve44783e-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Group at Sts. Peter and Paul
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
 LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, Sandusky\, OH
 DESCRIPTION:Contact Seth Ball.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: Holy Angels\, St. Mary and Sts. Peter and Paul family bul

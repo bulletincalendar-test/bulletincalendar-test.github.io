@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Michael (Bulletin to Calendar)
+X-WR-CALNAME:St. Michael (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,170 +24,282 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-59-lit005ed2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
+UID:COL-59-lite72d37-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass Followed by Holy Hour at St. Michael
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 3
+DESCRIPTION:Confessions follow Holy Hour.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, 
+ page 3. https://www.saintmichael-cd.org/wp-content/uploads/2026/12/churc
+ h-bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-lit75f6ab-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at St. Michael
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Holy day Vigil with music and incense.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\
+ , 2026\, page 3. https://www.saintmichael-cd.org/wp-content/uploads/2026
+ /12/church-bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-liteac928-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Hour at St. Michael
+DTSTART;TZID=America/New_York:20261231T223000
+DTEND;TZID=America/New_York:20261231T233000
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Holy Hour before New Year Mass.\nSource: St. Michael family b
+ ulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.org/wp-con
+ tent/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-litc82d55-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary at St. Michael
+DTSTART;TZID=America/New_York:20261231T233000
+DTEND;TZID=America/New_York:20270101T003000
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Mass with music and incense.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, p
+ age 3. https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church
+ -bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-litbf36f6-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary at St. Michael
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 4
  . https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bull
- etin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+ etin-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-lit1af339-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass at St. Michael
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
+UID:COL-59-litaadeb1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary at St. Michael
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:With music.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Michael family bulletin\, Dec 20\, 2026\, page 3. https://ww
- w.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-20-2
- 026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-lit841e27-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Night at St. Michael
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 3
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 4
  . https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bull
- etin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+ etin-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-litc9944d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Midnight Mass at St. Michael
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:With music and incense.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 3
- . https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bull
- etin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-litb74ed9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Michael
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Without music or incense.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page
-  3. https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bu
- lletin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-litefbd11-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Michael
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:With music.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: St. Michael family bulletin\, Dec 20\, 2026\, page 3. https://ww
- w.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-20-2
- 026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-lit73561e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Michael
-DTSTART;TZID=America/New_York:20261225T123000
-DTEND;TZID=America/New_York:20261225T133000
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Without music or incense.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page
-  3. https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bu
- lletin-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-59-felc2830e-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Euchre Tournament & Chili Night at St. Michael
+UID:COL-59-eve39ecbb-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chili Night at St. Michael
 DTSTART;TZID=America/New_York:20270109T173000
 DTEND;TZID=America/New_York:20270109T183000
-LOCATION:Cafeteria (Undercroft)\, St. Michael\, St. Michael\, Worthington
- \, OH
-DESCRIPTION:Doors 5:30 p.m.\; play begins 6:30 p.m.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 20
- \, 2026\, page 11. https://www.saintmichael-cd.org/wp-content/uploads/20
- 26/12/church-bulletin-12-20-2026.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+LOCATION:Church Cafeteria (Undercroft)\, St. Michael\, St. Michael\, Wort
+ hington\, OH
+DESCRIPTION:Pre-register $35 per player\; $40 at door.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec
+  27\, 2026\, page 9. https://www.saintmichael-cd.org/wp-content/uploads/
+ 2026/12/church-bulletin-12-27-2026.pdf\nUnofficial. Check the bulletin b
+ efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-conf93d54-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Michael
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
-LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Before 8:30 and 10:30 a.m. Masses.\nNo time printed.\nSource:
-  St. Michael family bulletin\, Dec 20\, 2026\, page 2. https://www.saint
- michael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-20-2026.pdf
- \nUnofficial. Check the bulletin before you go.
+UID:COL-59-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Retrouvaille Weekend
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:Cincinnati
+DESCRIPTION:Jan 8-10\; 513-286-3013.\nNo time printed.\nSource: St. Micha
+ el family bulletin\, Dec 27\, 2026\, page 10. https://www.saintmichael-c
+ d.org/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-eve4f12f4-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:OCIA at St. Michael
-DTSTART;TZID=America/New_York:20261227T090000
-DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:Parish Ministry Center Meeting Room (UMR)\, St. Michael\, St. Mi
- chael\, Worthington\, OH
-DESCRIPTION:Sunday OCIA session.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulleti
- n-12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-59-ado0896be-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Michael
+DTSTART;TZID=America/New_York:20261227T050000
+DTEND;TZID=America/New_York:20261227T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
+ Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
+ w.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2
+ 026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-adoc88caa-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Exposition at St. Michael
 DTSTART;TZID=America/New_York:20261228T080000
-DTEND;TZID=America/New_York:20261228T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+DTEND;TZID=America/New_York:20261228T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
-DESCRIPTION:Weekly exposition.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 2. htt
- ps://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-
- 12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
+ Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
+ w.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2
+ 026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-59-evefed198-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Advent Journey Through the Gospels at St. Michael
-DTSTART;TZID=America/New_York:20261229T090000
-DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20261225T045959Z
-LOCATION:Parish Ministry Center Meeting Room (UMR)\, St. Michael\, St. Mi
- chael\, Worthington\, OH
-DESCRIPTION:Advent study.\nListed on this weekday in more than one week\,
-  so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSourc
- e: St. Michael family bulletin\, Dec 20\, 2026\, page 2. https://www.sai
- ntmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-20-2026.p
- df\nUnofficial. Check the bulletin before you go.
+UID:COL-59-ado15e26a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Exposition at St. Michael
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Sign up at StMichael.WeAdoreHim.com\; second adorer needed.\n
+ Source: St. Michael family bulletin\, Dec 27\, 2026\, page 4. https://ww
+ w.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2
+ 026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-59-con708d4f-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Michael
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.saintmi
+ chael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-conf93d54-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Michael
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Before 8:30\, 10:30 a.m. and 12:30 p.m. Masses.\nNo time prin
+ ted.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2. http
+ s://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-1
+ 2-27-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-con6fa649-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Michael
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+LOCATION:Church\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:After the 6:00 p.m. Wednesday Mass.\nNo time printed.\nSource
+ : St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.sain
+ tmichael-cd.org/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-dea0c6069-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Request Deadline at St. Michael
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Parish Office\, St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Early submission required around holidays.\nSource: St. Micha
+ el family bulletin\, Dec 27\, 2026\, page 2. https://www.saintmichael-cd
+ .org/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-eve1a1684-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Pre-Baptism Classes at St. Michael
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:St. Michael\, St. Michael\, Worthington\, OH
+DESCRIPTION:Preregistration required\; sponsors need pastor letter.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Michael family b
+ ulletin\, Dec 27\, 2026\, page 2. https://www.saintmichael-cd.org/wp-con
+ tent/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-eve4f12f4-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at St. Michael
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Parish Ministry Center\, First Floor Meeting Room\, St. Michael\
+ , St. Michael\, Worthington\, OH
 DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
- y.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Mich
- ael family bulletin\, Dec 20\, 2026\, page 2. https://www.saintmichael-c
- d.org/wp-content/uploads/2026/12/church-bulletin-12-20-2026.pdf\nUnoffic
- ial. Check the bulletin before you go.
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Michael 
+ family bulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.or
+ g/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-youd76926-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Boy Scouts at St. Michael
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Undercroft/Cafeteria\, St. Michael\, St. Michael\, Worthington\,
+  OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Michael 
+ family bulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.or
+ g/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-eve4827b9-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at St. Michael
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Parish Ministry Center\, First Floor Meeting Room\, St. Michael\
+ , St. Michael\, Worthington\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Michael 
+ family bulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.or
+ g/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-you8d4388-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Cub Scouts at St. Michael
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Undercroft/Cafeteria\, St. Michael\, St. Michael\, Worthington\,
+  OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Michael 
+ family bulletin\, Dec 27\, 2026\, page 3. https://www.saintmichael-cd.or
+ g/wp-content/uploads/2026/12/church-bulletin-12-27-2026.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-59-fel115232-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Faith and Fellowship Planning Meeting at St. Michael
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270217T045959Z
+LOCATION:Upper Meeting Room\, St. Michael\, St. Michael\, Worthington\, O
+ H
+DESCRIPTION:New and old members welcome.\nListed on this weekday in more 
+ than one week\, so shown weekly.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 4. 
+ https://www.saintmichael-cd.org/wp-content/uploads/2026/12/church-bullet
+ in-12-27-2026.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

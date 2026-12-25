@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Therese (Bulletin to Calendar)
+X-WR-CALNAME:St. Therese (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,156 +24,128 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-45-litd30ed0-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Therese
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Mass intention: Iva K. Mayer.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=dB5NURx
- nwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ
- 9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-45-lit079cda-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Therese
-DTSTART;TZID=America/New_York:20261224T210000
-DTEND;TZID=America/New_York:20261224T220000
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Mass intention: Jimmy Bertsch.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\,
-  page 2. https://bulletins.discovermass.com/download.php?bulletin=dB5NUR
- xnwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2Fa
- J9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-45-litcb57e9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Therese
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:For the People of the Parish.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=dB5NURx
- nwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ
- 9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-45-lit2a7c55-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Therese
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Mass intention: Mayer & Heideman Families.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: St. Therese family bulletin\, Dec
-  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
- letin=dB5NURxnwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDO
- hLA2rVJK%2FaJ9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-45-lit59bbd7-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Therese
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass – Mary\, Mother of God at St. Therese
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 5. h
- ttps://bulletins.discovermass.com/download.php?bulletin=dB5NURxnwzFzN9uF
- feQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU5
- 8VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin before you go
- .
+DESCRIPTION:Solemnity vigil\; New Year's Eve.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Therese family bulletin\, Dec 27\, 202
+ 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=LMC
+ Xr8L%2F%2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLUBJ7vQ%2FFvkEi%2FIErtr
+ t6vmcHHXF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-litd8e95c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Therese
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass – Solemnity of Mary\, Mother of God at St. Therese
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 5. https:/
- /bulletins.discovermass.com/download.php?bulletin=dB5NURxnwzFzN9uFfeQEC%
- 2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFk
- I7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation\; For the People of the Parish.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Therese family bu
+ lletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/down
+ load.php?bulletin=LMCXr8L%2F%2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLU
+ BJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-lit3cca11-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Therese
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass – Solemnity of Mary\, Mother of God at St. Therese
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Therese family bulletin\, Dec 20\, 2026\, page 5. https:/
- /bulletins.discovermass.com/download.php?bulletin=dB5NURxnwzFzN9uFfeQEC%
- 2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFk
- I7XmUSchcGWYMQTQM%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day of Obligation\; Mayer & Heideman Families.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Therese family bulle
+ tin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=LMCXr8L%2F%2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLUBJ7
+ vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUnoff
+ icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-lit02a73f-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Memorial Remembrance Mass at St. Therese
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Epiphany\; remember loved ones\; envelope with donation.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: St. Therese family 
- bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/do
- wnload.php?bulletin=dB5NURxnwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA
- 4kftRLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnoffici
- al. Check the bulletin before you go.
+DESCRIPTION:Epiphany of the Lord\; remembrance for decorations donation.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: St. Therese fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.co
+ m/download.php?bulletin=LMCXr8L%2F%2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLP
+ EJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-45-ado59efa2-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration of the Blessed Sacrament at St. Therese
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:With rosary and benediction.\nSource: St. Therese family bull
- etin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downlo
- ad.php?bulletin=dB5NURxnwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kft
- RLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. 
- Check the bulletin before you go.
+UID:COV-45-evea41601-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Newport Central Catholic Men's Stag
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T230000
+LOCATION:Newport Central Catholic High School Gym
+DESCRIPTION:Cash only\; $25\, $15 seniors (65+).\nSource: St. Therese fam
+ ily bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.co
+ m/download.php?bulletin=LMCXr8L%2F%2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLP
+ EJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-45-conc8df79-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Therese
-DTSTART;TZID=America/New_York:20270102T143000
-DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270323T045959Z
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:After 8:15 a.m. Mass\; also by appointment.\nStart time worke
- d out from the Mass time printed.\nSource: St. Therese family bulletin\,
-  Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php
- ?bulletin=dB5NURxnwzFzN9uFfeQEC%2Fdv6G4rgmhfNzYIylXnG0u3HNu5IA4kftRLu9FS
- ArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFkI7XmUSchcGWYMQTQM%3D\nUnofficial. Check 
- the bulletin before you go.
+UID:COV-45-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Living Marriage as Sacrament Program
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Barbara's Sterling Center\, Erlanger\, KY
+DESCRIPTION:One-day marriage prep\; register early.\nNo time printed.\nSo
+ urce: St. Therese family bulletin\, Dec 27\, 2026\, page 3. https://bull
+ etins.discovermass.com/download.php?bulletin=LMCXr8L%2F%2BPH1%2BQktiM2Ns
+ n2FXjrtopxDqUYuQnrJLPEJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlRLAAqTqg
+ 6SXps%2Fu2sQKcv6MJfI%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-45-litd13c85-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:St. Therese Novena at St. Therese
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322
-LOCATION:St. Therese\, St. Therese\, Southgate\, OH
-DESCRIPTION:Prayed after the 8:15 a.m. Mass.\nNo time printed.\nSource: S
- t. Therese family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.d
- iscovermass.com/download.php?bulletin=dB5NURxnwzFzN9uFfeQEC%2Fdv6G4rgmhf
- NzYIylXnG0u3HNu5IA4kftRLu9FSArDOhLA2rVJK%2FaJ9YWLBJRU58VUqFkI7XmUSchcGWY
- MQTQM%3D\nUnofficial. Check the bulletin before you go.
+UID:COV-45-evec378d9-20270219@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Worldwide Marriage Encounter Weekend
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Holy Spirit Center\, Norwood\, OH
+DESCRIPTION:Feb 19-21\; apply early\, weekends fill quickly.\nNo time pri
+ nted.\nSource: St. Therese family bulletin\, Dec 27\, 2026\, page 4. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=LMCXr8L%2F%2BPH1%2
+ BQktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKB
+ lRLAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-45-eve967c0c-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:E6 Catholic Men's Conference
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+LOCATION:Lawrenceburg Event Center
+DESCRIPTION:Theme "Broken to Blessed"\; Mass and confession offered.\nNo 
+ time printed.\nSource: St. Therese family bulletin\, Dec 27\, 2026\, pag
+ e 4. https://bulletins.discovermass.com/download.php?bulletin=LMCXr8L%2F
+ %2BPH1%2BQktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHH
+ XF5LTKKBlRLAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-45-eved91ac9-20270121@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Beginnings: A Journey Toward Healing and Hope
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270318
+LOCATION:Catholic Charities\, 3629 Church Street\, Covington
+DESCRIPTION:Winter session starts Jan 21\; through Mar 18.\nNo time print
+ ed.\nSource: St. Therese family bulletin\, Dec 27\, 2026\, page 5. https
+ ://bulletins.discovermass.com/download.php?bulletin=LMCXr8L%2F%2BPH1%2BQ
+ ktiM2Nsn2FXjrtopxDqUYuQnrJLPEJgnLUBJ7vQ%2FFvkEi%2FIErtrt6vmcHHXF5LTKKBlR
+ LAAqTqg6SXps%2Fu2sQKcv6MJfI%3D\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 END:VCALENDAR

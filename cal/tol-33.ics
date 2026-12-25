@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart of Jesus (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart of Jesus (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,53 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-33-litfe99e2-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Paul's Chapel\, Hamler
+DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://www.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08
+ ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-litde573f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at Sacred Heart of Jesus
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Sacred Heart\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, N
+ ew Bavaria\, OH
+DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://www.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08
+ ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary's Church\, Holgate
+DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Sacred Heart of Jesus family bulletin\, Dec 27\, 2026\, pag
+ e 1. https://www.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08
+ ff6d5f0a7d586c1.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-33-eve4f67ce-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:American Red Cross Blood Drive
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T180000
+LOCATION:Immaculate Conception Catholic Church\, Deshler
+DESCRIPTION:Schedule at RedCrossBlood.org or 1-800-RED CROSS.\nSource: Sa
+ cred Heart of Jesus family bulletin\, Dec 27\, 2026\, page 1. https://ww
+ w.sacredheart1847.org/_files/ugd/df4819_aadf28aeade842a08ff6d5f0a7d586c1
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

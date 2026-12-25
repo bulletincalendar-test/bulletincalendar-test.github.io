@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John the Baptist (Italian)\, Columbus (Bulletin to Calen
- dar)
+X-WR-CALNAME:St. John the Baptist (Italian)\, Columbus (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,125 +24,196 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-53-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. John the Baptist
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://files.ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
+UID:COL-53-evef457e5-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Super Bowl Football Pool Sales Begin at St. John the Baptist (Ita
+ lian)
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Sala Hall\, St. John the Baptist (Italian)\, St. John the Baptis
+ t (Italian)\, Columbus\, OH
+DESCRIPTION:Sales begin after 9:30 a.m. Mass\; contact Gary Bosco.\nNo ti
+ me printed.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
+  4. https://files.ecatholic.com/39977/bulletins/20261227.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-53-lit5e21dc-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. John the Baptist
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://files.ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
+UID:COL-53-evef5c7cc-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at St. John the Baptist (Italian)
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Classroom\, St. John the Baptist (Italian)\, St. John the Baptis
+ t (Italian)\, Columbus\, OH
+DESCRIPTION:Weekly OCIA session on this date.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 20
+ 26\, page 3. https://files.ecatholic.com/39977/bulletins/20261227.pdf\nU
+ nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-53-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mother of God Mass
+UID:COL-53-evee6da36-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice at St. John the Baptist (Italian)
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Library\, St. John the Baptist (Italian)\, St. John the Baptist 
+ (Italian)\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
+ c.com/39977/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-lit609beb-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at St. John the Baptist (I
+ talian)
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-LOCATION:St. John the Baptist
+LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
+ , Columbus\, OH
 DESCRIPTION:No evening Adoration\, Confession or Mass.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, De
- c 20\, 2026\, page 2. https://files.ecatholic.com/39977/bulletins/202612
- 20.pdf\nUnofficial. Check the bulletin before you go.
+ c 27\, 2026\, page 2. https://files.ecatholic.com/39977/bulletins/202612
+ 27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-53-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:50/50 December Contributions Deadline
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-LOCATION:St. John the Baptist
-DESCRIPTION:December contributions accepted through December 31.\nNo time
-  printed.\nSource: Sacred Heart family bulletin\, Dec 20\, 2026\, page 4
- . https://files.ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. 
+UID:COL-53-eve39693f-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:SEEK Diocese of Cleveland Luncheon at St. John the Baptist (Itali
+ an)
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T120000
+LOCATION:Marrapese Hall\, St. John the Baptist (Italian)\, St. John the B
+ aptist (Italian)\, Columbus\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
+ d Heart family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
+ c.com/39977/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-deab08c28-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Football Pool Payment Deadline at St. John the Baptist (Italian)
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
+ , Columbus\, OH
+DESCRIPTION:After Mass\; unpaid squares resold\; payment may be deferred.
+ \nNo time printed.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/39977/bulletins/20261227.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-lit9428eb-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass for the Blessed Virgin Mary at St. John the Baptist (Italian
+ )
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
+ , Columbus\, OH
+DESCRIPTION:First Saturday of each month.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\,
+  page 2. https://files.ecatholic.com/39977/bulletins/20261227.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-eve1878ea-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Choir Practice at St. John the Baptist (Italian)
+DTSTART;TZID=America/New_York:20261227T084500
+DTEND;TZID=America/New_York:20261227T094500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Library\, St. John the Baptist (Italian)\, St. John the Baptist 
+ (Italian)\, Columbus\, OH
+DESCRIPTION:Every Sunday.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /files.ecatholic.com/39977/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-fel618f7a-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Coffee and Donuts at St. John the Baptist (Italian)
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:Sala Hall\, St. John the Baptist (Italian)\, St. John the Baptis
+ t (Italian)\, Columbus\, OH
+DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
+ acred Heart family bulletin\, Dec 27\, 2026\, page 3. https://files.ecat
+ holic.com/39977/bulletins/20261227.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-evec48887-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar Guild Meeting at St. John the Baptist (Italian)
+DTSTART;TZID=America/New_York:20270110T104500
+DTEND;TZID=America/New_York:20270110T133000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:Marrapese Hall\, St. John the Baptist (Italian)\, St. John the B
+ aptist (Italian)\, Columbus\, OH
+DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3
+ . https://files.ecatholic.com/39977/bulletins/20261227.pdf\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-53-deae8d034-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Football Pool Deferred Payment Deadline
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-LOCATION:St. John the Baptist
-DESCRIPTION:Unpaid squares resold after Mass.\nNo time printed.\nSource: 
- Sacred Heart family bulletin\, Dec 20\, 2026\, page 4. https://files.eca
- tholic.com/39977/bulletins/20261220.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-53-ado11e2ca-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration\, Benediction and Confession
-DTSTART;TZID=America/New_York:20261229T180000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist
-DESCRIPTION:Followed by Mass at 7:00 p.m.\nSource: Sacred Heart family bu
- lletin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/39977/bulle
- tins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-53-con94a6fe-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
-LOCATION:St. John the Baptist
-DESCRIPTION:45 minutes before each weekend Mass.\nNo time printed.\nSourc
- e: Sacred Heart family bulletin\, Dec 20\, 2026\, page 3. https://files.
- ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-53-felaa8cca-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Coffee and Donuts
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322
-LOCATION:Sala Hall
-DESCRIPTION:After Sunday Mass\; all are welcome.\nNo time printed.\nSourc
- e: Sacred Heart family bulletin\, Dec 20\, 2026\, page 3. https://files.
- ecatholic.com/39977/bulletins/20261220.pdf\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-53-eve9f9cb6-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Altar Guild Meeting
-DTSTART;TZID=America/New_York:20270110T104500
-DTEND;TZID=America/New_York:20270110T133000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist\, Marrapese Hall
-DESCRIPTION:Second Sunday of the month.\nSource: Sacred Heart family bull
- etin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/39977/bulleti
- ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-53-eveb87b6e-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Social Activity Council Meeting
+UID:COL-53-evee64ee7-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Social Activity Council Meeting at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20261227T104500
 DTEND;TZID=America/New_York:20261227T124500
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist Library
-DESCRIPTION:Fourth Sunday of the month.\nSource: Sacred Heart family bull
- etin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/39977/bulleti
- ns/20261220.pdf\nUnofficial. Check the bulletin before you go.
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
+LOCATION:Library\, St. John the Baptist (Italian)\, St. John the Baptist 
+ (Italian)\, Columbus\, OH
+DESCRIPTION:No meeting in June\, July\, December.\nSource: Sacred Heart f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/399
+ 77/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-fel63b34a-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Le Donne Group at St. John the Baptist (Italian)
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270323
+LOCATION:Marrapese Hall\, St. John the Baptist (Italian)\, St. John the B
+ aptist (Italian)\, Columbus\, OH
+DESCRIPTION:After Mass\; no meeting June\, July\, December.\nNo time prin
+ ted.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://files.ecatholic.com/39977/bulletins/20261227.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-ado12cefa-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration/Benediction/Confession at St. John the Baptist (Italian
+ )
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
+ , Columbus\, OH
+DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://files.ecatholic.com/39977/bulletins/20261227.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-53-conf49e50-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. John the Baptist (Italian)
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
+ , Columbus\, OH
+DESCRIPTION:45 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
+ rt family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com
+ /39977/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 END:VCALENDAR

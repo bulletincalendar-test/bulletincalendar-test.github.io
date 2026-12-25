@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Church of the Resurrection (Bulletin to Calendar)
+X-WR-CALNAME:Church of the Resurrection (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,296 +24,377 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-32-lit65656a-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:Live-streamed\; doors open 2:30pm.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Church of the Resurrection family bulleti
- n\, Dec 20\, 2026\, page 9. https://files.ecatholic.com/24792/bulletins/
- 20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:COL-32-lit5a0861-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary in Church at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261227T082500
+DTEND;TZID=America/New_York:20261227T092500
+LOCATION:Church\, Church of the Resurrection\, Church of the Resurrection
+ \, New Albany\, OH
+DESCRIPTION:Before 9:00 Mass.\nStart time worked out from the Mass time p
+ rinted.\nEnd time not printed\, so it is set to 1 hour.\nSource: Church 
+ of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://fi
+ les.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-lit0eceac-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261224T161500
-DTEND;TZID=America/New_York:20261224T171500
-LOCATION:Parish Community Center\, Church of the Resurrection\, Church of
-  the Resurrection\, New Albany\, OH
-DESCRIPTION:Doors open 3pm.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\,
-  page 9. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnoff
- icial. Check the bulletin before you go.
+UID:COL-32-lit85a6c7-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary in Church at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261227T102500
+DTEND;TZID=America/New_York:20261227T112500
+LOCATION:Church\, Church of the Resurrection\, Church of the Resurrection
+ \, New Albany\, OH
+DESCRIPTION:Before 11:00 Mass.\nStart time worked out from the Mass time 
+ printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Church
+  of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://f
+ iles.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-lit15ef49-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T200000
+UID:COL-32-lite80e2a-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptism at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261227T121500
+DTEND;TZID=America/New_York:20261227T131500
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Prelude music starts 30 minutes before Mass.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Church of the Resurrection fami
- ly bulletin\, Dec 20\, 2026\, page 9. https://files.ecatholic.com/24792/
- bulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Romanysk family baptism.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Church of the Resurrection family bulletin\, Dec 27
+ \, 2026\, page 2. https://files.ecatholic.com/24792/bulletins/20261227.p
+ df\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-lit1b4e2f-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
+UID:COL-32-lit8a8f4f-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Group at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T103000
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Incense used.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\, p
- age 9. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-32-lit56ad98-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:Interpreted Mass for the Deaf.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Church of the Resurrection family bulletin\, 
- Dec 20\, 2026\, page 9. https://files.ecatholic.com/24792/bulletins/2026
- 1220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-litd0997f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass for Solemnity of Mary at Church of the Resurrection
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Mary Mother of God at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
 DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: Church of the Resurrection family bulletin\, D
- ec 20\, 2026\, page 9. https://files.ecatholic.com/24792/bulletins/20261
- 220.pdf\nUnofficial. Check the bulletin before you go.
+ ec 27\, 2026\, page 2. https://files.ecatholic.com/24792/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-dea3f8820-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Faith in Motion Matching Gift Deadline at Church of the Resurrect
  ion
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Eligible new gifts must be received by Dec 31.\nNo time print
- ed.\nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\
- , page 5. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-32-deae16555-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Submission Deadline at Church of the Resurrection
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:For January 10th bulletin.\nNo time printed.\nSource: Church 
- of the Resurrection family bulletin\, Dec 20\, 2026\, page 13. https://f
- iles.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Need eligible new gifts received by Dec 31.\nNo time printed.
+ \nSource: Church of the Resurrection family bulletin\, Dec 27\, 2026\, p
+ age 4. https://files.ecatholic.com/24792/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit6b698c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary Mass at Church of the Resurrection
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass at Church of the Resurrect
+ ion
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
 DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Church of the Resurrection family bulletin\, Dec 20\
- , 2026\, page 9. https://files.ecatholic.com/24792/bulletins/20261220.pd
+ to 1 hour.\nSource: Church of the Resurrection family bulletin\, Dec 27\
+ , 2026\, page 2. https://files.ecatholic.com/24792/bulletins/20261227.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-evea5c15c-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:SEEK Conference
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-LOCATION:Church of the Resurrection Family of Parishes
-DESCRIPTION:Jan 1-5 national event\; day passes available.\nNo time print
- ed.\nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\
- , page 4. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
+UID:COL-32-lit50cdea-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-evee7bdfa-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Faith in the Forest at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270102T094500
+DTEND;TZID=America/New_York:20270102T104500
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-lit9df2b0-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary Group at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270102T094500
+DTEND;TZID=America/New_York:20270102T104500
+LOCATION:OLR\, Church of the Resurrection\, Church of the Resurrection\, 
+ New Albany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-lite311fb-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary in Church at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T081500
+DTEND;TZID=America/New_York:20270103T091500
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:Before 9:00 Mass.\nStart time worked out from the Mass time p
+ rinted.\nEnd time not printed\, so it is set to 1 hour.\nSource: Church 
+ of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://fi
+ les.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-eve932739-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:OCIA at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Church of the Resurrection family b
+ ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/24792/bull
+ etins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-you3de6cc-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ignite Leader Meeting at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-you08ca1e-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ignite Dinner at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-eve42b154-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:RISE at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-you46b737-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ignite Formation at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T200000
+LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
+ bany\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
+ h of the Resurrection family bulletin\, Dec 27\, 2026\, page 2. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-fel6a350b-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Welcome Breakfast: Donuts and Coffee at Church of the Resurrectio
- n
+DTSTAMP:20261225T022040Z
+SUMMARY:Donut Sunday at Church of the Resurrection
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 LOCATION:Parish Community Center\, Church of the Resurrection\, Church of
   the Resurrection\, New Albany\, OH
-DESCRIPTION:After 9am and 11am Masses.\nNo time printed.\nSource: Church 
- of the Resurrection family bulletin\, Dec 20\, 2026\, page 3. https://fi
- les.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-32-dea90afdd-20270106@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Submission Deadline at Church of the Resurrection
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:For January 17th bulletin.\nNo time printed.\nSource: Church 
- of the Resurrection family bulletin\, Dec 20\, 2026\, page 13. https://f
- iles.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check the b
- ulletin before you go.
+DESCRIPTION:Following 9:00 and 11:00 Masses.\nNo time printed.\nSource: C
+ hurch of the Resurrection family bulletin\, Dec 27\, 2026\, page 3. http
+ s://files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-fel08ee88-20270108@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Friday Breakfast at Church of the Resurrection
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 LOCATION:Bethany Room\, Parish Community Center\, Church of the Resurrect
  ion\, Church of the Resurrection\, New Albany\, OH
-DESCRIPTION:Bring a breakfast item to share.\nNo time printed.\nSource: C
- hurch of the Resurrection family bulletin\, Dec 20\, 2026\, page 10. htt
- ps://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check
-  the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-32-evea52512-20270119@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Blood Drive at Church of the Resurrection
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:Sign up through QR code or parish website.\nNo time printed.\
- nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnoffici
+DESCRIPTION:Moved from Jan 1\; bring a breakfast item.\nNo time printed.\
+ nSource: Church of the Resurrection family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://files.ecatholic.com/24792/bulletins/20261227.pdf\nUnoffici
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-feld7ce55-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:St. Valentine's Gala at Church of the Resurrection
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:Ticketed dinner and dancing\, 21+.\nNo time printed.\nSource:
-  Church of the Resurrection family bulletin\, Dec 20\, 2026\, page 4. ht
- tps://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Chec
- k the bulletin before you go.
+UID:COL-32-dead4f0af-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline for Jan 10 Issue at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T121500
+LOCATION:Office\, Church of the Resurrection\, Church of the Resurrection
+ \, New Albany\, OH
+DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
+ ction family bulletin\, Dec 27\, 2026\, page 13. https://files.ecatholic
+ .com/24792/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-fela11c36-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Welcome Breakfast: Pancake Breakfast at Church of the Resurrectio
- n
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-LOCATION:Parish Community Center\, Church of the Resurrection\, Church of
-  the Resurrection\, New Albany\, OH
-DESCRIPTION:After 9am and 11am Masses.\nNo time printed.\nSource: Church 
- of the Resurrection family bulletin\, Dec 20\, 2026\, page 3. https://fi
- les.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:COL-32-dea6c637f-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline for Jan 17 Issue at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T121500
+LOCATION:Office\, Church of the Resurrection\, Church of the Resurrection
+ \, New Albany\, OH
+DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
+ ction family bulletin\, Dec 27\, 2026\, page 13. https://files.ecatholic
+ .com/24792/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-fel1535d3-20270209@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mardi Gras Pancake Dinner at Church of the Resurrection
-DTSTART;TZID=America/New_York:20270209T173000
-DTEND;TZID=America/New_York:20270209T183000
-LOCATION:Parish Community Center\, Church of the Resurrection\, Church of
-  the Resurrection\, New Albany\, OH
-DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Church of the Resurrection family bulletin\, Dec 20\, 2026\
- , page 4. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
+UID:COL-32-dea2ab66a-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline for Jan 24 Issue at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T121500
+LOCATION:Office\, Church of the Resurrection\, Church of the Resurrection
+ \, New Albany\, OH
+DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
+ ction family bulletin\, Dec 27\, 2026\, page 13. https://files.ecatholic
+ .com/24792/bulletins/20261227.pdf\nUnofficial. Check the bulletin before
+  you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve64878e-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic Q&A at Church of the Resurrection
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 LOCATION:Social Hall\, Church of the Resurrection\, Church of the Resurre
  ction\, New Albany\, OH
 DESCRIPTION:Submit questions via website or QR code.\nNo time printed.\nS
- ource: Church of the Resurrection family bulletin\, Dec 20\, 2026\, page
-  11. https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficia
+ ource: Church of the Resurrection family bulletin\, Dec 27\, 2026\, page
+  10. https://files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficia
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-con31706c-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Church of the Resurrection
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Following the 7pm Mass.\nNo time printed.\nSource: Church of 
- the Resurrection family bulletin\, Dec 20\, 2026\, page 13. https://file
- s.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Following the 7:00 pm Mass.\nNo time printed.\nSource: Church
+  of the Resurrection family bulletin\, Dec 27\, 2026\, page 13. https://
+ files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the 
+ bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-con76365e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Source: Church of the Resurrection family bulletin\, Dec 20\,
-  2026\, page 13. https://files.ecatholic.com/24792/bulletins/20261220.pd
+DESCRIPTION:Source: Church of the Resurrection family bulletin\, Dec 27\,
+  2026\, page 13. https://files.ecatholic.com/24792/bulletins/20261227.pd
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-youcea6bc-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Ignite Bible Study at Church of the Resurrection
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+UID:COL-32-evef3ee63-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Minister Training at Church of the Resurrection
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
-DESCRIPTION:Weekly Wednesday evening Bible study.\nNo time printed.\nSour
- ce: Church of the Resurrection family bulletin\, Dec 20\, 2026\, page 7.
-  https://files.ecatholic.com/24792/bulletins/20261220.pdf\nUnofficial. C
- heck the bulletin before you go.
+DESCRIPTION:Held following the 9:00 Mass.\nNo time printed.\nSource: Chur
+ ch of the Resurrection family bulletin\, Dec 27\, 2026\, page 7. https:/
+ /files.ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the
+  bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-ado8be734-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adore Adoration Night at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
-LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
- bany\, OH
-DESCRIPTION:Adoration\, Reconciliation\, praise and worship\, prayer team
- s.\nListed on this weekday in more than one week\, so shown weekly.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: Church of the Resur
- rection family bulletin\, Dec 20\, 2026\, page 3. https://files.ecatholi
- c.com/24792/bulletins/20261220.pdf\nUnofficial. Check the bulletin befor
- e you go.
+UID:COL-32-eve462338-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Prayer Shawl Ministry at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261225T130000
+DTEND;TZID=America/New_York:20261225T140000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Ministry Center\, Church of the Resurrection\, Church of the Res
+ urrection\, New Albany\, OH
+DESCRIPTION:Knitting and crocheting\; all welcome.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Church of the Resurrection family bul
+ letin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/24792/bullet
+ ins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-eve9e1842-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Care for Creation Ministry at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T200000
+RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270324T045959Z
+LOCATION:Ministry Center\, Church of the Resurrection\, Church of the Res
+ urrection\, New Albany\, OH
+DESCRIPTION:Monthly planning and action meeting.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Church of the Resurrection family bulle
+ tin\, Dec 27\, 2026\, page 7. https://files.ecatholic.com/24792/bulletin
+ s/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COL-32-eve18a92b-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptism Parent Preparation Session at Church of the Resurrection
+DTSTART;TZID=America/New_York:20261227T123000
+DTEND;TZID=America/New_York:20261227T140000
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
+LOCATION:Our Lady of the Resurrection Chapel\, Church of the Resurrection
+ \, Church of the Resurrection\, New Albany\, OH
+DESCRIPTION:Register on parish website\; 90 minutes.\nSource: Church of t
+ he Resurrection family bulletin\, Dec 27\, 2026\, page 13. https://files
+ .ecatholic.com/24792/bulletins/20261227.pdf\nUnofficial. Check the bulle
+ tin before you go.
 END:VEVENT
 END:VCALENDAR

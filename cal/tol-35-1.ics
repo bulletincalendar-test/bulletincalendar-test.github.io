@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph\, Monroeville (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Monroeville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,37 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-35-lit3dfbe7-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass—Nativity of the Lord (Christmas Eve Children's Mass) a
- t St. Joseph
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. Joseph\, St. Joseph\, Monroeville\, OH
-DESCRIPTION:Christmas Eve children's Mass.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Alphonsus Liguori and St. Joseph family b
- ulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/dow
- nload.php?bulletin=mbOEiFCU14H1Dzfx3gpR5zatyh8HTR1kY8JTUhi8JTTPq1fmWA5Be
- eI%2BUKnqQm2bGszVZ4WGXMCyH86HdYeSWLyrwI9pRgiHbF%2FsULpUaCE%3D\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-35-litcb275c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass—Nativity of the Lord at St. Joseph
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T000000
-LOCATION:St. Joseph\, St. Joseph\, Monroeville\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Alphonsus Liguori and St. Joseph family bulletin\, D
- ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=mbOEiFCU14H1Dzfx3gpR5zatyh8HTR1kY8JTUhi8JTTPq1fmWA5BeeI%2BUKnqQm
- 2bGszVZ4WGXMCyH86HdYeSWLyrwI9pRgiHbF%2FsULpUaCE%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-35-litbcf513-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Nativity of the Lord (Christmas Day) Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -68,7 +39,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-con93bb0c-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
@@ -82,7 +53,7 @@ DESCRIPTION:Saturday confession before 5:00 PM Mass.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-eve3387de-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pastoral Council Meeting
 DTSTART;TZID=America/New_York:20270127T183000
 DTEND;TZID=America/New_York:20270127T193000
@@ -96,11 +67,11 @@ DESCRIPTION:Pastoral Council meeting.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-eveea126f-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bible Study at St. Joseph
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Social Hall\, St. Joseph\, St. Joseph\, Monroeville\, OH
 DESCRIPTION:Led by Pete Davenport\; free\; continues Christmas to New Yea
  r.\nSource: St. Alphonsus Liguori and St. Joseph family bulletin\, Dec 2

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Church of the Blessed Sacrament (Bulletin to Calendar)
+X-WR-CALNAME:Church of the Blessed Sacrament (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-31-adodf77c2-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T180000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
-DESCRIPTION:Holy Innocents Day adoration until 6:00 p.m.\nSource: Church 
- of the Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 3. https
- ://files.ecatholic.com/2776/bulletins/20261227.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-31-lit35fe46-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Holy Mother of God at Church of 
  the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261231T160000
@@ -52,7 +39,7 @@ DESCRIPTION:Intention: For the People of the Parish.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-lit0a04e8-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass of the Solemnity of Mary\, Holy Mother of God at Church of t
  he Blessed Sacrament
 DTSTART;TZID=America/New_York:20270101T090000
@@ -67,7 +54,7 @@ DESCRIPTION:Intention: Ken Burgess by Gary & Mary Hooper.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-lit49c33e-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Saturday Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -80,7 +67,7 @@ DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-fele169c3-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:DONUT Sunday Fellowship at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -92,21 +79,8 @@ DESCRIPTION:Join us in fellowship after 8 and 10:30 Masses.\nNo time prin
  nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-31-con0d1670-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confesiones en Español at Church of the Blessed Sacrament
-DTSTART;TZID=America/New_York:20270103T140000
-DTEND;TZID=America/New_York:20270103T143000
-LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
- t\, Newark\, OH
-DESCRIPTION:Spanish confession.\nEnd time not printed\, so it is set to 3
- 0 minutes.\nSource: Church of the Blessed Sacrament family bulletin\, De
- c 27\, 2026\, page 3. https://files.ecatholic.com/2776/bulletins/2026122
- 7.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-31-deafcded6-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Giving Tree Donations Due at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -119,7 +93,7 @@ DESCRIPTION:Return unwrapped donated items under the Tree.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve20c623-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Biblical Walk Through the Mass\, Session 1 at Church of the Bless
  ed Sacrament
 DTSTART;VALUE=DATE:20270107
@@ -133,7 +107,7 @@ DESCRIPTION:Five-session study led by Julie Goletz\; after Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve9308fd-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Biblical Walk Through the Mass\, Session 2 at Church of the Bless
  ed Sacrament
 DTSTART;VALUE=DATE:20270114
@@ -147,7 +121,7 @@ DESCRIPTION:Five-session study led by Julie Goletz\; after Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve518152-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Biblical Walk Through the Mass\, Session 3 at Church of the Bless
  ed Sacrament
 DTSTART;VALUE=DATE:20270121
@@ -161,7 +135,7 @@ DESCRIPTION:Five-session study led by Julie Goletz\; after Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve36e1f2-20270128@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Biblical Walk Through the Mass\, Session 4 at Church of the Bless
  ed Sacrament
 DTSTART;VALUE=DATE:20270128
@@ -175,7 +149,7 @@ DESCRIPTION:Five-session study led by Julie Goletz\; after Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve033fb2-20270204@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Biblical Walk Through the Mass\, Session 5 at Church of the Bless
  ed Sacrament
 DTSTART;VALUE=DATE:20270204
@@ -189,7 +163,7 @@ DESCRIPTION:Five-session study led by Julie Goletz\; after Mass.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve6f6152-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spice of Licking County Fundraiser
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -201,7 +175,7 @@ DESCRIPTION:All-day fundraiser\; online code GIVE.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve782b20-20270124@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Communion Informational Meeting
 DTSTART;TZID=America/New_York:20270124T114500
 DTEND;TZID=America/New_York:20270124T124500
@@ -214,7 +188,7 @@ DESCRIPTION:Families of 2nd graders and above\; Nourish boxes.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve9b3b0c-20270207@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blessed Sacrament School Open House
 DTSTART;TZID=America/New_York:20270207T113000
 DTEND;TZID=America/New_York:20270207T130000
@@ -226,7 +200,7 @@ DESCRIPTION:Meet parents\, teachers\, and students.\nSource: Church of th
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Columbus Catholic Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -238,11 +212,11 @@ DESCRIPTION:K of C covers half of registration cost.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-adofab3d9-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Regular Monday adoration.\nSource: Church of the Blessed Sacr
@@ -252,11 +226,11 @@ DESCRIPTION:Regular Monday adoration.\nSource: Church of the Blessed Sacr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado7c5da8-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Regular Tuesday adoration.\nSource: Church of the Blessed Sac
@@ -266,11 +240,11 @@ DESCRIPTION:Regular Tuesday adoration.\nSource: Church of the Blessed Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-con2d0267-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation (English) at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Regular Tuesday confession.\nSource: Church of the Blessed Sa
@@ -280,11 +254,11 @@ DESCRIPTION:Regular Tuesday confession.\nSource: Church of the Blessed Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado050e69-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T230000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Regular Wednesday adoration.\nSource: Church of the Blessed S
@@ -294,11 +268,11 @@ DESCRIPTION:Regular Wednesday adoration.\nSource: Church of the Blessed S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-con338dd8-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation (English) at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: Church of the Blessed S
@@ -308,11 +282,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: Church of the Blessed S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-concd1a22-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confesiones en Español at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T143000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Spanish confession\, first Sunday monthly.\nEnd time not prin
@@ -323,11 +297,11 @@ DESCRIPTION:Spanish confession\, first Sunday monthly.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-conae10da-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation en Español at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T183000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Spanish confession\, second Thursday monthly.\nEnd time not p
@@ -338,12 +312,12 @@ DESCRIPTION:Spanish confession\, second Thursday monthly.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-31-ado1a40c7-20270114@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration en Español at Church of the Blessed Sacrame
  nt
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, Newark\, OH
 DESCRIPTION:Spanish adoration\, second Thursday monthly.\nEnd time not pr

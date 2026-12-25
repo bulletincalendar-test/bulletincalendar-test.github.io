@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-12-lit8cf8f7-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -39,7 +39,7 @@ DESCRIPTION:Vigil Mass\; parish office closed Dec 31.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit0afb82-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -53,7 +53,7 @@ DESCRIPTION:No adoration\; parish office closed.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -67,7 +67,7 @@ DESCRIPTION:Vigil Mass at Saint Peter.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -81,7 +81,7 @@ DESCRIPTION:Mass at Saint Peter.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-deae06c6d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Offertory Envelopes and Donations Due for 2026 Tax Statement at S
  acred Heart
 DTSTART;VALUE=DATE:20261228
@@ -95,7 +95,7 @@ DESCRIPTION:Turn in by Monday to be recorded for 2026.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Emmaus Road Scholarship Donation Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -108,11 +108,11 @@ DESCRIPTION:Donate by Dec 31 for Ohio tax credit.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-con643684-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation (Confession) at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Sacred Heart family bulle
  tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -122,11 +122,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Sacred Heart family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-confc2efd-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Sacrament of Reconciliation (Confession) at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
 DESCRIPTION:Also anytime by appointment.\nSource: Sacred Heart family bul
  letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
@@ -136,11 +136,11 @@ DESCRIPTION:Also anytime by appointment.\nSource: Sacred Heart family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado9c5c25-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270205T094500
 DTEND;TZID=America/New_York:20270205T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 EXDATE;TZID=America/New_York:20270101T094500
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
 DESCRIPTION:First Friday\; no adoration Jan 1\, 2027.\nSource: Sacred Hea
@@ -151,11 +151,11 @@ DESCRIPTION:First Friday\; no adoration Jan 1\, 2027.\nSource: Sacred Hea
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-12-ado72ff50-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261225T094500
 DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Coshocton\, OH
 DESCRIPTION:All Fridays except first Friday.\nSource: Sacred Heart family
   bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/d

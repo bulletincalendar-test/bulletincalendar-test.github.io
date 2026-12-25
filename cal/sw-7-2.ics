@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Catharine of Siena\, Cincinnati (Bulletin to Calendar)
+X-WR-CALNAME:St. Catharine of Siena\, Cincinnati (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,88 +24,129 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:SW-7-lit9c06d5-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261224T150000
-DTEND;TZID=America/New_York:20261224T160000
-LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Most Holy Eucharist family bulletin\, Dec 20\, 2026\, pa
- ge 4. https://files.ecatholic.com/34200/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-lit3cc154-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Most Holy Eucharist family bulletin\, Dec 20\, 2026\, pa
- ge 4. https://files.ecatholic.com/34200/bulletins/20261220.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:SW-7-lit3613ba-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20270101T183000
-DTEND;TZID=America/New_York:20270101T193000
-LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Holy Day of Obligation\, also First Friday Mass.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Most Holy Eucharist family 
- bulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/34200/bul
- letins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:SW-7-felae0599-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Church Hospitality Ministry Social Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000
-LOCATION:St. Catharine's Cafeteria\, St. Catharine of Siena\, 2848 Fische
- r Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Hospitality ministry social hour.\nSource: Most Holy Eucharis
- t family bulletin\, Dec 20\, 2026\, page 10. https://files.ecatholic.com
- /34200/bulletins/20261220.pdf\nUnofficial. Check the bulletin before you
-  go.
+LOCATION:Cafeteria\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnat
+ i\, OH 45211
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 27\, 2026\,
+  page 10. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-cond42140-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T090000
+LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
+DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 27\, 2026\,
+  page 10. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-lit3613ba-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most 
+ Holy Eucharist family bulletin\, Dec 27\, 2026\, page 4. https://files.e
+ catholic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Tender Mercies Dinner
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Captained by Lou and JoAnn Schapker family.\nNo time printed.
+ \nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 9. 
+ https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve80e4d0-20270211@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:REBOOT: A Life-Changing Event
+DTSTAMP:20261225T022040Z
+SUMMARY:Reboot with Chris Stefanick
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T200000
 LOCATION:St. Ignatius Church\, Monfort Heights
-DESCRIPTION:Chris Stefanick\; tickets at sainti.org.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: Most Holy Eucharist family bulletin
- \, Dec 20\, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/
- 20261220.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Two-hour event\; tickets on sale now.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Most Holy Eucharist family bulletin\, 
+ Dec 27\, 2026\, page 10. https://files.ecatholic.com/34200/bulletins/202
+ 61227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Westside Catholic Youth Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 LOCATION:West Harrison\, IN
-DESCRIPTION:37th annual co-ed high school retreat\; register online.\nNo 
- time printed.\nSource: Most Holy Eucharist family bulletin\, Dec 20\, 20
- 26\, page 10. https://files.ecatholic.com/34200/bulletins/20261220.pdf\n
- Unofficial. Check the bulletin before you go.
+DESCRIPTION:Registration open\; Feb 12-14 high school retreat.\nNo time p
+ rinted.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, p
+ age 10. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-cone5cd4c-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confessions at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261230T083000
-DTEND;TZID=America/New_York:20261230T090000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
-DESCRIPTION:Regular weekly confession.\nSource: Most Holy Eucharist famil
- y bulletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/34200/b
- ulletins/20261220.pdf\nUnofficial. Check the bulletin before you go.
+UID:SW-7-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Most Holy Eucharist Family of Parishes
+DESCRIPTION:Donations must be received by Dec 31 for 2026.\nNo time print
+ ed.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 
+ 7. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-eve76cb78-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261225T073000
+DTEND;TZID=America/New_York:20261225T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\,
+  OH 45211
+DESCRIPTION:Before 8:00 a.m. Mass.\nStart time worked out from the Mass t
+ ime printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Mo
+ st Holy Eucharist family bulletin\, Dec 27\, 2026\, page 3. https://file
+ s.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evea97638-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Mercy Chaplet at St. Catharine of Siena
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:Church\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\,
+  OH 45211
+DESCRIPTION:After 8:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
+ charist family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholi
+ c.com/34200/bulletins/20261227.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-7-evef76318-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Monday Morning Bible Study at St. Catharine of Siena
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T113000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Rectory\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\
+ , OH 45211
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nSource: Most Holy Eucharist family bulletin\, Dec 27\, 2026\, page 1
+ 0. https://files.ecatholic.com/34200/bulletins/20261227.pdf\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John Paul II (Bulletin to Calendar)
+X-WR-CALNAME:St. John Paul II (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-38-lit07f832-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mary\, Mother of God Holy Day Mass at St. John Paul II
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -39,11 +39,11 @@ DESCRIPTION:Holy day of obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-con86648b-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. John Paul II
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Louisville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. John Paul II family b
  ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
@@ -53,11 +53,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. John Paul II family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-con236111-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. John Paul II
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Louisville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. John Paul II family b
  ulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/dow
@@ -67,11 +67,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. John Paul II family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-ado31fb4c-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. John Paul II
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Louisville\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. John Paul II family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
@@ -81,11 +81,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. John Paul II family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-ado0bc8c7-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. John Paul II
 DTSTART;TZID=America/New_York:20261225T084500
 DTEND;TZID=America/New_York:20261225T104500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Louisville\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. John Paul II family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
@@ -95,11 +95,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. John Paul II family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-dea8b6041-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bulletin Deadline at St. John Paul II
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T081500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Louisville\, OH
 DESCRIPTION:Electronic submission to yriggs@stjpiiparish.com.\nSource: St
  . John Paul II family bulletin\, Dec 27\, 2026\, page 7. https://bulleti
@@ -109,11 +109,11 @@ DESCRIPTION:Electronic submission to yriggs@stjpiiparish.com.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-felc3a010-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Parents of Addicted Loved Ones at St. John Paul II
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Parish Life Center\, St. John Paul II\, St. John Paul II\, Louis
  ville\, OH
 DESCRIPTION:Weekly support group.\nSource: St. John Paul II family bullet
@@ -123,12 +123,12 @@ DESCRIPTION:Weekly support group.\nSource: St. John Paul II family bullet
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-38-fel1eb153-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-38-fel1eb153-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Golden Fitness at St. John Paul II
-DTSTART;TZID=America/New_York:20261224T090000
-DTEND;TZID=America/New_York:20261224T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
 LOCATION:Parish Life Center\, St. John Paul II\, St. John Paul II\, Louis
  ville\, OH
 DESCRIPTION:Contact Pat Laemmle at 502-876-8899.\nEnd time not printed\, 
@@ -140,11 +140,11 @@ DESCRIPTION:Contact Pat Laemmle at 502-876-8899.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-evebb45b1-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Yoga with Denise: Chair Yoga at St. John Paul II
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Parish Life Center\, Room a\, St. John Paul II\, St. John Paul I
  I\, Louisville\, OH
 DESCRIPTION:$12 cash donation\; bring a yoga mat.\nSource: St. John Paul 
@@ -155,11 +155,11 @@ DESCRIPTION:$12 cash donation\; bring a yoga mat.\nSource: St. John Paul
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-38-evebb1eae-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Yoga with Denise: Gentle Yoga at St. John Paul II
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Parish Life Center\, Room a\, St. John Paul II\, St. John Paul I
  I\, Louisville\, OH
 DESCRIPTION:$12 cash donation\; bring a yoga mat.\nSource: St. John Paul 
@@ -169,12 +169,12 @@ DESCRIPTION:$12 cash donation\; bring a yoga mat.\nSource: St. John Paul
  g%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-38-you22cb49-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-38-you22cb49-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Kids Cafe Tutoring and Dinner
-DTSTART;TZID=America/New_York:20261224T161500
-DTEND;TZID=America/New_York:20261224T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261228T161500
+DTEND;TZID=America/New_York:20261228T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II Family of Parishes
 DESCRIPTION:Outreach\; contact Elaine Kennedy at 314-9568.\nSource: St. J
  ohn Paul II family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.

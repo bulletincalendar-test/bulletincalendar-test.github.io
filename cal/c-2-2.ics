@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Holy Name of Jesus\, Trenton (Bulletin to Calendar)
+X-WR-CALNAME:Holy Name of Jesus\, Trenton (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,65 +24,116 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-2-lit9302f3-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261224T173000
-DTEND;TZID=America/New_York:20261224T183000
+UID:C-2-you6f405d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No PSR Classes at Holy Name of Jesus
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
-  4. https://irp.cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:No PSR Wed Dec 30\; classes resume Jan 6.\nNo time printed.\n
+ Source: Our Lady of Peace family bulletin\, Dec 27\, 2026\, page 9. http
+ s://irp.cdn-website.com/24e52caa/files/uploaded/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-lit642dd3-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at Holy Name of Jesus
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
+UID:C-2-litb667bc-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary at Holy Name of Jesus
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Peace family bulletin\, Dec 20\, 2026\, page
-  4. https://irp.cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:Vigil Mass\; Exposition & Adoration canceled.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: Our Lady of Peace family bulle
+ tin\, Dec 27\, 2026\, page 9. https://irp.cdn-website.com/24e52caa/files
+ /uploaded/20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-2-lite7ae4f-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+UID:C-2-lit007c29-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at Holy Name of Jesus
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026\, 
+ page 9. https://irp.cdn-website.com/24e52caa/files/uploaded/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-eve60a772-20270124@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Early Enrollment for Parishioners
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:Our Lady of Peace Family of Parishes
-DESCRIPTION:Holy day\; Mass times not printed.\nNo time printed.\nSource:
-  Our Lady of Peace family bulletin\, Dec 20\, 2026\, page 1. https://irp
- .cdn-website.com/24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Chec
- k the bulletin before you go.
+DESCRIPTION:St. John XXIII\; enroll one week before public opening.\nNo t
+ ime printed.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026\
+ , page 7. https://irp.cdn-website.com/24e52caa/files/uploaded/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-dea272db2-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:365 Lotto Final Turn-In Date
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Our Lady of Peace Family of Parishes
+DESCRIPTION:$20 per ticket\; mail to St. John XXIII School.\nNo time prin
+ ted.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026\, page 3
+ . https://irp.cdn-website.com/24e52caa/files/uploaded/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con4610ef-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Holy Name of Jesus
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation (Confessions) at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
-DESCRIPTION:Sunday confessions before 8:30 Mass.\nSource: Our Lady of Pea
- ce family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com
- /24e52caa/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin b
- efore you go.
+DESCRIPTION:Sundays before 8:30 AM Mass.\nSource: Our Lady of Peace famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/24e52ca
+ a/files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con4be3a8-20270113@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Holy Name of Jesus
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation (Confessions) at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T190000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
-DESCRIPTION:Second and fourth Wednesdays.\nSource: Our Lady of Peace fami
- ly bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/24e52c
- aa/files/uploaded/20261220B.pdf\nUnofficial. Check the bulletin before y
+DESCRIPTION:Next dates Jan 13 and Jan 27.\nSource: Our Lady of Peace fami
+ ly bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/24e52c
+ aa/files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin before y
  ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-fel1a2702-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Welcome Group
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323
+LOCATION:Our Lady of Peace Family of Parishes
+DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo 
+ time printed.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026
+ \, page 3. https://irp.cdn-website.com/24e52caa/files/uploaded/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-2-eve175389-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Middletown Interfaith Clothes Closet Drop-Off
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T130000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+EXDATE;TZID=America/New_York:20261229T100000
+LOCATION:Our Lady of Peace Family of Parishes
+DESCRIPTION:Closed Dec 29\; reopens Jan 5.\nSource: Our Lady of Peace fam
+ ily bulletin\, Dec 27\, 2026\, page 6. https://irp.cdn-website.com/24e52
+ caa/files/uploaded/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
 END:VEVENT
 END:VCALENDAR

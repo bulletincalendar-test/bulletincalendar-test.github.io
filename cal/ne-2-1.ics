@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Bernard\, Springfield (Bulletin to Calendar)
+X-WR-CALNAME:St. Bernard\, Springfield (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-2-lit2e4586-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day vigil Mass for Solemnity of Mary.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit4f18d7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:No Mass at St. Bernard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,23 +49,24 @@ DESCRIPTION:No Mass on Solemnity of Mary.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-conf61467-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Bernard
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,FR;UNTIL=20261231
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:After 9:00 a.m. Mass.\nNo time printed.\nSource: St. Rose fam
- ily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/37798
- /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:After 9:00 a.m. Mass\; through Dec 31.\nNo time printed.\nSou
+ rce: St. Rose family bulletin\, Dec 27\, 2026\, page 2. https://files.ec
+ atholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con3c3421-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at St. Bernard
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
  \, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261227.p
@@ -73,11 +74,11 @@ DESCRIPTION:Weekly confession.\nSource: St. Rose family bulletin\, Dec 27
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-adob6082b-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Bernard
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:First Sunday adoration.\nSource: St. Rose family bulletin\, D
  ec 27\, 2026\, page 2. https://files.ecatholic.com/37798/bulletins/20261
@@ -85,11 +86,11 @@ DESCRIPTION:First Sunday adoration.\nSource: St. Rose family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve4f1a25-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosario de Schoenstatt at St. Bernard
 DTSTART;TZID=America/New_York:20270117T150000
 DTEND;TZID=America/New_York:20270117T160000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
 LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
  H 45503
 DESCRIPTION:Spanish\; third Sunday monthly.\nEnd time not printed\, so it
@@ -99,11 +100,11 @@ DESCRIPTION:Spanish\; third Sunday monthly.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve9052d3-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Estudio Bíblico at St. Bernard
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
  H 45503
 DESCRIPTION:Spanish Bible study\; contact Aileen Dundon 937-215-0765.\nEn
@@ -112,12 +113,12 @@ DESCRIPTION:Spanish Bible study\; contact Aileen Dundon 937-215-0765.\nEn
  tins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-eve892462-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-2-eve892462-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosario at St. Bernard
-DTSTART;TZID=America/New_York:20261224T183000
-DTEND;TZID=America/New_York:20261224T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
 DESCRIPTION:Spanish\; after weekday Mass.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, pag
@@ -126,11 +127,11 @@ DESCRIPTION:Spanish\; after weekday Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-eve80672f-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Éxodo 90 at St. Bernard
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Metzdorf Hall\, St. Bernard\, 910 Lagonda Ave\, Springfield\, OH
   45503
 DESCRIPTION:Spanish\; Éxodo 90 meetings.\nEnd time not printed\, so it is
@@ -140,11 +141,11 @@ DESCRIPTION:Spanish\; Éxodo 90 meetings.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-evec19907-20270102@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Grupo Católico de Oración y Estudio Para Hombres at St. Bernard
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
 LOCATION:Salón Metzdorf\, St. Bernard\, 910 Lagonda Ave\, Springfield\, O
  H 45503
 DESCRIPTION:Spanish\; men's prayer and study group.\nSource: St. Rose fam
@@ -152,31 +153,31 @@ DESCRIPTION:Spanish\; men's prayer and study group.\nSource: St. Rose fam
  /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-conb65e19-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-2-conb65e19-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Bernard
-DTSTART;TZID=America/New_York:20261228T073000
-DTEND;TZID=America/New_York:20261228T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270104T073000
+DTEND;TZID=America/New_York:20270104T080000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Before 8:00 AM Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecathol
- ic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Before 8:00 AM Mass\; starting Jan 1.\nStart time worked out 
+ from the Mass time printed.\nEnd time not printed\, so it is set to 30 m
+ inutes.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 4. http
+ s://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-con707a8e-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:NE-2-con707a8e-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. Bernard
-DTSTART;TZID=America/New_York:20261229T173000
-DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Bernard\, 910 Lagonda Ave\, Springfield\, OH 45503
-DESCRIPTION:Before 6:00 PM Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource: 
- St. Rose family bulletin\, Dec 27\, 2026\, page 4. https://files.ecathol
- ic.com/37798/bulletins/20261227.pdf\nUnofficial. Check the bulletin befo
- re you go.
+DESCRIPTION:Before 6:00 PM Mass\; starting Jan 1.\nStart time worked out 
+ from the Mass time printed.\nEnd time not printed\, so it is set to 30 m
+ inutes.\nSource: St. Rose family bulletin\, Dec 27\, 2026\, page 4. http
+ s://files.ecatholic.com/37798/bulletins/20261227.pdf\nUnofficial. Check 
+ the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Augustine\, Cleveland (Bulletin to Calendar)
+X-WR-CALNAME:St. Augustine\, Cleveland (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,178 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-69-eve207f00-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA Meeting at St. Augustine
+DTSTART;TZID=America/New_York:20261228T193000
+DTEND;TZID=America/New_York:20261228T203000
+LOCATION:Mylott Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-lit83f066-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Augustine
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T113000
+LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Rosary in church this week.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, Dec 
+ 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/19
+ 00/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eve77e94a-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA Meeting at St. Augustine
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+LOCATION:Walsh Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-fele77b72-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Links at St. Augustine
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+LOCATION:Walsh Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Links West mental health ministry gathering.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co
+ m/bulletins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-litd5659b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Augustine
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Rosary in church this week.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, Dec 
+ 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/19
+ 00/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eveb2b292-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA Meeting at St. Augustine
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Mylott Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eve6010f4-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Signing Hands at St. Augustine
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+LOCATION:St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Listed for this evening.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/1900/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-lit35499e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Augustine
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, De
+ c 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/
+ 1900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eved3ec1d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA Meeting at St. Augustine
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Mylott Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Alcoholics Anonymous meeting this week.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bul
+ letin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bul
+ letins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-lit0b91b5-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Augustine
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, Dec 27\,
+  2026\, page 2. https://container.parishesonline.com/bulletins/14/1900/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-lit6ffaac-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at St. Augustine
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:Church\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Rosary before 8:30 am Mass.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin\, Dec 
+ 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14/19
+ 00/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-evec11354-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Community Cupboard and Closet at St. Augustine
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T150000
+LOCATION:St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Open 11:00 am to 3:00 pm.\nSource: St. Augustine\, Cleveland 
+ family bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonli
+ ne.com/bulletins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eve1fa7ed-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spirit of Life Dancers Holiday Program at St. Augustine
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T183000
+LOCATION:Walsh Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Holiday program\, all are welcome.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bulletin
+ \, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bulletin
+ s/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-69-eve4945c9-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Presentation on the Byzantine Rite at St. Augustine
+DTSTART;TZID=America/New_York:20270110T123000
+DTEND;TZID=America/New_York:20270110T133000
+LOCATION:Mylott Hall\, St. Augustine\, St. Augustine\, Cleveland\, OH
+DESCRIPTION:Follows 11:00 am Mass\; all are welcome.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Augustine\, Cleveland family bu
+ lletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bu
+ lletins/14/1900/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR

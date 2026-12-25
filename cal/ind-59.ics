@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Immaculate Heart of Mary (Bulletin to Calendar)
+X-WR-CALNAME:Immaculate Heart of Mary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-59-lit4e3f22-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Heart of Mar
  y
 DTSTART;TZID=America/New_York:20261231T173000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-lit59edad-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Heart of Mar
  y
 DTSTART;TZID=America/New_York:20270101T120000
@@ -53,7 +53,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-deadd5c25-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pacers Ticket Purchase Deadline
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T171500
@@ -65,7 +65,7 @@ DESCRIPTION:Tickets start at $30.\nSource: Immaculate Heart of Mary famil
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-eve400fcb-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:First Day of School for 2027 at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270105T075000
 DTEND;TZID=America/New_York:20270105T085000
@@ -78,7 +78,7 @@ DESCRIPTION:Welcome back to school.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-eve202865-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Blood Drive at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270117T080000
 DTEND;TZID=America/New_York:20270117T130000
@@ -91,7 +91,7 @@ DESCRIPTION:Appointments preferred\; walk-ins welcome.\nSource: Immaculat
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-dea65d900-20270122@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Parish Directory Form and Photo Upload Deadline at Immaculate Hea
  rt of Mary
 DTSTART;VALUE=DATE:20270122
@@ -105,7 +105,7 @@ DESCRIPTION:Submit Google Form after uploading photo.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-fel2987de-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Spirit of IHM Dinner at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270123T183000
 DTEND;TZID=America/New_York:20270123T193000
@@ -118,7 +118,7 @@ DESCRIPTION:Celebrate after 5:30 pm Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-eve64bab4-20270126@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Indiana Pacers vs. Chicago Bulls Night
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T200000
@@ -131,7 +131,7 @@ DESCRIPTION:IHM community outing\; doors open 6 PM.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-evea8859c-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Trivia Night at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T193000
@@ -144,7 +144,7 @@ DESCRIPTION:Gym opens 5:30 pm.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-fel9b6c2f-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Welcome Home IHM School Grads at Immaculate Heart of Mary
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -157,7 +157,7 @@ DESCRIPTION:Graduates gathering\; sign-up form available.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-eveda0bb1-20270201@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Preparation Class at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270201T193000
 DTEND;TZID=America/New_York:20270201T210000
@@ -170,7 +170,7 @@ DESCRIPTION:Required for first-time parents.\nSource: Immaculate Heart of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:2027 Legacy Gala
 DTSTART;TZID=America/New_York:20270205T173000
 DTEND;TZID=America/New_York:20270205T183000
@@ -182,12 +182,12 @@ DESCRIPTION:White River Ballroom\, JW Marriott Indianapolis.\nEnd time no
  efore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-59-con9a9b99-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-59-con9a9b99-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Reconciliation at Immaculate Heart of Mary
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270322
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270323
 LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
  is\, OH
 DESCRIPTION:After daily Mass\, Monday–Thursday.\nNo time printed.\nSource
@@ -197,11 +197,11 @@ DESCRIPTION:After daily Mass\, Monday–Thursday.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-ado8824e4-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Immaculate Heart of Mary
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270322
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
 LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
  is\, OH
 DESCRIPTION:Also offered after the 5:30 pm Mass.\nNo time printed.\nSourc
@@ -211,11 +211,11 @@ DESCRIPTION:Also offered after the 5:30 pm Mass.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-ado153910-20270105@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270105T063000
 DTEND;TZID=America/New_York:20270105T093000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
 LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Indianapol
  is\, OH
 DESCRIPTION:Sign up as an adoration attendant.\nSource: Immaculate Heart 
@@ -225,7 +225,7 @@ DESCRIPTION:Sign up as an adoration attendant.\nSource: Immaculate Heart
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-59-fel8afe55-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Moms Group at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000

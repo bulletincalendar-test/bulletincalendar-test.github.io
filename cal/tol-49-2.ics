@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Michael\, St. Michael's Ridge (Defiance) (Bulletin to Ca
- lendar)
+X-WR-CALNAME:St. Michael\, St. Michael's Ridge (Defiance) (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,4 +23,147 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-49-lit87f77b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Devotion Mass
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:St. John's
+DESCRIPTION:Followed by video teaching and Rosary.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Isidore-Delaware Bend\, St. Isido
+ re-Marysdale and St. Michael family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://drive.google.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9
+ aWkNkba\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-concb6b31-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Michael
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
+  30 minutes.\nSource: St. Isidore-Delaware Bend\, St. Isidore-Marysdale 
+ and St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://drive.
+ google.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-lit2e7aec-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil of the Epiphany of the Lord at St. Michael
+DTSTART;TZID=America/New_York:20270102T183000
+DTEND;TZID=America/New_York:20270102T193000
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michae
+ l family bulletin\, Dec 27\, 2026\, page 2. https://drive.google.com/uc?
+ export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-litf188ee-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:The Epiphany of the Lord at St. Michael
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:Sunday Epiphany Mass.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Isidore-Delaware Bend\, St. Isidore-Marysdale and 
+ St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://drive.goog
+ le.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-dea25096e-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Marian Ball Registration Deadline
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michae
+ l Family of Parishes
+DESCRIPTION:Register online or bring completed form to check-in.\nNo time
+  printed.\nSource: St. Isidore-Delaware Bend\, St. Isidore-Marysdale and
+  St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://drive.goo
+ gle.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-you604d6d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Marian Ball
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T200000
+LOCATION:St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michae
+ l Family of Parishes
+DESCRIPTION:Grades 9-12\; free admission\; live DJ\, pizza.\nSource: St. 
+ Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michael family bul
+ letin\, Dec 27\, 2026\, page 2. https://drive.google.com/uc?export=downl
+ oad&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-ado168ada-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. Michael
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:Except first Friday.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Isidore-Delaware Bend\, St. Isidore-Marysdale and S
+ t. Michael family bulletin\, Dec 27\, 2026\, page 2. https://drive.googl
+ e.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-conc5be52-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:From Jan 4\; 30 min before Mass.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: St. Isidore-Delaware Bend\, St. Isidore
+ -Marysdale and St. Michael family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://drive.google.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aW
+ kNkba\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-con56c1a8-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Michael
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Michael's Ridge\, St. Michael\, St. Michael\, St. Michael's 
+ Ridge (Defiance)\, OH
+DESCRIPTION:From Jan 4\; 30 min before Mass.\nEnd time not printed\, so i
+ t is set to 30 minutes.\nSource: St. Isidore-Delaware Bend\, St. Isidore
+ -Marysdale and St. Michael family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://drive.google.com/uc?export=download&id=1kWfexzOIa7hnVM4HoSKdTt7e9aW
+ kNkba\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-49-dea1537c7-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bulletin Deadline
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michae
+ l Family of Parishes
+DESCRIPTION:Email bulletin@saintisidoreparish.org.\nSource: St. Isidore-D
+ elaware Bend\, St. Isidore-Marysdale and St. Michael family bulletin\, D
+ ec 27\, 2026\, page 2. https://drive.google.com/uc?export=download&id=1k
+ WfexzOIa7hnVM4HoSKdTt7e9aWkNkba\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
 END:VCALENDAR

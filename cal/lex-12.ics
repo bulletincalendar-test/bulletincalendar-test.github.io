@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mary Queen of the Holy Rosary (Bulletin to Calendar)
+X-WR-CALNAME:Mary Queen of the Holy Rosary (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,85 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-12-lit467f97-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Children's Choir) at Mary Queen of the Holy R
- osary
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
- Lexington\, OH
-DESCRIPTION:English Mass with Children's Choir.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Mary Queen of the Holy Rosary family bul
- letin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downl
- oad.php?bulletin=VecmwE5vFWuOccZkjbVN%2Bvg2JSoTx34wjXlAmKo1SZBd6hgsXHC4D
- AkUDYbElDTiAf00sQGdHt3XQWWwbv3uFx2m2w1YHUGua7OTKrCGJho%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-12-litc83548-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Mary Queen of the Holy Rosary
-DTSTART;TZID=America/New_York:20261224T161000
-DTEND;TZID=America/New_York:20261224T171000
-LOCATION:Gym\, Mary Queen of the Holy Rosary\, Mary Queen of the Holy Ros
- ary\, Lexington\, OH
-DESCRIPTION:English Mass\, approximately 4:10 PM.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: Mary Queen of the Holy Rosary family b
- ulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/dow
- nload.php?bulletin=VecmwE5vFWuOccZkjbVN%2Bvg2JSoTx34wjXlAmKo1SZBd6hgsXHC
- 4DAkUDYbElDTiAf00sQGdHt3XQWWwbv3uFx2m2w1YHUGua7OTKrCGJho%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-12-lit438370-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Mary Queen of the Holy Rosary
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
- Lexington\, OH
-DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Mary Queen of the Holy Rosary family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=Vecmw
- E5vFWuOccZkjbVN%2Bvg2JSoTx34wjXlAmKo1SZBd6hgsXHC4DAkUDYbElDTiAf00sQGdHt3
- XQWWwbv3uFx2m2w1YHUGua7OTKrCGJho%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-12-litdfe79c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Spanish) at Mary Queen of the Holy Rosary
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
- Lexington\, OH
-DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Mary Queen of the Holy Rosary family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=Vecmw
- E5vFWuOccZkjbVN%2Bvg2JSoTx34wjXlAmKo1SZBd6hgsXHC4DAkUDYbElDTiAf00sQGdHt3
- XQWWwbv3uFx2m2w1YHUGua7OTKrCGJho%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-12-lita30961-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Choir & Candlelight) at Mary Queen of the Hol
- y Rosary
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261224T233000
-LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
- Lexington\, OH
-DESCRIPTION:English Mass with choir and candlelight\; special music 30 mi
- n before.\nEnd time not printed\, so it is set to 1 hour.\nSource: Mary 
- Queen of the Holy Rosary family bulletin\, Dec 20\, 2026\, page 3. https
- ://bulletins.discovermass.com/download.php?bulletin=VecmwE5vFWuOccZkjbVN
- %2Bvg2JSoTx34wjXlAmKo1SZBd6hgsXHC4DAkUDYbElDTiAf00sQGdHt3XQWWwbv3uFx2m2w
- 1YHUGua7OTKrCGJho%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-12-litbc191c-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -117,7 +40,7 @@ DESCRIPTION:English Mass\; special music 30 min before.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-litca6555-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass (Spanish) at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261225T130000
 DTEND;TZID=America/New_York:20261225T140000
@@ -132,7 +55,7 @@ DESCRIPTION:Spanish Mass\; special music 30 min before.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-eve14d19d-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Joy Senior Ministry Meeting at Mary Queen of the Holy Rosary
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -147,7 +70,7 @@ DESCRIPTION:Planning and yearly schedule\; $10 dues\; brown bag lunch.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-eveeee550-20270217@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Joy Senior Private Tour and Lunch
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -161,11 +84,11 @@ DESCRIPTION:Private tour of new Center\, then lunch at B.J.'s.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-con6dfdbb-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261225T180000
 DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
@@ -176,11 +99,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-con743c03-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
@@ -191,11 +114,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-con6e0f22-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T124500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
@@ -205,12 +128,12 @@ DESCRIPTION:Regular weekly confession.\nSource: Mary Queen of the Holy Ro
  \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-12-ado413900-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LEX-12-ado413900-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at Mary Queen of the Holy Rosary
-DTSTART;TZID=America/New_York:20261224T084500
-DTEND;TZID=America/New_York:20261224T094500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T084500
+DTEND;TZID=America/New_York:20261231T094500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Thursday 8:45 AM through Friday 8:15 AM\; Runs past midnight\
@@ -223,12 +146,12 @@ DESCRIPTION:Thursday 8:45 AM through Friday 8:15 AM\; Runs past midnight\
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-eve709e4d-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Bilingual Bible Study (Young Adults) at Mary Queen of the Holy Ro
  sary
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Young adults bilingual Bible study.\nSource: Mary Queen of th
@@ -239,12 +162,12 @@ DESCRIPTION:Young adults bilingual Bible study.\nSource: Mary Queen of th
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-eve13cd2d-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:English Bible Study (Young Adults) at Mary Queen of the Holy Rosa
  ry
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Young adults English Bible study.\nSource: Mary Queen of the 
@@ -255,11 +178,11 @@ DESCRIPTION:Young adults English Bible study.\nSource: Mary Queen of the
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-ado48e3b9-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Young Adult Adoration at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261229T193000
 DTEND;TZID=America/New_York:20261229T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Young adults adoration.\nSource: Mary Queen of the Holy Rosar
@@ -270,12 +193,12 @@ DESCRIPTION:Young adults adoration.\nSource: Mary Queen of the Holy Rosar
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-you86d93a-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:MQ Youth Nights (English Middle & High School) at Mary Queen of t
  he Holy Rosary
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Middle and high school youth night.\nSource: Mary Queen of th
@@ -285,13 +208,13 @@ DESCRIPTION:Middle and high school youth night.\nSource: Mary Queen of th
  rCGJho%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-12-you9e9f17-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LEX-12-you9e9f17-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:MQ Youth Nights (Spanish Middle & High School) at Mary Queen of t
  he Holy Rosary
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
 LOCATION:Mary Queen of the Holy Rosary\, Mary Queen of the Holy Rosary\, 
  Lexington\, OH
 DESCRIPTION:Middle and high school youth night.\nSource: Mary Queen of th
@@ -302,11 +225,11 @@ DESCRIPTION:Middle and high school youth night.\nSource: Mary Queen of th
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-evea4c320-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Concerned Catholic Rosary Group at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:Church Sanctuary\, Mary Queen of the Holy Rosary\, Mary Queen of
   the Holy Rosary\, Lexington\, OH
 DESCRIPTION:Weekly Rosary\; all are welcome.\nEnd time not printed\, so i
@@ -318,12 +241,12 @@ DESCRIPTION:Weekly Rosary\; all are welcome.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-eve813eb1-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Becoming Catholic Inquiry Sessions at Mary Queen of the Holy Rosa
  ry
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Church Parlor/library\, Mary Queen of the Holy Rosary\, Mary Que
  en of the Holy Rosary\, Lexington\, OH
 DESCRIPTION:Year-round\; walk-ins welcome.\nEnd time not printed\, so it 
@@ -335,11 +258,11 @@ DESCRIPTION:Year-round\; walk-ins welcome.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-evea6a5b8-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Secular Franciscans Meeting at Mary Queen of the Holy Rosary
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T143000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
 LOCATION:Church Meeting Room\, Mary Queen of the Holy Rosary\, Mary Queen
   of the Holy Rosary\, Lexington\, OH
 DESCRIPTION:Monthly meeting.\nSource: Mary Queen of the Holy Rosary famil
@@ -350,11 +273,11 @@ DESCRIPTION:Monthly meeting.\nSource: Mary Queen of the Holy Rosary famil
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-12-felfb72da-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Diocesan Widows or Widowers Group
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:Christ the King\, Downstairs Room D
 DESCRIPTION:Monthly\; frequent trips to events and places.\nEnd time not 
  printed\, so it is set to 1 hour.\nSource: Mary Queen of the Holy Rosary

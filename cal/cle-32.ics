@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady of Angels (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady of Angels (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,355 +24,405 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-32-eve68b18c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:AA at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261224T191500
-DTEND;TZID=America/New_York:20261224T201500
-LOCATION:Primary Auditorium\, Our Lady of Angels\, Our Lady of Angels\, C
- leveland\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Angels family bulletin\, Dec 20\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BL
- gkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U
- 49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-eve9d4b51-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Children's Pageant at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261224T151500
-DTEND;TZID=America/New_York:20261224T161500
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:Music prelude at 3:45 pm.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Our Lady of Angels family bulletin\, Dec 20\, 2026
- \, page 5. https://bulletins.discovermass.com/download.php?bulletin=W2pC
- DK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0h
- AyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-litc6e25d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
+UID:CLE-32-lit3fcfd0-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Mary Mother of God at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Intention: Vocations to the Priesthood.\nEnd time not printed
+DESCRIPTION:Holy Day of Obligation and Opportunity.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Our Lady of Angels family bulletin\,
-  Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php
- ?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi
- 4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. 
+  Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.php
+ ?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPk
+ Rk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. 
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-lit0bec8e-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261224T200000
-DTEND;TZID=America/New_York:20261224T210000
-LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Intention: People of OLA.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Our Lady of Angels family bulletin\, Dec 20\, 2026
- \, page 1. https://bulletins.discovermass.com/download.php?bulletin=W2pC
- DK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0h
- AyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-lit0d467d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mass During the Day at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady of Angels family bulletin\, Dec 20\, 2026\, pag
- e 1. https://bulletins.discovermass.com/download.php?bulletin=W2pCDK2coU
- hi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%
- 2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-lit95a722-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261226T151500
-DTEND;TZID=America/New_York:20261226T161500
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Angels family bulletin\, Dec 20\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BL
- gkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U
- 49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-lit414333-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Rosary at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261227T081500
-DTEND;TZID=America/New_York:20261227T091500
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Angels family bulletin\, Dec 20\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BL
- gkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U
- 49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-evee1f207-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:CLOW at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261227T110000
-DTEND;TZID=America/New_York:20261227T120000
-LOCATION:Stigmata Chapel\, Our Lady of Angels\, Our Lady of Angels\, Clev
- eland\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Angels family bulletin\, Dec 20\, 2026\, page 3. https://bulletin
- s.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BL
- gkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U
- 49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-lit3fcfd0-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mother of God Mass at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20261231T170000
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Angels family bulletin\, Dec 20\, 2026\, page 5. 
- https://bulletins.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6
- FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3C
- zbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-32-lit12b8fa-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Mother of God Mass at Our Lady of Angels
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
- H
-DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Angels family bulletin\, Dec 20\, 2026\, page 5. 
- https://bulletins.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6
- FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3C
- zbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before
-  you go.
+LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Angels family bulletin\, Dec 27\, 2026\,
+  page 1. https://bulletins.discovermass.com/download.php?bulletin=vbyVNN
+ xvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2
+ BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-lit321e9a-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at Our Lady of Angels
+DTSTART;TZID=America/New_York:20270102T151500
+DTEND;TZID=America/New_York:20270102T161500
+LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
+ s.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170
+ k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc
+ 09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-lit6bc783-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary at Our Lady of Angels
+DTSTART;TZID=America/New_York:20270103T081500
+DTEND;TZID=America/New_York:20270103T091500
+LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
+ s.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170
+ k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc
+ 09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve452aad-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Baptism Class at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
 LOCATION:Stigmata Chapel\, Our Lady of Angels\, Our Lady of Angels\, Clev
  eland\, OH
-DESCRIPTION:Required for first child's baptism\; register online.\nEnd ti
- me not printed\, so it is set to 1 hour.\nSource: Our Lady of Angels fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.co
- m/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc
- 3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D
- \nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Required for first child\; register online.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Our Lady of Angels family bullet
+ in\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1
+ uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-eve620461-20270110@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-32-eve534e97-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball at Our Lady of Angels
+DTSTART;TZID=America/New_York:20270103T193000
+DTEND;TZID=America/New_York:20270103T203000
+LOCATION:Linus Hall Gym\, Our Lady of Angels\, Our Lady of Angels\, Cleve
+ land\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
+ s.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170
+ k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc
+ 09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eve022b06-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Concert at Our Lady of Angels
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART;TZID=America/New_York:20270110T143000
+DTEND;TZID=America/New_York:20270110T153000
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Music Ministry with friends.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady of Angels family bulletin\, Dec 27\, 2
+ 026\, page 4. https://bulletins.discovermass.com/download.php?bulletin=v
+ byVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6k
+ XQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the b
+ ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eveff807b-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Cross Catholic Visit at Our Lady of Angels
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve576130-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Family Game Night at Our Lady of Angels
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve2d2178-20270117@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Catholic School Week Open House at Our Lady of Angels
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-lit9f8bdf-20270123@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Parish Mission at Our Lady of Angels
+UID:CLE-32-eve899eb1-20270123@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission: To Serve Is to Reign! at Our Lady of Angels
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Runs Jan 23-28\, 2027\; time not printed.\nNo time printed.\n
- Source: Our Lady of Angels family bulletin\, Dec 20\, 2026\, page 5. htt
- ps://bulletins.discovermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWb
- kM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbG
- zXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check the bulletin before yo
- u go.
+DESCRIPTION:Jan 23-28\; Fr. Joseph Aytona\, CPM.\nNo time printed.\nSourc
+ e: Our Lady of Angels family bulletin\, Dec 27\, 2026\, page 6. https://
+ bulletins.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7Nez
+ sHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2
+ F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eve68fe71-20270125@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Mission Evening Talk at Our Lady of Angels
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+DESCRIPTION:Evenings Jan 25-27\; childcare provided.\nNo time printed.\nS
+ ource: Our Lady of Angels family bulletin\, Dec 27\, 2026\, page 4. http
+ s://bulletins.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN
+ 7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bz
+ fZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit07d363-20270210@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ash Wednesday at Our Lady of Angels
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Mass times not printed.\nNo time printed.\nSource: Our Lady o
+ f Angels family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.dis
+ covermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu
+ 0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qyn
+ mu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-evebe726f-20270213@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Father/Daughter Dance at Our Lady of Angels
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Ange
- ls family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6
- HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRG
- Pow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-con531145-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261226T143000
-DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+UID:CLE-32-eveceb591-20270218@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Name Reverse Raffle at Our Lady of Angels
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Regular weekly confession.\nSource: Our Lady of Angels family
-  bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/d
- ownload.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GL
- vJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nU
- nofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-cond5ac85-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+UID:CLE-32-lit40b8ad-20270221@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Taizé Prayer Service at Our Lady of Angels
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Sunday\, or by appointment.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Our Lady of Angels family bulletin\, Dec 20\
- , 2026\, page 1. https://bulletins.discovermass.com/download.php?bulleti
- n=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94
- e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-con682155-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261227T103000
-DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
-LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
-DESCRIPTION:Sunday\, or by appointment.\nEnd time not printed\, so it is 
- set to 30 minutes.\nSource: Our Lady of Angels family bulletin\, Dec 20\
- , 2026\, page 1. https://bulletins.discovermass.com/download.php?bulleti
- n=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94
- e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarmaRGPow%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-32-adoeca5cf-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adoration Chapel at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261224T050000
-DTEND;TZID=America/New_York:20261224T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323T045959Z
-LOCATION:Adoration Chapel\, Our Lady of Angels\, Our Lady of Angels\, Cle
- veland\, OH
-DESCRIPTION:Call parish office for code 10pm-5am.\nSource: Our Lady of An
- gels family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discove
- rmass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857qO
- m6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRarma
- RGPow%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
+ , Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.ph
+ p?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvP
+ kRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial.
+  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-litbcc333-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Novena to the Immaculate Conception at Our Lady of Angels
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270322
-LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
- Angels family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
- vermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857
- qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRar
- maRGPow%3D\nUnofficial. Check the bulletin before you go.
+ Angels family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-litb6d69d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-32-litb6d69d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Novena to St. Joseph at Our Lady of Angels
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270322
-LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
- Angels family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
- vermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857
- qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRar
- maRGPow%3D\nUnofficial. Check the bulletin before you go.
+ Angels family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit5218ce-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Novena to the Sacred Heart at Our Lady of Angels
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270322
-LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
- Angels family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.disco
- vermass.com/download.php?bulletin=W2pCDK2coUhi6a6FWbkM1wy6PxB%2BLgkgl857
- qOm6HfmJMc3GLvJNSY2s%2Bi4Ki5uV94e%2F0hAyVU9%2Fx3CzbGzXC%2Ba41Vs5U49EpRar
- maRGPow%3D\nUnofficial. Check the bulletin before you go.
+ Angels family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-con531145-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
+DESCRIPTION:Also by appointment.\nSource: Our Lady of Angels family bulle
+ tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH
+ 1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-cond5ac85-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: Our Lady of Angels family bulletin\, Dec 27\, 2026\
+ , page 1. https://bulletins.discovermass.com/download.php?bulletin=vbyVN
+ NxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%
+ 2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-con682155-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
+ H
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: Our Lady of Angels family bulletin\, Dec 27\, 2026\
+ , page 1. https://bulletins.discovermass.com/download.php?bulletin=vbyVN
+ NxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%
+ 2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-adoeca5cf-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Chapel at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261225T050000
+DTEND;TZID=America/New_York:20261225T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, Our Lady of Angels\, Our Lady of Angels\, Cle
+ veland\, OH
+DESCRIPTION:Visitation code by calling parish office 10pm-5am.\nSource: O
+ ur Lady of Angels family bulletin\, Dec 27\, 2026\, page 1. https://bull
+ etins.discovermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ
+ 4170k7aOu0r1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F
+ 2uGc09qynmu5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eve39dd84-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Linus Hall Gym\, Our Lady of Angels\, Our Lady of Angels\, Cleve
+ land\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eveb2c770-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Linus Hall Gym\, Our Lady of Angels\, Our Lady of Angels\, Cleve
+ land\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eve6c68c4-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Basketball at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Linus Hall Gym\, Our Lady of Angels\, Our Lady of Angels\, Cleve
+ land\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-fel743c02-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:AA at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261231T191500
+DTEND;TZID=America/New_York:20261231T201500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Primary Auditorium\, Our Lady of Angels\, Our Lady of Angels\, C
+ leveland\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-32-eveb21291-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:CLOW at Our Lady of Angels
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
+LOCATION:Stigmata Chapel\, Our Lady of Angels\, Our Lady of Angels\, Clev
+ eland\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Angels family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=vbyVNNxvoMzsZxCQzqN7NezsHCZ4170k7aOu0r
+ 1ktqV%2Bnu34JuM6KTH1uvPkRk67hpbGM6kXQC%2BoPXy%2ByU6bzfZ%2F%2F2uGc09qynmu
+ 5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

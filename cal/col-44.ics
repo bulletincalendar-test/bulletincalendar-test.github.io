@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Andrew (Bulletin to Calendar)
+X-WR-CALNAME:St. Andrew (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,70 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-44-eve803a29-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Decorating: Finish with Figurines at St. Andrew
-DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T110000
-LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Volunteers needed.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Andrew family bulletin\, Dec 20\, 2026\, page 2. http
- s://www.standrewparish.cc/wp-content/uploads/2026/12/Andrew-Columbus-12-
- 20-1.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-litdc9e2d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Organ\, cantor\, and violin.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Andrew family bulletin\, Dec 20\, 2026\, pa
- ge 1. https://www.standrewparish.cc/wp-content/uploads/2026/12/Andrew-Co
- lumbus-12-20-1.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-lit48ced8-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Nugent Parish Hall\, St. Andrew\, St. Andrew\, Upper Arlington\,
-  OH
-DESCRIPTION:Piano and cantor.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Andrew family bulletin\, Dec 20\, 2026\, page 1. https
- ://www.standrewparish.cc/wp-content/uploads/2026/12/Andrew-Columbus-12-2
- 0-1.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-lit699087-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Organ\, cantor\, and violin.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Andrew family bulletin\, Dec 20\, 2026\, pa
- ge 1. https://www.standrewparish.cc/wp-content/uploads/2026/12/Andrew-Co
- lumbus-12-20-1.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-lita10147-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Vigil Mass at St. Andrew
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Choir\, handbells\, trumpets\, violin\; prelude 9:20 PM\; liv
- estreamed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
- Andrew family bulletin\, Dec 20\, 2026\, page 1. https://www.standrewpar
- ish.cc/wp-content/uploads/2026/12/Andrew-Columbus-12-20-1.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-44-litafc729-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -99,7 +37,7 @@ DESCRIPTION:Organ\, cantor\, trumpets.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-litbe327d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -110,8 +48,20 @@ DESCRIPTION:Organ\, cantor\, trumpets.\nEnd time not printed\, so it is s
  mbus-12-20-1.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
+UID:COL-44-con4ce4fe-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Andrew
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T161500
+LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
+DESCRIPTION:Saturday reconciliation.\nSource: St. Andrew family bulletin\
+ , Dec 20\, 2026\, page 4. https://www.standrewparish.cc/wp-content/uploa
+ ds/2026/12/Andrew-Columbus-12-20-1.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:COL-44-lit65b86e-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Feast of the Holy Family at St. Andrew
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T173000
@@ -123,7 +73,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-eve78b16e-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Make Sandwiches for Holy Family Soup Kitchen at St. Andrew
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -136,7 +86,7 @@ DESCRIPTION:All parishioners invited\; after 9:15 AM Mass.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit69e14a-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Andrew
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -148,7 +98,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit236162-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Andrew
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -160,7 +110,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-lit37cc88-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Andrew
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -172,7 +122,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-felea0b56-20270109@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:That Man Is You Men's Group
 DTSTART;TZID=America/New_York:20270109T063000
 DTEND;TZID=America/New_York:20270109T080000
@@ -184,7 +134,7 @@ DESCRIPTION:Breakfast\, then presentation and group discussion.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-eveb4ba7a-20270115@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Euchrepalooza at St. Andrew
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -198,7 +148,7 @@ DESCRIPTION:$25 includes food\, soft drinks\, Euchre\; ages 21+.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-evedce1be-20270125@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Saint Monica Club at St. Andrew
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T190000
@@ -210,11 +160,11 @@ DESCRIPTION:Prayer for loved ones who left the faith.\nSource: St. Andrew
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-eve0fa910-20270111@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Millions of Monicas Prayer Ministry at St. Andrew
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T190000
-RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270324T045959Z
 LOCATION:Church\, St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Women praying for loved ones away from faith.\nSource: St. An
  drew family bulletin\, Dec 20\, 2026\, page 7. https://www.standrewparis
@@ -223,11 +173,11 @@ DESCRIPTION:Women praying for loved ones away from faith.\nSource: St. An
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-adof143cc-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Eucharistic Adoration at St. Andrew
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T210000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Concludes 8:45 PM with Compline and Benediction.\nSource: St.
   Andrew family bulletin\, Dec 20\, 2026\, page 4. https://www.standrewpa
@@ -236,29 +186,15 @@ DESCRIPTION:Concludes 8:45 PM with Compline and Benediction.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-44-deaa089f3-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:ePOST Bulletin Submission Deadline at St. Andrew
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T101500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
 LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
 DESCRIPTION:Weekly Monday deadline for bulletin submissions.\nSource: St.
   Andrew family bulletin\, Dec 20\, 2026\, page 5. https://www.standrewpa
  rish.cc/wp-content/uploads/2026/12/Andrew-Columbus-12-20-1.pdf\nUnoffici
  al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-44-con50e14a-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Reconciliation at St. Andrew
-DTSTART;TZID=America/New_York:20261226T151500
-DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
-LOCATION:St. Andrew\, St. Andrew\, Upper Arlington\, OH
-DESCRIPTION:Saturday reconciliation.\nListed on this weekday in more than
-  one week\, so shown weekly.\nSource: St. Andrew family bulletin\, Dec 2
- 0\, 2026\, page 4. https://www.standrewparish.cc/wp-content/uploads/2026
- /12/Andrew-Columbus-12-20-1.pdf\nUnofficial. Check the bulletin before y
- ou go.
 END:VEVENT
 END:VCALENDAR

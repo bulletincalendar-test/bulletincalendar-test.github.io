@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Regina Coeli (Bulletin to Calendar)
+X-WR-CALNAME:Regina Coeli and St. John the Baptist (Toledo) (Mass and Mor
+ e)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,147 +25,134 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-29-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Holiday Mass
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. John the Baptist
-DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Regina Coeli family bulletin\, Dec 20\, 202
- 6\, page 9. https://bulletins.discovermass.com/download.php?bulletin=LuF
- 3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwO
- qXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-29-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Holiday Mass
+UID:TOL-29-lit8565e2-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holiday Mass at St. John the Baptist
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John the Baptist
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
 DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Regina Coeli family bulletin\, Dec 20\, 202
- 6\, page 9. https://bulletins.discovermass.com/download.php?bulletin=LuF
- 3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwO
- qXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin 
- before you go.
+ t is set to 1 hour.\nSource: Regina Coeli and St. John the Baptist (Tole
+ do) family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discover
+ mass.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYS
+ nQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Holiday Mass
+UID:TOL-29-litad1c0d-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holiday Mass at St. John the Baptist
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
-LOCATION:St. John the Baptist
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
 DESCRIPTION:Holiday Mass\; ministers needed.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Regina Coeli family bulletin\, Dec 20\, 202
- 6\, page 9. https://bulletins.discovermass.com/download.php?bulletin=LuF
- 3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwO
- qXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin 
- before you go.
+ t is set to 1 hour.\nSource: Regina Coeli and St. John the Baptist (Tole
+ do) family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discover
+ mass.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYS
+ nQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3
+ D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-fela28d12-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Father Jim's 70Th Birthday Open House at Regina Coeli
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T173000
 LOCATION:Kotz Hall\, Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Everyone welcome\; RSVPs not required.\nSource: Regina Coeli 
- family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass
- .com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh
- 0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nU
- nofficial. Check the bulletin before you go.
+ and St. John the Baptist (Toledo) family bulletin\, Dec 20\, 2026\, page
+  5. https://bulletins.discovermass.com/download.php?bulletin=LuF3rp3fUhk
+ x9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85
+ bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-con62a107-20261229@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
+UID:TOL-29-con88fc75-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T113000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=LuF3r
- p3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqX
- c%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin be
- fore you go.
+ et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
+ ) family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQ
+ Bh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-conc34650-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Regina Coeli
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T113000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=LuF3r
- p3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqX
- c%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin be
- fore you go.
+ et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
+ ) family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQ
+ Bh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-ado84c8cb-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Eucharistic Adoration
-DTSTART;TZID=America/New_York:20261224T083000
-DTEND;TZID=America/New_York:20261224T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist
-DESCRIPTION:Adoration\; Thursday schedule.\nSource: Regina Coeli family b
- ulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/dow
- nload.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0T
- cLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficia
- l. Check the bulletin before you go.
+UID:TOL-29-adoed1871-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. John the Baptist
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
+DESCRIPTION:Adoration\; Thursday schedule.\nSource: Regina Coeli and St. 
+ John the Baptist (Toledo) family bulletin\, Dec 20\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrY
+ OCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhM
+ mvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-con15c3ae-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession
+UID:TOL-29-con3f910d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. John the Baptist
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=LuF3r
- p3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqX
- c%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin be
- fore you go.
+ et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
+ ) family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQ
+ Bh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-29-con019e51-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Regina Coeli
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: Regina Coeli family bulletin\, Dec 20\, 2026\
- , page 3. https://bulletins.discovermass.com/download.php?bulletin=LuF3r
- p3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqX
- c%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check the bulletin be
- fore you go.
+ et to 30 minutes.\nSource: Regina Coeli and St. John the Baptist (Toledo
+ ) family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQ
+ Bh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\
+ nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-29-ado1554f1-20270107@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vianney Cenacle Holy Hour for Priests
+UID:TOL-29-adoa4afed-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vianney Cenacle Holy Hour for Priests at St. John the Baptist
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270323T045959Z
-LOCATION:St. John the Baptist
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+LOCATION:St. John the Baptist\, St. John the Baptist\, Toledo\, OH
 DESCRIPTION:Holy Hour to pray for priests\; all welcome.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: Regina Coeli family bulletin\, 
- Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d
- 7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53CbFk7LwqJYik%3D\nUnofficial. Check t
- he bulletin before you go.
+ inted\, so it is set to 1 hour.\nSource: Regina Coeli and St. John the B
+ aptist (Toledo) family bulletin\, Dec 20\, 2026\, page 3. https://bullet
+ ins.discovermass.com/download.php?bulletin=LuF3rp3fUhkx9aQLJrYOCDF1K8bS0
+ Gw6h%2F71gYSnQBh0UfAcj0TcLktCB3t6d7b6doisy5CwOqXc%2B85bv68dHhMmvOm1r53Cb
+ Fk7LwqJYik%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Julie Billiart\, North Ridgeville (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-120-litb08d54-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Julie Billiart and St. Peter\, North Ridgeville 
+ family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.com/40
+ 512/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-eve1ca8b8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Offices Close Early
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Julie Billiart and St. Peter\, North Ridgeville Family of Pa
+ rishes
+DESCRIPTION:Offices reopen Mon Jan 4.\nNo time printed.\nSource: St. Juli
+ e Billiart and St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2
+ 026\, page 6. https://files.ecatholic.com/40512/bulletins/20261227.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-deaa1b1be-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Contribution Cutoff for 2026
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Julie Billiart and St. Peter\, North Ridgeville Family of Pa
+ rishes
+DESCRIPTION:Postmarked on or before Dec 31 counts for 2026.\nNo time prin
+ ted.\nSource: St. Julie Billiart and St. Peter\, North Ridgeville family
+  bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/40512/bu
+ lletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-lite53b61-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Julie Billiart and St. Peter\, North Ridgev
+ ille family bulletin\, Dec 27\, 2026\, page 6. https://files.ecatholic.c
+ om/40512/bulletins/20261227.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270109T083000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Talk by Fr. Bob on St. Carlo Acutis\; RSVP by Jan 4.\nSource:
+  St. Julie Billiart and St. Peter\, North Ridgeville family bulletin\, D
+ ec 27\, 2026\, page 6. https://files.ecatholic.com/40512/bulletins/20261
+ 227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Charismatic Healing Mass at St. Julie Billiart
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T200000
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Praise 7:00pm\, liturgy 7:30pm\, healing prayer after.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Julie Billiart an
+ d St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 6.
+  https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-adoaee4e5-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration of the Blessed Sacrament at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
+DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
+  St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 3. 
+ https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-con071f67-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation (Confession) at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Library (by the PSR Office)\, St. Julie Billiart\, St. Julie Bil
+ liart\, North Ridgeville\, OH
+DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/405
+ 12/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-120-felc9788a-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
+DTSTART;TZID=America/New_York:20261226T082000
+DTEND;TZID=America/New_York:20261226T094500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270117T045959Z
+LOCATION:Church\, St. Julie Billiart\, St. Julie Billiart\, North Ridgevi
+ lle\, OH
+DESCRIPTION:Open to men of any parish\; RSVP by Jan 11.\nListed on this w
+ eekday in more than one week\, so shown weekly.\nSource: St. Julie Billi
+ art and St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, p
+ age 6. https://files.ecatholic.com/40512/bulletins/20261227.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

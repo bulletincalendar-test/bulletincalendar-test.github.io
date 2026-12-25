@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sacred Heart (Bulletin to Calendar)
+X-WR-CALNAME:Sacred Heart (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,88 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-71-adobf1d44-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at Sacred Heart
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Princeton\, OH
+DESCRIPTION:Followed by Evening Prayers at 5:30 pm.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 6
+ \, 2026\, page 1. https://sacredheartprinceton.org/download/dec-6-2026-b
+ ulletin/?wpdmdl=6029&refresh=6b2d8580d9c561798145408\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-71-con2efe6c-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T173000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Princeton\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\, page 1.
+  https://sacredheartprinceton.org/download/dec-6-2026-bulletin/?wpdmdl=6
+ 029&refresh=6b2d8580d9c561798145408\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-71-con6e3359-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Sacred Heart
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart\, Sacred Heart\, Princeton\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026\, page 1.
+  https://sacredheartprinceton.org/download/dec-6-2026-bulletin/?wpdmdl=6
+ 029&refresh=6b2d8580d9c561798145408\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-71-con240cc0-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Bluefield
+DESCRIPTION:Bluefield parish confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026
+ \, page 1. https://sacredheartprinceton.org/download/dec-6-2026-bulletin
+ /?wpdmdl=6029&refresh=6b2d8580d9c561798145408\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-71-con6dd9cb-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T174500
+DTEND;TZID=America/New_York:20261226T181500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Bluefield
+DESCRIPTION:Bluefield parish confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026
+ \, page 1. https://sacredheartprinceton.org/download/dec-6-2026-bulletin
+ /?wpdmdl=6029&refresh=6b2d8580d9c561798145408\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-71-con02ae09-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T083000
+DTEND;TZID=America/New_York:20261227T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Bluefield
+DESCRIPTION:Bluefield parish confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 6\, 2026
+ \, page 1. https://sacredheartprinceton.org/download/dec-6-2026-bulletin
+ /?wpdmdl=6029&refresh=6b2d8580d9c561798145408\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
 END:VCALENDAR

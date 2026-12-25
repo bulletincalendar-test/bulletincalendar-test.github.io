@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John Paul II (Bulletin to Calendar)
+X-WR-CALNAME:St. John Paul II (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-110-lit3b394d-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. John Paul II
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
-DESCRIPTION:Children's Choir & Nativity\; music 3:30 PM\; livestreamed.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. John Paul II
-  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermas
- s.com/download.php?bulletin=pszeboASpIXniMo7eaOq93TSFS59hHufGJe1l3zO9BA%
- 2FktL6bT9c83Iq4VpNrelg9dLf%2B%2BSzYyg%2Ba99zRk8DpOEwxpB3w48uVHlGqirgz00%
- 3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-110-lit8a822d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Midnight Mass at St. John Paul II
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -53,7 +39,7 @@ DESCRIPTION:Music begins 11:30 PM.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-lit57f5d6-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at St. John Paul II
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -67,7 +53,7 @@ DESCRIPTION:Music begins 9:30 AM.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-adoe43bb4-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adoration Honoring the Visit of the Magi at St. John Paul II
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T220000
@@ -81,7 +67,7 @@ DESCRIPTION:Prayer before Blessed Sacrament and Creche.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-dea02bf61-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Winter Glimmer Retreat Registration Deadline at St. John Paul II
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -95,7 +81,7 @@ DESCRIPTION:Register & pay by Jan 3\; $65\; scholarships available.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-you054b5b-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:March for Life Youth Pilgrimage
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -109,11 +95,11 @@ DESCRIPTION:Grades 8-12\, New Albany Deanery one-day pilgrimage.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-con4d0dc7-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. John Paul II
 DTSTART;TZID=America/New_York:20261225T111500
 DTEND;TZID=America/New_York:20261225T114500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
 DESCRIPTION:Regular Friday confessions.\nSource: St. John Paul II family 
  bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/do
@@ -123,11 +109,11 @@ DESCRIPTION:Regular Friday confessions.\nSource: St. John Paul II family
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-110-con91d801-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at St. John Paul II
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:St. John Paul II\, St. John Paul II\, Sellersburg\, OH
 DESCRIPTION:Regular Saturday confessions.\nSource: St. John Paul II famil
  y bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/

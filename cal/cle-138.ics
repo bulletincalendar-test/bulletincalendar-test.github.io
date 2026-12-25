@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Mary of the Falls (Bulletin to Calendar)
+X-WR-CALNAME:St. Mary of the Falls (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,202 +24,274 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-138-lite36ca4-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Christmas Eve Mass\; live streamed not listed for this time.\
- nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of the
-  Falls family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disco
- vermass.com/download.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQ
- M1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%
- 3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-lit465419-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Christmas Eve Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary of the Falls family bulletin\, Dec 20\, 2026\, 
- page 3. https://bulletins.discovermass.com/download.php?bulletin=9TZtIIz
- pjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Q
- g4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-lit2cde29-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Midnight Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Christmas Eve midnight Mass\; live streamed.\nEnd time not pr
- inted\, so it is set to 1 hour.\nSource: St. Mary of the Falls family bu
- lletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/down
- load.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7
- OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-lit6cc4c9-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Christmas Day Mass\; live streamed.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Mary of the Falls family bulletin\, 
- Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7Lxmt
- BMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-lit26720e-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Eve Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261231T170000
-DTEND;TZID=America/New_York:20261231T180000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Mary of the Falls family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=9TZtII
- zpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5
- Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-litb0fc75-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Mary of the Falls family bulletin\, Dec 20\, 2026\,
-  page 3. https://bulletins.discovermass.com/download.php?bulletin=9TZtII
- zpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5
- Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-evef9890a-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Enrollment Opens for 2027-2028 School Year at St. Mary of the Fal
- ls
-DTSTART;TZID=America/New_York:20270131T090000
-DTEND;TZID=America/New_York:20270131T100000
-LOCATION:School\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Preschool & K-8 enrollment\; tours at Open House or by appoin
- tment.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary
-  of the Falls family bulletin\, Dec 20\, 2026\, page 4. https://bulletin
- s.discovermass.com/download.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5F
- k0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8r
- dtPpD0%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-con119a3d-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Regular Saturday reconciliation time.\nSource: St. Mary of th
- e Falls family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
- overmass.com/download.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtw
- QM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-lit86d99c-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Baptism at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20270103T123000
-DTEND;TZID=America/New_York:20270103T133000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323T045959Z
-LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
-  Falls\, OH
-DESCRIPTION:Pre-Baptism program attendance required\; contact parish offi
- ce.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of
-  the Falls family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.d
- iscovermass.com/download.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0O
- DtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtP
- pD0%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-evebf8cc3-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Outreach Supply Preparation at St. Mary of the Falls
-DTSTART;TZID=America/New_York:20261230T113000
-DTEND;TZID=America/New_York:20261230T123000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
-  Olmsted Falls\, OH
-DESCRIPTION:Prepare supplies for homeless outreach trip.\nSource: St. Mar
- y of the Falls family bulletin\, Dec 20\, 2026\, page 7. https://bulleti
- ns.discovermass.com/download.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5
- Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8
- rdtPpD0%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-evea0a629-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Visit the Homeless
-DTSTART;TZID=America/New_York:20261230T130000
-DTEND;TZID=America/New_York:20261230T163000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Mary of the Falls Family of Parishes
-DESCRIPTION:Outreach with sandwiches\, drinks\, clothing\; volunteers wel
- come.\nSource: St. Mary of the Falls family bulletin\, Dec 20\, 2026\, p
- age 7. https://bulletins.discovermass.com/download.php?bulletin=9TZtIIzp
- jXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg
- 4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-eve6ef7b6-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Covenant & Blessing: Understanding the Old Testament
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
-LOCATION:St. Bartholomew Parish\, Middleburg Heights\, OH
-DESCRIPTION:Jan 11–May 3\, 2027\; Andrew Courter\, M.A.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: St. Mary of the Falls family bul
- letin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downl
- oad.php?bulletin=9TZtIIzpjXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7O
- iYl7LxmtBMUraYk0s4W48C5Qg4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-138-felb1aafe-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-138-fel6372b8-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Men's Fellowship at St. Mary of the Falls
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
 LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
   Olmsted Falls\, OH
-DESCRIPTION:Men's Fellowship meeting.\nListed on this weekday in more tha
- n one week\, so shown weekly.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Mary of the Falls family bulletin\, Dec 20\, 2026\, p
- age 4. https://bulletins.discovermass.com/download.php?bulletin=9TZtIIzp
- jXAgUBXKKPfx5aX%2FiXl5Fk0ODtwQM1Zh8R9w8OMynKc7OiYl7LxmtBMUraYk0s4W48C5Qg
- 4lZ86zDSV4uTb2QoB3y2K8rdtPpD0%3D\nUnofficial. Check the bulletin before 
- you go.
+DESCRIPTION:Saturday men's fellowship before weekly series starts.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Mary of the Falls
+  family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermas
+ s.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhS
+ Xj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGp
+ nEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-eve4ee874-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mary's Meals at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T110000
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Home-cooked meals for homebound parishioners.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Mary of the Falls family b
+ ulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E
+ 7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-eved6fb22-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Finance Meeting at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Meeting Room\, St. Mary of the Falls\, St. Mary of the Falls\, O
+ lmsted Falls\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulle
+ tins.discovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BA
+ Vev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXj
+ DtFD4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-lit26720e-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Mary of the Falls\, St. Mary of the Falls\, Olmsted Falls\, 
+ OH
+DESCRIPTION:Holiday Mass schedule.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary of the Falls family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=1TTk
+ rdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjD
+ S6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-litb0fc75-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Mary of the Falls\, St. Mary of the Falls\, Olmsted Falls\, 
+ OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary of the Falls family bulletin\, D
+ ec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC
+ 4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Theology on the Rocks West: Vocations in Our Diocese
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:West Side Irish American Club\, 8559 Jennings Rd. Olmsted Twp.
+DESCRIPTION:Fr. Eric Garris talk\; $15 per person.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Mary of the Falls family bulletin
+ \, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.p
+ hp?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb
+ %2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-eveac8127-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Pat's Hot Meal
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T180000
+LOCATION:St. Patrick's
+DESCRIPTION:Serving dinner\; prep 2:00pm\; drop desserts at office by noo
+ n.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of 
+ the Falls family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.di
+ scovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7v
+ ZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4Iz
+ kjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-evef9890a-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:School Open House at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20270131T090000
+DTEND;TZID=America/New_York:20270131T123000
+LOCATION:School\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
+  Falls\, OH
+DESCRIPTION:Tours during open house or by appointment.\nSource: St. Mary 
+ of the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulletins
+ .discovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9
+ I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD
+ 4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-dea268302-20270131@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:School Enrollment Opens at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20270131T090000
+DTEND;TZID=America/New_York:20270131T091500
+LOCATION:St. Mary of the Falls\, St. Mary of the Falls\, Olmsted Falls\, 
+ OH
+DESCRIPTION:Enrollment for 2027-2028 school year begins.\nSource: St. Mar
+ y of the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulleti
+ ns.discovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVe
+ v9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDt
+ FD4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-con119a3d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confessions at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
+  Falls\, OH
+DESCRIPTION:Saturday confessions 3:30-4:30pm.\nSource: St. Mary of the Fa
+ lls family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discover
+ mass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2
+ FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIww
+ vGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-felb1aafe-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Fellowship at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Starts Jan 2\; Seven Pillars of Catholic Spirituality study.\
+ nSource: St. Mary of the Falls family bulletin\, Dec 27\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=1TTkrdytyOV%2F
+ v3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOq
+ xWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-evebf8cc3-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Outreach Supply Preparation at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261230T113000
+DTEND;TZID=America/New_York:20261230T123000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Preparing supplies for homeless outreach.\nSource: St. Mary o
+ f the Falls family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.
+ discovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I
+ 7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4
+ IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-evea0a629-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Visit the Homeless
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T163000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Mary of the Falls Family of Parishes
+DESCRIPTION:Volunteers visit people on streets in western Cleveland area.
+ \nSource: St. Mary of the Falls family bulletin\, Dec 27\, 2026\, page 7
+ . https://bulletins.discovermass.com/download.php?bulletin=1TTkrdytyOV%2
+ Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnO
+ qxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-lit86d99c-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Baptism at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20270103T123000
+DTEND;TZID=America/New_York:20270103T133000
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
+  Falls\, OH
+DESCRIPTION:Pre-Baptism program attendance required.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Mary of the Falls family bullet
+ in\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download
+ .php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7vZgBF%2FhSXj%2BQj5E7ql10
+ Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4IzkjFIwwvGpnEs6A%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-felc1bf9e-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women of the Falls at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261228T193000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of 
+ the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7v
+ ZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4Iz
+ kjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-ado0e6e34-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Church\, St. Mary of the Falls\, St. Mary of the Falls\, Olmsted
+  Falls\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of 
+ the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7v
+ ZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4Iz
+ kjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-eveef44cf-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Street Ministry at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of 
+ the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7v
+ ZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4Iz
+ kjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-138-eve638478-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Women's Bible Study at St. Mary of the Falls
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Community Room\, St. Mary of the Falls\, St. Mary of the Falls\,
+  Olmsted Falls\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of 
+ the Falls family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=1TTkrdytyOV%2Fv3QC6eLwLm%2BAVev9I7v
+ ZgBF%2FhSXj%2BQj5E7ql10Vb%2FC4F%2BmO9nKjDS6%2BiQnOqxWNCA9HW1niPXjDtFD4Iz
+ kjFIwwvGpnEs6A%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

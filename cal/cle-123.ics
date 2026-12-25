@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Leo the Great (Bulletin to Calendar)
+X-WR-CALNAME:St. Leo the Great (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,241 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-123-lit9e4734-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Vigil Mass at St. Leo the Great
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://container.parishesonline.com/bulletins/14/1445/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-litc85d50-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary Mass at St. Leo the Great
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Holy day of obligation\; irregular schedule.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Leo the Great family bullet
+ in\, Dec 27\, 2026\, page 5. https://container.parishesonline.com/bullet
+ ins/14/1445/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-eve9fd9ac-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Ornaments in Remembrance Taken Home at St. Leo the Great
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Main Vestibule\, St. Leo the Great\, St. Leo the Great\, Clevela
+ nd\, OH
+DESCRIPTION:After Mass Jan 9 and 10\; unclaimed until Jan 31.\nNo time pr
+ inted.\nSource: St. Leo the Great family bulletin\, Dec 27\, 2026\, page
+  7. https://container.parishesonline.com/bulletins/14/1445/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-eve4b43ac-20270208@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Leo's Parish Nurse Ministry at St. Leo the Great
+DTSTART;TZID=America/New_York:20270208T130000
+DTEND;TZID=America/New_York:20270208T140000
+LOCATION:Parish Center\, St. Leo the Great\, St. Leo the Great\, Clevelan
+ d\, OH
+DESCRIPTION:Questions: Denise\, 216-287-2848.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27
+ \, 2026\, page 7. https://container.parishesonline.com/bulletins/14/1445
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-con916619-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Leo the Great
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Also by appointment via koalendar.com/e/frjps.\nSource: St. L
+ eo the Great family bulletin\, Dec 27\, 2026\, page 1. https://container
+ .parishesonline.com/bulletins/14/1445/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-con5c09bb-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Leo the Great
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Also by appointment via koalendar.com/e/frjps.\nSource: St. L
+ eo the Great family bulletin\, Dec 27\, 2026\, page 1. https://container
+ .parishesonline.com/bulletins/14/1445/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-cona38e19-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Leo the Great
+DTSTART;TZID=America/New_York:20270110T161500
+DTEND;TZID=America/New_York:20270110T170000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Also by appointment via koalendar.com/e/frjps.\nSource: St. L
+ eo the Great family bulletin\, Dec 27\, 2026\, page 1. https://container
+ .parishesonline.com/bulletins/14/1445/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-ado9c24b5-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration at St. Leo the Great
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T150000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:First Friday of every month.\nSource: St. Leo the Great famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.co
+ m/bulletins/14/1445/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-lit5a025b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Daily Rosary at St. Leo the Great
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+LOCATION:Church\, St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Immediately following daily Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27
+ \, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1445
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-eve369d8a-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Recovery International at St. Leo the Great
+DTSTART;TZID=America/New_York:20261225T193000
+DTEND;TZID=America/New_York:20261225T211500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+LOCATION:Parish Center Conference Room\, St. Leo the Great\, St. Leo the 
+ Great\, Cleveland\, OH
+DESCRIPTION:Every Friday.\nSource: St. Leo the Great family bulletin\, De
+ c 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/
+ 1445/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-evedb85b7-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Respect Life Ministry at St. Leo the Great
+DTSTART;TZID=America/New_York:20270120T140000
+DTEND;TZID=America/New_York:20270120T150000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+LOCATION:Parish Center Conference Room\, St. Leo the Great\, St. Leo the 
+ Great\, Cleveland\, OH
+DESCRIPTION:Third Wednesday of each month.\nSource: St. Leo the Great fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.
+ com/bulletins/14/1445/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-felb99784-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Leo's Seniors Meeting at St. Leo the Great
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T130000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
+LOCATION:Parish Center Great Room\, St. Leo the Great\, St. Leo the Great
+ \, Cleveland\, OH
+DESCRIPTION:Begins at noon.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Leo the Great family bulletin\, Dec 27\, 2026\, page 4. 
+ https://container.parishesonline.com/bulletins/14/1445/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-fel93bc69-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knitter's Group at St. Leo the Great
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T150000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Parish Center Conference Room\, St. Leo the Great\, St. Leo the 
+ Great\, Cleveland\, OH
+DESCRIPTION:Every Thursday.\nSource: St. Leo the Great family bulletin\, 
+ Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/1
+ 4/1445/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-youa5e035-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:F3 Ministry Monthly Meeting at St. Leo the Great
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+LOCATION:Parish Center\, St. Leo the Great\, St. Leo the Great\, Clevelan
+ d\, OH
+DESCRIPTION:Young adults in 20s and 30s.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27\, 20
+ 26\, page 4. https://container.parishesonline.com/bulletins/14/1445/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-you4515e5-20270120@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:F3 Ministry Monthly Dinner
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T200000
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+LOCATION:Local Restaurant
+DESCRIPTION:Young adults\; dinner at local restaurant.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Leo the Great family bulletin
+ \, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletin
+ s/14/1445/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-litc7f734-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:F3 Ministry Monthly Mass at St. Leo the Great
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T180000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:Chapel\, St. Leo the Great\, St. Leo the Great\, Cleveland\, OH
+DESCRIPTION:Confession at 4:15 PM beforehand.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27
+ \, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1445
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-fel270b97-20270113@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:L.I.F.T. Women's Group at St. Leo the Great
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T193000
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
+LOCATION:Parish Center Great Room\, St. Leo the Great\, St. Leo the Great
+ \, Cleveland\, OH
+DESCRIPTION:Next meeting Jan 13\, 2027.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Leo the Great family bulletin\, Dec 27\, 202
+ 6\, page 4. https://container.parishesonline.com/bulletins/14/1445/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-123-evec0486d-20270107@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Leo's Bible Study at St. Leo the Great
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270324T045959Z
+LOCATION:Parish Center\, St. Leo the Great\, St. Leo the Great\, Clevelan
+ d\, OH
+DESCRIPTION:Paused for holidays\; returns Jan 7\, 2027.\nSource: St. Leo 
+ the Great family bulletin\, Dec 27\, 2026\, page 4. https://container.pa
+ rishesonline.com/bulletins/14/1445/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

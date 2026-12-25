@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph\, Toledo (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,132 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-28-litcc1ec5-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Midnight Latin High Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Joseph\, St. Joseph\, Toledo\, OH
+DESCRIPTION:Latin Mass\, Extraordinary Form.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oM
+ g6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrX
+ PeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit856ed0-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Latin High Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Joseph\, St. Joseph\, Toledo\, OH
+DESCRIPTION:Latin Mass\, Extraordinary Form.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oM
+ g6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrX
+ PeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit5e21dc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral famil
+ y bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/
+ download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxC
+ enOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit97f108-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Wine Blessing at St. Joseph
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Joseph\, St. Joseph\, Toledo\, OH
+DESCRIPTION:Blessing after Masses\; salt and oil also blessed.\nNo time p
+ rinted.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral fami
+ ly bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com
+ /download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnx
+ CenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-deafb2c4d-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:2026 Contributions Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:St. Joseph\, St. Joseph\, Toledo\, OH
+DESCRIPTION:Must be received by Dec 30 for 2026 deposit.\nNo time printed
+ .\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral family bul
+ letin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp
+ 3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-lit6b880d-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathed
+ ral family bulletin\, Dec 20\, 2026\, page 9. https://bulletins.discover
+ mass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ub
+ DULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-evedbe15f-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Share Your Faith Day
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Toledo Walleye Game
+DESCRIPTION:Diocese event\; tickets $13.91 including fees.\nNo time print
+ ed.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral family b
+ ulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenO
+ hp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-conf058c9-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261226T151500
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Sts. Adalbert & Hedwig
+DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
+ thedral family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
+ overmass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oM
+ g6ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrX
+ PeQM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-28-condd9818-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T083000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Toledo\, OH
+DESCRIPTION:Regular Sunday confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Our Lady\, Queen of the Most Holy Rosary Cath
+ edral family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6
+ ubDULC0tnxCenOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPe
+ QM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

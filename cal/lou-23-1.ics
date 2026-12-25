@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Mother of Sorrows\, Louisville (Bulletin to Calendar)
+X-WR-CALNAME:Our Mother of Sorrows\, Louisville (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,40 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-23-lit963c9c-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass
-DTSTART;TZID=America/New_York:20261224T080000
-DTEND;TZID=America/New_York:20261224T090000
-LOCATION:Our Mother of Sorrows
-DESCRIPTION:Fr. Erickson celebrant.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Elizabeth of Hungary family bulletin\, Dec 20\, 
- 2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=
- tAsTbJ9Za1ByyJ9A8G6VTFkqw6ynBo%2BXp1x0Ogo%2B2IJWrHDVujUoJhEcCFmO60%2FSp6
- Tp%2BcfCRL8LxHhwhtX0FF5axMKn0iW9OfJRPT2EXd4%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-23-litb6c4ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass (Choir Mass)
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Our Mother of Sorrows
-DESCRIPTION:Choir Mass\; Fr. Erickson celebrant.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Elizabeth of Hungary family bulleti
- n\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.
- php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw6ynBo%2BXp1x0Ogo%2B2IJWrHDVujUoJhE
- cCFmO60%2FSp6Tp%2BcfCRL8LxHhwhtX0FF5axMKn0iW9OfJRPT2EXd4%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-23-lit6ce0fd-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:New Year's Day Mass
+UID:LOU-23-litd2de5a-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at Our Mother of Sorrows
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
-LOCATION:Our Mother of Sorrows
+LOCATION:Our Mother of Sorrows\, Our Mother of Sorrows\, Louisville\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
  lizabeth of Hungary family bulletin\, Dec 20\, 2026\, page 3. https://bu
  lletins.discovermass.com/download.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw
@@ -65,12 +37,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
  MKn0iW9OfJRPT2EXd4%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-23-eve8d778d-20270206@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Trivia Night
+UID:LOU-23-eve1d66c9-20270206@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Trivia Night at Our Mother of Sorrows
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T200000
-LOCATION:Our Mother of Sorrows\, 774 Eastern Parkway
+LOCATION:Our Mother of Sorrows\, Our Mother of Sorrows\, Louisville\, OH
 DESCRIPTION:Ages 18+\; table reservations 502-724-6331.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Elizabeth of Hungary family 
  bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/do

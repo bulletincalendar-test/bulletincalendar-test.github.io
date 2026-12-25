@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Our Lady Queen of Peace (Bulletin to Calendar)
+X-WR-CALNAME:Our Lady Queen of Peace (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,63 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-31-eve54d346-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Pageant at Our Lady Queen of Peace
-DTSTART;TZID=America/New_York:20261224T161000
-DTEND;TZID=America/New_York:20261224T171000
-LOCATION:Church\, Our Lady Queen of Peace\, Our Lady Queen of Peace\, Gra
- fton\, OH
-DESCRIPTION:Before 4:30 Mass\; preschool through Jr. High.\nStart time wo
- rked out from the Mass time printed.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Our Lady Queen of Peace family bulletin\, Dec 20\,
-  2026\, page 7. https://files.ecatholic.com/13722/bulletins/20261220.pdf
- ?t=1797533256000\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-31-lit981744-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Our Lady Queen of Peace
-DTSTART;TZID=America/New_York:20261224T163000
-DTEND;TZID=America/New_York:20261224T173000
-LOCATION:Church\, Our Lady Queen of Peace\, Our Lady Queen of Peace\, Gra
- fton\, OH
-DESCRIPTION:Children's choir program at 4:10pm.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: Our Lady Queen of Peace family bulletin\
- , Dec 20\, 2026\, page 5. https://files.ecatholic.com/13722/bulletins/20
- 261220.pdf?t=1797533256000\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-31-eve1145f1-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Adult Choir Program at Our Lady Queen of Peace
-DTSTART;TZID=America/New_York:20261224T213000
-DTEND;TZID=America/New_York:20261224T223000
-LOCATION:Church\, Our Lady Queen of Peace\, Our Lady Queen of Peace\, Gra
- fton\, OH
-DESCRIPTION:Before 10:00pm Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our 
- Lady Queen of Peace family bulletin\, Dec 20\, 2026\, page 7. https://fi
- les.ecatholic.com/13722/bulletins/20261220.pdf?t=1797533256000\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-31-lit1ce2a9-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at Our Lady Queen of Peace
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, Our Lady Queen of Peace\, Our Lady Queen of Peace\, Gra
- fton\, OH
-DESCRIPTION:Choir program beginning at 9:30pm.\nEnd time not printed\, so
-  it is set to 1 hour.\nSource: Our Lady Queen of Peace family bulletin\,
-  Dec 20\, 2026\, page 5. https://files.ecatholic.com/13722/bulletins/202
- 61220.pdf?t=1797533256000\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-31-lit739d1f-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Our Lady Queen of Peace
 DTSTART;TZID=America/New_York:20261225T083000
 DTEND;TZID=America/New_York:20261225T093000
@@ -94,7 +39,7 @@ DESCRIPTION:Overflow seating in Office Center lobby.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-lit78708e-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Day Mass at Our Lady Queen of Peace
 DTSTART;TZID=America/New_York:20261225T110000
 DTEND;TZID=America/New_York:20261225T120000
@@ -108,7 +53,7 @@ DESCRIPTION:Page 7 prints 11:00pm\; pages 2 and 5 say am.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-eve951291-20270120@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Confirmation Preparation at Our Lady Queen of Peace
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T200000
@@ -121,7 +66,7 @@ DESCRIPTION:First of three Wednesday sessions.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-eve738249-20270129@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Reverse Raffle at Our Lady Queen of Peace
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -133,7 +78,7 @@ DESCRIPTION:Tickets sold after Masses and during office hours.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-deaafa887-20270131@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Calendar Club Full-Payment Deadline at Our Lady Queen of Peace
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -146,7 +91,7 @@ DESCRIPTION:Paying in full qualifies for $500 bonus drawing.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-eve22bf89-20270217@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Adult Confirmation Preparation at Our Lady Queen of Peace
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -159,11 +104,11 @@ DESCRIPTION:Second Wednesday session\; time not printed.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-con568858-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at Our Lady Queen of Peace
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:Church\, Our Lady Queen of Peace\, Our Lady Queen of Peace\, Gra
  fton\, OH
 DESCRIPTION:Every Saturday in the church.\nSource: Our Lady Queen of Peac
@@ -173,7 +118,7 @@ DESCRIPTION:Every Saturday in the church.\nSource: Our Lady Queen of Peac
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-31-eve9c09cc-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Devil's Plan for Your Life Discussion at Our Lady Queen of Peace
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000

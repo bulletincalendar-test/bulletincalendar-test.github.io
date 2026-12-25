@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Thomas More (Bulletin to Calendar)
+X-WR-CALNAME:St. Thomas More (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,117 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-102-lit1f68fd-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Midnight Mass at St. Thomas More
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Incense used.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 2. http
+ s://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-litb95baf-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. Thomas More
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Incense used.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 1. http
+ s://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-you07f350-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Faith Formation and Youth Group Not Meeting at St. Thomas More
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:No meetings Dec 27 or Jan 3\; resumes Jan 10.\nNo time printe
+ d.\nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 2. ht
+ tps://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-dea613f81-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline: Parish Collection and Office Deliveries
+  at St. Thomas More
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:Parish Office\, St. Thomas More\, St. Thomas More\, Mooresville\
+ , OH
+DESCRIPTION:Received by Dec 27 for 2026 credit.\nNo time printed.\nSource
+ : St. Thomas More family bulletin\, Dec 20\, 2026\, page 3. https://www.
+ stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-dea5e6992-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:IRA Qualified Charitable Distribution Deadline at St. Thomas More
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Contact financial institution early\; allow processing time.\
+ nNo time printed.\nSource: St. Thomas More family bulletin\, Dec 20\, 20
+ 26\, page 3. https://www.stm-church.org/uploads/1/5/0/0/150063966/2026-1
+ 2-20-bulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-dea5f0297-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Year-End Giving Deadline: Mailed and Online Contributions at St. 
+ Thomas More
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Postmarked or submitted by Dec 31 for 2026 credit.\nNo time p
+ rinted.\nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 
+ 3. https://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulle
+ tin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-evec30b83-20270220@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:12Th Annual Catholic Men's Conference
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T153000
+LOCATION:The Lawrenceburg Event Center\, Lawrenceburg\, IN
+DESCRIPTION:Ages 13 and up\; new location.\nSource: St. Thomas More famil
+ y bulletin\, Dec 20\, 2026\, page 3. https://www.stm-church.org/uploads/
+ 1/5/0/0/150063966/2026-12-20-bulletin.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-con26032b-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Thomas More
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T092500
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270104T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
+  Thomas More family bulletin\, Dec 20\, 2026\, page 1. https://www.stm-c
+ hurch.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-102-con15db22-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at St. Thomas More
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T172000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270104T045959Z
+LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
+DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
+  Thomas More family bulletin\, Dec 20\, 2026\, page 1. https://www.stm-c
+ hurch.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

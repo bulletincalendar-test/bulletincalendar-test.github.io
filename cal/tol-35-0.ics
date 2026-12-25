@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Alphonsus Liguori\, Peru (Norwalk) (Bulletin to Calendar
- )
+X-WR-CALNAME:St. Alphonsus Liguori\, Peru (Norwalk) (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -25,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-35-lit193e27-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Vigil Mass—Nativity of the Lord at St. Alphonsus Liguori
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
-LOCATION:St. Alphonsus Liguori\, St. Alphonsus Liguori\, Peru (Norwalk)\,
-  OH
-DESCRIPTION:Christmas Eve Vigil Mass.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Alphonsus Liguori and St. Joseph family bullet
- in\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download
- .php?bulletin=mbOEiFCU14H1Dzfx3gpR5zatyh8HTR1kY8JTUhi8JTTPq1fmWA5BeeI%2B
- UKnqQm2bGszVZ4WGXMCyH86HdYeSWLyrwI9pRgiHbF%2FsULpUaCE%3D\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-35-lit3ed776-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:The Nativity of the Lord (Christmas Day) Mass at St. Alphonsus Li
  guori
 DTSTART;TZID=America/New_York:20261225T093000
@@ -57,7 +41,7 @@ DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-eve3387de-20270127@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Pastoral Council Meeting
 DTSTART;TZID=America/New_York:20270127T183000
 DTEND;TZID=America/New_York:20270127T193000

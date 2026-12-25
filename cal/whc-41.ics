@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. John the Evangelist (Bulletin to Calendar)
+X-WR-CALNAME:St. John the Evangelist (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,117 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:WHC-41-lit61dfc9-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Candlelit Midnight Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Pro populo.\nEnd time not printed\, so it is set to 1 hour.\n
+ Source: St. John the Evangelist family bulletin\, Dec 20\, 2026\, page 5
+ . https://stjohnwellsburg.com/download/fourth-sunday-of-advent-2026/?wpd
+ mdl=396&refresh=6b2d8bb952f471798147001\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-lit3501d5-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261225T103000
+DTEND;TZID=America/New_York:20261225T113000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:For repose of soul of Virginia Diserio.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. John the Evangelist family bulle
+ tin\, Dec 20\, 2026\, page 4. https://stjohnwellsburg.com/download/fourt
+ h-sunday-of-advent-2026/?wpdmdl=396&refresh=6b2d8bb952f471798147001\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-felf1b532-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Luncheon at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270110T120000
+DTEND;TZID=America/New_York:20270110T130000
+LOCATION:St. John the Evangelist Hall\, St. John the Evangelist\, St. Joh
+ n the Evangelist\, Wellsburg\, OH
+DESCRIPTION:RSVP vestibule sheets or office\; $20 adults\, $10 children u
+ nder 17.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Jo
+ hn the Evangelist family bulletin\, Dec 20\, 2026\, page 6. https://stjo
+ hnwellsburg.com/download/fourth-sunday-of-advent-2026/?wpdmdl=396&refres
+ h=6b2d8bb952f471798147001\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-con7bcff4-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T082500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 1. https://stjohnwellsburg.com/download/fourth-sunday-of-adven
+ t-2026/?wpdmdl=396&refresh=6b2d8bb952f471798147001\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-con20ae37-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T183000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 1. https://stjohnwellsburg.com/download/fourth-sunday-of-adven
+ t-2026/?wpdmdl=396&refresh=6b2d8bb952f471798147001\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-cona216c7-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Source: St. John the Evangelist family bulletin\, Dec 20\, 20
+ 26\, page 1. https://stjohnwellsburg.com/download/fourth-sunday-of-adven
+ t-2026/?wpdmdl=396&refresh=6b2d8bb952f471798147001\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-con553ab5-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Sacrament of Reconciliation at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261227T091500
+DTEND;TZID=America/New_York:20261227T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Before Sunday Masses.\nStart time worked out from the Mass ti
+ me printed.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 
+ 2026\, page 1. https://stjohnwellsburg.com/download/fourth-sunday-of-adv
+ ent-2026/?wpdmdl=396&refresh=6b2d8bb952f471798147001\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:WHC-41-adof62df9-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T170000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, Wellsburg\, 
+ OH
+DESCRIPTION:Adorers needed 12-1\, 2-3\, 3-4 pm.\nSource: St. John the Eva
+ ngelist family bulletin\, Dec 20\, 2026\, page 4. https://stjohnwellsbur
+ g.com/download/fourth-sunday-of-advent-2026/?wpdmdl=396&refresh=6b2d8bb9
+ 52f471798147001\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Michael\, Kalida (Mass and More)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-78-litd2d962-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Rosary for Peace at St. Michael
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T143000
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Monday prayer for peace.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 
+ 2. https://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-eve59354a-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Blood Drive
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:Ottoville High School
+DESCRIPTION:Schedule at RedCrossBlood.org\; sponsor code OTTOVILLEHS.\nSo
+ urce: St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-youe50bb3-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Sunday School at St. Michael
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:No Sunday School Dec 27 or Jan 3.\nNo time printed.\nSource: 
+ St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.stmich
+ aelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-you9bdc97-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:No Sunday School at St. Michael
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:No Sunday School Dec 27 or Jan 3.\nNo time printed.\nSource: 
+ St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.stmich
+ aelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-litb064b4-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Michael
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Solemnity of Mary vigil\, New Year's Eve.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 
+ 27\, 2026\, page 1. https://www.stmichaelskalida.org/s/BULLETINDECEMBER2
+ 72026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-litcee4c0-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Continental
+DESCRIPTION:Solemnity of Mary\, New Year's Eve.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2
+ 026\, page 2. https://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-lit61d8e1-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass at St. Michael
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Solemnity of Mary.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 1. htt
+ ps://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-lit79e62e-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chaplet of Divine Mercy at St. Michael
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T160000
+LOCATION:Church\, St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Solemnity of Mary day.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Michael family bulletin\, Dec 27\, 2026\, page 2.
+  https://www.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-fel4dc7c4-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Open House at St. Michael
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Office\, St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:After 8:00 and 11:00 a.m. Masses.\nNo time printed.\nSource: 
+ St. Michael family bulletin\, Dec 27\, 2026\, page 1. https://www.stmich
+ aelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-youd4569f-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:High School Small Groups Kickoff at St. Michael
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:St. Michael's Gym\, St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Parents stay for talk\; then every other Wednesday.\nSource: 
+ St. Michael family bulletin\, Dec 27\, 2026\, page 1. https://www.stmich
+ aelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-fel77be62-20270122@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Holy Name Party at St. Michael
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:After 5:30 p.m. Mass\; more info to come.\nNo time printed.\n
+ Source: St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://ww
+ w.stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-eve50d6c1-20270130@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Welcome Retreat
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. John's\, Glandorf
+DESCRIPTION:Men 18 and older\; runs through Jan 31.\nNo time printed.\nSo
+ urce: St. Michael family bulletin\, Dec 27\, 2026\, page 2. https://www.
+ stmichaelskalida.org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-youba0348-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Junior High CCD Crossing Guard at St. Michael
+DTSTART;TZID=America/New_York:20261229T075000
+DTEND;TZID=America/New_York:20261229T083500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:Highway Intersection\, St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Volunteers needed\; contact Jess Recker.\nSource: St. Michael
+  family bulletin\, Dec 27\, 2026\, page 2. https://www.stmichaelskalida.
+ org/s/BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-78-eveacb274-20261229@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Live Jesus/Small Group Mentor Formation at St. Michael
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270317T045959Z
+LOCATION:Church Basement\, St. Michael\, St. Michael\, Kalida\, OH
+DESCRIPTION:Feb 16 through Mar 16\, 2027 only.\nSource: St. Michael famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://www.stmichaelskalida.org/s/
+ BULLETINDECEMBER272026.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+END:VCALENDAR

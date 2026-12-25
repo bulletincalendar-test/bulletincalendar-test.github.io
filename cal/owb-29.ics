@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Precious Blood (Bulletin to Calendar)
+X-WR-CALNAME:Precious Blood (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -23,4 +23,290 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:OWB-29-litd0af3d-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Christmas Day Mass at Precious Blood
+DTSTART;TZID=America/New_York:20261225T070000
+DTEND;TZID=America/New_York:20261225T080000
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Solemnity of the Nativity of the Lord.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec 
+ 20\, 2026\, page 4. http://precious-blood.net/images/Bulletin_12-20-2026
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve6f30e8-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Bus Pilgrimage to Mount St. Francis\, Indiana
+DTSTART;TZID=America/New_York:20270105T080000
+DTEND;TZID=America/New_York:20270105T090000
+LOCATION:Departs Our Lady of Lourdes
+DESCRIPTION:Franciscan Jubilee Year\; $50 plus lunch\; reserve soon.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Precious Blood fami
+ ly bulletin\, Dec 20\, 2026\, page 4. http://precious-blood.net/images/B
+ ulletin_12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-con4a7c7d-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Reconciliation at Precious Blood
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T143000
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:First Reconciliation\; parishioners pray for students.\nEnd t
+ ime not printed\, so it is set to 30 minutes.\nSource: Precious Blood fa
+ mily bulletin\, Dec 20\, 2026\, page 5. http://precious-blood.net/images
+ /Bulletin_12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-fel713e1f-20270110@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Chili Cook-Off & Football Watching Party at Precious Blood
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Parish Hall\, Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:After 10:30 Mass\; free\; RSVP Andy Telli.\nNo time printed.\
+ nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 5. http:/
+ /precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-you895534-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Religious Education Classes Resume at Precious Blood
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:No classes Dec 23 and 30.\nNo time printed.\nSource: Precious
+  Blood family bulletin\, Dec 20\, 2026\, page 6. http://precious-blood.n
+ et/images/Bulletin_12-20-2026.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-youc97658-20270106@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:5Th Joint Confirmation Prep Class
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:Precious Blood Family of Parishes
+DESCRIPTION:OCMS students\; snacks served.\nNo time printed.\nSource: Pre
+ cious Blood family bulletin\, Dec 20\, 2026\, page 7. http://precious-bl
+ ood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-con54ff2f-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Precious Blood
+DTSTART;TZID=America/New_York:20261230T171500
+DTEND;TZID=America/New_York:20261230T174500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Precious Blood family bulletin\, Dec 20\, 202
+ 6\, page 1. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-con816b30-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Confession at Precious Blood
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Precious Blood family bulletin\, Dec 20\, 202
+ 6\, page 1. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-ado74411a-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Eucharistic Adoration at Precious Blood
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Wednesday adoration.\nSource: Precious Blood family bulletin\
+ , Dec 20\, 2026\, page 1. http://precious-blood.net/images/Bulletin_12-2
+ 0-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-ado84a2e2-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Divine Mercy Chaplet at Precious Blood
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T160000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Wednesday chaplet.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 1. 
+ http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-lit7d3ec4-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:First Saturday Mass at Precious Blood
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Followed by confession.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, pag
+ e 1. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-litcc2598-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Anointing of the Sick at Precious Blood
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270323
+LOCATION:Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:At Wednesday Mass\, last Wednesday monthly.\nNo time printed.
+ \nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 1. http:
+ //precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eved8b86e-20261230@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Men's Ministry NetBreakers at Precious Blood
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Welcome Space\, Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Dec 30 planning\; Jan 6 formation.\nSource: Precious Blood fa
+ mily bulletin\, Dec 20\, 2026\, page 5. http://precious-blood.net/images
+ /Bulletin_12-20-2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve2a89c9-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Office Hours at Precious Blood
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270324T045959Z
+LOCATION:Parish Office\, Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Donations of food and personal care items accepted.\nSource: 
+ Precious Blood family bulletin\, Dec 20\, 2026\, page 5. http://precious
+ -blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-evead803c-20270104@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Knights of Columbus Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+LOCATION:K of C Room\, Precious Blood\, Precious Blood\, Owensboro\, OH
+DESCRIPTION:Grand Knight Ed Sullivan.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, p
+ age 4. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve8ee93c-20270111@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:St. Vincent de Paul Society Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270111T170000
+DTEND;TZID=America/New_York:20270111T180000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Jeanette Ebelhar.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 4. h
+ ttp://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve8adb5c-20270118@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Social Ministry Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T190000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Chair needed.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 4. http:
+ //precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-evee0d53d-20270105@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Family Life Ministry Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Andy Telli\, Chair.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 4.
+  http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve98e200-20270112@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Worship Life Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T190000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Mark & Monica Augustine\, Co-Chairs.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Precious Blood family bulletin\, Dec 20
+ \, 2026\, page 4. http://precious-blood.net/images/Bulletin_12-20-2026.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve4d1652-20270126@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Parish Council Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270126T180000
+DTEND;TZID=America/New_York:20270126T190000
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Charlie Johnson\, Chair.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, pa
+ ge 4. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-evee73a8a-20270128@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Spiritual Life Meeting at Precious Blood
+DTSTART;TZID=America/New_York:20270128T180000
+DTEND;TZID=America/New_York:20270128T190000
+RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270324T045959Z
+LOCATION:Parish Office Conference Room\, Precious Blood\, Precious Blood\
+ , Owensboro\, OH
+DESCRIPTION:Angela Mills\, Chair.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Precious Blood family bulletin\, Dec 20\, 2026\, page 
+ 4. http://precious-blood.net/images/Bulletin_12-20-2026.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:OWB-29-eve4ed064-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Precious Blood Grief Support Group at Precious Blood
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T130000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270122T045959Z
+LOCATION:Sr Roseanne Room\, Precious Blood\, Precious Blood\, Owensboro\,
+  OH
+DESCRIPTION:Session dates Jan 7\, 14\, 21\; snacks available.\nListed on 
+ this weekday in more than one week\, so shown weekly.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Precious Blood family bulletin\, 
+ Dec 20\, 2026\, page 4. http://precious-blood.net/images/Bulletin_12-20-
+ 2026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:The Shrine of St. Martin of Tours (Bulletin to Calendar)
+X-WR-CALNAME:The Shrine of St. Martin of Tours (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,39 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-48-litc0df62-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Family Christmas Mass at The Shrine of St. Martin of Tours
-DTSTART;TZID=America/New_York:20261224T170000
-DTEND;TZID=America/New_York:20261224T180000
-LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
- Tours\, Louisville\, OH
-DESCRIPTION:Featuring Schola Cantorum of Ss. Magnus & Bonosa.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: The Shrine of St. Martin o
- f Tours family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.disc
- overmass.com/download.php?bulletin=FlTO4XM78xujjhAL73iLysZ%2B2pZFThS9%2F
- b8duVbUFqvSy4WhpEZRynSZn2bQH5VHg9ACNdIPbxDQa7NMCiEvyNiBd2IvwofCXcXOopi%2
- FNaE%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-48-lit1829a2-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Concert & Midnight Mass at The Shrine of St. Martin of 
- Tours
-DTSTART;TZID=America/New_York:20261224T233000
-DTEND;TZID=America/New_York:20261225T003000
-LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
- Tours\, Louisville\, OH
-DESCRIPTION:Featuring Derby City Chamber Brass and choir.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: The Shrine of St. Martin of To
- urs family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discover
- mass.com/download.php?bulletin=FlTO4XM78xujjhAL73iLysZ%2B2pZFThS9%2Fb8du
- VbUFqvSy4WhpEZRynSZn2bQH5VHg9ACNdIPbxDQa7NMCiEvyNiBd2IvwofCXcXOopi%2FNaE
- %3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-48-litae718f-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Christmas Midnight Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261225T000000
 DTEND;TZID=America/New_York:20261225T010000
@@ -71,7 +40,7 @@ DESCRIPTION:Midnight Mass as printed.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lit4e5dd0-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ordinary Form Low Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T090000
@@ -86,7 +55,7 @@ DESCRIPTION:Featuring The Quintrilogy String Trio.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-liteded69-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Extraordinary Form Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -101,7 +70,7 @@ DESCRIPTION:Featuring the Choir of St. Martin of Tours.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-eve1375c4-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:2026 Catholic Charities Collection at The Shrine of St. Martin of
   Tours
 DTSTART;VALUE=DATE:20261226
@@ -117,7 +86,7 @@ DESCRIPTION:Collection runs December 26-27.\nNo time printed.\nSource: Th
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lit994318-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Vigil Ordinary Form Low Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -132,7 +101,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-dea83ad8f-20261231@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Year-End Giving Deadline at The Shrine of St. Martin of Tours
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -147,7 +116,7 @@ DESCRIPTION:Checks dated by this date count for 2026.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lita66a43-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Ordinary Form Low Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -162,7 +131,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lit5a0bd0-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Extraordinary Form Low Mass at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -177,7 +146,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-deabc2097-20270118@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confirmation Sponsor Forms Due at The Shrine of St. Martin of Tou
  rs
 DTSTART;VALUE=DATE:20270118
@@ -193,11 +162,11 @@ DESCRIPTION:Give sponsor forms to Maria.\nNo time printed.\nSource: The S
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-conf52d22-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Every Saturday.\nEnd time not printed\, so it is set to 30 mi
@@ -209,11 +178,11 @@ DESCRIPTION:Every Saturday.\nEnd time not printed\, so it is set to 30 mi
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lit993316-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Stations of the Cross at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261225T113000
 DTEND;TZID=America/New_York:20261225T123000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Every Friday.\nEnd time not printed\, so it is set to 1 hour.
@@ -225,11 +194,11 @@ DESCRIPTION:Every Friday.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-lit6e20f3-20261227@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Rosary at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20261227T193000
 DTEND;TZID=America/New_York:20261227T203000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Every Sunday.\nEnd time not printed\, so it is set to 1 hour.
@@ -240,13 +209,13 @@ DESCRIPTION:Every Sunday.\nEnd time not printed\, so it is set to 1 hour.
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-48-ado68cf81-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:LOU-48-ado68cf81-20261225@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Perpetual Eucharistic Adoration at The Shrine of St. Martin of To
  urs
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270322
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Available 24 hours a day.\nNo time printed.\nSource: The Shri
@@ -257,12 +226,12 @@ DESCRIPTION:Available 24 hours a day.\nNo time printed.\nSource: The Shri
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-litc7274c-20270112@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Our Mother of Perpetual Help Novena at The Shrine of St. Martin o
  f Tours
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Monthly novena.\nEnd time not printed\, so it is set to 1 hou
@@ -274,11 +243,11 @@ DESCRIPTION:Monthly novena.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-con221ba7-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T183000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Alliance of the Two Hearts.\nEnd time not printed\, so it is 
@@ -290,12 +259,12 @@ DESCRIPTION:Alliance of the Two Hearts.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-litc4b005-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Mass/Exposition/Rosary/Offices at The Shrine of St. Martin of Tou
  rs
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Alliance of the Two Hearts.\nEnd time not printed\, so it is 
@@ -307,11 +276,11 @@ DESCRIPTION:Alliance of the Two Hearts.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-48-cona1bb37-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confessions at The Shrine of St. Martin of Tours
 DTSTART;TZID=America/New_York:20270101T230000
 DTEND;TZID=America/New_York:20270101T233000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
 LOCATION:The Shrine of St. Martin of Tours\, The Shrine of St. Martin of 
  Tours\, Louisville\, OH
 DESCRIPTION:Alliance of the Two Hearts.\nEnd time not printed\, so it is 

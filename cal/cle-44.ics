@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SS. Cosmas & Damian (Bulletin to Calendar)
+X-WR-CALNAME:SS. Cosmas & Damian (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,137 +24,183 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-44-evec5c5ea-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Children's Christmas Pageant at SS. Cosmas & Damian
-DTSTART;TZID=America/New_York:20261224T154500
-DTEND;TZID=America/New_York:20261224T164500
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Pre-K to 4th grade\; before 4:00pm Children's Mass.\nEnd time
-  not printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian fami
- ly bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com
- /download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K
- 8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-44-lit9beacf-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Children's Mass at SS. Cosmas & Damian
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T170000
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Typically very crowded\; plan to arrive early.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bu
- lletin\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/down
- load.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJr
- c7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-44-lit32cc34-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at SS. Cosmas & Damian
-DTSTART;TZID=America/New_York:20261224T220000
-DTEND;TZID=America/New_York:20261224T230000
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Adult Choir singing with additional musical accompaniment.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Dami
- an family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN
- 5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR8
- 41k%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-44-litf7084d-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at SS. Cosmas & Damian
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Final Mass of Christmas Day.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 
- 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
- JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS
- 0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the 
- bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-44-lit90fc84-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at SS. Cosmas & Damia
- n
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 2026\
- , page 5. https://bulletins.discovermass.com/download.php?bulletin=JRhBU
- kKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDc
- ddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the bulle
- tin before you go.
+LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
+DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bu
+ lletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/down
+ load.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2
+ E0p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-lit97e2d3-20270101@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at SS. Cosmas & Damia
- n
+DTSTAMP:20261225T022040Z
+SUMMARY:Mass\, Solemnity of Mary\, Mother of God at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-LOCATION:Church\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\,
-  OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, Dec 20\, 2026\
- , page 5. https://bulletins.discovermass.com/download.php?bulletin=JRhBU
- kKU9dkC3G0idYOhT4jhLe%2BJmqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDc
- ddGik%2FRpME6qsms8R%2BS%2BAr6b8peCKR841k%3D\nUnofficial. Check the bulle
- tin before you go.
+LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
+DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bu
+ lletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/down
+ load.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2
+ E0p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-44-felf82c4b-20270103@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:CLE-44-lit369a77-20270102@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Vigil Mass\, Epiphany of the Lord at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
+DESCRIPTION:Vigil for the Epiphany of the Lord.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: SS. Cosmas & Damian family bulletin\, De
+ c 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bu
+ lletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0p4qEfW%2F
+ %2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-eve1c9659-20270103@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Free Community Meal at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T173000
 LOCATION:Multipurpose Room\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, 
  Twinsburg\, OH
-DESCRIPTION:Free meal\; volunteers sign up via QR code.\nSource: SS. Cosm
- as & Damian family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.
- discovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqA
- ynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr
- 6b8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:First Sunday meal\; donations at Parish Office.\nSource: SS. 
+ Cosmas & Damian family bulletin\, Dec 27\, 2026\, page 7. https://bullet
+ ins.discovermass.com/download.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl
+ 1tdWjo8HJHWCG2qzt3xE9oqD2E0p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJm
+ KhzMn99zyM9x%2BCuNCk%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-con625cc1-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
-DESCRIPTION:Continues on Wednesdays during office closure.\nSource: SS. C
- osmas & Damian family bulletin\, Dec 20\, 2026\, page 1. https://bulleti
- ns.discovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJ
- mqAynbS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2
- BAr6b8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Regular weekly confession.\nSource: SS. Cosmas & Damian famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/
+ download.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9
+ oqD2E0p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-con1fe22a-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Confession at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
-DESCRIPTION:Other times by appointment: 330.425.8141.\nSource: SS. Cosmas
-  & Damian family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.di
- scovermass.com/download.php?bulletin=JRhBUkKU9dkC3G0idYOhT4jhLe%2BJmqAyn
- bS7PQZN5Aus95K8LYJrc7mv%2BwzSoo8V4BSS0xaDcddGik%2FRpME6qsms8R%2BS%2BAr6b
- 8peCKR841k%3D\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Also available by appointment.\nSource: SS. Cosmas & Damian f
+ amily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt
+ 3xE9oqD2E0p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCu
+ NCk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-ado4061ab-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261231T030000
+DTEND;TZID=America/New_York:20261231T040000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bull
+ etin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0
+ p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-ado569761-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261231T060000
+DTEND;TZID=America/New_York:20261231T070000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bull
+ etin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0
+ p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-adode83bd-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261226T110000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bull
+ etin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0
+ p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-ado9658f6-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261227T010000
+DTEND;TZID=America/New_York:20261227T020000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bull
+ etin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0
+ p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-ado9579ee-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261227T030000
+DTEND;TZID=America/New_York:20261227T040000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Alternate weeks only\; call Carol Twigger.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bullet
+ in\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download
+ .php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0p4
+ qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-44-adocb9502-20261227@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Adoration Opening at SS. Cosmas & Damian
+DTSTART;TZID=America/New_York:20261227T230000
+DTEND;TZID=America/New_York:20261228T000000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
+ winsburg\, OH
+DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: SS. Cosmas & Damian family bull
+ etin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=SV8vjhuI%2FfGgXc%2B1%2BjlWuyl1tdWjo8HJHWCG2qzt3xE9oqD2E0
+ p4qEfW%2F%2F7%2FRLtpfuB1Tqo1FCL1gkCmDAN9WrfJmKhzMn99zyM9x%2BCuNCk%3D\nUn
+ official. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

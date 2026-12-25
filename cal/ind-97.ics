@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Bulletin to Calendar//Prototype//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St. Joseph (Bulletin to Calendar)
+X-WR-CALNAME:St. Joseph (Mass and More)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -24,117 +24,116 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-97-lita35950-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Eve Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261224T180000
-DTEND;TZID=America/New_York:20261224T190000
+UID:IND-97-evecf624f-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Saint Joseph's Church Cleaners at St. Joseph
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Nochebuena Mass.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. https:
- //irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.20.26+%281%
- 29.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Happening this week.\nNo time printed.\nSource: St. Joseph fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/1402
+ 7731/files/uploaded/SJ+Bulletin+12.27.26.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-97-litf1fbec-20261225@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
+UID:IND-97-lit997d5c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Eve Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. htt
- ps://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.20.26+%2
- 81%29.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Thursday\, Dec 31 Mass.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1.
+  https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27.2
+ 6.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-97-con2b4937-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261224T153000
-DTEND;TZID=America/New_York:20261224T160000
+UID:IND-97-lit93dbec-20270101@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:New Year's Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
-  minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 2. 
- https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.20.26
- +%281%29.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Friday\, Jan 1 Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. ht
+ tps://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27.26.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-fel93fccb-20270109@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Altar Society at St. Joseph
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:All women welcome.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. http
+ s://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27.26.pdf
+ \nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-97-eve145ae5-20270116@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Family Day for Vocations
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
 LOCATION:The Catholic Center
-DESCRIPTION:Mass at noon\; register at heargodscall.com/family-day-for-vo
- cations.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, page 1. h
- ttps://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.20.26+
- %281%29.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-97-con91cd22-20261228@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261228T083000
-DTEND;TZID=America/New_York:20261228T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Regular Monday confession.\nEnd time not printed\, so it is s
- et to 30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, 
- page 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+
- 12.20.26+%281%29.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-97-con806f41-20261226@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
-  set to 30 minutes.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\
- , page 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulleti
- n+12.20.26+%281%29.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-97-dea198ee6-20261230@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
-SUMMARY:Bulletin Deadline at St. Joseph
-DTSTART;TZID=America/New_York:20261230T120000
-DTEND;TZID=America/New_York:20261230T121500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323T045959Z
-LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Email items to stjosephchurch@hotmail.com.\nSource: St. Josep
- h family bulletin\, Dec 20\, 2026\, page 1. https://irp.cdn-website.com/
- 14027731/files/uploaded/SJ+Bulletin+12.20.26+%281%29.pdf\nUnofficial. Ch
- eck the bulletin before you go.
+DESCRIPTION:Mass at noon\; registration at heargodscall.com/family-day-fo
+ r-vocations.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 
+ 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27
+ .26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-97-adob656ab-20270121@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+DTSTAMP:20261225T022040Z
 SUMMARY:Devotion and Exposition of the Blessed Sacrament at St. Joseph
 DTSTART;TZID=America/New_York:20270121T160000
 DTEND;TZID=America/New_York:20270121T170000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270323T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
 DESCRIPTION:Followed by Mass at 5:45 p.m.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 20\, 2026\, p
+ s set to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, p
  age 1. https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+1
- 2.20.26+%281%29.pdf\nUnofficial. Check the bulletin before you go.
+ 2.27.26.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-97-ado2a1848-20261224@bulletin-to-calendar
-DTSTAMP:20261224T190041Z
+UID:IND-97-con91cd22-20261228@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Joseph
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Monday confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. 
+ https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27.26
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-con806f41-20261226@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
+SUMMARY:Reconciliation at St. Joseph
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. 
+ https://irp.cdn-website.com/14027731/files/uploaded/SJ+Bulletin+12.27.26
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-97-ado2a1848-20261231@bulletin-to-calendar
+DTSTAMP:20261225T022040Z
 SUMMARY:Third Thursday Adoration at St. Joseph
-DTSTART;TZID=America/New_York:20261224T110000
-DTEND;TZID=America/New_York:20261224T173000
+DTSTART;TZID=America/New_York:20261231T110000
+DTEND;TZID=America/New_York:20261231T173000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270122T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Indianapolis\, OH
-DESCRIPTION:Flame of Love devotion begins at 4:30.\nListed on this weekda
+DESCRIPTION:Flame of Love Devotion begins at 4:30.\nListed on this weekda
  y in more than one week\, so shown weekly.\nSource: St. Joseph family bu
- lletin\, Dec 20\, 2026\, page 2. https://irp.cdn-website.com/14027731/fi
- les/uploaded/SJ+Bulletin+12.20.26+%281%29.pdf\nUnofficial. Check the bul
- letin before you go.
+ lletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/14027731/fi
+ les/uploaded/SJ+Bulletin+12.27.26.pdf\nUnofficial. Check the bulletin be
+ fore you go.
 END:VEVENT
 END:VCALENDAR
