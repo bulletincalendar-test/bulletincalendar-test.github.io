@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-21-lit30492d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Tiltonsville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph Tiltonsville family bulletin\, Dec 20\, 2026\
- , page 3. https://files.ecatholic.com/30681/bulletins/20261220.pdf\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-21-eve12016e-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen Season 6 Group Viewing at St. Joseph
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -49,11 +37,11 @@ DESCRIPTION:Runs through Feb 25\; free.\nNo time printed.\nSource: St. Jo
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-21-con756e26-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Tiltonsville\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Joseph Tiltonsville family bu
  lletin\, Dec 20\, 2026\, page 1. https://files.ecatholic.com/30681/bulle

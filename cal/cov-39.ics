@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-39-litffbe5e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick Church and Shrine
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
- Taylor Mill\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick family bulletin\, Jan 3\, 2027\, page 3. https://stpat.church/Por
- tals/0/SiteFiles/News/Bulletins/Bulletin_122726.pdf\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-39-eve1e2c35-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CCD Class at St. Patrick Church and Shrine
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -51,9 +38,8 @@ DESCRIPTION:No class Dec 27.\nNo time printed.\nSource: St. Patrick famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-lit2427d6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Mary Holy Mother of God at St. Patrick Church and Sh
- rine
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
@@ -65,8 +51,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-litef4970-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Mary Holy Mother of God at St. Patrick Church and Shrine
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
@@ -78,9 +64,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-litd47d34-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Epiphany of the Lord at St. Patrick Church and Shrin
- e
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Vigil Mass at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
 LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
@@ -92,7 +77,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve707e66-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CCD First Class at St. Patrick Church and Shrine
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -105,7 +90,7 @@ DESCRIPTION:First class for 2027.\nNo time printed.\nSource: St. Patrick
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-evefe0ef8-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Retreat at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T130000
@@ -117,7 +102,7 @@ DESCRIPTION:Source: St. Patrick family bulletin\, Jan 3\, 2027\, page 4.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-lit3308c1-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:5Th Grade Hosts Mass at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270110T083000
 DTEND;TZID=America/New_York:20270110T093000
@@ -130,7 +115,7 @@ DESCRIPTION:Fifth grade hosts.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve00aa4d-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Regular CCD Class at St. Patrick Church and Shrine
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -142,7 +127,7 @@ DESCRIPTION:No time printed.\nSource: St. Patrick family bulletin\, Jan 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-youb13845-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:High School Youth Group at St. Patrick Church and Shrine
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -155,7 +140,7 @@ DESCRIPTION:Grades 9-12\; free.\nNo time printed.\nSource: St. Patrick fa
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve78a324-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Open House
 DTSTART;TZID=America/New_York:20270207T120000
 DTEND;TZID=America/New_York:20270207T140000
@@ -167,7 +152,7 @@ DESCRIPTION:Preschool through 8th grade.\nSource: St. Patrick family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve59bfbd-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sons of St. Joseph Men's Group Join Us at St. Patrick Church and 
  Shrine
 DTSTART;VALUE=DATE:20270107
@@ -181,11 +166,11 @@ DESCRIPTION:Men of the parish invited to join.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-fel545fbe-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adult Group Bible Study and Fellowship
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Mercy Risen Center
 DESCRIPTION:Bible study and fellowship.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Patrick family bulletin\, Jan 3\, 2027\, pag
@@ -194,11 +179,11 @@ DESCRIPTION:Bible study and fellowship.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-cona989b9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Patrick Church and Shrine
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20261226T120000
 DTEND;TZID=America/New_York:20261226T130000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church Cry Room\, St. Patrick Church and Shrine\, St. Patrick Ch
  urch and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Also by appointment with Fr. Jeff.\nSource: St. Patrick famil
@@ -207,12 +192,12 @@ DESCRIPTION:Also by appointment with Fr. Jeff.\nSource: St. Patrick famil
  before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-39-adoa4e9a3-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Patrick Church and Shrine
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T235900
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+UID:COV-39-adoa4e9a3-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Patrick Church and Shrine
+DTSTART;TZID=America/New_York:20261226T000000
+DTEND;TZID=America/New_York:20261226T235900
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Patrick Church and Shrine\, St. Patrick C
  hurch and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Open 24 hours a day.\nSource: St. Patrick family bulletin\, J
@@ -221,11 +206,11 @@ DESCRIPTION:Open 24 hours a day.\nSource: St. Patrick family bulletin\, J
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-evefc6a37-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Prep Class at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Church and Shrine\, St. Patrick Church and Shrine\, 
  Taylor Mill\, OH
 DESCRIPTION:Contact parish office for Baptism date.\nSource: St. Patrick 
@@ -235,11 +220,11 @@ DESCRIPTION:Contact parish office for Baptism date.\nSource: St. Patrick
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve1b6e65-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grief Support Group at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270325T045959Z
 LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
   Church and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Sessions explore mourning through scripture and prayer.\nEnd 
@@ -250,11 +235,11 @@ DESCRIPTION:Sessions explore mourning through scripture and prayer.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-evea7b402-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies Altar Society at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T200000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270325T045959Z
 LOCATION:Parish Hall\, St. Patrick Church and Shrine\, St. Patrick Church
   and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Care for altar\, vestments\, linens\, candles.\nEnd time not 
@@ -265,11 +250,11 @@ DESCRIPTION:Care for altar\, vestments\, linens\, candles.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-eve845f14-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer Group at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270325T045959Z
 LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
   Church and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Sons of St. Joseph\; Rise and Act.\nEnd time not printed\, so
@@ -279,11 +264,11 @@ DESCRIPTION:Sons of St. Joseph\; Rise and Act.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-youb2e67b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adult Group at St. Patrick Church and Shrine
 DTSTART;TZID=America/New_York:20261230T194500
 DTEND;TZID=America/New_York:20261230T204500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Mercy Risen Center\, St. Patrick Church and Shrine\, St. Patrick
   Church and Shrine\, Taylor Mill\, OH
 DESCRIPTION:Weekly young adult meeting.\nEnd time not printed\, so it is 
@@ -293,11 +278,11 @@ DESCRIPTION:Weekly young adult meeting.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-39-fel9979d1-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Coffee and Donuts at St. Patrick Church and Shrine
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324
 LOCATION:Church Hall\, St. Patrick Church and Shrine\, St. Patrick Church
   and Shrine\, Taylor Mill\, OH
 DESCRIPTION:After 11:00 Mass\, usually.\nNo time printed.\nSource: St. Pa

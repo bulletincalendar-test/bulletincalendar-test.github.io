@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-lite8aa34-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Vigil Mass at St. Paul
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Paul
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
@@ -39,7 +39,7 @@ DESCRIPTION:Vigil Mass\; intention: Celebrant's intentions.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-dea2efc16-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch Reservations Due at St. Paul
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -52,7 +52,7 @@ DESCRIPTION:Call St. Paul office\, (937) 836-7535.\nSource: St. Gaspar fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -65,7 +65,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -79,11 +79,11 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-cone7960a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
@@ -94,11 +94,11 @@ DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-you12fb37-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children Faith Formation at St. Paul
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270103T090000
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:No classes Jan 3.\nSource: St. Gaspar family bulletin\, Dec 2
@@ -109,11 +109,11 @@ DESCRIPTION:No classes Jan 3.\nSource: St. Gaspar family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve7979be-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Meeting at St. Paul
 DTSTART;TZID=America/New_York:20270113T184500
 DTEND;TZID=America/New_York:20270113T194500
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Marian Council 3754\; new members welcome.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 
@@ -124,11 +124,11 @@ DESCRIPTION:Marian Council 3754\; new members welcome.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve02026b-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Meeting at St. Paul
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Newcomers welcome\; no reservations needed.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec
@@ -139,7 +139,7 @@ DESCRIPTION:Newcomers welcome\; no reservations needed.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve9bbff2-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fishers of Men at St. Paul
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T100000

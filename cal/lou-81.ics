@@ -23,4 +23,202 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-81-lit1391f6-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil Mass for Holy Day at St. Dominic
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=dW7su0Gj
+ mcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYS
+ wN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-lite4146a-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at St. Dominic
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=dW
+ 7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8
+ qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-lite81558-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at St. Dominic
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Dominic family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=dW
+ 7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8
+ qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-eve6afb49-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:SVDP Meeting
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T183000
+LOCATION:Holy Rosary
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. D
+ ominic family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdb
+ vHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXI
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-con3a2c7d-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T172500
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
+  https://bulletins.discovermass.com/download.php?bulletin=dW7su0GjmcS%2F
+ kbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BR
+ LDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-cona46f1c-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Dominic
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T162000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
+  https://bulletins.discovermass.com/download.php?bulletin=dW7su0GjmcS%2F
+ kbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BR
+ LDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-adoccb3ff-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Dominic
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Rosary at 6:15 PM.\nSource: St. Dominic family bulletin\, Dec
+  27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
+ letin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQz
+ KUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-adoa98c89-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration (Spanish) at St. Dominic
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Benediction at 8:00 PM in Spanish.\nSource: St. Dominic famil
+ y bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/
+ download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormER
+ cdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-adoa878c2-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Dominic
+DTSTART;TZID=America/New_York:20261227T160000
+DTEND;TZID=America/New_York:20261227T180000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Vespers 5:00 PM\, Benediction 6:00 PM.\nSource: St. Dominic f
+ amily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.
+ com/download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdbvHq63ydo
+ rmERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-felcb2ff9-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at St. Dominic
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T210000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Dominic Cafeteria\, St. Dominic\, St. Dominic\, Springfield\
+ , OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. D
+ ominic family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdb
+ vHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXI
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-eve683e08-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. D Foodbank at St. Dominic
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Source: St. Dominic family bulletin\, Dec 27\, 2026\, page 1.
+  https://bulletins.discovermass.com/download.php?bulletin=dW7su0GjmcS%2F
+ kbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BR
+ LDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-felb7cf99-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ladies Prayer Group at St. Dominic
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Nave of the Church\, St. Dominic\, St. Dominic\, Springfield\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. D
+ ominic family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdb
+ vHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXI
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-feldadf99-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus at St. Dominic
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
+LOCATION:KC Hall\, St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. D
+ ominic family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.disco
+ vermass.com/download.php?bulletin=dW7su0GjmcS%2FkbluBByjcuHljIuNFYfsQbdb
+ vHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%2BRLDlEorgLB7YHjBUZSdNeJtXI
+ A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-81-evef5d5e9-20270118@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish Council at St. Dominic
+DTSTART;TZID=America/New_York:20270118T160000
+DTEND;TZID=America/New_York:20270118T170000
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270325T045959Z
+LOCATION:St. Dominic\, St. Dominic\, Springfield\, OH
+DESCRIPTION:Generally meets this day.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Dominic family bulletin\, Dec 27\, 2026\, page
+  1. https://bulletins.discovermass.com/download.php?bulletin=dW7su0GjmcS
+ %2FkbluBByjcuHljIuNFYfsQbdbvHq63ydormERcdhSmxgjGVoSTgQzKUXZUDd8qf2RYSwN%
+ 2BRLDlEorgLB7YHjBUZSdNeJtXIA%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-2-you6f405d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No PSR Classes at Holy Name of Jesus
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -37,8 +37,8 @@ DESCRIPTION:No PSR Wed Dec 30\; classes resume Jan 6.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-litb667bc-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at Holy Name of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
@@ -49,8 +49,8 @@ DESCRIPTION:Vigil Mass\; Exposition & Adoration canceled.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit007c29-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Holy Name of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
@@ -61,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve60a772-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Early Enrollment for Parishioners
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -73,7 +73,7 @@ DESCRIPTION:St. John XXIII\; enroll one week before public opening.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-dea272db2-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:365 Lotto Final Turn-In Date
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -85,11 +85,11 @@ DESCRIPTION:$20 per ticket\; mail to St. John XXIII School.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con4610ef-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confessions) at Holy Name of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
 DESCRIPTION:Sundays before 8:30 AM Mass.\nSource: Our Lady of Peace famil
  y bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/24e52ca
@@ -98,11 +98,11 @@ DESCRIPTION:Sundays before 8:30 AM Mass.\nSource: Our Lady of Peace famil
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con4be3a8-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confessions) at Holy Name of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Name of Jesus
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T190000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270325T045959Z
 LOCATION:Holy Name of Jesus\, 222 Hamilton Ave\, Trenton\, OH 45067
 DESCRIPTION:Next dates Jan 13 and Jan 27.\nSource: Our Lady of Peace fami
  ly bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/24e52c
@@ -111,11 +111,11 @@ DESCRIPTION:Next dates Jan 13 and Jan 27.\nSource: Our Lady of Peace fami
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-fel1a2702-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Group
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270324
 LOCATION:Our Lady of Peace Family of Parishes
 DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo 
  time printed.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026
@@ -124,11 +124,11 @@ DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve175389-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Middletown Interfaith Clothes Closet Drop-Off
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T100000
 LOCATION:Our Lady of Peace Family of Parishes
 DESCRIPTION:Closed Dec 29\; reopens Jan 5.\nSource: Our Lady of Peace fam

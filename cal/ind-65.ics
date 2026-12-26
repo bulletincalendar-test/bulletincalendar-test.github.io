@@ -23,4 +23,272 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-65-lit6882cd-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Matthew
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T093000
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:No adoration on New Year's Eve.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Matthew the Apostle family bulletin\, De
+ c 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bu
+ lletin=bMO2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGl
+ yvauktwEw9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-lit97e76f-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at St. Matthew
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Matthew the Apostle family bulletin\,
+  Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php
+ ?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6A
+ oGlyvauktwEw9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-felce3ee1-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Saturday Happy Hour at St. Matthew
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:After 5 PM Mass\; hosted by St. Matthew Haiti Ministry.\nNo t
+ ime printed.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\,
+  2026\, page 7. https://bulletins.discovermass.com/download.php?bulletin
+ =bMO2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvaukt
+ wEw9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eve3c1769-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Retreat
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T210000
+LOCATION:St. Matthew the Apostle Family of Parishes
+DESCRIPTION:Ponder and Proclaim\; $50\, lodging extra\; RSVP Dan White AS
+ AP.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, p
+ age 6. https://bulletins.discovermass.com/download.php?bulletin=bMO2G9kw
+ PNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4
+ whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eve2a622a-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Retreat
+DTSTART;TZID=America/New_York:20270109T080000
+DTEND;TZID=America/New_York:20270109T160000
+LOCATION:St. Matthew the Apostle Family of Parishes
+DESCRIPTION:Saturday session\; breakfast and lunch included.\nSource: St.
+  Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 6. https://b
+ ulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u
+ 2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36xkI
+ XiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-fel671bb6-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Celebration Weekend at St. Matthew
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Narthex\, St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Weekend Jan 9-10\; food and refreshments in Narthex.\nNo time
+  printed.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=bM
+ O2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw
+ 9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-evebbfff0-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:School Open House at St. Matthew
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T183000
+LOCATION:St. Matthew School\, St. Matthew\, St. Matthew\, Indianapolis\, 
+ OH
+DESCRIPTION:Meet faculty and have questions answered.\nSource: St. Matthe
+ w the Apostle family bulletin\, Dec 27\, 2026\, page 3. https://bulletin
+ s.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u2PGJEuj
+ yF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36xkIXiGaS3a
+ SdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eved97b0e-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bereavement Support Group at St. Matthew
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T190000
+LOCATION:Parish Office Conference Room\, St. Matthew\, St. Matthew\, Indi
+ anapolis\, OH
+DESCRIPTION:For anyone who has lost a loved one\; in person.\nSource: St.
+  Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 4. https://b
+ ulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u
+ 2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36xkI
+ XiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-fele887a3-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Club Meeting at St. Matthew
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:Community Room\, St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Faith\, fellowship and food\; new faces welcome.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Matthew the Apostle fam
+ ily bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.co
+ m/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMD
+ wPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eve77ef4d-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Haiti Parish Twinning Sponsorship Weekend at St. Matthew
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Supports Bois de Lance\, Haiti parish and schools.\nNo time p
+ rinted.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026
+ \, page 9. https://bulletins.discovermass.com/download.php?bulletin=bMO2
+ G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%
+ 2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eve8d5382-20270117@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Haiti Parish Twinning Sponsorship Weekend at St. Matthew
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Supports Bois de Lance\, Haiti parish and schools.\nNo time p
+ rinted.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026
+ \, page 9. https://bulletins.discovermass.com/download.php?bulletin=bMO2
+ G9kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%
+ 2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-fel1aac8b-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Please Lend a Hand Gathering at St. Matthew
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Community Room\, St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:RSVP Sandi Patel or Elaine Hixson.\nNo time printed.\nSource:
+  St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 7. https
+ ://bulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCT
+ eR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ3
+ 6xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-dea7edbe2-20270127@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Retreat Registration Deadline at St. Matthew
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:Parish Office\, St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Return form with check\; scholarships available.\nNo time pri
+ nted.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\,
+  page 5. https://bulletins.discovermass.com/download.php?bulletin=bMO2G9
+ kwPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2B
+ T4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eved4386f-20270205@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Retreat: Anchored in Christ
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+LOCATION:Fatima Retreat House
+DESCRIPTION:Registration 6 PM\; Fr. Geoff Mooney talk\; $130 overnight.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Matthew the 
+ Apostle family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disc
+ overmass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTeR3u2PGJEujyF2ime
+ ASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36xkIXiGaS3aSdLzK4
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eveb4731e-20270206@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Retreat: Anchored in Christ
+DTSTART;TZID=America/New_York:20270206T073000
+DTEND;TZID=America/New_York:20270206T153000
+LOCATION:Fatima Retreat House
+DESCRIPTION:Rosary\, Sister Kathleen\, Dr. Ellen\; $80 retreat only.\nSou
+ rce: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 5. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3j
+ biCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqq
+ oZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-ado4015bd-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Matthew
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:No adoration on Thanksgiving\, Christmas Eve\, or New Year's 
+ Eve.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=bMO2G9k
+ wPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT
+ 4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-you7cb30e-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Student Chorus Practice at St. Matthew
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T161500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:St. Matthew Room\, St. Matthew\, St. Matthew\, Indianapolis\, OH
+DESCRIPTION:Grades 5-8\, all schools\; occasionally leads 5 PM Saturday M
+ ass.\nSource: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, 
+ page 4. https://bulletins.discovermass.com/download.php?bulletin=bMO2G9k
+ wPNgneQ3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT
+ 4whDdcmqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-evefd19a1-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Vincent de Paul Volunteer Work at St. Matthew
+DTSTART;TZID=America/New_York:20270116T083000
+DTEND;TZID=America/New_York:20270116T120000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270325T045959Z
+LOCATION:Meet at St. Matthew\, St. Matthew\, St. Matthew\, Indianapolis\,
+  OH
+DESCRIPTION:Alternating Distribution Center or E. 30th St. Food Pantry.\n
+ Source: St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 7
+ . https://bulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgne
+ Q3jbiCTeR3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdc
+ mqqoZJ36xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-65-eve2489ab-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Christmas Tree Pick-Up Fundraiser
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Troop 441 Home Pickups
+DESCRIPTION:Scouts recycle trees\; proceeds fund Troop 441 activities.\nL
+ isted on this weekday in more than one week\, so shown weekly.\nSource: 
+ St. Matthew the Apostle family bulletin\, Dec 27\, 2026\, page 8. https:
+ //bulletins.discovermass.com/download.php?bulletin=bMO2G9kwPNgneQ3jbiCTe
+ R3u2PGJEujyF2imeASf9CT00oMDwPQXOp3hCcGw6AoGlyvauktwEw9%2BT4whDdcmqqoZJ36
+ xkIXiGaS3aSdLzK4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

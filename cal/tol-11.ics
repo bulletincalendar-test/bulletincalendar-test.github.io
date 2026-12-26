@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-11-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -37,7 +37,7 @@ DESCRIPTION:Mass at Immaculate Conception\, Deshler.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-11-lit768be6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Holy Family
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -49,11 +49,11 @@ DESCRIPTION:Holy Day of Obligation\; Solemnity of Mary\, Mother of God.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-11-con32f45f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Holy Family\, Holy Family\, North Baltimore\, OH
 DESCRIPTION:Before Sat 5 pm Mass\; or by appointment.\nStart time worked 
  out from the Mass time printed.\nSource: Holy Family family bulletin\, D

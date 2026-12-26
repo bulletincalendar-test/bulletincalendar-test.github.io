@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-49-litab85c6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil of Solemnity of Mary\, the Holy Mother of God at St. Isidor
  e-Marysdale
 DTSTART;TZID=America/New_York:20261231T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Mass intention: For Peace on Earth.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-lit87f77b-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Devotion Mass
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T090000
@@ -52,7 +52,7 @@ DESCRIPTION:Followed by video teaching and Rosary.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-litde7fef-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Epiphany of the Lord at St. Isidore-Marysdale
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -66,7 +66,7 @@ DESCRIPTION:Intention: Deb Shininger\; servers Josiah\, Xavier & Zeke Shi
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-fel57a5a8-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Communion Breakfast at St. Isidore-Marysdale
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -80,7 +80,7 @@ DESCRIPTION:Following Sunday 10:00 Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marian Ball Registration Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -94,7 +94,7 @@ DESCRIPTION:Register online or bring completed form to check-in.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-you604d6d-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marian Ball
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T200000
@@ -108,11 +108,11 @@ DESCRIPTION:Grades 9-12\; free admission\; live DJ\, pizza.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-ado59ac61-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Isidore-Marysdale
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Isidore-Marysdale
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Isidore-Marysdale\, St. Isidore-Marysdale\, Defiance\, OH
 DESCRIPTION:First Friday only.\nEnd time not printed\, so it is set to 1 
  hour.\nSource: St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St.
@@ -121,12 +121,12 @@ DESCRIPTION:First Friday only.\nEnd time not printed\, so it is set to 1
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-49-con6a47b7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:TOL-49-con6a47b7-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Isidore-Marysdale
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T090000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T090000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Isidore-Marysdale\, St. Isidore-Marysdale\, Defiance\, OH
 DESCRIPTION:From Jan 4\; 30 min before Mass.\nEnd time not printed\, so i
  t is set to 30 minutes.\nSource: St. Isidore-Delaware Bend\, St. Isidore
@@ -136,11 +136,11 @@ DESCRIPTION:From Jan 4\; 30 min before Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-49-dea1537c7-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Isidore-Delaware Bend\, St. Isidore-Marysdale and St. Michae
  l Family of Parishes
 DESCRIPTION:Email bulletin@saintisidoreparish.org.\nSource: St. Isidore-D

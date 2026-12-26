@@ -24,104 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-lit771a37-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:Midnight Mass\; carols at 11:30 p.m.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, p
- age 9. https://files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a
- 94.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litb0ad11-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Holy Family
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 5. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-lit57f41b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Nicholas
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 6. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litca278a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 9. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litdf864a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Denis
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 5. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litb399fe-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: NWV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn
- -files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litd256b2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Louis
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 6. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-lit55188e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 9. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-lit38d1a1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Feast of St. Stephen Mass at St. Remy
 DTSTART;TZID=America/New_York:20261226T081500
 DTEND;TZID=America/New_York:20261226T091500
@@ -133,8 +37,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0e3bc5-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Louis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
@@ -144,7 +48,7 @@ DESCRIPTION:Saturday confessions.\nSource: NWV family bulletin\, Dec 20\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit536852-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Innocents Mass at St. Remy
 DTSTART;TZID=America/New_York:20261228T081500
 DTEND;TZID=America/New_York:20261228T091500
@@ -156,8 +60,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit4117c0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Louis
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Louis
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
@@ -168,7 +72,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lite2441b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Candlelight Mass at St. Remy
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -180,8 +84,8 @@ DESCRIPTION:Solemnity of Mary holy day Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit9b8c50-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Nicholas
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Nicholas
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
@@ -192,8 +96,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-litc0e180-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
@@ -204,8 +108,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit9527c2-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
@@ -216,7 +120,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-you323168-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Girls CYO vs. Russia at St. Denis
 DTSTART;TZID=America/New_York:20270103T133000
 DTEND;TZID=America/New_York:20270103T143000
@@ -229,7 +133,7 @@ DESCRIPTION:Home game\; free admission.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eve747818-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Retreat at St. Nicholas
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T090000
@@ -242,7 +146,7 @@ DESCRIPTION:Through Jan 10 at 4:00 p.m.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eveb294f0-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptismal Prep at St. Denis
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T131500
@@ -254,7 +158,7 @@ DESCRIPTION:Second Sunday\; every other month.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-felfba740-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Appreciation Dinner and Dance at St. Nicholas
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T180000
@@ -267,7 +171,7 @@ DESCRIPTION:Social hour 5-6 p.m.\; dinner 6 p.m.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eve2cd8dc-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Welcome Retreat at St. Denis
 DTSTART;TZID=America/New_York:20270206T080000
 DTEND;TZID=America/New_York:20270206T090000
@@ -280,11 +184,11 @@ DESCRIPTION:Through Feb 7 at 5:00 p.m.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0afc85-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T104500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -292,11 +196,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con1599f0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -304,11 +208,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con03f9a7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -316,8 +220,8 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con494206-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261227T153000
 DTEND;TZID=America/New_York:20261227T161500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20261228T045959Z
@@ -328,11 +232,11 @@ DESCRIPTION:Through Dec 27.\nSource: NWV family bulletin\, Dec 20\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con9795f9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -340,11 +244,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67f621-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -352,11 +256,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con5bb7f4-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
  WV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-a.c
@@ -365,11 +269,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con560ae4-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -377,11 +281,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67797b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -389,11 +293,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0ca415-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Nicholas
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Nicholas
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Nicholas\, 128 Church St\, Osgood\, OH 45351
 DESCRIPTION:Starting Jan 2-3 weekend.\nSource: NWV family bulletin\, Dec 
  20\, 2026\, page 10. https://files.cdn-files-a.com/uploads/10753125/norm
@@ -401,11 +305,11 @@ DESCRIPTION:Starting Jan 2-3 weekend.\nSource: NWV family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-conb63ad9-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Louis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Louis
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Louis\, 15 E Star Rd\, North Star\, OH 45350
 DESCRIPTION:Starting Jan 2-3 weekend.\nSource: NWV family bulletin\, Dec 
  20\, 2026\, page 10. https://files.cdn-files-a.com/uploads/10753125/norm

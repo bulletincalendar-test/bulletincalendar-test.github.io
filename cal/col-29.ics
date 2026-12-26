@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-29-lit79066d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Vigil Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
@@ -37,7 +37,7 @@ DESCRIPTION:Intention: Andrew Tuszynski.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-ado64b520-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Quiet Holy Hour with Exposition
 DTSTART;TZID=America/New_York:20261231T184500
 DTEND;TZID=America/New_York:20261231T200000
@@ -49,7 +49,7 @@ DESCRIPTION:Registration required\; Sr. Ana Gonzalez 475-224-0519.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-litb6779f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day\; for the People of St. Joseph Parish.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SEEK Columbus
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -73,7 +73,7 @@ DESCRIPTION:Five-day gathering\, Jan 1-5\, 2027.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-ado2c24e9-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270103T121500
 DTEND;TZID=America/New_York:20270103T131500
@@ -85,7 +85,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-eveb3cbd9-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Joseph
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T170000
@@ -97,7 +97,7 @@ DESCRIPTION:Sign up: 1-800-RED-CROSS or RedCrossBlood.org.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-youc58597-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith Factor at St. Joseph
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -109,7 +109,7 @@ DESCRIPTION:Grades 3-8\; RSVP Vanessa\; pizza provided.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -120,11 +120,11 @@ DESCRIPTION:Early registration is open.\nSource: St. Joseph family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-dea8acc83-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline at St. Joseph
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T101500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Parish Office\, St. Joseph\, St. Joseph\, Circleville\, OH
 DESCRIPTION:Bulletin deadline: Tuesday 10:00 a.m.\nSource: St. Joseph fam
  ily bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/15632
@@ -132,11 +132,11 @@ DESCRIPTION:Bulletin deadline: Tuesday 10:00 a.m.\nSource: St. Joseph fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-you93315f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish School of Religion at St. Joseph
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Parish Office & Center\, St. Joseph\, St. Joseph\, Circleville\,
   OH
 DESCRIPTION:September through May.\nSource: St. Joseph family bulletin\, 
@@ -145,11 +145,11 @@ DESCRIPTION:September through May.\nSource: St. Joseph family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-con9bddf4-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Joseph family bulletin\, De
  c 27\, 2026\, page 1. https://files.ecatholic.com/15632/bulletins/202612
@@ -157,11 +157,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Joseph family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-ado9da169-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Joseph\, St. Joseph\, Circleville\, OH
 DESCRIPTION:Every Tuesday.\nEnd time not printed\, so it is set to 1 hour
  .\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 1. https://
@@ -170,11 +170,11 @@ DESCRIPTION:Every Tuesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-eve8bdafe-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Order of Christian Initiation for Adults (OCIA) at St. Joseph
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Church Hall\, St. Joseph\, St. Joseph\, Circleville\, OH
 DESCRIPTION:September through Easter.\nEnd time not printed\, so it is se
  t to 1 hour.\nSource: St. Joseph family bulletin\, Dec 27\, 2026\, page 
@@ -183,7 +183,7 @@ DESCRIPTION:September through Easter.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-felcbad72-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T130000
@@ -197,7 +197,7 @@ DESCRIPTION:Room code (H) as printed.\nListed on this weekday in more tha
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-29-fel3645cb-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
@@ -210,11 +210,11 @@ DESCRIPTION:Room code (H) as printed.\nListed on this weekday in more tha
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-29-felcf69bb-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-29-felcf69bb-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Joseph
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270110T045959Z
 LOCATION:(H)\, St. Joseph\, St. Joseph\, Circleville\, OH
 DESCRIPTION:Room code (H) as printed.\nListed on this weekday in more tha

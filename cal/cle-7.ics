@@ -23,4 +23,260 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-7-lit75f5c2-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Feast of the Holy Innocents\; intention John & Dorothy Sedlak
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Gesu family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/14/1687/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-eve909981-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Legion of Mary at Gesu
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:McGivney Library\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Legion of Mary meeting.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3. https
+ ://container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-you0dd02b-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:BSA Troop 620 Meeting at Gesu
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:McAuley Hall\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Scout troop meeting.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3. https://
+ container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-lit704ea4-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20261229T080000
+DTEND;TZID=America/New_York:20261229T090000
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Intention: Charles Darrah.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-eve744a15-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Gesu Women's Bible Study at Gesu
+DTSTART;TZID=America/New_York:20261229T080000
+DTEND;TZID=America/New_York:20261229T090000
+LOCATION:Sacred Heart Room\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Bible study as printed in schedule.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, p
+ age 3. https://container.parishesonline.com/bulletins/14/1687/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-lit4b0353-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20261230T080000
+DTEND;TZID=America/New_York:20261230T090000
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Intention: George Martin & Family.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://container.parishesonline.com/bulletins/14/1687/20261227B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-eve870aba-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fr. Hyde Reading Group at Gesu
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T163000
+LOCATION:Sacred Heart Room\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Reading group.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3. https://contai
+ ner.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-lit8f4eed-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Intention: Priscilla Ancheta.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-you674762-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:GYF Noon Year's Eve at Gesu
+DTSTART;TZID=America/New_York:20261231T110000
+DTEND;TZID=America/New_York:20261231T120000
+LOCATION:Family Center/Bulldog Gym\, Gesu\, Gesu\, University Heights\, O
+ H
+DESCRIPTION:Noon Year's Eve event for youth.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page
+  3. https://container.parishesonline.com/bulletins/14/1687/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-litf71885-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil Mass at Gesu
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Solemnity of Mary vigil\; intention Jeffrey John McHenry.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: Gesu family bullet
+ in\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bullet
+ ins/14/1687/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-fela8ccdd-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:50+ Club New Year's Eve Party at Gesu
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:New Year's Eve party.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 3. https:/
+ /container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-lit8f902e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Solemnity of Mary\; intention Parishioners of Gesu.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Gesu family bulletin\, D
+ ec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14
+ /1687/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-lit179fcc-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Epiphany of the Lord\; intention Parishioners of Gesu.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Gesu family bulletin\
+ , Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins
+ /14/1687/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-litf829ec-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Epiphany of the Lord\; intention all Gesu priests\, living an
+ d deceased.\nEnd time not printed\, so it is set to 1 hour.\nSource: Ges
+ u family bulletin\, Dec 27\, 2026\, page 3. https://container.parisheson
+ line.com/bulletins/14/1687/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-litd07a79-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Gesu
+DTSTART;TZID=America/New_York:20270103T113000
+DTEND;TZID=America/New_York:20270103T123000
+LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Epiphany of the Lord\; intention all Jesuit Brothers\, living
+  and deceased.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Gesu family bulletin\, Dec 27\, 2026\, page 3. https://container.parishe
+ sonline.com/bulletins/14/1687/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-dea4e2e03-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Gesu School Tax-Credit Donation Deadline at Gesu
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Donate by Dec 31 for 2026 Ohio tax credit.\nNo time printed.\
+ nSource: Gesu family bulletin\, Dec 27\, 2026\, page 5. https://containe
+ r.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-dea2e18b6-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Honduras Immersion Trip Application Deadline at Gesu
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Apply and place $100 deposit.\nNo time printed.\nSource: Gesu
+  family bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonl
+ ine.com/bulletins/14/1687/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-deaba400c-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Deadline at Gesu
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:For January 17 bulletin\; email bulletin@churchofthegesu.org.
+ \nNo time printed.\nSource: Gesu family bulletin\, Dec 27\, 2026\, page 
+ 8. https://container.parishesonline.com/bulletins/14/1687/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-eve381f28-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Vincent de Paul Ozanam Center Volunteering
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T120000
+LOCATION:Gesu Family of Parishes
+DESCRIPTION:Gesu SVDP volunteers\; arrive 9:00 am.\nSource: Gesu family b
+ ulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/b
+ ulletins/14/1687/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-con5d5a4c-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Gesu
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Also by appointment.\nSource: Gesu family bulletin\, Dec 27\,
+  2026\, page 8. https://container.parishesonline.com/bulletins/14/1687/2
+ 0261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-7-adoe86995-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Gesu
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Marian Chapel\, Gesu\, Gesu\, University Heights\, OH
+DESCRIPTION:Source: Gesu family bulletin\, Dec 27\, 2026\, page 4. https:
+ //container.parishesonline.com/bulletins/14/1687/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

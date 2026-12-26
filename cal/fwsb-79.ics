@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-79-lit2b2cd0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - for the People at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
-DESCRIPTION:Listed at 12:00 am.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Vincent de Paul\, Elkhart family bulletin\, Dec 20\,
-  2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin
- =qBB9mtKuetMo3iCbSGsmOcye%2FdMbqePSb79D12MHI6yeh3II2Zm7Za5vNhNnQK9gCJRgQ
- xVpcYtlrKbejnx099D%2F%2BoxtAPg0Dw%2FP%2BVGZDPU%3D\nUnofficial. Check the
-  bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-79-litd1b763-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
-DESCRIPTION:Solo trumpeter and cantor.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Vincent de Paul\, Elkhart family bulletin\, D
- ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=qBB9mtKuetMo3iCbSGsmOcye%2FdMbqePSb79D12MHI6yeh3II2Zm7Za5vNhNnQK
- 9gCJRgQxVpcYtlrKbejnx099D%2F%2BoxtAPg0Dw%2FP%2BVGZDPU%3D\nUnofficial. Ch
- eck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-79-lit14aac9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Español) at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
- incent de Paul\, Elkhart family bulletin\, Dec 20\, 2026\, page 3. https
- ://bulletins.discovermass.com/download.php?bulletin=qBB9mtKuetMo3iCbSGsm
- Ocye%2FdMbqePSb79D12MHI6yeh3II2Zm7Za5vNhNnQK9gCJRgQxVpcYtlrKbejnx099D%2F
- %2BoxtAPg0Dw%2FP%2BVGZDPU%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-79-evecaab78-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mi Esperanza Posada at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T180000
@@ -81,7 +39,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-evefd92ab-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Drive
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T120000
@@ -94,11 +52,11 @@ DESCRIPTION:Donors receive $10 e-gift card.\nSource: St. Vincent de Paul\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-ado716d7f-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -108,11 +66,11 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-ado3396f6-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -122,11 +80,11 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-ado3910a0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -135,12 +93,12 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-79-adoed0a95-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-79-adoed0a95-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T150000
-DTEND;TZID=America/New_York:20261225T180000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T180000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -149,12 +107,12 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-79-condfd697-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-79-condfd697-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Vincent de Paul
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Following evening Mass.\nNo time printed.\nSource: St. Vincen
  t de Paul\, Elkhart family bulletin\, Dec 20\, 2026\, page 4. https://bu
@@ -164,11 +122,11 @@ DESCRIPTION:Following evening Mass.\nNo time printed.\nSource: St. Vincen
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-con4c4968-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -178,11 +136,11 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-79-con6138a8-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  0\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bulle
@@ -191,12 +149,12 @@ DESCRIPTION:Source: St. Vincent de Paul\, Elkhart family bulletin\, Dec 2
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-79-evebb217e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-79-evebb217e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Mi Esperanza Prayer at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T200000
-DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, Elkhart\, OH
 DESCRIPTION:Prayer for the sick and homebound.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. Vincent de Paul\, Elkhart family bull

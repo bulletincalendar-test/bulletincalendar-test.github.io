@@ -23,4 +23,140 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:IND-98-litbd4c38-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Malachy
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Malachy family bulletin\, Dec 27\, 2026\, page 1
+ 1. https://bulletins.discovermass.com/download.php?bulletin=dgh9GXgTq50h
+ BAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQ
+ fCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-lit5573e9-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Malachy
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Malachy family bulletin\, Dec 27\, 2026\, page 1
+ 1. https://bulletins.discovermass.com/download.php?bulletin=dgh9GXgTq50h
+ BAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQ
+ fCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-litef58c3-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Malachy
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Malachy family bulletin\, Dec 27\, 2026\, page 1
+ 1. https://bulletins.discovermass.com/download.php?bulletin=dgh9GXgTq50h
+ BAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQ
+ fCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-eve20d299-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Year's Even Party at St. Malachy
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T120000
+LOCATION:School Gym\, St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Dec 31 schedule listing.\nSource: St. Malachy family bulletin
+ \, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.p
+ hp?bulletin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3Ajw
+ IicqopLsQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-eveab86b3-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Rosary at St. Malachy
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+LOCATION:Church\, St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:First Friday devotion.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Malachy family bulletin\, Dec 27\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=dgh9GXgTq50hBA
+ dGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQfC
+ iq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-feld6df8e-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Cor Men's Ministry at St. Malachy
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T103000
+LOCATION:Holy Family Room\, St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Topic: Work Life and Family Life\; coffee and donuts.\nSource
+ : St. Malachy family bulletin\, Dec 27\, 2026\, page 2. https://bulletin
+ s.discovermass.com/download.php?bulletin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4
+ HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dIn
+ qBpc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-felb297ac-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Pancake Breakfast at St. Malachy
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Shamrock Cafe\, St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Knights of Columbus\; proceeds fund 8th-grade trip.\nSource: 
+ St. Malachy family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.
+ discovermass.com/download.php?bulletin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4HT
+ uHPHJRpj35QhTpdJCfMzaOV3AjwIicqopLsQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dInqB
+ pc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-con538bd4-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Malachy
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Malachy family bulletin\, Dec
+  27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
+ letin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqop
+ LsQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-con651d69-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Malachy
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Weekly confession.\nSource: St. Malachy family bulletin\, Dec
+  27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
+ letin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqop
+ LsQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-98-ado6e28a7-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Malachy
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Malachy\, St. Malachy\, Brownsburg\, OH
+DESCRIPTION:Weekly adoration.\nSource: St. Malachy family bulletin\, Dec 
+ 27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
+ etin=dgh9GXgTq50hBAdGceCIViRBnsBlfH4HTuHPHJRpj35QhTpdJCfMzaOV3AjwIicqopL
+ sQ907h2e62CUZxCKQfCiq2ykUSRQPfmi4dInqBpc%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
 END:VCALENDAR

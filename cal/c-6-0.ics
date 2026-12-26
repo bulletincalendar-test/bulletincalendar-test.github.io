@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-6-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spiritual Adoption Baby Shower
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -37,7 +37,7 @@ DESCRIPTION:Baby items collected Jan 2-10 for Pathway to Hope.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-felced30f-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Craft Night: Miniature Grotto Shrines at St. Peter in Chains
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T193000
@@ -50,7 +50,7 @@ DESCRIPTION:Monthly craft night\; supplies provided\; all welcome.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-eve0c54ec-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pre-Baptismal Classes (Spanish)
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T160000
@@ -62,26 +62,28 @@ DESCRIPTION:Spanish pre-baptismal talks\; no class in December.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-lita1fd15-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Prayer Outside Planned Parenthood Hamilton
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T140000
 LOCATION:Planned Parenthood- Hamilton\, Hamilton
 DESCRIPTION:Join Sidewalk Advocates For Life and Butler County Right to L
  ife members as they pray outside the.\nSource: Posted by Archdiocese of 
- Cincinnati. https://resources.catholicaoc.org/events\nUnofficial. Check 
- the bulletin before you go.
+ Cincinnati. https://resources.catholicaoc.org/event/monthly-prayer-outsi
+ de-planned-parenthood-hamilton/2027-01-09\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-6-lit60ad11-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Prayer Outside Planned Parenthood Hamilton
 DTSTART;TZID=America/New_York:20270213T100000
 DTEND;TZID=America/New_York:20270213T140000
 LOCATION:Planned Parenthood- Hamilton\, Hamilton
 DESCRIPTION:Join Sidewalk Advocates For Life and Butler County Right to L
  ife members as they pray outside the.\nSource: Posted by Archdiocese of 
- Cincinnati. https://resources.catholicaoc.org/events\nUnofficial. Check 
- the bulletin before you go.
+ Cincinnati. https://resources.catholicaoc.org/event/monthly-prayer-outsi
+ de-planned-parenthood-hamilton/2027-02-13\nUnofficial. Check the bulleti
+ n before you go.
 END:VEVENT
 END:VCALENDAR

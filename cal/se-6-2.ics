@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-6-lit3d6aa3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
@@ -38,8 +38,8 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-deacfa5fb-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Materials Due
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 LOCATION:Stella Maris Family of Parishes
@@ -50,11 +50,11 @@ DESCRIPTION:Submit articles to rwilliams@stellamarisfamily.org.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-con8ce970-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
@@ -63,11 +63,11 @@ DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-conc4246d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, 1192 Bethel-New Richmond Rd\, New Richmond\, OH 4515
  7
 DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
@@ -76,8 +76,8 @@ DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-adob6b8c3-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T190000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270105T045959Z

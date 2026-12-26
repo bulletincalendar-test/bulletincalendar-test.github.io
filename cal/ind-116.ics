@@ -24,24 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-116-lit2aa0f0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Church\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
- Knobs\, OH
-DESCRIPTION:Fr. Steve Banet.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: St. Mary-of-the-Knobs family bulletin\, Dec 20\, 2026\, pag
- e 4. https://bulletins.discovermass.com/download.php?bulletin=%2FdJLrWw0
- aMQxgHPS8dQ1yRbK93Up9mk5unXuizYZpv%2FBknqBN4xOsI11tgfw4eOC5SWhLm4d%2FwGQ
- O4wnDvLrTMWtS5rG8XH8nfXqUEqTYUg%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-116-conff7840-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary of the Knobs
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
 LOCATION:Church\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
@@ -54,7 +39,7 @@ DESCRIPTION:Saturday confessions before 4:30pm Mass.\nSource: St. Mary-of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-deaab5a76-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Transportation Requests Due for Legacy Gala at St. Mary of the Kn
  obs
 DTSTART;VALUE=DATE:20261231
@@ -70,8 +55,8 @@ DESCRIPTION:Bus transportation to and from the Gala.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-litdbe695-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Mary of the Knobs
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds Knobs\, O
@@ -85,8 +70,8 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-lit91ffee-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Mary of the Knobs
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary of the Knobs
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds Knobs\, O
@@ -100,7 +85,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-116-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Archdiocese of Indianapolis Legacy Gala
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -113,12 +98,12 @@ DESCRIPTION:Supports Catholic Charities\, schools\, and seminary.\nNo tim
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-116-adob1e75b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-116-adob1e75b-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration W/Divine Mercy at St. Mary of the Knobs
-DTSTART;TZID=America/New_York:20261225T145000
-DTEND;TZID=America/New_York:20261225T155000
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261226T145000
+DTEND;TZID=America/New_York:20261226T155000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Mary of the Knobs\, St. Mary of the Knobs\, Floyds 
  Knobs\, OH
 DESCRIPTION:Daily adoration with Divine Mercy.\nEnd time not printed\, so

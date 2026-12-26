@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-22-eve756e65-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Williamsburg Food Giveaway
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -37,8 +37,8 @@ DESCRIPTION:College students away\; additional volunteers needed.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit480ea8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Vigil Mass at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T230000
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
@@ -49,7 +49,7 @@ DESCRIPTION:Vigil of Mary\, Mother of God.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-fel52ff55-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Fellowship and Dance at Sacred Heart
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -61,8 +61,8 @@ DESCRIPTION:Bring appetizer or beverage\; celebrates Fr. Antony's ordinat
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-lit2c417a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
@@ -73,7 +73,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-fel9f7b91-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies Christmas Party at Sacred Heart
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
@@ -85,7 +85,7 @@ DESCRIPTION:Bring appetizer\; optional $10-$15 gift exchange.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-eveb8d7a3-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Kroger Community Rewards Event at Sacred Heart
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -97,11 +97,11 @@ DESCRIPTION:Register at krogercommunityrewards.com using NPO AN699.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-con3c81bc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/2026122
@@ -109,11 +109,11 @@ DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-con57b14e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/2026122
@@ -121,11 +121,11 @@ DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-adod72fe5-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 27\, 2026\, page 1
  . https://files.ecatholic.com/5289/bulletins/20261227.pdf\nUnofficial. C
@@ -133,11 +133,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 27\, 2026\, page 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-youcfd2ba-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Gym\, Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Middle and high school students welcome\; contact Katie Wise.
  \nEnd time not printed\, so it is set to 1 hour.\nSource: Sacred Heart f
@@ -146,11 +146,11 @@ DESCRIPTION:Middle and high school students welcome\; contact Katie Wise.
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-eve9159bd-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men of the Word Bible Study at Sacred Heart
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Possibly Tuesdays\; 12 weeks\; $20 guides\; start TBA.\nNo ti
  me printed.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
@@ -159,11 +159,11 @@ DESCRIPTION:Possibly Tuesdays\; 12 weeks\; $20 guides\; start TBA.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-ado285e35-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T180000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:First Fridays.\nSource: Sacred Heart family bulletin\, Dec 27
  \, 2026\, page 1. https://files.ecatholic.com/5289/bulletins/20261227.pd
@@ -171,11 +171,11 @@ DESCRIPTION:First Fridays.\nSource: Sacred Heart family bulletin\, Dec 27
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-ado2f0bfc-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T180000
-RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:Third Friday.\nSource: Sacred Heart family bulletin\, Dec 27\
  , 2026\, page 1. https://files.ecatholic.com/5289/bulletins/20261227.pdf
@@ -183,11 +183,11 @@ DESCRIPTION:Third Friday.\nSource: Sacred Heart family bulletin\, Dec 27\
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-22-litb67739-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:1St Saturday Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270206T081500
 DTEND;TZID=America/New_York:20270206T091500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270102T081500
 LOCATION:Sacred Heart\, Sacred Heart\, Corbin\, OH
 DESCRIPTION:No Mass Jan 2\, 2027 per calendar.\nEnd time not printed\, so

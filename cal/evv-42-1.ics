@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-42-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Resumes
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -37,11 +37,11 @@ DESCRIPTION:Returns after semester break.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel77c404-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Soul Sisters' Women's Club
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324
 LOCATION:St. Peter Family of Parishes
 DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or
@@ -50,11 +50,11 @@ DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel945bc7-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Club at All Saints
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270324
 LOCATION:All Saints\, All Saints\, Cannelburg\, OH
 DESCRIPTION:4th Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or

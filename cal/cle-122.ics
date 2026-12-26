@@ -23,4 +23,162 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-122-litb67e13-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Ladislas
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Holy Day of Obligation\; no 8:30 a.m. Mass.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Ladislas family bulletin\, D
+ ec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/14
+ /1704/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-eve9e3a66-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Blessing of the Home Kit Pickup at St. Ladislas
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Pick up after Mass\, weekend of Jan 2-3.\nNo time printed.\nS
+ ource: St. Ladislas family bulletin\, Dec 27\, 2026\, page 4. https://co
+ ntainer.parishesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-eve580560-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Blessing of the Home Kit Pickup at St. Ladislas
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Pick up after Mass\, weekend of Jan 2-3.\nNo time printed.\nS
+ ource: St. Ladislas family bulletin\, Dec 27\, 2026\, page 4. https://co
+ ntainer.parishesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-you3f6910-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Benedictus Young Adult Meeting at St. Ladislas
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Music Room\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ adislas family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-you4fa04b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Eagle Projects and Eagle Board of Review at St. Ladislas
+DTSTART;TZID=America/New_York:20261229T184500
+DTEND;TZID=America/New_York:20261229T194500
+LOCATION:St. Joseph Room & Parish Center 1/2\, St. Ladislas\, St. Ladisla
+ s\, Westlake\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ adislas family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-you8e8ab7-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Boy Scout Troop 77 Meeting at St. Ladislas
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Cullen Hall\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ adislas family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-eve602559-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish Rosary at St. Ladislas
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+LOCATION:Chapel\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ adislas family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-eve0378c4-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Liturgical Choir Rehearsal at St. Ladislas
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:Church\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. L
+ adislas family bulletin\, Dec 27\, 2026\, page 6. https://container.pari
+ shesonline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-dea19f13b-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Called to Flourish 2026 Postmark Deadline at St. Ladislas
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Gift payments must be postmarked by this date.\nNo time print
+ ed.\nSource: St. Ladislas family bulletin\, Dec 27\, 2026\, page 6. http
+ s://container.parishesonline.com/bulletins/14/1704/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-eve395b35-20270219@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fish Fry at St. Ladislas
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Save the date.\nNo time printed.\nSource: St. Ladislas family
+  bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com
+ /bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-youe34f0b-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Good Shepherd Classes at St. Ladislas
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
+LOCATION:St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:No classes until Jan 3.\nNo time printed.\nSource: St. Ladisl
+ as family bulletin\, Dec 27\, 2026\, page 4. https://container.parisheso
+ nline.com/bulletins/14/1704/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-adoba4336-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Ladislas
+DTSTART;TZID=America/New_York:20261228T173000
+DTEND;TZID=America/New_York:20261228T181500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Source: St. Ladislas family bulletin\, Dec 27\, 2026\, page 1
+ . https://container.parishesonline.com/bulletins/14/1704/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-122-adob9c99e-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Ladislas
+DTSTART;TZID=America/New_York:20270112T090000
+DTEND;TZID=America/New_York:20270112T100000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Ladislas\, St. Ladislas\, Westlake\, OH
+DESCRIPTION:Source: St. Ladislas family bulletin\, Dec 27\, 2026\, page 1
+ . https://container.parishesonline.com/bulletins/14/1704/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

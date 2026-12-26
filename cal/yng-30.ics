@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-30-eve26069a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Celebration of Our Parish History at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
@@ -38,7 +38,7 @@ DESCRIPTION:Parish history celebration.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eve136d9f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Celebration of Our Parish History at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000
@@ -51,7 +51,7 @@ DESCRIPTION:Parish history celebration.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eve99c685-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Rehearsal at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T200000
@@ -63,7 +63,7 @@ DESCRIPTION:Source: St. Ambrose Parish family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-feldaa67e-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men of St. Joseph Meeting at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -75,7 +75,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-felbed1ab-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T203000
@@ -87,9 +87,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-lit6a6887-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Ambrose Par
- ish
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Ambrose Parish\, St. Ambrose Parish\, Garrettsville\, OH
@@ -100,8 +99,8 @@ DESCRIPTION:Intention: John & Rob Harris.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-lit69b1f0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Joseph Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph Parish
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Joseph Parish\, St. Joseph Parish\, Mantua\, OH
@@ -113,7 +112,7 @@ DESCRIPTION:World Day of Prayer for Peace\; intention Philip Brennan.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evefc58d2-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T180000
@@ -126,7 +125,7 @@ DESCRIPTION:All blood types needed\; St. Martha Parish hosting.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evee6832e-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Clothing Collection
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -138,7 +137,7 @@ DESCRIPTION:Jan 17 through Jan 31\; no items outside bin.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:National March for Life
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -150,7 +149,7 @@ DESCRIPTION:Theme "The Truth Is Pro-Life".\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-you5d1c14-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Prep Session
 DTSTART;TZID=America/New_York:20270124T173000
 DTEND;TZID=America/New_York:20270124T190000
@@ -162,7 +161,7 @@ DESCRIPTION:Session: "What is Confirmation?".\nSource: St. Ambrose Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eve88d424-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Free Clothing & Diaper Giveaway at St. Joseph Parish
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T120000
@@ -175,11 +174,11 @@ DESCRIPTION:No registration\; free clothing for families.\nSource: St. Am
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-fel06b92a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20261227T200000
 DTEND;TZID=America/New_York:20261227T210000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:SA Hall\, St. Ambrose Parish\, St. Ambrose Parish\, Garrettsvill
  e\, OH
 DESCRIPTION:Sundays\; seen Dec 27 and Jan 3.\nEnd time not printed\, so i
@@ -189,11 +188,11 @@ DESCRIPTION:Sundays\; seen Dec 27 and Jan 3.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-lit1ed58e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph Parish\, St. Joseph Parish\, Mantua\, OH
 DESCRIPTION:Sept-May\; ages 4 through 1st grade.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. Ambrose Parish family bulletin\, De
@@ -202,11 +201,11 @@ DESCRIPTION:Sept-May\; ages 4 through 1st grade.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-evee6debf-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Food Bank Collection at St. Ambrose Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
 LOCATION:St. Ambrose Parish\, St. Ambrose Parish\, Garrettsville\, OH
 DESCRIPTION:Non-perishable food or cleaning products\; check expiration d
  ates.\nNo time printed.\nSource: St. Ambrose Parish family bulletin\, De
@@ -215,11 +214,11 @@ DESCRIPTION:Non-perishable food or cleaning products\; check expiration d
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eve362ab3-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lucky Number Club Tickets at St. Joseph Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
 LOCATION:St. Joseph Church Narthex\, St. Joseph Parish\, St. Joseph Paris
  h\, Mantua\, OH
 DESCRIPTION:Sold first Sundays until sold out\; dinner Oct 9.\nNo time pr
@@ -229,11 +228,11 @@ DESCRIPTION:Sold first Sundays until sold out\; dinner Oct 9.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eveadbd3e-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Free Community Meal at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:Church Hall\, St. Ambrose Parish\, St. Ambrose Parish\, Garretts
  ville\, OH
 DESCRIPTION:Free meal\; all welcome\; next Jan 12.\nSource: St. Ambrose P
@@ -243,11 +242,11 @@ DESCRIPTION:Free meal\; all welcome\; next Jan 12.\nSource: St. Ambrose P
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-you843fd1-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adult Group
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
-RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270325T045959Z
 LOCATION:St. Martha Parish Center\, Rm #8 (2Nd Floor)
 DESCRIPTION:Ages 18-25\; next session Jan 14.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: St. Ambrose Parish family bulletin\, Dec 2
@@ -256,11 +255,11 @@ DESCRIPTION:Ages 18-25\; next session Jan 14.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eve4278f0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Becoming Catholic (OCIA) at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph Rm.\, St. Martha Parish Center\, St. Joseph Parish\, 
  St. Joseph Parish\, Mantua\, OH
 DESCRIPTION:Inquiry group\; contact Angela Daczko.\nEnd time not printed\
@@ -270,7 +269,7 @@ DESCRIPTION:Inquiry group\; contact Angela Daczko.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-fel5958b1-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Senior Citizens' Group Meeting at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T143000
@@ -284,8 +283,8 @@ DESCRIPTION:Senior citizens group.\nListed on this weekday in more than o
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-con5125f5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Joseph Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T183000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
@@ -298,8 +297,8 @@ DESCRIPTION:Sacrament of Reconciliation.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-ado0110fc-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration & Benediction at St. Joseph Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at St. Joseph Parish
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
@@ -311,7 +310,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-eveb0073d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Rehearsal at St. Ambrose Parish
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T200000
@@ -325,7 +324,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-30-youbda483-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith Formation Classes (K-8)
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T113000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-7-fel2afee2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Luncheon Following Mass
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -39,8 +39,8 @@ DESCRIPTION:Feast of St. John the Evangelist.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-litd6f114-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of Mary\, Holy Mother of God at Holy Trinity Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Trinity Parish
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Aloysius Church\, East Liverpool\, Holy Trinity Parish\, Hol
@@ -54,7 +54,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass (Intention Bob Moledar)
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -69,7 +69,7 @@ DESCRIPTION:Mass intention: Bob Moledar\, by Friends.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-lit26f2b0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at Holy Trinity Parish
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -84,7 +84,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-lit8a9ebf-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass of Feast of St. John the Evangelist\, Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -98,7 +98,7 @@ DESCRIPTION:Mass intention: All Souls.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-lite69606-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass (Intention Sam Kirwan)
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -113,7 +113,7 @@ DESCRIPTION:Mass intention: Sam Kirwan\, by Laura Miller.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-eve5eb4c0-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Altar and Rosary Meeting
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
@@ -127,7 +127,7 @@ DESCRIPTION:Election of officers.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-lit7b6e95-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass (Moved Due to Youth Retreat)
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T190000
@@ -141,7 +141,7 @@ DESCRIPTION:No Mass Sunday Feb 7.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-you1d964b-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. John's Youth Retreat
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -155,11 +155,11 @@ DESCRIPTION:Mass moved to 6pm that day.\nNo time printed.\nSource: Holy T
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-7-con6c1bbb-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Trinity Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity Parish
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:St. Aloysius Church\, East Liverpool\, Holy Trinity Parish\, Hol
  y Trinity Parish\, East Liverpool\, OH
 DESCRIPTION:First Saturday and by appointment.\nSource: Holy Trinity Pari

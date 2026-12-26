@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:WHC-76-lit924dfc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Risen Lord Mission
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Risen Lord Mission\, Risen Lord Mission\, Maysel\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page 2. htt
- ps://stthomasgassaway.org/download/12-20-2026/?wpdmdl=780&refresh=6b29ac
- 05bd2c11797893125\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

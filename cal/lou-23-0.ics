@@ -24,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-23-litf56cbe-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Elizabeth of Hungary
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Elizabeth of Hungary\, St. Elizabeth of Hungary\, Louisville
- \, OH
-DESCRIPTION:Intention: Deceased Members of St. Elizabeth.\nEnd time not p
- rinted\, so it is set to 1 hour.\nSource: St. Elizabeth of Hungary famil
- y bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/
- download.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw6ynBo%2BXp1x0Ogo%2B2IJWrH
- DVujUoJhEcCFmO60%2FSp6Tp%2BcfCRL8LxHhwhtX0FF5axMKn0iW9OfJRPT2EXd4%3D\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-23-lit03db6f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Elizabeth of Hungary
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Elizabeth of Hungary\, St. Elizabeth of Hungary\, Louisville
- \, OH
-DESCRIPTION:Intention: Mass for the People of Pax Christi.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Elizabeth of Hungary fami
- ly bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com
- /download.php?bulletin=tAsTbJ9Za1ByyJ9A8G6VTFkqw6ynBo%2BXp1x0Ogo%2B2IJWr
- HDVujUoJhEcCFmO60%2FSp6Tp%2BcfCRL8LxHhwhtX0FF5axMKn0iW9OfJRPT2EXd4%3D\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-23-litabfb8d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Elizabeth of Hungary
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -69,7 +39,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-23-lit59a684-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Elizabeth of Hungary
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -83,7 +53,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-23-fel45eb5f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donuts and Coffee Fellowship at St. Elizabeth of Hungary
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -98,11 +68,11 @@ DESCRIPTION:After 9:00 a.m. Mass\; all are welcome.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-23-eve10075d-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pax Christi Brotherhood Bible Study at St. Elizabeth of Hungary
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270325T045959Z
 LOCATION:Formation Room\, 2Nd Floor of School\, St. Elizabeth of Hungary\
  , St. Elizabeth of Hungary\, Louisville\, OH
 DESCRIPTION:Adult males 18+\; studies Sunday readings.\nSource: St. Eliza
@@ -113,11 +83,11 @@ DESCRIPTION:Adult males 18+\; studies Sunday readings.\nSource: St. Eliza
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-23-evefd20de-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Bible Study at St. Elizabeth of Hungary
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T193000
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270325T045959Z
 LOCATION:Formation Room\, 2Nd Floor of School\, St. Elizabeth of Hungary\
  , St. Elizabeth of Hungary\, Louisville\, OH
 DESCRIPTION:Women 18+\; studies Sunday readings.\nSource: St. Elizabeth o

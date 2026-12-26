@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-8-litfef6b9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of Mary\, Mother of God Mass at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Family
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
@@ -38,8 +38,8 @@ DESCRIPTION:Vigil Mass for Solemnity of Mary\, Mother of God.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-lit115997-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Family
 DTSTART;TZID=America/New_York:20270101T120500
 DTEND;TZID=America/New_York:20270101T130500
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
@@ -50,11 +50,11 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-con1987de-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Label not printed\; likely confession.\nSource: Holy Family\,
   Ashland family bulletin\, Dec 27\, 2026\, page 1. https://hfchurchashla
@@ -63,11 +63,11 @@ DESCRIPTION:Label not printed\; likely confession.\nSource: Holy Family\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-ado9ac142-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Holy Family
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Blessed Sacrament exposed.\nSource: Holy Family\, Ashland fam
  ily bulletin\, Dec 27\, 2026\, page 1. https://hfchurchashland.weebly.co
@@ -76,11 +76,11 @@ DESCRIPTION:Blessed Sacrament exposed.\nSource: Holy Family\, Ashland fam
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-eveeb07e8-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer and Bible Study (Cor) at Holy Family
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20270325T045959Z
 LOCATION:Rectory Basement\, Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Knights of Columbus men's group\; open to all men\; Runs past
   midnight\, until 18:00 the next day.\nEnd time not printed\, so it is s
@@ -91,11 +91,11 @@ DESCRIPTION:Knights of Columbus men's group\; open to all men\; Runs past
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-feld85ac5-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Monthly Meeting at Holy Family
 DTSTART;TZID=America/New_York:20270126T183000
 DTEND;TZID=America/New_York:20270126T193000
-RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270325T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Contact Ryan Ramsey 606-923-8726.\nEnd time not printed\, so 
  it is set to 1 hour.\nSource: Holy Family\, Ashland family bulletin\, De
@@ -105,11 +105,11 @@ DESCRIPTION:Contact Ryan Ramsey 606-923-8726.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-8-fel128605-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Social Meeting at Holy Family
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270325T045959Z
 LOCATION:Holy Family\, Holy Family\, Ashland\, OH
 DESCRIPTION:Contact John Tierney 606-571-9643.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: Holy Family\, Ashland family bulletin\, D

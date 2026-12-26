@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-32-litcd35bf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at North Campus
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:North Campus\, North Campus\, Merrillville\, OH
-DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
- 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
- uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
- Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-32-eveae9f60-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Drive at North Campus
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T140000
@@ -52,7 +38,7 @@ DESCRIPTION:Sponsored by Knights of Columbus\; walk-ins welcome.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-eve0bfd68-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Genesis Part Two Bible Study at North Campus
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T200000

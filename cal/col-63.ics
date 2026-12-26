@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-63-lit1fe445-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass\, English at St. Aloysius
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Aloysius\, St. Aloysius\, Columbus\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
- loysius family bulletin\, Dec 13\, 2026\, page 3. https://img1.wsimg.com
- /blobby/go/93c1412d-cb94-4bc0-8ce3-578270dc5463/downloads/f223cfa4-daee-
- 4d35-809f-84e8e7e9448d/advent4.pdf?ver=1798039078067\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-63-lit755e60-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass\, Ghanaian at St. Aloysius
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Aloysius\, St. Aloysius\, Columbus\, OH
-DESCRIPTION:Ghanaian community Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Aloysius family bulletin\, Dec 13\, 2026\, page
-  3. https://img1.wsimg.com/blobby/go/93c1412d-cb94-4bc0-8ce3-578270dc546
- 3/downloads/f223cfa4-daee-4d35-809f-84e8e7e9448d/advent4.pdf?ver=1798039
- 078067\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-63-eved7c1b0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ghanaian Night at St. Aloysius
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -65,8 +39,8 @@ DESCRIPTION:Ends 12:15 a.m. Jan 1\; Runs past midnight\, until 00:15 the
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-63-lit5672e6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, the Mother of God Mass at St. Aloysius
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Aloysius
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Aloysius\, St. Aloysius\, Columbus\, OH
@@ -78,7 +52,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-63-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Mass and Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -91,11 +65,11 @@ DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-63-adobe43ab-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour for the Sick and Dying at St. Aloysius
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Aloysius\, St. Aloysius\, Columbus\, OH
 DESCRIPTION:No weekday Masses at this time.\nSource: St. Aloysius family 
  bulletin\, Dec 13\, 2026\, page 2. https://img1.wsimg.com/blobby/go/93c1
@@ -104,13 +78,13 @@ DESCRIPTION:No weekday Masses at this time.\nSource: St. Aloysius family
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-63-lit6cd9a2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-63-lit6cd9a2-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Stations of the Cross and Devotions of the Holy Wounds of Christ 
  at St. Aloysius
-DTSTART;TZID=America/New_York:20261225T150000
-DTEND;TZID=America/New_York:20261225T154500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T154500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Aloysius\, St. Aloysius\, Columbus\, OH
 DESCRIPTION:Source: St. Aloysius family bulletin\, Dec 13\, 2026\, page 2
  . https://img1.wsimg.com/blobby/go/93c1412d-cb94-4bc0-8ce3-578270dc5463/

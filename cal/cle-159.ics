@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-159-ado5626c7-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration with Benediction at St. Richard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at St. Richard
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T130000
 LOCATION:Church\, St. Richard\, St. Richard\, North Olmsted\, OH
@@ -37,7 +37,7 @@ DESCRIPTION:Following 7 a.m. Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -49,7 +49,7 @@ DESCRIPTION:No St. Richard vigil Mass on New Year's Eve.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-litee8809-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Richard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -73,7 +73,7 @@ DESCRIPTION:Solemnity of Mary\, Holy Day of Obligation.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-evef40302-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary & Prayers for Vocations at St. Richard
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -85,7 +85,7 @@ DESCRIPTION:Saturday\, Jan 2.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-eve8c485a-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adult Choir Practice at St. Richard
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T123000
@@ -97,7 +97,7 @@ DESCRIPTION:Sunday\, Jan 3.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faithful Friends Reservation Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -109,7 +109,7 @@ DESCRIPTION:Call 440-465-0556 to reserve.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-fel4ff159-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faithful Friends Senior Luncheon
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T130000
@@ -121,7 +121,7 @@ DESCRIPTION:Reservations required.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-eve26a362-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer Group at St. Richard
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T093000
@@ -134,7 +134,7 @@ DESCRIPTION:Following morning Mass.\nStart time worked out from the Mass
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-felc9bad2-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Page Turners Book Discussion
 DTSTART;TZID=America/New_York:20270114T130000
 DTEND;TZID=America/New_York:20270114T140000
@@ -146,7 +146,7 @@ DESCRIPTION:Discussing Horse by Geraldine Brooks.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -158,11 +158,11 @@ DESCRIPTION:Weekend Jan 29-31\, 2027.\nNo time printed.\nSource: St. Rich
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-conc06246-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Richard
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Richard\, St. Richard\, North Olmsted\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Richard family bulletin\, D
  ec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins/14
@@ -170,11 +170,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Richard family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-ado69d8aa-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Richard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Richard
 DTSTART;TZID=America/New_York:20261230T073000
 DTEND;TZID=America/New_York:20261230T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Richard\, St. Richard\, North Olmsted\, OH
 DESCRIPTION:Closes 1 p.m.\nSource: St. Richard family bulletin\, Dec 27\,
   2026\, page 2. https://container.parishesonline.com/bulletins/14/0080/2
@@ -182,11 +182,11 @@ DESCRIPTION:Closes 1 p.m.\nSource: St. Richard family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-eveb8256f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Richard
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324
 LOCATION:Church\, St. Richard\, St. Richard\, North Olmsted\, OH
 DESCRIPTION:Following the 8 a.m. Mass.\nNo time printed.\nSource: St. Ric
  hard family bulletin\, Dec 27\, 2026\, page 2. https://container.parishe
@@ -195,11 +195,11 @@ DESCRIPTION:Following the 8 a.m. Mass.\nNo time printed.\nSource: St. Ric
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-159-eve41212d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Breaking Open the Gospel
 DTSTART;TZID=America/New_York:20261229T091500
 DTEND;TZID=America/New_York:20261229T101500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Brendan Room\, St. Brendan Church
 DESCRIPTION:Scripture study\; open to all parishioners.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Richard family bulletin\, De

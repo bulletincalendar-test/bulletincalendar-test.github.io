@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-84-litd11ac4-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Ann
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -39,11 +39,11 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-con2c1006-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Ann
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Ann family bulletin\, Dec 2
  0\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bulle
@@ -53,11 +53,11 @@ DESCRIPTION:Saturday confession.\nSource: St. Ann family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-con1ebe68-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Ann
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T092500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Tuesday and Thursday confession.\nSource: St. Ann family bull
  etin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downlo
@@ -67,11 +67,11 @@ DESCRIPTION:Tuesday and Thursday confession.\nSource: St. Ann family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-ado6cfb98-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Ann
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T160000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:First Tuesday of the month.\nSource: St. Ann family bulletin\
  , Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
@@ -81,11 +81,11 @@ DESCRIPTION:First Tuesday of the month.\nSource: St. Ann family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-lita5ce36-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgy of the Hours and Benediction at St. Ann
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T170000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:First Tuesday of the month.\nSource: St. Ann family bulletin\
  , Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
@@ -95,11 +95,11 @@ DESCRIPTION:First Tuesday of the month.\nSource: St. Ann family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-litbdde05-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Ann
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T093000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
  26\, page 1. https://bulletins.discovermass.com/download.php?bulletin=ZM
@@ -109,11 +109,11 @@ DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-lit9c827b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Ann
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T093000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
  26\, page 1. https://bulletins.discovermass.com/download.php?bulletin=ZM
@@ -123,11 +123,11 @@ DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-litb8d8ad-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary (Spanish) at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary (Spanish) at St. Ann
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Thursday evening in Spanish.\nSource: St. Ann family bulletin
  \, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.p
@@ -136,12 +136,12 @@ DESCRIPTION:Thursday evening in Spanish.\nSource: St. Ann family bulletin
  Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-84-lit495076-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary at St. Ann
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:IND-84-lit495076-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Ann
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
  26\, page 1. https://bulletins.discovermass.com/download.php?bulletin=ZM
@@ -151,11 +151,11 @@ DESCRIPTION:Weekly rosary.\nSource: St. Ann family bulletin\, Dec 20\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-84-litedb1ca-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Ann
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Indianapolis\, OH
 DESCRIPTION:Saturday rosary as printed.\nSource: St. Ann family bulletin\
  , Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.ph

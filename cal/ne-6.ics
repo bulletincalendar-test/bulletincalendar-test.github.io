@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-lit62525b-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Feast of the Holy Innocents Mass at Precious Blood
 DTSTART;TZID=America/New_York:20261228T083000
 DTEND;TZID=America/New_York:20261228T093000
@@ -39,7 +39,7 @@ DESCRIPTION:Intention: Lawrence Kunk.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eveb79a19-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Miraculous Medal Novena at St. Rita
 DTSTART;TZID=America/New_York:20261228T113000
 DTEND;TZID=America/New_York:20261228T121500
@@ -52,8 +52,8 @@ DESCRIPTION:Novena\; parish offices closed Monday Dec 28.\nSource: St. Ga
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lite8aa34-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Vigil Mass at St. Paul
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Paul
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
@@ -66,8 +66,8 @@ DESCRIPTION:Vigil Mass\; intention: Celebrant's intentions.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-litd906a9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Mass at Precious Blood
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Precious Blood
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
@@ -80,7 +80,7 @@ DESCRIPTION:Intention: Our Parishioners.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel86f2f6-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at St. Rita
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -93,7 +93,7 @@ DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: St. Gaspar fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel42a8e1-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at Precious Blood
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -106,7 +106,7 @@ DESCRIPTION:After 8:30 am Mass.\nNo time printed.\nSource: St. Gaspar fam
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-dea2efc16-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch Reservations Due at St. Paul
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T121500
@@ -119,7 +119,7 @@ DESCRIPTION:Call St. Paul office\, (937) 836-7535.\nSource: St. Gaspar fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -132,7 +132,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -145,47 +145,8 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lite35ad9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
-DESCRIPTION:Prelude begins 8:20 AM.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 20\, page 9. https://
- bulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2
- FKxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ
- 95sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-lit67990a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
- own Dayton Bulletin\, Dec 20\, page 9. https://bulletins.discovermass.co
- m/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0oh
- ce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-6-lit3d8233-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Emmanuel
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
- own Dayton Bulletin\, Dec 20\, page 9. https://bulletins.discovermass.co
- m/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0oh
- ce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-lit2a77a2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Solemnity of Mary Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -198,8 +159,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-litc205e4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Emmanuel
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Emmanuel
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
@@ -211,8 +172,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-lit7f74b7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
@@ -224,7 +185,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel0857c3-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday and Potluck at Emmanuel
 DTSTART;TZID=America/New_York:20270117T100000
 DTEND;TZID=America/New_York:20270117T102000
@@ -239,7 +200,7 @@ DESCRIPTION:After the 10:30 AM Mass\; drop off food 10:00 to 10:20 AM\; f
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel1fd0a5-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Fundraiser Dinner and Cash Raffle at Emmanuel
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -252,11 +213,11 @@ DESCRIPTION:13th annual\; dinner tickets limited to 300.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con1856d2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Rita
 DTSTART;TZID=America/New_York:20261227T075500
 DTEND;TZID=America/New_York:20261227T082500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
@@ -267,11 +228,11 @@ DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con2348e4-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T083000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
@@ -282,11 +243,11 @@ DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-cone7960a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
  d.\nEnd time not printed\, so it is set to 30 minutes.\nSource: St. Gasp
@@ -297,11 +258,11 @@ DESCRIPTION:Before Mass.\nStart time worked out from the Mass time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-cona8207a-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Precious Blood
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Rotates every 4 months\; starting Jan 1.\nSource: St. Gaspar 
  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass
@@ -311,11 +272,11 @@ DESCRIPTION:Rotates every 4 months\; starting Jan 1.\nSource: St. Gaspar
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eved22bfd-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Miraculous Medal at St. Rita
 DTSTART;TZID=America/New_York:20261228T113000
 DTEND;TZID=America/New_York:20261228T123000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Rita\, 5401 N Main St\, Dayton\, OH 45415
 DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3. 
  https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gLmnl
@@ -325,11 +286,11 @@ DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-you12fb37-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children Faith Formation at St. Paul
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270103T090000
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:No classes Jan 3.\nSource: St. Gaspar family bulletin\, Dec 2
@@ -340,11 +301,11 @@ DESCRIPTION:No classes Jan 3.\nSource: St. Gaspar family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-adof7200a-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Benediction & Adoration at Precious Blood
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at Precious Blood
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T173000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270325T045959Z
 LOCATION:Precious Blood\, 4961 Salem Ave\, Dayton\, OH 45416
 DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3. 
  https://bulletins.discovermass.com/download.php?bulletin=wihX7qZCl0gLmnl
@@ -354,11 +315,11 @@ DESCRIPTION:Source: St. Gaspar family bulletin\, Dec 27\, 2026\, page 3.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve7979be-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Meeting at St. Paul
 DTSTART;TZID=America/New_York:20270113T184500
 DTEND;TZID=America/New_York:20270113T194500
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Marian Council 3754\; new members welcome.\nEnd time not prin
  ted\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec 
@@ -369,11 +330,11 @@ DESCRIPTION:Marian Council 3754\; new members welcome.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve02026b-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Meeting at St. Paul
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, 1000 Wenger Rd\, Englewood\, OH 45322
 DESCRIPTION:Newcomers welcome\; no reservations needed.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: St. Gaspar family bulletin\, Dec
@@ -384,7 +345,7 @@ DESCRIPTION:Newcomers welcome\; no reservations needed.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve2c1ba9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Choir Rehearsal at Precious Blood
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T200000
@@ -398,7 +359,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-eve9bbff2-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fishers of Men at St. Paul
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T100000
@@ -411,12 +372,12 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
  ItCBTHgo8tjuomrcY%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-con62a1d6-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:NE-6-con62a1d6-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T115000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T113000
+DTEND;TZID=America/New_York:20261228T115000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -425,11 +386,11 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb759a4-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T113000
 DTEND;TZID=America/New_York:20261226T115000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -438,11 +399,11 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-conb2d9dc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T162000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 411 E 2nd St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -451,11 +412,11 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con205edf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Emmanuel
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F
@@ -464,11 +425,11 @@ DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con6ea85b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T082500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F

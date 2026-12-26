@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-5-eve7f555f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cincinnati Symphony Orchestra Christmas Concert
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T180000
@@ -38,7 +38,7 @@ DESCRIPTION:Christmas music performed by symphony members.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-lite33a2d-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass of the Holy Innocents
 DTSTART;TZID=America/New_York:20261228T174500
 DTEND;TZID=America/New_York:20261228T184500
@@ -51,7 +51,7 @@ DESCRIPTION:Mass of Healing for families who lost children.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve7b3b86-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Batesville Deanery Open House
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T170000
@@ -63,7 +63,7 @@ DESCRIPTION:Self-guided Christmas church tours.\nSource: St. Catherine of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-you67abcb-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Rally for Life
 DTSTART;TZID=America/New_York:20270120T090000
 DTEND;TZID=America/New_York:20270120T100000
@@ -76,7 +76,7 @@ DESCRIPTION:Indiana Convention Center\, Hall J\; grades 8-12.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-lit568110-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass for Life
 DTSTART;TZID=America/New_York:20270120T113000
 DTEND;TZID=America/New_York:20270120T123000
@@ -88,11 +88,11 @@ DESCRIPTION:Indiana Convention Center\, Hall J.\nEnd time not printed\, s
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-5-eve3bdf70-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-5-eve3bdf70-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Bright Lights Drive-Thru
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T220000
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T220000
 RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270104T045959Z
 LOCATION:St. Teresa\, Bright\, IN
 DESCRIPTION:Runs through Jan 3\; Sunday hours listed separately.\nSource:
@@ -102,7 +102,7 @@ DESCRIPTION:Runs through Jan 3\; Sunday hours listed separately.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve32de68-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bright Lights Drive-Thru
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T210000
@@ -115,11 +115,11 @@ DESCRIPTION:Sunday hours\; runs through Jan 3.\nSource: St. Catherine of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-eve3f8a7d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Journey Through Sacred Art & Bethlehem
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Holy Spirit Center\, Norwood\, OH
 DESCRIPTION:Also 11:30 a.m. and 2 p.m.\; December only\; registration req
  uired.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Cath
@@ -129,11 +129,11 @@ DESCRIPTION:Also 11:30 a.m. and 2 p.m.\; December only\; registration req
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Natural Family Planning Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270325T045959Z
 LOCATION:St. Catherine of Siena Family of Parishes
 DESCRIPTION:St. Louis\, Batesville\; $40 materials fee\; reservations req
  uired.\nSource: St. Catherine of Siena family bulletin\, Dec 20\, 2026\,
@@ -142,11 +142,11 @@ DESCRIPTION:St. Louis\, Batesville\; $40 materials fee\; reservations req
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-5-cone91228-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Maurice
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Maurice
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
 LOCATION:St. Maurice\, St. Maurice\, St. Maurice\, Greensburg\, OH
 DESCRIPTION:Following weekend Masses\; available by appointment.\nNo time
   printed.\nSource: St. Catherine of Siena family bulletin\, Dec 20\, 202

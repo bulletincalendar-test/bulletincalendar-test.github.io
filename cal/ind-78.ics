@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-78-lit208aae-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Holy Name
-DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 
- 4. https://bulletins.discovermass.com/download.php?bulletin=gkTdjy7MEYfe
- %2FChD66weXUcVD41wDCGf1HdXLpvtN2HqVUZ6dbv2KLgZbR7kAzywVNf8j595QcgeWe6KMI
- g1%2Bz46sCTka6v4Nkg%2FB1m26f4%3D\nUnofficial. Check the bulletin before 
- you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-78-litcee4c0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -53,7 +39,7 @@ DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -67,7 +53,7 @@ DESCRIPTION:Holy Name Parish Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-lit7036e9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -81,7 +67,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-fel6c354e-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Card Party
 DTSTART;TZID=America/New_York:20270114T133000
 DTEND;TZID=America/New_York:20270114T153000
@@ -94,11 +80,11 @@ DESCRIPTION:Euchre\, Bridge\, 5 Crowns\; bring a snack.\nSource: Good She
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-con7501bd-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Good Shepherd
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T084500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Communal penance in Advent and Lent.\nSource: Good Shepherd f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
@@ -108,11 +94,11 @@ DESCRIPTION:Communal penance in Advent and Lent.\nSource: Good Shepherd f
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-ado326f5b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary\, Vespers & Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Thursday evening adoration.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, 
@@ -123,11 +109,11 @@ DESCRIPTION:Thursday evening adoration.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-78-ado8e1508-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Indianapolis\, OH
 DESCRIPTION:Second Tuesday of each month.\nSource: Good Shepherd family b
  ulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/dow

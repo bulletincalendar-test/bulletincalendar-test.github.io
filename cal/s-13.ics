@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-13-lite0503c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass for Peace in Jerusalem (in Hebrew) at St. Gertrude
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -38,7 +38,7 @@ DESCRIPTION:Celebrant Fr. Joseph Alobaidi\, O.P.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve05a14d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Blood Drive at St. Gertrude
 DTSTART;TZID=America/New_York:20261229T080000
 DTEND;TZID=America/New_York:20261229T140000
@@ -51,8 +51,8 @@ DESCRIPTION:Gap 10-11:15 a.m.\; donors receive flannel shirt.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-ado72b491-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Hour & Confessions at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Hour and Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T203000
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -63,8 +63,8 @@ DESCRIPTION:Wednesday evening.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-deaa69561-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Materials Due at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at St. Gertrude
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -75,7 +75,7 @@ DESCRIPTION:Bulletin deadline Jan 10\, 2027.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit329d76-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Vigil Mass (Mary\, Mother of God) at St. Gertrude
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -87,8 +87,8 @@ DESCRIPTION:Solemnity vigil.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lite4a0e3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -99,8 +99,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit71856a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Church\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -111,8 +111,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit22490b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Gym\, St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -123,7 +123,7 @@ DESCRIPTION:Second 12 p.m. Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-felfbd5e4-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Joseph Society at St. Gertrude
 DTSTART;TZID=America/New_York:20270102T053000
 DTEND;TZID=America/New_York:20270102T063000
@@ -136,7 +136,7 @@ DESCRIPTION:Social 6:30 a.m. in School Cafeteria.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit9f69be-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass for Peace in Jerusalem (in Arabic) at St. Gertrude
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -149,7 +149,7 @@ DESCRIPTION:Celebrant Fr. Joseph Alobaidi\, O.P.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve218a16-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Alpha Begins at St. Gertrude
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -161,7 +161,7 @@ DESCRIPTION:Sign up at tinyurl.com/AlphaWinter27.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-feld40637-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies of Charity Organizational Meeting at St. Gertrude
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
@@ -175,7 +175,7 @@ DESCRIPTION:Annual dues $15\; contact Jean Wilkinson.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve733fe6-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -188,7 +188,7 @@ DESCRIPTION:After all Masses except 6 p.m.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve525f03-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Healthy Moms & Babes Collection at St. Gertrude
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -201,7 +201,7 @@ DESCRIPTION:After all Masses except 6 p.m.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-deab2ba16-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Volunteer Appreciation Dinner RSVP Deadline at St. Gertrude
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -213,7 +213,7 @@ DESCRIPTION:RSVP at tinyurl.com/Appreciate27.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit0b18c9-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Dominican Rite Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T100000
@@ -226,7 +226,7 @@ DESCRIPTION:Sung low Mass\; Novitiate Choir sings chant.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-evecb02a8-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Volunteer Appreciation Dinner at St. Gertrude
 DTSTART;TZID=America/New_York:20270123T173000
 DTEND;TZID=America/New_York:20270123T193000
@@ -238,7 +238,7 @@ DESCRIPTION:RSVP by Jan 14.\nSource: St. Gertrude family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-fel8ea4bf-20270209@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mardi Gras Potluck at St. Gertrude
 DTSTART;TZID=America/New_York:20270209T173000
 DTEND;TZID=America/New_York:20270209T200000
@@ -251,7 +251,7 @@ DESCRIPTION:Volunteer signup coming soon.\nSource: St. Gertrude family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit2e8fc8-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270210T070000
 DTEND;TZID=America/New_York:20270210T080000
@@ -263,7 +263,7 @@ DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-litc17ac5-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270210T080000
 DTEND;TZID=America/New_York:20270210T090000
@@ -275,7 +275,7 @@ DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-litcf0f96-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270210T113000
 DTEND;TZID=America/New_York:20270210T123000
@@ -287,7 +287,7 @@ DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit5057ff-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270210T190000
 DTEND;TZID=America/New_York:20270210T200000
@@ -299,7 +299,7 @@ DESCRIPTION:Ashes distributed.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit82e1be-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lenten Parish Mission: Preaching at All Masses at St. Gertrude
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -311,7 +311,7 @@ DESCRIPTION:Feb 13-14\; Fr. James Sullivan and Fr. Cyril Stola\, O.P.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-lit90f1a3-20270215@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lenten Parish Mission Daily Mass at St. Gertrude
 DTSTART;TZID=America/New_York:20270215T113000
 DTEND;TZID=America/New_York:20270215T123000
@@ -323,7 +323,7 @@ DESCRIPTION:Mission runs Feb 15-17.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve137899-20270215@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lenten Parish Mission Conference at St. Gertrude
 DTSTART;TZID=America/New_York:20270215T190000
 DTEND;TZID=America/New_York:20270215T200000
@@ -336,11 +336,11 @@ DESCRIPTION:With Confession and Adoration\; also Feb 16-17.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-condb46c3-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261228T160000
 DTEND;TZID=America/New_York:20261228T163000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261224T160000
 EXDATE;TZID=America/New_York:20261225T160000
 EXDATE;TZID=America/New_York:20261226T160000
@@ -355,11 +355,11 @@ DESCRIPTION:No confessions Dec 24-26\, 31\, Jan 1.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-con450984-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
 DESCRIPTION:Wednesday evening confessions.\nEnd time not printed\, so it 
  is set to 30 minutes.\nSource: St. Gertrude family bulletin\, Dec 27\, 2
@@ -369,11 +369,11 @@ DESCRIPTION:Wednesday evening confessions.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-conc4a80f-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Gertrude
 DTSTART;TZID=America/New_York:20270102T153000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261226T153000
 EXDATE;TZID=America/New_York:20270101T153000
 LOCATION:St. Gertrude\, 6543 Miami Ave\, Cincinnati\, OH 45243
@@ -385,11 +385,11 @@ DESCRIPTION:No confessions Dec 26 or Jan 1.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-ado484e6e-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Gertrude
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Gertrude
 DTSTART;TZID=America/New_York:20270104T073000
 DTEND;TZID=America/New_York:20270104T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261224T073000
 EXDATE;TZID=America/New_York:20261225T073000
 EXDATE;TZID=America/New_York:20261226T073000
@@ -410,7 +410,7 @@ DESCRIPTION:Closed Dec 24-Jan 3\; overnight Wednesday.\nSource: St. Gertr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve67a85c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. John Vianney Prayer Group at St. Gertrude
 DTSTART;TZID=America/New_York:20261228T121500
 DTEND;TZID=America/New_York:20261228T131500
@@ -425,7 +425,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eveb86094-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Healing Rosary at St. Gertrude
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -439,7 +439,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:S-13-eve858d4c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Winter Book Study: Trustful Surrender at St. Gertrude
 DTSTART;TZID=America/New_York:20261231T121500
 DTEND;TZID=America/New_York:20261231T131500

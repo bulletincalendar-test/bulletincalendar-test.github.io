@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-3-lit4138e1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Blessed Trinity
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Blessed Trinity\, Blessed Trinity\, Cleveland\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Blessed Trinity\, Cleveland family bulletin\, Dec 20\, 2
- 026\, page 4. https://blessedtrinitycleveland.org/wp-content/uploads/202
- 6/12/14-0244-NEW-12-20-2026-digital.pdf\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-3-youcf17b7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catechesis of the Good Shepherd at Blessed Trinity
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T104500
@@ -50,7 +37,7 @@ DESCRIPTION:Cancelled for Holiday Break.\nSource: Blessed Trinity\, Cleve
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-3-eveb01def-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Breaking Open the Word at Blessed Trinity
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T104500
@@ -62,7 +49,7 @@ DESCRIPTION:Source: Blessed Trinity\, Cleveland family bulletin\, Dec 20\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-3-lit0714e6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at Blessed Trinity
 DTSTART;TZID=America/New_York:20261227T111500
 DTEND;TZID=America/New_York:20261227T113000

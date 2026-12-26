@@ -24,22 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-12-lit44c3b9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (the Nativity of the Lord) at St. Gabriel
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Gabriel\, St. Gabriel\, Minerva\, OH
-DESCRIPTION:Mass intention: +Andy\, Ava\, Anna & Willow by Norma Marko.\n
- End time not printed\, so it is set to 1 hour.\nSource: St. Gabriel Mine
- rva and St. Francis Xavier Malvern family bulletin\, Dec 27\, 2026\, pag
- e 2. http://www.stgabriel-stfrancis.org/s/Holiday-Bulletin-Christmas-202
- 6.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-12-con8ac357-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
@@ -51,7 +38,7 @@ DESCRIPTION:No Confessions Saturday Dec 26.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-lit720e85-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -64,7 +51,7 @@ DESCRIPTION:Special intention.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-feld990a2-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Christmas–Epiphany Party (Pot Luck)
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
@@ -78,7 +65,7 @@ DESCRIPTION:Pot luck\; bring side dish or dessert\; sign-up sheets in gat
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-felf19e52-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Senior Center Dinner
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T180000
@@ -92,11 +79,11 @@ DESCRIPTION:Meat loaf dinner\; reservations Norma (330) 771-2152 by 7pm d
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-youed97f0-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PSR Classes
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261220T090000
 EXDATE;TZID=America/New_York:20261227T090000
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
@@ -108,11 +95,11 @@ DESCRIPTION:No classes Dec 20 and 27\; resume Jan 3.\nSource: St. Gabriel
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-12-eve22ee0b-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Order of Christian Initiation of Adults (OCIA)
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:St. Gabriel Minerva and St. Francis Xavier Malvern Family of Par
  ishes
 DESCRIPTION:Resumes Jan 5 after Christmas break.\nNo time printed.\nSourc

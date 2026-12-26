@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-litb0ad11-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Holy Family
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Holy Family\, 11239 OH-185\, Versailles\, OH 45380
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 5. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-con494206-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Holy Family
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Family
 DTSTART;TZID=America/New_York:20261227T153000
 DTEND;TZID=America/New_York:20261227T161500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20261228T045959Z

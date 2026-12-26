@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-66-eve39e3b7-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul at St. Martin de Porres
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T133000
@@ -37,7 +37,7 @@ DESCRIPTION:Monday\; no St. Vincent de Paul Society Dec 30.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-66-evec378e1-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul at St. Martin de Porres
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T133000
@@ -48,7 +48,7 @@ DESCRIPTION:Tuesday session.\nSource: St. Martin de Porres family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-66-litbd9a2a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Martin de Porres
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -60,11 +60,11 @@ DESCRIPTION:Solemnity of Mary\, Holy Day of Obligation.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-66-evecc825e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Recitation of the Rosary at St. Martin de Porres
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Martin de Porres
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Conference Room\, St. Martin de Porres\, St. Martin de Porres\, 
  Toledo\, OH
 DESCRIPTION:Before 10:30 am Mass\; every Sunday in January.\nNo time prin
@@ -74,11 +74,11 @@ DESCRIPTION:Before 10:30 am Mass\; every Sunday in January.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-66-con7408ad-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Martin de Porres
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Martin de Porres
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
 LOCATION:St. Martin de Porres\, St. Martin de Porres\, Toledo\, OH
 DESCRIPTION:15 minutes before Mass.\nNo time printed.\nSource: St. Martin
   de Porres family bulletin\, Dec 27\, 2026\, page 1. https://www.saintma

@@ -24,35 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-32-litf62ae9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
-  OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Immaculate Conception family bulletin\, Dec 20\, 2026\, 
- page 2. https://immaculateconceptionnc.org/download/bulletin-12-20-26/?w
- pdmdl=755&refresh=6b2303985bae81797456792\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-32-litf62377-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Sacred Heart\, Chester
-DESCRIPTION:Sacred Heart Christmas Day Mass.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Immaculate Conception family bulletin\, Dec
-  20\, 2026\, page 2. https://immaculateconceptionnc.org/download/bulleti
- n-12-20-26/?wpdmdl=755&refresh=6b2303985bae81797456792\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-32-eveef84bd-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Cenacle Meeting
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -65,8 +38,8 @@ DESCRIPTION:Divine Mercy Cenacle meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-litc4ff48-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
@@ -79,8 +52,8 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-litee6493-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:Sacred Heart\, Chester
@@ -92,8 +65,8 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-lit366bc6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
@@ -106,8 +79,8 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Sacred Heart\, Chester
@@ -119,11 +92,11 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-32-con788797-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Cumberland\,
   OH
 DESCRIPTION:Or by appointment.\nSource: Immaculate Conception family bull

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-7-con9c7878-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation & Adoration at St. Anthony
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Anthony
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
@@ -39,7 +39,7 @@ DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve19bc6f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing at St
  . Anthony
 DTSTART;TZID=America/New_York:20261229T190000

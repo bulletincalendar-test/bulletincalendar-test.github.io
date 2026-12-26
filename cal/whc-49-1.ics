@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-49-lit510654-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Elizabeth Ann Seton
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:Franklin\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, F
- ranklin\, OH
-DESCRIPTION:Christmas Day Mass at noon.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 
- 3. https://www.potomachighlandwvcatholic.org/docs/bulletins/Bulletin_202
- 6_12_20.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-49-lit839225-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000

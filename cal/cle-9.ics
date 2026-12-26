@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-9-deabe0114-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lock-In Registration Closes at Holy Angels
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -37,7 +37,7 @@ DESCRIPTION:Scan QR code to register for Youth Lock-In.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit7f3608-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Sylvester I Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -49,7 +49,7 @@ DESCRIPTION:New Year's Eve Mass\; intention Sandy Weil.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-dea3f5f46-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:IRA Charitable Rollover Deadline at Holy Angels
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -61,8 +61,8 @@ DESCRIPTION:Gift must be made by Dec 31 for tax benefit.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit9ed577-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Angels
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:WS\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
@@ -73,7 +73,7 @@ DESCRIPTION:Holy day Mass\; intention Donald Hodson.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-adoa1c733-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Holy Angels
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -85,7 +85,7 @@ DESCRIPTION:Parish Office closed on Jan 1.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-lit649aaa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Holy Angels
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -97,7 +97,7 @@ DESCRIPTION:Holy day Mass\; intentions Betty Dottore and Joann Santoiemmo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-litc47e35-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Mass at Holy Angels
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
@@ -109,7 +109,7 @@ DESCRIPTION:Intention: Living and Deceased Members of Holy Angels.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-youa01771-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group Lock-In at Holy Angels
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
@@ -123,7 +123,7 @@ DESCRIPTION:Games\, crafts\, and more\; registration closed Dec 27\; Runs
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-fele339dc-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spine to Screen Book Club at Holy Angels
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -135,7 +135,7 @@ DESCRIPTION:Book club\; join via QR code\; second date unclear.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-feld3ebed-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pasta Dinner Fundraiser at Holy Angels
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -148,7 +148,7 @@ DESCRIPTION:Adults $10\, kids 12 and under $5\, sauce jars $7.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-dea2cce4d-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Care Package Donation Drop-Off at Holy Angels
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -161,7 +161,7 @@ DESCRIPTION:Items for mothers at Zelie's Home.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-evee8fef8-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hebrews: The New and Eternal Covenant Study at Holy Angels
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -173,11 +173,11 @@ DESCRIPTION:8-week small group study\; sign-ups coming soon.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-con8e5330-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Angels
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:MC\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Saturday confession.\nSource: Holy Angels family bulletin\, D
  ec 27\, 2026\, page 1. https://files.ecatholic.com/15918/bulletins/20261
@@ -185,11 +185,11 @@ DESCRIPTION:Saturday confession.\nSource: Holy Angels family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-felb270cd-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Rosary and Discipleship at Holy Angels
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T083000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:MC\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Men's rosary\, prayer intentions\, fellowship\, closing praye
  r.\nSource: Holy Angels family bulletin\, Dec 27\, 2026\, page 8. https:
@@ -198,11 +198,11 @@ DESCRIPTION:Men's rosary\, prayer intentions\, fellowship\, closing praye
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-ado7eb29d-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Holy Angels
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:WS\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Holy hour\; sign up with Kim 216.785.5314.\nSource: Holy Ange
  ls family bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com
@@ -210,12 +210,12 @@ DESCRIPTION:Holy hour\; sign up with Kim 216.785.5314.\nSource: Holy Ange
   go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-ado3068d0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:CLE-9-ado3068d0-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Holy Angels
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Sign up with Kim 216.785.5314.\nSource: Holy Angels family bu
  lletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/15918/bulle
@@ -223,11 +223,11 @@ DESCRIPTION:Sign up with Kim 216.785.5314.\nSource: Holy Angels family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-fel494084-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Creative Angels at Holy Angels
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:SM\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Knitting and crocheting group\; beginners welcome.\nSource: H
  oly Angels family bulletin\, Dec 27\, 2026\, page 3. https://files.ecath
@@ -235,12 +235,12 @@ DESCRIPTION:Knitting and crocheting group\; beginners welcome.\nSource: H
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-9-eve614ebf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:CLE-9-eve614ebf-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:SoulCore at Holy Angels
-DTSTART;TZID=America/New_York:20261225T074500
-DTEND;TZID=America/New_York:20261225T084500
-RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261229T074500
+DTEND;TZID=America/New_York:20261229T084500
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270325T045959Z
 LOCATION:CR\, Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Body and soul prayer and core exercises.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 2
@@ -249,11 +249,11 @@ DESCRIPTION:Body and soul prayer and core exercises.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-eved7b1a1-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bereavement Support Group at Holy Angels
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Contact Bernie Lahmann 440.724.0506.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: Holy Angels family bulletin\, Dec 27\, 
@@ -262,11 +262,11 @@ DESCRIPTION:Contact Bernie Lahmann 440.724.0506.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-evecd42b8-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bereavement Support Group at Holy Angels
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T110000
-RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Contact Bernie Lahmann 440.724.0506\; about 2 hours.\nEnd tim
  e not printed\, so it is set to 1 hour.\nSource: Holy Angels family bull
@@ -275,11 +275,11 @@ DESCRIPTION:Contact Bernie Lahmann 440.724.0506\; about 2 hours.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-eved3526b-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sew Faithful Ministry at Holy Angels
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Prayer quilts for parishioners\; contact Patty Kronz 216.712.
  1036.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Ange
@@ -289,11 +289,11 @@ DESCRIPTION:Prayer quilts for parishioners\; contact Patty Kronz 216.712.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-evedf6887-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sew Faithful Ministry at Holy Angels
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Prayer quilts for parishioners\; contact Patty Kronz 216.712.
  1036.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Ange
@@ -303,11 +303,11 @@ DESCRIPTION:Prayer quilts for parishioners\; contact Patty Kronz 216.712.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-litc7607a-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hispanic Ministry Mass at Holy Angels
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T200000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270325T045959Z
 LOCATION:Holy Angels\, Holy Angels\, Chagrin Falls\, OH
 DESCRIPTION:Mass in Spanish\; Jan 9 Mass followed by Fiesta.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: Holy Angels family bulletin
@@ -316,7 +316,7 @@ DESCRIPTION:Mass in Spanish\; Jan 9 Mass followed by Fiesta.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-eved9cb09-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at Holy Angels
 DTSTART;TZID=America/New_York:20261227T123000
 DTEND;TZID=America/New_York:20261227T133000
@@ -330,7 +330,7 @@ DESCRIPTION:Sunday OCIA session.\nListed on this weekday in more than one
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-9-you67d5f0-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group: Service Night - Pasta Dinner at Holy Angels
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T205000

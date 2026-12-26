@@ -24,36 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-43-lit7584e7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
-DESCRIPTION:Prelude starts 10:00 am.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20\, 202
- 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=qCL
- SNsegwThUMSdtYABjd8Z11kCAmsJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2
- H4kmvaYgEpO73%2FjdEdxjRqAF3bVeKAn1uI%3D\nUnofficial. Check the bulletin 
- before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-43-lit2898d3-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass in Kreyòl at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T150000
-DTEND;TZID=America/New_York:20261225T160000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
- harles Borromeo family bulletin\, Dec 20\, 2026\, page 4. https://bullet
- ins.discovermass.com/download.php?bulletin=qCLSNsegwThUMSdtYABjd8Z11kCAm
- sJHf383NgU7TmDaN1L3%2Bv3uH8ADLYHVZplDOL7IuIYP2H4kmvaYgEpO73%2FjdEdxjRqAF
- 3bVeKAn1uI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-43-con0ef2f5-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Charles Borromeo
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
@@ -66,8 +39,8 @@ DESCRIPTION:Before Saturday evening Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-lit08201f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Charles Borromeo
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
@@ -80,7 +53,7 @@ DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-deacd7af7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Visitation Campaign Deadline at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -93,8 +66,8 @@ DESCRIPTION:Goal $100\,000\; $3\,530.41 remaining.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-lite09916-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Mass: Mary\, Mother of God at St. Charles Borromeo
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Lima\, OH
@@ -107,7 +80,7 @@ DESCRIPTION:Volunteers still needed.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SEEK (Jan 1-5\, 2027)
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -120,7 +93,7 @@ DESCRIPTION:Register via QR code or seek.focus.org.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-eve3efb7a-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Walking with Purpose Bible Study at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -135,7 +108,7 @@ DESCRIPTION:Fearless and Free study\, video "Chosen".\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-43-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men of Ohio Catholic Men's Retreat
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123

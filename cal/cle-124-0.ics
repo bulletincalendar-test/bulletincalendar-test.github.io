@@ -23,4 +23,56 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-86-lit34e4df-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Luke
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Luke\, St. Luke\, Lakewood\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Lakewood Catholic Parishes (St. Clement\,
+  St. James\, St. Luke) family bulletin\, Dec 27\, 2026\, page 2. https:/
+ /container.parishesonline.com/bulletins/14/1855/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-86-youf038e8-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Lakewood Parishes Youth Group Kickoff at St. Luke
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T193000
+LOCATION:Seton Hall\, St. Luke\, St. Luke\, Lakewood\, OH
+DESCRIPTION:Dinner included\; grades 6-12\; Alpha Youth.\nSource: Lakewoo
+ d Catholic Parishes (St. Clement\, St. James\, St. Luke) family bulletin
+ \, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletin
+ s/14/1855/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-86-conf176cb-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Luke
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Luke\, St. Luke\, Lakewood\, OH
+DESCRIPTION:Source: Lakewood Catholic Parishes (St. Clement\, St. James\,
+  St. Luke) family bulletin\, Dec 27\, 2026\, page 1. https://container.p
+ arishesonline.com/bulletins/14/1855/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-86-eveb468f1-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Lakewood Alpha at St. Luke
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270317T045959Z
+LOCATION:McBride Hall\, St. Luke\, St. Luke\, Lakewood\, OH
+DESCRIPTION:Starting Jan 5\; Through Mar 16\; register online.\nSource: L
+ akewood Catholic Parishes (St. Clement\, St. James\, St. Luke) family bu
+ lletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/bu
+ lletins/14/1855/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR

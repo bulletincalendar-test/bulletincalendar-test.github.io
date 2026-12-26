@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-35-lit2f39dc-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptisms at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T133000
@@ -39,8 +39,8 @@ DESCRIPTION:Baptisms in church.\nSource: St. Francis de Sales family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-adoef6e98-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261229T050000
 DTEND;TZID=America/New_York:20261229T220000
 LOCATION:Chapel\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -53,8 +53,8 @@ DESCRIPTION:Chapel adoration hours.\nSource: St. Francis de Sales family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-con511735-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Weekly Reconciliations at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T174500
 LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -67,7 +67,7 @@ DESCRIPTION:Weekly reconciliation.\nSource: St. Francis de Sales family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eve922f62-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Recitation at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T175000
@@ -81,7 +81,7 @@ DESCRIPTION:Weekly rosary recitation.\nSource: St. Francis de Sales famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eve3033cf-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Boy Scouts at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
@@ -95,8 +95,8 @@ DESCRIPTION:Boy Scouts meeting.\nSource: St. Francis de Sales family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-ado31ff86-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T050000
 DTEND;TZID=America/New_York:20261230T220000
 LOCATION:Chapel\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -109,8 +109,8 @@ DESCRIPTION:Chapel adoration hours.\nSource: St. Francis de Sales family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-con41eb45-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Weekly Reconciliations at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T114500
 LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -123,7 +123,7 @@ DESCRIPTION:Weekly reconciliation.\nSource: St. Francis de Sales family b
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-you314122-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Forge Young Adult Men's Group at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T203000
@@ -137,7 +137,7 @@ DESCRIPTION:Young adult men's group.\nSource: St. Francis de Sales family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eve93dd96-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fruit of the Vine Prayer Meeting at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T203000
@@ -151,8 +151,8 @@ DESCRIPTION:Prayer meeting.\nSource: St. Francis de Sales family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-litfa85c8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -165,7 +165,7 @@ DESCRIPTION:9am Mass cancelled Dec 31\; Lopez anniversary intention.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eved49453-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Rehearsal at St. Francis de Sales
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T210000
@@ -179,7 +179,7 @@ DESCRIPTION:Choir rehearsal on New Year's Eve.\nSource: St. Francis de Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-deaa3bd17-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Emmaus Road Scholarship Fund Deadline at St. Francis de Sales
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -193,7 +193,7 @@ DESCRIPTION:Designate SFDS before Dec 31 for Ohio tax credit.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-deaca95fb-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Endowment Gift Deadline at St. Francis de Sales
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -207,8 +207,8 @@ DESCRIPTION:Contribute before Dec 31 for 2026 tax benefits.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-lit4e435d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Francis de Sales
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Church\, St. Francis de Sales\, St. Francis de Sales\, Newark\, 
@@ -221,7 +221,7 @@ DESCRIPTION:9am Mass cancelled Jan 1.\nSource: St. Francis de Sales famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-lit4c8069-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Mass with Relic Veneration of St. Andre Bessette
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -235,7 +235,7 @@ DESCRIPTION:Relic veneration at Maria Stein Shrine.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-you922646-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Annual Youth Ministry New Year Kickoff
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T190000
@@ -248,11 +248,11 @@ DESCRIPTION:More info to come.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eve3c6e8c-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Alpha at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T190000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Francis de Sales\, St. Francis de Sales\, Newark\, OH
 DESCRIPTION:Begins Jan 17\; free childcare with registration.\nEnd time n
  ot printed\, so it is set to 1 hour.\nSource: St. Francis de Sales famil
@@ -263,11 +263,11 @@ DESCRIPTION:Begins Jan 17\; free childcare with registration.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-35-eve523e81-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Discernment Monthly Group at St. Francis de Sales
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:St. Francis Room\, Faith and Family Center\, St. Francis de Sale
  s\, St. Francis de Sales\, Newark\, OH
 DESCRIPTION:First meeting in new year\; getting-to-know-you.\nEnd time no

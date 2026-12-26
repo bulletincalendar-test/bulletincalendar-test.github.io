@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-78-lit6d50e2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Misa de Navidad Bilingüe at St. Michael
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:St. Michael\, St. Michael\, Sebree\, OH
-DESCRIPTION:Navidad: misa bilingüe.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Michael family bulletin\, Dec 20\, 2026\, page 4
- . http://smsebree.org/wp-content/uploads/2026/12/12-20-2026_S.pdf\nUnoff
- icial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-78-lit0dd30b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Misa de Fin de Año en Inglés at St. Michael
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -49,7 +37,7 @@ DESCRIPTION:Fin de Año: misa en inglés.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-78-litdcb52d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Misa de Fin de Año en Español at St. Michael
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -61,7 +49,7 @@ DESCRIPTION:Fin de Año: misa en español.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-78-lit6490ac-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Misa de Año Nuevo Bilingüe at St. Michael
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-44-lit90fc84-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at SS. Cosmas & Damian
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
@@ -39,8 +39,8 @@ DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-lit97e2d3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at SS. Cosmas & Damian
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
@@ -53,8 +53,8 @@ DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-lit369a77-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Epiphany of the Lord at SS. Cosmas & Damian
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Vigil Mass at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
@@ -67,7 +67,7 @@ DESCRIPTION:Vigil for the Epiphany of the Lord.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-eve1c9659-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Free Community Meal at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T173000
@@ -81,11 +81,11 @@ DESCRIPTION:First Sunday meal\; donations at Parish Office.\nSource: SS.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-con625cc1-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
 DESCRIPTION:Regular weekly confession.\nSource: SS. Cosmas & Damian famil
  y bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/
@@ -95,11 +95,11 @@ DESCRIPTION:Regular weekly confession.\nSource: SS. Cosmas & Damian famil
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-con1fe22a-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:SS. Cosmas & Damian\, SS. Cosmas & Damian\, Twinsburg\, OH
 DESCRIPTION:Also available by appointment.\nSource: SS. Cosmas & Damian f
  amily bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.
@@ -109,11 +109,11 @@ DESCRIPTION:Also available by appointment.\nSource: SS. Cosmas & Damian f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-ado4061ab-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261231T030000
 DTEND;TZID=America/New_York:20261231T040000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
@@ -125,11 +125,11 @@ DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-ado569761-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261231T060000
 DTEND;TZID=America/New_York:20261231T070000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
@@ -141,11 +141,11 @@ DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-adode83bd-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
@@ -157,11 +157,11 @@ DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-ado9658f6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261227T010000
 DTEND;TZID=America/New_York:20261227T020000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
@@ -173,11 +173,11 @@ DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-ado9579ee-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261227T030000
 DTEND;TZID=America/New_York:20261227T040000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Alternate weeks only\; call Carol Twigger.\nEnd time not prin
@@ -189,11 +189,11 @@ DESCRIPTION:Alternate weeks only\; call Carol Twigger.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-44-adocb9502-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Opening at SS. Cosmas & Damian
 DTSTART;TZID=America/New_York:20261227T230000
 DTEND;TZID=America/New_York:20261228T000000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, SS. Cosmas & Damian\, SS. Cosmas & Damian\, T
  winsburg\, OH
 DESCRIPTION:Call Carol Twigger (330)425-7688 to sign up.\nEnd time not pr

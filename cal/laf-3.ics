@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-3-lit099f49-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Indiana Veterans Home
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
@@ -37,7 +37,7 @@ DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve9c6800-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spanish Cursillo at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261228T184500
 DTEND;TZID=America/New_York:20261228T210000
@@ -50,7 +50,7 @@ DESCRIPTION:Spanish-language Cursillo.\nSource: Church of the Blessed Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve42dff0-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
@@ -63,7 +63,7 @@ DESCRIPTION:No OCIA Dec 27 & Jan 3\; resumes Jan 10.\nSource: Church of t
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve69cd3d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grupo de Oracion at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T210000
@@ -76,7 +76,7 @@ DESCRIPTION:Spanish-language prayer group.\nSource: Church of the Blessed
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-deab103d8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Giving Deadline at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -89,7 +89,7 @@ DESCRIPTION:Contributions received or post-dated by this date.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-lit795052-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Bilingual Vigil Mass at Church of the Blesse
  d Sacrament
 DTSTART;TZID=America/New_York:20261231T170000
@@ -103,9 +103,8 @@ DESCRIPTION:Vigil for Holy Day of Obligation.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-lit2882c6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Church of the Blessed S
- acrament
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270101T120500
 DTEND;TZID=America/New_York:20270101T130500
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
@@ -117,7 +116,7 @@ DESCRIPTION:Holy Day of Obligation\; no Holy Hour.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-lite2fd3d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Chaplet at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270101T091500
 DTEND;TZID=America/New_York:20270101T101500
@@ -130,7 +129,7 @@ DESCRIPTION:Friday devotion.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve387871-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Gala Tickets on Sale at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -143,7 +142,7 @@ DESCRIPTION:$25 individual\, $60 family.\nNo time printed.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve98318b-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Take Down Christmas Decorations at Church of the Blessed Sacramen
  t
 DTSTART;TZID=America/New_York:20270110T120000
@@ -157,7 +156,7 @@ DESCRIPTION:Noon.\nEnd time not printed\, so it is set to 1 hour.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve7f8d6a-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Faith Formation\, OCIA & OCIC Resume at Church of the Bles
  sed Sacrament
 DTSTART;VALUE=DATE:20270110
@@ -171,7 +170,7 @@ DESCRIPTION:No classes Dec 27 & Jan 3.\nNo time printed.\nSource: Church
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve67f6e0-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Stephen Ministry Informational Meeting at Church of the Blessed S
  acrament
 DTSTART;VALUE=DATE:20270114
@@ -185,7 +184,7 @@ DESCRIPTION:Start time unreadable\; contact Denise Newton.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-dea704e78-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Scholarship Deadline at Church of the Blessed
   Sacrament
 DTSTART;VALUE=DATE:20270117
@@ -199,7 +198,7 @@ DESCRIPTION:Fr. David Douglas HS senior merit award\; contact Amy.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-fel0ad227-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young at Heart at Church of the Blessed Sacrament
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -212,11 +211,11 @@ DESCRIPTION:Followed by potluck lunch and bingo.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve91523d-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:James\, Pearls for Wise Living at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:Jan 11 - Mar 22\; $26 includes workbook.\nEnd time not printe
@@ -226,12 +225,12 @@ DESCRIPTION:Jan 11 - Mar 22\; $26 includes workbook.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve41fee5-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Romans: The Gospel of Salvation at Church of the Blessed Sacramen
  t
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:Jan 19 - Mar 16\; $26 includes workbook.\nEnd time not printe
@@ -241,11 +240,11 @@ DESCRIPTION:Jan 19 - Mar 16\; $26 includes workbook.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-cond02e71-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Church of the Blessed Sacrament
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Wednesday confessions.\nSource: Church of the Blessed Sacrame
@@ -255,11 +254,11 @@ DESCRIPTION:Wednesday confessions.\nSource: Church of the Blessed Sacrame
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-concbac72-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Church of the Blessed Sacrament
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Chapel\, Church of the Blessed Sacrament\, Church of the Blessed
   Sacrament\, West Lafayette\, OH
 DESCRIPTION:Saturday confessions.\nSource: Church of the Blessed Sacramen
@@ -269,12 +268,12 @@ DESCRIPTION:Saturday confessions.\nSource: Church of the Blessed Sacramen
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-ado03b2c3-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour (Eucharistic Adoration) at Church of the Blessed Sacram
  ent
 DTSTART;TZID=America/New_York:20270205T090000
 DTEND;TZID=America/New_York:20270205T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270101T090000
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
@@ -284,12 +283,12 @@ DESCRIPTION:No Holy Hour Jan 1\, 2027.\nEnd time not printed\, so it is s
  1227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-3-ado0aa3ae-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:LAF-3-ado0aa3ae-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Perpetual Adoration at Church of the Blessed Sacrament
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324
 LOCATION:Church of the Blessed Sacrament\, Church of the Blessed Sacramen
  t\, West Lafayette\, OH
 DESCRIPTION:Available 24/7\; adorationpro.org/bswl.\nNo time printed.\nSo
@@ -299,11 +298,11 @@ DESCRIPTION:Available 24/7\; adorationpro.org/bswl.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-3-eve24807a-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Caregiver Support Group at Church of the Blessed Sacrament
 DTSTART;TZID=America/New_York:20270102T093000
 DTEND;TZID=America/New_York:20270102T103000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270325T045959Z
 LOCATION:Holy Cross Room\, Church of the Blessed Sacrament\, Church of th
  e Blessed Sacrament\, West Lafayette\, OH
 DESCRIPTION:Next meeting Jan 2.\nSource: Church of the Blessed Sacrament 

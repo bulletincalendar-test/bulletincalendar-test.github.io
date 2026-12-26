@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-7-litdfc3e2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Veronica
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Veronica
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
@@ -37,8 +37,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litd3c9ad-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Veronica
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Veronica
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-youd5a52b-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Contest at St. Veronica
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -62,7 +62,7 @@ DESCRIPTION:Week of Jan 11\; ages 9-14\; during gym class.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -74,11 +74,11 @@ DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con851fe6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Veronica
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
 DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\
@@ -87,11 +87,11 @@ DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado55396d-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Veronica
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Veronica
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T170000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\, OH 45244
 DESCRIPTION:First Wednesday 1:00-5:00 p.m.\nSource: St. Mary Magdalene fa
  mily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/2240
@@ -99,11 +99,11 @@ DESCRIPTION:First Wednesday 1:00-5:00 p.m.\nSource: St. Mary Magdalene fa
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-litf8fbe6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at St. Veronica
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Veronica\, 4473 Mt Carmel Tobasco Rd\, Cincinnati\,
   OH 45244
 DESCRIPTION:Ages 3 through 4th grade\; during 9:30 a.m. Mass.\nEnd time n

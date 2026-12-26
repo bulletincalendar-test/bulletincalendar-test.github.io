@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-3-litc48d6f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. John Fisher
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Gregory the Great family bulletin\, Dec 20\, 2026\, 
- page 12. https://bulletins.discovermass.com/download.php?bulletin=iqvbf9
- 7yAdBeBxk3oWIJAWPgkeI%2BFCqlrd6W1E9xJvUk1k8vzkGTxvZH7TdNawoVkhsU4uLMIY2o
- hkTUfC8krjst22qQbEGj45vafuhVGXs%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-3-evefdaf82-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressure Screening at St. John Fisher
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -53,8 +39,8 @@ DESCRIPTION:Held after Sunday Masses.\nNo time printed.\nSource: St. Greg
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit398829-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. John Fisher
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John Fisher
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
@@ -67,7 +53,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2026 Tax-Year Donation Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -81,7 +67,7 @@ DESCRIPTION:Gifts must be postmarked or received by church office.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-lit8f13c7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. John Fisher
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -95,7 +81,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Ignatian Weekend Retreat
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -109,7 +95,7 @@ DESCRIPTION:Silent retreat through Jan 10 at Jesuit Spiritual Center\, Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evee6b4b5-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Union Terminal Rotunda Tour
 DTSTART;TZID=America/New_York:20270121T110000
 DTEND;TZID=America/New_York:20270121T123000
@@ -122,11 +108,11 @@ DESCRIPTION:60+ group\; free\, limited to 40\; parking $6.\nSource: St. G
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-adof70b3f-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. John Fisher
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. John Fisher
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
 DESCRIPTION:Weekly adoration.\nSource: St. Gregory the Great family bulle
  tin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -136,11 +122,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. Gregory the Great family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-conf08d78-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. John Fisher
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. John Fisher
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Fisher\, 3227 Church St\, Cincinnati\, OH 45244
 DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family 
  bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/do
@@ -150,11 +136,11 @@ DESCRIPTION:Weekly reconciliation.\nSource: St. Gregory the Great family
 END:VEVENT
 BEGIN:VEVENT
 UID:S-3-evea70b6d-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monday Nights with the Chosen\, Season 4 at St. John Fisher
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Resurrection Room\, St. John Fisher\, 3227 Church St\, Cincinnat
  i\, OH 45244
 DESCRIPTION:Starts Jan 4\; RSVP angelm@sjfchurch.org.\nEnd time not print

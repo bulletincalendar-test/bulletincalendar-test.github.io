@@ -24,69 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-lit3d517d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Midnight Mass\; Fr. Jacob Schmiesing\; includes incense.\nEnd
-  time not printed\, so it is set to 1 hour.\nSource: Our Lady of Fatima 
- family bulletin\, Dec 27\, 2026\, page 5. https://files.ecatholic.com/29
- 12/bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit66eec8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:Fr. Eric Bowman.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, page 5
- . https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-litb5c8bb-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Transfiguration
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:Fr. John MacQuarrie.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, pa
- ge 5. https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit359866-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
-DESCRIPTION:Fr. Dan Hess.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, page 5. h
- ttps://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-6-lit0abb4c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:Fr. Jacob Schmiesing.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, p
- age 5. https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-6-lite4d61b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Boniface
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Boniface
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
@@ -97,8 +37,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lit21c7a3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
@@ -109,8 +49,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-litfebdf5-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Patrick
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
@@ -121,8 +61,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-litc35d0e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Teresa of the Infant Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
@@ -134,8 +74,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lit1909f0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
@@ -146,8 +86,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lit0c3190-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Transfiguration
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
@@ -158,8 +98,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-litc1ff47-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Patrick
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
@@ -170,7 +110,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-youc8ec7e-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Teen Movie Night at St. Patrick
 DTSTART;TZID=America/New_York:20270117T183000
 DTEND;TZID=America/New_York:20270117T193000
@@ -182,7 +122,7 @@ DESCRIPTION:PJs\, cozy chair or blanket\, movie and games.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-evedd5e09-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Monthly Meeting at St. Patrick
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T200000
@@ -195,7 +135,7 @@ DESCRIPTION:Monthly meeting\; visitors welcome.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-dea332c9f-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Deadline: St. Mary Festival Coordinator at St. Mary
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -207,12 +147,12 @@ DESCRIPTION:Contact church office by end of January.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-evef041f0-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Council 15424 Meeting at St. Teresa of the In
  fant Jesus
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270324
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
 DESCRIPTION:Monthly meeting.\nNo time printed.\nSource: Our Lady of Fatim
@@ -222,11 +162,11 @@ DESCRIPTION:Monthly meeting.\nNo time printed.\nSource: Our Lady of Fatim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-eve5ba550-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Council 3873 Meeting at St. Patrick
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324
 LOCATION:St. Patrick Parish Center Room 6\, St. Patrick\, 409 E Main St\,
   Troy\, OH 45373
 DESCRIPTION:Upstairs\, 444 E. Water Street.\nNo time printed.\nSource: Ou

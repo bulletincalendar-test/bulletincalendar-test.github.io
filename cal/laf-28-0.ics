@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-28-lit94803f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. John the Baptist
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. John the Baptist\, St. John the Baptist\, Tipton\, OH
-DESCRIPTION:Midnight Mass\, Nativity of the Lord.\nEnd time not printed\,
-  so it is set to 1 hour.\nSource: St. John the Baptist\, Tipton family b
- ulletin\, Dec 20\, 2026\, page 4. https://files.ecatholic.com/20389/bull
- etins/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-28-lit96fa92-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Day Mass at St. John the Baptist
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John the Baptist\, St. John the Baptist\, Tipton\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Baptist\, Tipton family bulletin\, Dec 20\,
-  2026\, page 4. https://files.ecatholic.com/20389/bulletins/20261220.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-28-evefa8a5f-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Christmas Party at St. John the Baptist
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -62,7 +38,7 @@ DESCRIPTION:Movie Home Alone\; RSVP required.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-evea13218-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Consecration to Joseph Bible Study at St. John the Baptist
 DTSTART;TZID=America/New_York:20270207T183000
 DTEND;TZID=America/New_York:20270207T200000
@@ -74,12 +50,12 @@ DESCRIPTION:2027 Lent Bible study with Fr. Calloway.\nSource: St. John th
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-28-con8e5b03-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. John the Baptist
-DTSTART;TZID=America/New_York:20261225T071500
-DTEND;TZID=America/New_York:20261225T074500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:LAF-28-con8e5b03-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. John the Baptist
+DTSTART;TZID=America/New_York:20270101T071500
+DTEND;TZID=America/New_York:20270101T074500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. John the Baptist\, St. John the Baptist\, Tipton\, OH
 DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
  0\, 2026\, page 1. https://files.ecatholic.com/20389/bulletins/20261220.
@@ -87,11 +63,11 @@ DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-con8848f0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John the Baptist\, Tipton Family of Parishes
 DESCRIPTION:Where the Mass is offered\, or by appointment.\nSource: St. J
  ohn the Baptist\, Tipton family bulletin\, Dec 20\, 2026\, page 1. https
@@ -100,11 +76,11 @@ DESCRIPTION:Where the Mass is offered\, or by appointment.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-evefd1e22-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Symbolon Series at St. John the Baptist
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:South Hall\, St. John the Baptist\, St. John the Baptist\, Tipto
  n\, OH
 DESCRIPTION:Catholic Faith explained\; begins Jan 6.\nSource: St. John th

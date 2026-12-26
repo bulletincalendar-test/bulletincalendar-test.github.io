@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-45-litbadb9b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at SS. Peter & Paul
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
@@ -38,8 +38,8 @@ DESCRIPTION:Solemnity of Mary\, Mother of God Mass.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-litc39ff0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at SS. Peter & Paul
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
@@ -51,7 +51,7 @@ DESCRIPTION:Holy day Mass\; World Day of Peace.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-evecb6f29-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary's Mantle Rosary at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T110000
@@ -64,11 +64,11 @@ DESCRIPTION:Next rosary\; held 1st and 3rd Mondays.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-eve1b0c2f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayers for Vocations at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
 DESCRIPTION:First Friday devotion.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: SS. Peter & Paul (Doylestown)\, St. Anne family bulle
@@ -78,11 +78,11 @@ DESCRIPTION:First Friday devotion.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-eve095f1e-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary for World Peace at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T160000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
 DESCRIPTION:First Saturday devotion.\nSource: SS. Peter & Paul (Doylestow
  n)\, St. Anne family bulletin\, Dec 27\, 2026\, page 1. https://containe
@@ -91,11 +91,11 @@ DESCRIPTION:First Saturday devotion.\nSource: SS. Peter & Paul (Doylestow
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-con9bace9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
 DESCRIPTION:Tuesday confession.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: SS. Peter & Paul (Doylestown)\, St. Anne family bull
@@ -105,11 +105,11 @@ DESCRIPTION:Tuesday confession.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-con047e88-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:SS. Peter & Paul\, SS. Peter & Paul\, Doylestown\, OH
 DESCRIPTION:First Saturday confession.\nSource: SS. Peter & Paul (Doylest
  own)\, St. Anne family bulletin\, Dec 27\, 2026\, page 1. https://contai
@@ -118,11 +118,11 @@ DESCRIPTION:First Saturday confession.\nSource: SS. Peter & Paul (Doylest
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-45-dea73551a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline at SS. Peter & Paul
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T121500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Parish Office\, SS. Peter & Paul\, SS. Peter & Paul\, Doylestown
  \, OH
 DESCRIPTION:Bulletin submissions due Tuesday noon.\nSource: SS. Peter & P

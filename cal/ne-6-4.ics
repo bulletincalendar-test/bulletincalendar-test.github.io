@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -38,7 +38,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -51,21 +51,8 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lite35ad9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
-DESCRIPTION:Prelude begins 8:20 AM.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Downtown Dayton Bulletin\, Dec 20\, page 9. https://
- bulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2
- FKxB0wBOV4QmBBIMTekqPn0ohce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ
- 95sOF6qizLvwsEMqsYUI%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-lit2a77a2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Solemnity of Mary Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -78,11 +65,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con6ea85b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T082500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Trinity\, 272 Bainbridge St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F

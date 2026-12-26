@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-2-lita0c3b0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Mother of God Vigil Mass at Our Lady of Guadalupe
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:Our Lady of Guadalupe\, 6701 OH-219\, Celina\, OH 45822
@@ -37,8 +37,8 @@ DESCRIPTION:Vigil Mass\, Holy Mother of God Solemnity.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-lite3227f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Mother of God Mass at Our Lady of Guadalupe
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Our Lady of Guadalupe\, 6701 OH-219\, Celina\, OH 45822
@@ -49,7 +49,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-felecdbbd-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:We Walk by Faith at Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T193000
@@ -61,7 +61,7 @@ DESCRIPTION:Next meeting at Our Lady of Guadalupe.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eveeae028-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Diaper Drive
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -73,11 +73,11 @@ DESCRIPTION:Diapers for Choosing Life and Agape\; through Jan 24.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eveae295c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Walk
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Mercer County Courthouse\, South Side
 DESCRIPTION:Prayer walk every first Friday.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: St. Isidore family bulletin\, Dec 27\, 2026\
@@ -86,7 +86,7 @@ DESCRIPTION:Prayer walk every first Friday.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-evea361e6-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Disciples Radiate Christ at Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
@@ -99,7 +99,7 @@ DESCRIPTION:Disciples Radiate Christ session.\nListed on this weekday in
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-2-eveee9b42-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Disciples Radiate Christ at Our Lady of Guadalupe
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T093000

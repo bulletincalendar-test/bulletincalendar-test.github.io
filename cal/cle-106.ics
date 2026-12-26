@@ -23,4 +23,143 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-106-lite9f7d0-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass of the Holy Innocents
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T090000
+LOCATION:Holy Redeemer
+DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, pa
+ ge 1. https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFt
+ BO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63
+ qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-eve8f0a6b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Jerome
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Church\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:No morning Mass that day.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, page 
+ 1. https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFtBO2
+ hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHm
+ fYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-cone813ce-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Holy Redeemer
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Jerome family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.di
+ scovermass.com/download.php?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQ
+ BOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35K
+ Pw3A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-ado431d32-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Holy Redeemer
+DESCRIPTION:Now weekly\, alternating between parishes.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Jerome family bulletin\, Dec 
+ 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
+ etin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEE
+ mDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-lit43b317-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil\, Solemnity of Mary
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:Holy Redeemer
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOF
+ tBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk6
+ 3qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-lit7f5636-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Jerome
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, page 1.
+  https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFtBO2hC
+ ssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmfY
+ X4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-fele513cb-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Name Society Monthly Meeting at St. Jerome
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Church Rectory\, St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:All men welcome\; meets first Thursday monthly.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Jerome family bulletin\,
+  Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php
+ ?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUM
+ nZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-eve441c63-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Question and Answer at St. Jerome
+DTSTART;TZID=America/New_York:20270110T123000
+DTEND;TZID=America/New_York:20270110T133000
+LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Open gathering for questions about Catholic faith.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Jerome family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmU
+ lUMnZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-evef45c2a-20270219@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Tetélestai Musical at St. Jerome
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Runs Feb 19-21\; times not printed.\nNo time printed.\nSource
+ : St. Jerome family bulletin\, Dec 27\, 2026\, page 3. https://bulletins
+ .discovermass.com/download.php?bulletin=c5ESwgOFtBO2hCssvK8nTEtlPCjpjvv2
+ DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmfYX4roMuK4NeUxh%2BJc
+ 35KPw3A%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-106-con163f45-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Jerome
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Jerome\, St. Jerome\, Cleveland\, OH
+DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
+ me printed.\nSource: St. Jerome family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=c5ESwgOFtBO2h
+ CssvK8nTEtlPCjpjvv2DmQBOHfaXgOshkb%2FPtsO1xTmUlUMnZbEEmDTIS57iLnxk63qHmf
+ YX4roMuK4NeUxh%2BJc35KPw3A%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
 END:VCALENDAR

@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-litb5c8bb-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Transfiguration
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
-DESCRIPTION:Fr. John MacQuarrie.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, pa
- ge 5. https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-6-lit21c7a3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Transfiguration
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
@@ -49,8 +37,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-lit0c3190-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Transfiguration
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Transfiguration
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383

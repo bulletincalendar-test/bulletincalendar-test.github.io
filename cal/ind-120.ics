@@ -24,33 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-120-lit7c65cb-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass in English at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
-DESCRIPTION:Intention: Matthew Long.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\, page
-  3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d
- 3/20261220Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-120-litcf7c85-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass in Spanish at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
-DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Holy Trinity family bulletin\, Dec 20\, 2026\, page
-  3. https://img1.wsimg.com/blobby/go/aeed1487-b550-4c28-9c39-aaaf0c6bd5d
- 3/20261220Bulletin.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-120-con9f301c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T183000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -61,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-cone03f96-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T093000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -73,7 +49,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-felda95af-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Coffee and Donuts at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T111500
@@ -87,8 +63,8 @@ DESCRIPTION:Before 10:45 Faith Formation\, which has no class.\nStart tim
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-con152476-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T120000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -99,9 +75,8 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-lit12b8d8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in English at Holy Tr
- inity
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass (English) at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -112,9 +87,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-litb200f7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in English at Holy Tr
- inity
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (English) at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -125,9 +99,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-litf79fd4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass in Spanish at Holy Tr
- inity
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (Spanish) at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Holy Trinity\, Holy Trinity\, Edinburgh\, OH
@@ -138,7 +111,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-120-eve4ebe6c-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Game Night at Holy Trinity
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117

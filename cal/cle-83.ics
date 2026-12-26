@@ -23,4 +23,347 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-83-dea3ca9ce-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Year-End Giving Deadline at St. Christopher
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T131500
+LOCATION:Parish Office\, St. Christopher\, St. Christopher\, Rocky River\
+ , OH
+DESCRIPTION:Checks received by 1:00 PM are postmarked that day.\nSource: 
+ St. Christopher family bulletin\, Dec 27\, 2026\, page 2. https://contai
+ ner.parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-deac561c6-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Called to Flourish Drop-Off Deadline at St. Christopher
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T131500
+LOCATION:Parish Office\, St. Christopher\, St. Christopher\, Rocky River\
+ , OH
+DESCRIPTION:After this\, mail payments to gift processing partner.\nStart
+  time worked out from the Mass time printed.\nSource: St. Christopher fa
+ mily bulletin\, Dec 27\, 2026\, page 9. https://container.parishesonline
+ .com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-deaf64471-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Called to Flourish Postmark Deadline at St. Christopher
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Gift Processing Partner\, St. Christopher\, St. Christopher\, Ro
+ cky River\, OH
+DESCRIPTION:Payments must be postmarked by Dec 31 for 2026.\nNo time prin
+ ted.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, page 9. 
+ https://container.parishesonline.com/bulletins/14/0083/20261227B.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-lit8924c0-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Christopher
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:Holy day Mass\, livestreamed.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Christopher family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/0083/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-evedfcf4c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Wedding at St. Christopher
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T150000
+LOCATION:Church\, St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-fel0affae-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's & Women's AA Rocking Step at St. Christopher
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-fel2af392-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Men's Group at St. Christopher
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T210000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-evec56534-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Christopher
+DTSTART;TZID=America/New_York:20261230T103000
+DTEND;TZID=America/New_York:20261230T113000
+LOCATION:Church\, St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-feld625cc-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Men's Group at St. Christopher
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T210000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-fel93556b-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Drop the Rock at St. Christopher
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-lit966464-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, pa
+ ge 9. https://container.parishesonline.com/bulletins/14/0083/20261227B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-ado8f42e4-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Adoration Cancelled at St. Christopher
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:No adoration due to holiday schedule.\nNo time printed.\nSour
+ ce: St. Christopher family bulletin\, Dec 27\, 2026\, page 11. https://c
+ ontainer.parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-youf25b9c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Young People's Group at St. Christopher
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-feld8832a-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's AA Group at St. Christopher
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+LOCATION:Mary's Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve873122-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confirmation Class at St. Christopher
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Parish Center\, St. Christopher\, St. Christopher\, Rocky River\
+ , OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ hristopher family bulletin\, Dec 27\, 2026\, page 13. https://container.
+ parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve8f160e-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prayer Shawl Ministry at St. Christopher
+DTSTART;TZID=America/New_York:20270106T113000
+DTEND;TZID=America/New_York:20270106T123000
+LOCATION:Prayer Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:All skill levels welcome.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, 
+ page 11. https://container.parishesonline.com/bulletins/14/0083/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve985ed3-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prayer Shawl Ministry\, Evening at St. Christopher
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Prayer Room\, St. Christopher\, St. Christopher\, Rocky River\, 
+ OH
+DESCRIPTION:All skill levels welcome.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, 
+ page 11. https://container.parishesonline.com/bulletins/14/0083/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve61227c-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Katie McNally Memorial Blood Drive
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T180000
+LOCATION:Rocky River Civic Center Memorial Hall
+DESCRIPTION:Sponsor code RockyRiver at RedCrossBlood.org.\nSource: St. Ch
+ ristopher family bulletin\, Dec 27\, 2026\, page 12. https://container.p
+ arishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-evefa34d5-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Rescue Project
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Christopher Family of Parishes
+DESCRIPTION:Free 9-week small group retreat\; begins Jan 7.\nNo time prin
+ ted.\nSource: St. Christopher family bulletin\, Dec 27\, 2026\, page 12.
+  https://container.parishesonline.com/bulletins/14/0083/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:St. Christopher Family of Parishes
+DESCRIPTION:Adults 40+\, $15\, Fr. Eric Garris on vocations.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: St. Christopher family bull
+ etin\, Dec 27\, 2026\, page 12. https://container.parishesonline.com/bul
+ letins/14/0083/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve4e5035-20270120@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Candid Catholic: Still Catholic?
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T203000
+LOCATION:St. Christopher Family of Parishes
+DESCRIPTION:$25 includes dinner\; St. Raphael Parish.\nSource: St. Christ
+ opher family bulletin\, Dec 27\, 2026\, page 12. https://container.paris
+ hesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve8110eb-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:March for Life Pilgrimage
+DTSTART;TZID=America/New_York:20270121T070000
+DTEND;TZID=America/New_York:20270121T080000
+LOCATION:St. Christopher Family of Parishes
+DESCRIPTION:St. Anthony of Padua\; bus $75\; returns about 11:00 PM Jan 2
+ 2.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Christop
+ her family bulletin\, Dec 27\, 2026\, page 11. https://container.parishe
+ sonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve530eda-20270125@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ecumenical Prayer Service
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T200000
+LOCATION:St. Christopher Family of Parishes
+DESCRIPTION:St. Hubert Episcopal Church\, Kirtland Hills.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Christopher family bulleti
+ n\, Dec 27\, 2026\, page 13. https://container.parishesonline.com/bullet
+ ins/14/0083/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve2ede8b-20270206@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knight at the Races at St. Christopher
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T190000
+LOCATION:Parish Center\, St. Christopher\, St. Christopher\, Rocky River\
+ , OH
+DESCRIPTION:Celebrating 100 years of Catholic education\; dinner and auct
+ ions.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Chris
+ topher family bulletin\, Dec 27\, 2026\, page 10. https://container.pari
+ shesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eveaea113-20270207@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Pre-Baptism Class for New Parents at St. Christopher
+DTSTART;TZID=America/New_York:20270207T123000
+DTEND;TZID=America/New_York:20270207T133000
+LOCATION:Atrium\, St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:Quarterly class\; register at parish office.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Christopher family bulletin
+ \, Dec 27\, 2026\, page 8. https://container.parishesonline.com/bulletin
+ s/14/0083/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-conf214e6-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:Also any time upon request.\nEnd time not printed\, so it is 
+ set to 30 minutes.\nSource: St. Christopher family bulletin\, Dec 27\, 2
+ 026\, page 13. https://container.parishesonline.com/bulletins/14/0083/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-83-eve7147c0-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OCIA Meetings at St. Christopher
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T203000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:St. Christopher\, St. Christopher\, Rocky River\, OH
+DESCRIPTION:Adults interested in Catholic faith\; through Easter.\nSource
+ : St. Christopher family bulletin\, Dec 27\, 2026\, page 13. https://con
+ tainer.parishesonline.com/bulletins/14/0083/20261227B.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

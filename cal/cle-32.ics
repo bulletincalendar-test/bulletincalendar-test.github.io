@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-32-lit3fcfd0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Mary Mother of God at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
@@ -39,8 +39,8 @@ DESCRIPTION:Holy Day of Obligation and Opportunity.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit12b8fa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Our Lady of Angels\, Our Lady of Angels\, Cleveland\, OH
@@ -53,7 +53,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit321e9a-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270102T151500
 DTEND;TZID=America/New_York:20270102T161500
@@ -66,7 +66,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit6bc783-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270103T081500
 DTEND;TZID=America/New_York:20270103T091500
@@ -79,7 +79,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve452aad-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Class at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -94,7 +94,7 @@ DESCRIPTION:Required for first child\; register online.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve534e97-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Basketball at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270103T193000
 DTEND;TZID=America/New_York:20270103T203000
@@ -108,7 +108,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve022b06-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Concert at Our Lady of Angels
 DTSTART;TZID=America/New_York:20270110T143000
 DTEND;TZID=America/New_York:20270110T153000
@@ -122,7 +122,7 @@ DESCRIPTION:Music Ministry with friends.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eveff807b-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cross Catholic Visit at Our Lady of Angels
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -135,7 +135,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve576130-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Game Night at Our Lady of Angels
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -148,7 +148,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve2d2178-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic School Week Open House at Our Lady of Angels
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -161,7 +161,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve899eb1-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Mission: To Serve Is to Reign! at Our Lady of Angels
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -174,7 +174,7 @@ DESCRIPTION:Jan 23-28\; Fr. Joseph Aytona\, CPM.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve68fe71-20270125@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Mission Evening Talk at Our Lady of Angels
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
@@ -188,7 +188,7 @@ DESCRIPTION:Evenings Jan 25-27\; childcare provided.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit07d363-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday at Our Lady of Angels
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -201,7 +201,7 @@ DESCRIPTION:Mass times not printed.\nNo time printed.\nSource: Our Lady o
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-evebe726f-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Father/Daughter Dance at Our Lady of Angels
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -214,7 +214,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eveceb591-20270218@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Name Reverse Raffle at Our Lady of Angels
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
@@ -227,7 +227,7 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-lit40b8ad-20270221@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Taizé Prayer Service at Our Lady of Angels
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -240,11 +240,11 @@ DESCRIPTION:No time printed.\nSource: Our Lady of Angels family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-litbcc333-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Novena to the Immaculate Conception at Our Lady of Angels
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
@@ -255,11 +255,11 @@ DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-litb6d69d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Novena to St. Joseph at Our Lady of Angels
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
@@ -269,12 +269,12 @@ DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of
  5ymLK9o%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-lit5218ce-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:CLE-32-lit5218ce-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Novena to the Sacred Heart at Our Lady of Angels
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of 
@@ -285,11 +285,11 @@ DESCRIPTION:Following daily Mass.\nNo time printed.\nSource: Our Lady of
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-con531145-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Also by appointment.\nSource: Our Lady of Angels family bulle
@@ -300,11 +300,11 @@ DESCRIPTION:Also by appointment.\nSource: Our Lady of Angels family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-cond5ac85-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
@@ -316,11 +316,11 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-con682155-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Church\, Our Lady of Angels\, Our Lady of Angels\, Cleveland\, O
  H
 DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
@@ -331,12 +331,12 @@ DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-32-adoeca5cf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:CLE-32-adoeca5cf-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Chapel at Our Lady of Angels
-DTSTART;TZID=America/New_York:20261225T050000
-DTEND;TZID=America/New_York:20261225T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261226T050000
+DTEND;TZID=America/New_York:20261226T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, Our Lady of Angels\, Our Lady of Angels\, Cle
  veland\, OH
 DESCRIPTION:Visitation code by calling parish office 10pm-5am.\nSource: O
@@ -347,7 +347,7 @@ DESCRIPTION:Visitation code by calling parish office 10pm-5am.\nSource: O
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve39dd84-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Basketball at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261228T160000
 DTEND;TZID=America/New_York:20261228T170000
@@ -363,7 +363,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eveb2c770-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Basketball at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261229T150000
 DTEND;TZID=America/New_York:20261229T160000
@@ -379,7 +379,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eve6c68c4-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Basketball at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
@@ -395,8 +395,8 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-fel743c02-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:AA at Our Lady of Angels
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261231T191500
 DTEND;TZID=America/New_York:20261231T201500
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
@@ -411,7 +411,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-32-eveb21291-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CLOW at Our Lady of Angels
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T120000

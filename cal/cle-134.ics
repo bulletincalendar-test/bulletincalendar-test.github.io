@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-134-litb3a328-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, St. Mary\, Hudson\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary\, Hudson family bulletin\, Dec 20\, 2026\, page
-  4. https://bulletins.discovermass.com/download.php?bulletin=l7xhNlgGCu4
- tBtBUkSEttu9KZ324kI8CCATh7NuKa3vHc5dgqhtLfAMdLp7WxA%2FiGQkyLIAn7tB1zfChm
- Bf%2FlTLiOYrHCuNusO5zR2XoIs0%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-134-litd019b9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Mary\, St. Mary\, Hudson\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Mary\, Hudson family bulletin\, Dec 20\, 2026\, page
-  4. https://bulletins.discovermass.com/download.php?bulletin=l7xhNlgGCu4
- tBtBUkSEttu9KZ324kI8CCATh7NuKa3vHc5dgqhtLfAMdLp7WxA%2FiGQkyLIAn7tB1zfChm
- Bf%2FlTLiOYrHCuNusO5zR2XoIs0%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-134-litc2ec4e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -67,8 +39,8 @@ DESCRIPTION:No 9:00am Mass Dec 31.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-litacf130-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary\, St. Mary\, Hudson\, OH
@@ -81,7 +53,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve50a365-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:L.A.M. New Year's Eve Eve Dinner
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -95,7 +67,7 @@ DESCRIPTION:25th anniversary\; cocktails 5:00pm\; cash bar.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-youa42d2c-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Free Throw Contest
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -108,7 +80,7 @@ DESCRIPTION:Registration 5:45pm\; parent signature required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve2c3fef-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Mary
 DTSTART;TZID=America/New_York:20270110T083000
 DTEND;TZID=America/New_York:20270110T133000
@@ -121,7 +93,7 @@ DESCRIPTION:Sponsor code stmaryhudson\; sign up online.\nSource: St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve79bd4c-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CliftonStrengths Dinner and Workshop at St. Mary
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T210000
@@ -134,7 +106,7 @@ DESCRIPTION:Registration limited\; led by Michael Schwark.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-evedb3f0b-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Synodal Listening Session at St. Mary
 DTSTART;TZID=America/New_York:20270117T104500
 DTEND;TZID=America/New_York:20270117T114500
@@ -147,7 +119,7 @@ DESCRIPTION:Small-group table conversation\; one hour.\nSource: St. Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-evef752b5-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Synodal Listening Session at St. Mary
 DTSTART;TZID=America/New_York:20270126T174500
 DTEND;TZID=America/New_York:20270126T184500
@@ -160,7 +132,7 @@ DESCRIPTION:Small-group table conversation\; one hour.\nSource: St. Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve79564c-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Synodal Listening Session at St. Mary
 DTSTART;TZID=America/New_York:20270129T130000
 DTEND;TZID=America/New_York:20270129T140000
@@ -173,7 +145,7 @@ DESCRIPTION:Small-group table conversation\; one hour.\nSource: St. Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve8070f1-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Synodal Listening Session at St. Mary
 DTSTART;TZID=America/New_York:20270130T174500
 DTEND;TZID=America/New_York:20270130T184500
@@ -186,11 +158,11 @@ DESCRIPTION:Small-group table conversation\; one hour.\nSource: St. Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-con03e739-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confessions) at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Hudson\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: St. Mary\, Hudson fa
  mily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.c
@@ -200,11 +172,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: St. Mary\, Hudson fa
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-ado334b6a-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Hudson\, OH
 DESCRIPTION:Regular weekly adoration time.\nSource: St. Mary\, Hudson fam
  ily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.co
@@ -214,11 +186,11 @@ DESCRIPTION:Regular weekly adoration time.\nSource: St. Mary\, Hudson fam
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-ado2c6924-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270107T110000
 DTEND;TZID=America/New_York:20270107T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261224T110000
 EXDATE;TZID=America/New_York:20261231T110000
 LOCATION:St. Mary\, St. Mary\, Hudson\, OH
@@ -230,7 +202,7 @@ DESCRIPTION:No adoration Dec 24 or Dec 31.\nSource: St. Mary\, Hudson fam
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve4da5bf-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lectio: Mary: The Bible and the Mother of God at St. Mary
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T113000
@@ -244,11 +216,11 @@ DESCRIPTION:8 weeks\, Jan 19 through Mar 16.\nSource: St. Mary\, Hudson f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve3f9c11-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Magnify 90 Morning Small Group at St. Mary
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:St. Mary\, St. Mary\, Hudson\, OH
 DESCRIPTION:13 weeks\; begins Jan 6 after Mass.\nNo time printed.\nSource
  : St. Mary\, Hudson family bulletin\, Dec 20\, 2026\, page 8. https://bu
@@ -258,11 +230,11 @@ DESCRIPTION:13 weeks\; begins Jan 6 after Mass.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-eve8a17f9-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Magnify 90 Evening Small Group
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Hudson Family of Parishes
 DESCRIPTION:13 weeks\; begins Jan 7\; offsite.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: St. Mary\, Hudson family bulletin\, Dec 2
@@ -273,11 +245,11 @@ DESCRIPTION:13 weeks\; begins Jan 7\; offsite.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-134-evebcc656-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Communion of Saints Bereavement Support Group at St. Mary
 DTSTART;TZID=America/New_York:20270111T130000
 DTEND;TZID=America/New_York:20270111T143000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Room 106\, St. Mary\, St. Mary\, Hudson\, OH
 DESCRIPTION:Six weeks beginning Jan 11.\nSource: St. Mary\, Hudson family
   bulletin\, Dec 20\, 2026\, page 8. https://bulletins.discovermass.com/d

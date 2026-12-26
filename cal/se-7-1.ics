@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-7-litedbce1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Andrew
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Andrew
 DTSTART;TZID=America/New_York:20261231T171500
 DTEND;TZID=America/New_York:20261231T181500
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
@@ -37,8 +37,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit98b715-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Andrew
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Andrew
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -61,11 +61,11 @@ DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con62f4d3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Andrew
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
 DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\
@@ -74,11 +74,11 @@ DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-adoac00d9-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Andrew
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Andrew
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324
 LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
 DESCRIPTION:After 7:30 a.m. Mass until noon.\nNo time printed.\nSource: S
  t. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 3. https://file
@@ -87,11 +87,11 @@ DESCRIPTION:After 7:30 a.m. Mass until noon.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-fel564806-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grief Support Group at St. Andrew
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T120000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:Parish Center Meeting Room\, St. Andrew\, 551 Main St\, Milford\
  , OH 45150
 DESCRIPTION:Daytime group for grieving\; all welcome\; Carol Glaser 513-5
@@ -101,11 +101,11 @@ DESCRIPTION:Daytime group for grieving\; all welcome\; Carol Glaser 513-5
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-felcdd608-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:That Man Is You! Men's Program at St. Andrew
 DTSTART;TZID=America/New_York:20270108T060000
 DTEND;TZID=America/New_York:20270108T073000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
 DESCRIPTION:Begins Jan 8\; breakfast 6:00\, program 6:30.\nSource: St. Ma
  ry Magdalene family bulletin\, Dec 27\, 2026\, page 5. https://files.eca
@@ -114,7 +114,7 @@ DESCRIPTION:Begins Jan 8\; breakfast 6:00\, program 6:30.\nSource: St. Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-eve7875e6-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Forgiven: The Transforming Power of Reconciliation at St. Andrew
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T203000

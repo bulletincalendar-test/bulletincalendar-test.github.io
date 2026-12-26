@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-5-litf32c43-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day vigil\; holy day of obligation Jan 1.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-felbf95fd-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:That Man Is You! Breakfast
 DTSTART;TZID=America/New_York:20270102T064500
 DTEND;TZID=America/New_York:20270102T074500
@@ -49,7 +49,7 @@ DESCRIPTION:Saturday.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-evee2738e-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:That Man Is You! Program
 DTSTART;TZID=America/New_York:20270102T071500
 DTEND;TZID=America/New_York:20270102T081500
@@ -61,7 +61,7 @@ DESCRIPTION:Saturday.\nEnd time not printed\, so it is set to 1 hour.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eve836d84-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Groesbeck Discussion Group
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T200000
@@ -73,7 +73,7 @@ DESCRIPTION:Sunday.\nEnd time not printed\, so it is set to 1 hour.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-you64f236-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Women's Holy Hour and Pizza
 DTSTART;TZID=America/New_York:20270103T163000
 DTEND;TZID=America/New_York:20270103T183000
@@ -85,7 +85,7 @@ DESCRIPTION:Sisters of Mercy\; RSVP by QR code.\nSource: Mary\, Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-eveb2e30f-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Greece & Turkey Pilgrimage Information Meeting at St. Bernard
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -98,11 +98,11 @@ DESCRIPTION:Trip Oct 4-15\, 2027\; also join virtually.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-cone72c43-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
 DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 27\, 202
  6\, page 3. https://files.ecatholic.com/34184/bulletins/20261227.pdf\nUn
@@ -110,7 +110,7 @@ DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 27\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-ado87f478-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exposition at St. Bernard
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
@@ -124,7 +124,7 @@ DESCRIPTION:Tuesday.\nListed on this weekday in more than one week\, so s
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-5-ado698654-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction at St. Bernard
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000

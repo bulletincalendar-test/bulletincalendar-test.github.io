@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-44-lit1a6467-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Hyacinth
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Hyacinth\, St. Hyacinth\, Toledo\, OH
-DESCRIPTION:Christmas Day Mass\, Friday December 25.\nEnd time not printe
- d\, so it is set to 1 hour.\nSource: St. Charles Borromeo and St. Hyacin
- th family bulletin\, Dec 20\, 2026\, page 5. https://bulletins.discoverm
- ass.com/download.php?bulletin=fth9%2B2FLETe2idUp6ZrJmnM%2FDZtybC6qHOXSHp
- Q2SkSE0zCfd8%2FjR8z%2BUOolOkJkkG17l3Qc1ETz5sRYiE9JG3e9nWF5c2Twu9uQQTasax
- 0%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-44-lit50713f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Hyacinth
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -53,7 +39,7 @@ DESCRIPTION:New Year's Eve Mass\, Thursday December 31.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-eved3a392-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Carols\, Chanting\, and Cheer
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -67,7 +53,7 @@ DESCRIPTION:Carols and Solemn Vespers\; cookie reception follows.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-fel3a3164-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:55 & Over January Luncheon
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T130000
@@ -81,7 +67,7 @@ DESCRIPTION:Call Rita Zeller 419-344-7128 to reserve.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-lit746b4e-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Jubilee Year Closing Solemn Vespers
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T180000
@@ -95,11 +81,11 @@ DESCRIPTION:Franciscan Jubilee closing\; Upper Basilica\, Carey\, OH.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-44-cona85eb4-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Hyacinth
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Hyacinth
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Hyacinth\, St. Hyacinth\, Toledo\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Charles Borromeo and St. Hy
  acinth family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco

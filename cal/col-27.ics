@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-27-deac959a2-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Giving Deadline at St. Colman of Cloyne
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -38,7 +38,7 @@ DESCRIPTION:Gifts for 2026 tax return due.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-dea67dfa4-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Office Closed at St. Colman of Cloyne
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -51,8 +51,8 @@ DESCRIPTION:Parish office closed for the day.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-litdf450c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
@@ -64,8 +64,8 @@ DESCRIPTION:Holy Day of Obligation\; Pro Populo.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-lit94f63c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
@@ -77,8 +77,8 @@ DESCRIPTION:Holy Day of Obligation\; intention Martha Garland.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-fel81438a-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Coffee & Donuts at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Coffee and Donuts at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
 LOCATION:PH\, St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Co
@@ -90,7 +90,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-eve932cb4-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PSR at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T111500
@@ -102,7 +102,7 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-evef2924a-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parent Meeting at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20270103T101500
 DTEND;TZID=America/New_York:20270103T111500
@@ -114,7 +114,7 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-deade4b43-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Euchre Entry Payment Deadline at St. Colman of Cloyne
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -127,7 +127,7 @@ DESCRIPTION:Reservations with payment due.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-dea050388-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Euchre & Chili Cookoff Sign-Up Deadline at St. Colman of Cloyne
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -140,7 +140,7 @@ DESCRIPTION:Entry forms and payment due.\nNo time printed.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-eve6f30e8-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Saint Gabriel Café: Ask-A-Priest
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T090000
@@ -152,7 +152,7 @@ DESCRIPTION:Listener questions\; listen live or stream online.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-eveeb5246-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Special Screening Package at St. Colman of Cloyne
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -165,11 +165,11 @@ DESCRIPTION:Call (800)324-9458\, code HABC@127\; special parish pricing.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-lit5b1c36-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Before Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T173000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
@@ -179,11 +179,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-lit873dc2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Before Mass at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
@@ -193,11 +193,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-con2c6bbf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
@@ -206,11 +206,11 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-conbc6c7c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T172000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
@@ -219,11 +219,11 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-adoe0941c-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
@@ -232,11 +232,11 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-ado3390cc-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
@@ -245,11 +245,11 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-27-adoaa6e8f-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Colman of Cloyne
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Colman of Cloyne
 DTSTART;TZID=America/New_York:20261230T071500
 DTEND;TZID=America/New_York:20261230T081500
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270325T045959Z
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH
 DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
@@ -257,12 +257,12 @@ DESCRIPTION:Source: St. Colman of Cloyne family bulletin\, Dec 27\, 2026\
  ficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-27-ado57665d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Colman of Cloyne
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T115000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:COL-27-ado57665d-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Colman of Cloyne
+DTSTART;TZID=America/New_York:20270108T110000
+DTEND;TZID=America/New_York:20270108T115000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270101T110000
 LOCATION:St. Colman of Cloyne\, St. Colman of Cloyne\, Washington Court H
  ouse\, OH

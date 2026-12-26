@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-4-litc9d97e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Mary\, St. Mary\, Dunkirk\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-con16d106-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T163000
 LOCATION:St. Mary\, St. Mary\, Dunkirk\, OH

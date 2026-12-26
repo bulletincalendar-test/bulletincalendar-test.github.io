@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-67-lit6578ca-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T093000
@@ -38,8 +38,8 @@ DESCRIPTION:Schedule table says No Mass\; New Year's box says 8:30 a.m.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-litac103c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sts. Simon and Jude
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
@@ -50,8 +50,8 @@ DESCRIPTION:Holy Day of Obligation\; Adoration follows.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-lita75119-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sts. Simon and Jude
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
@@ -62,7 +62,7 @@ DESCRIPTION:Holy Day of Obligation\; Benediction before Mass.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-ado7a2d8c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Adoration at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T180000
@@ -74,7 +74,7 @@ DESCRIPTION:Benediction before 6:00 p.m. Mass\; sign up on Flocknote.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-fel7a5ccd-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Guild Meeting at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -86,7 +86,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-eve2ad8a8-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Informational Session at Sts. Simon and Jude
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -98,7 +98,7 @@ DESCRIPTION:Before and after each Mass.\nNo time printed.\nSource: Sts. S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-eve82b6af-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Informational Session at Sts. Simon and Jude
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -110,7 +110,7 @@ DESCRIPTION:Before and after each Mass.\nNo time printed.\nSource: Sts. S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-eve11aefd-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T180000
@@ -123,7 +123,7 @@ DESCRIPTION:Appointments preferred\; sponsor code stsimon.\nSource: Sts.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-eve0f0255-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Sub Sale Orders at Sts. Simon and Jude
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -135,7 +135,7 @@ DESCRIPTION:Orders Jan 16–17\; pickup Jan 23–24.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-felb9fea0-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SSJ Catholic Book Club at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T200000
@@ -147,11 +147,11 @@ DESCRIPTION:Discussing "The Proverbs Explained" by Fr. Mitch Pacwa.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-con9f97a0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Penance at Sts. Simon and Jude
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Sts. Simon and Jude family bulletin\, Dec 2
@@ -160,11 +160,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-con7c4549-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Penance at Sts. Simon and Jude
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T174500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Sts. Simon and Jude\, Sts. Simon and Jude\, West Jefferson\, OH
 DESCRIPTION:Or by appointment.\nSource: Sts. Simon and Jude family bullet
  in\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/2734/bulletins/
@@ -172,7 +172,7 @@ DESCRIPTION:Or by appointment.\nSource: Sts. Simon and Jude family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-67-evecd3023-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Group at Sts. Simon and Jude
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000

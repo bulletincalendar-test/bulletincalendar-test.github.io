@@ -23,4 +23,131 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LOU-55-eve90c7b3-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fishermen Gospel Reflection at St. Patrick
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Gospel reflection on Wednesday evening.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=5xxZpA7BhkkISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZ
+ pQP4u%2BdhJ0iwlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-lit11a2c2-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\, 
+ page 2. https://bulletins.discovermass.com/download.php?bulletin=5xxZpA7
+ BhkkISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2Bdh
+ J0iwlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-litcde0b9-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=5xxZpA7BhkkIS
+ z451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ0iwlK
+ vuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-fel287c52-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Leprechauns New Year's Day Lunch
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:BJ's Oxmoor Shopping Center\, 7900 Shelbyville Rd.
+DESCRIPTION:Private room\; questions to Sandy Collins.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Patrick family bulletin\, Dec
+  27\, 2026\, page 5. https://bulletins.discovermass.com/download.php?bul
+ letin=5xxZpA7BhkkISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOT
+ fgZpQP4u%2BdhJ0iwlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-fel3e078d-20270128@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Leprechauns Men's Lunch
+DTSTART;TZID=America/New_York:20270128T113000
+DTEND;TZID=America/New_York:20270128T123000
+LOCATION:Havana Rumba\, 12003 Shelbyville Rd.
+DESCRIPTION:Questions to Bob Lesinski.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=5xxZpA7Bhk
+ kISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ0i
+ wlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-evea1fabe-20270130@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Club Power Team Trivia at St. Patrick
+DTSTART;TZID=America/New_York:20270130T190000
+DTEND;TZID=America/New_York:20270130T200000
+LOCATION:St. Patrick Celtic Center\, 1000 N. Beckley Station Rd.\, St. Pa
+ trick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Doors 6:00 p.m.\; $280/table\; register with Paul Burke.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: St. Patrick family 
+ bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=5xxZpA7BhkkISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjb
+ ZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ0iwlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-fela28480-20270204@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Leprechauns Potluck at St. Patrick
+DTSTART;TZID=America/New_York:20270204T113000
+DTEND;TZID=America/New_York:20270204T123000
+LOCATION:Schindler Hall\, St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Questions to Debi Tierney.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=5xxZpA7Bhk
+ kISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ0i
+ wlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-eve36ef6b-20270221@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Parishioner Gathering at St. Patrick
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Welcome gathering for new parishioners.\nNo time printed.\nSo
+ urce: St. Patrick family bulletin\, Dec 27\, 2026\, page 6. https://bull
+ etins.discovermass.com/download.php?bulletin=5xxZpA7BhkkISz451vJQC9QiLxn
+ AmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ0iwlKvuNjoVDclfrfdc
+ p2Jx8iVgeY%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LOU-55-con2d2828-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Patrick
+DTSTART;TZID=America/New_York:20261226T154500
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Patrick\, St. Patrick\, Louisville\, OH
+DESCRIPTION:Available each Saturday.\nEnd time not printed\, so it is set
+  to 30 minutes.\nSource: St. Patrick family bulletin\, Dec 27\, 2026\, p
+ age 6. https://bulletins.discovermass.com/download.php?bulletin=5xxZpA7B
+ hkkISz451vJQC9QiLxnAmurH6ficYsHo1lTPfM8XFNjbZKnBLQjDZ0xSOTfgZpQP4u%2BdhJ
+ 0iwlKvuNjoVDclfrfdcp2Jx8iVgeY%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
 END:VCALENDAR

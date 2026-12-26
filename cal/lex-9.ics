@@ -25,42 +25,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-9-lit3cce83-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at Holy Spirit Parish / University of Kentucky Newm
- an Center
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
-  Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
-DESCRIPTION:Christmas Eve midnight Mass\, Fr. Jesu.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Holy Spirit Parish / University of K
- entucky Newman Center family bulletin\, Dec 20\, 2026\, page 2. https://
- bulletins.discovermass.com/download.php?bulletin=N3jTRiRxwOci%2BZeURal0K
- YR02qf7qjeXPM2BLwbEAb2txLIMAEYpGNjsnBGuKZtIE7uFKzsbnrbp2ldh1%2B3eS0Cd5hm
- Wh%2BZhkkXmcEneqsc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-9-lit8e4bfe-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Holy Spirit Parish / University of Kentucky
-  Newman Center
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
-  Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
-DESCRIPTION:Celebrant Fr. Jesu.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Holy Spirit Parish / University of Kentucky Newman Cente
- r family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discoverma
- ss.com/download.php?bulletin=N3jTRiRxwOci%2BZeURal0KYR02qf7qjeXPM2BLwbEA
- b2txLIMAEYpGNjsnBGuKZtIE7uFKzsbnrbp2ldh1%2B3eS0Cd5hmWh%2BZhkkXmcEneqsc%3
- D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-9-litf4a0c9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass for Solemnity of Mary at Holy Spirit Parish / Universi
- ty of Kentucky Newman Center
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Spirit Parish / Universit
+ y of Kentucky Newman Center
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
@@ -74,9 +42,9 @@ DESCRIPTION:No 12:10 PM Mass on December 31.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-9-litb324eb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at Holy Spirit Parish
-  / University of Kentucky Newman Center
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit Parish / University of K
+ entucky Newman Center
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
@@ -89,13 +57,13 @@ DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
  nofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-9-adoabd67e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Holy Spirit Parish / University of Kentu
- cky Newman Center
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:LEX-9-adoabd67e-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Holy Spirit Parish / University of Kentucky Newman C
+ enter
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, Holy Spirit Parish / University of Kentucky N
  ewman Center\, Holy Spirit Parish / University of Kentucky Newman Center
  \, Lexington\, OH
@@ -107,13 +75,13 @@ DESCRIPTION:Chapel open during business hours.\nSource: Holy Spirit Paris
   before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-9-con99cd5f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Spirit Parish / University of Kentucky New
- man Center
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T115500
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:LEX-9-con99cd5f-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit Parish / University of Kentucky Newman 
+ Center
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T115500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
   Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
 DESCRIPTION:Monday-Friday.\nSource: Holy Spirit Parish / University of Ke
@@ -124,12 +92,12 @@ DESCRIPTION:Monday-Friday.\nSource: Holy Spirit Parish / University of Ke
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-9-con5ca10c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Spirit Parish / University of Kentucky New
- man Center
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit Parish / University of Kentucky Newman 
+ Center
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
   Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
 DESCRIPTION:When UK is in session.\nSource: Holy Spirit Parish / Universi
@@ -141,12 +109,12 @@ DESCRIPTION:When UK is in session.\nSource: Holy Spirit Parish / Universi
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-9-con26e3df-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Spirit Parish / University of Kentucky New
- man Center
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit Parish / University of Kentucky Newman 
+ Center
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T174500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
   Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
 DESCRIPTION:Also by appointment.\nSource: Holy Spirit Parish / University
@@ -158,12 +126,12 @@ DESCRIPTION:Also by appointment.\nSource: Holy Spirit Parish / University
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-9-deaf03d1c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin and Parish Email Submission Deadline at Holy Spirit Pari
  sh / University of Kentucky Newman Center
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Parish / University of Kentucky Newman Center\, Holy
   Spirit Parish / University of Kentucky Newman Center\, Lexington\, OH
 DESCRIPTION:Send requests to catholicwildcats@uknewman.com.\nSource: Holy
@@ -175,12 +143,12 @@ DESCRIPTION:Send requests to catholicwildcats@uknewman.com.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-9-evea5bc6a-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council Meeting at Holy Spirit Parish / University of Kent
  ucky Newman Center
 DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T190000
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270325T045959Z
 LOCATION:Room 5\, Holy Spirit Parish / University of Kentucky Newman Cent
  er\, Holy Spirit Parish / University of Kentucky Newman Center\, Lexingt
  on\, OH

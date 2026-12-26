@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-33-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Paul's Chapel\, Hamler
@@ -37,8 +37,8 @@ DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-33-litde573f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:Sacred Heart\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, N
@@ -50,8 +50,8 @@ DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-33-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary's Church\, Holgate
@@ -62,7 +62,7 @@ DESCRIPTION:For World Peace.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-33-eve4f67ce-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:American Red Cross Blood Drive
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T180000

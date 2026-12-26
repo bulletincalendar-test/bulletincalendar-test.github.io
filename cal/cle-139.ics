@@ -24,4 +24,224 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-139-fel4250de-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mom's Group at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T113000
+LOCATION:Rectory Lower Level\, St. Mary of the Immaculate Conception\, St
+ . Mary of the Immaculate Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1101/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-felde8aec-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Prayer Group at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261229T063000
+DTEND;TZID=America/New_York:20261229T073000
+LOCATION:Parish Hall\, St. Mary of the Immaculate Conception\, St. Mary o
+ f the Immaculate Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1101/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-you34542c-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Young Adults at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T203000
+LOCATION:Parish Hall\, St. Mary of the Immaculate Conception\, St. Mary o
+ f the Immaculate Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1101/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-ado4421cf-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration Opens at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T100000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Closes Wed Dec 30 at 9:00 pm.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Mary of the Immaculate Conception\, Wooste
+ r family bulletin\, Dec 27\, 2026\, page 2. https://container.parisheson
+ line.com/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-ado56c014-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration Closes at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261230T210000
+DTEND;TZID=America/New_York:20261230T220000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Adoration period ends.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Mary of the Immaculate Conception\, Wooster famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co
+ m/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-dead274c0-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Called to Flourish Tax Deduction Deadline at St. Mary of the Imma
+ culate Conception
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T121500
+LOCATION:Parish Office\, St. Mary of the Immaculate Conception\, St. Mary
+  of the Immaculate Conception\, Wooster\, OH
+DESCRIPTION:Check must be received by noon.\nSource: St. Mary of the Imma
+ culate Conception\, Wooster family bulletin\, Dec 27\, 2026\, page 7. ht
+ tps://container.parishesonline.com/bulletins/14/1101/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-lita94dad-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T070000
+DTEND;TZID=America/New_York:20261231T080000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Not the Solemnity of Mary vigil.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Mary of the Immaculate Conception\, Woo
+ ster family bulletin\, Dec 27\, 2026\, page 2. https://container.parishe
+ sonline.com/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-litd8c76c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary of the Immaculate Con
+ ception
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary of the Immaculate Conception\, Wooster fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.c
+ om/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-litb5e58a-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary of the Immaculate Conceptio
+ n
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary of the Immaculate Conception\, Wooster fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.c
+ om/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-lit8f30ce-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary of the Immaculate Conceptio
+ n
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Livestream available.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Mary of the Immaculate Conception\, Wooster family
+  bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com
+ /bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-ado867812-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Adoration at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T133000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:Source: St. Mary of the Immaculate Conception\, Wooster famil
+ y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co
+ m/bulletins/14/1101/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-lit265825-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Saturday Mass at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T093000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\, 20
+ 26\, page 2. https://container.parishesonline.com/bulletins/14/1101/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-cona5cc9f-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T153000
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Mary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/1101/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-eve72e4b5-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Recitation of Rosary at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Church\, St. Mary of the Immaculate Conception\, St. Mary of the
+  Immaculate Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\, 20
+ 26\, page 3. https://container.parishesonline.com/bulletins/14/1101/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-felb59979-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Coffee & Sweets and Fellowship at St. Mary of the Immaculate Conc
+ eption
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Parish Hall\, St. Mary of the Immaculate Conception\, St. Mary o
+ f the Immaculate Conception\, Wooster\, OH
+DESCRIPTION:Following 8 am and 11 am Masses.\nNo time printed.\nSource: S
+ t. Mary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/1101/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-139-con52f138-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T093000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Mary of the Immaculate Conception\, St. Mary of the Immacula
+ te Conception\, Wooster\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Mary of the Immaculate Conception\, Wooster family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/1101/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

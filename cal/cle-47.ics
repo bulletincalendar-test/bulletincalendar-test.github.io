@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-47-lit03b99b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God Vigil (New Year's Eve) at SS. R
  obert & William
 DTSTART;TZID=America/New_York:20261231T160000
@@ -38,7 +38,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God Vigil (New Year's Eve)
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -50,7 +50,7 @@ DESCRIPTION:Vigil Mass at St. John of the Cross.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-lit8aa581-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God (New Year's Day) at SS. Robert 
  & William
 DTSTART;TZID=America/New_York:20270101T100000
@@ -63,7 +63,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-lit607b76-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God (New Year's Day)
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -75,7 +75,7 @@ DESCRIPTION:Holy day Mass at St. John of the Cross.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eved17d34-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Retrouvaille Program
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -87,7 +87,7 @@ DESCRIPTION:Jan 29-31\, 2027\; call 216.509.0301.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve13cd06-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Cemeteries Grief Support Group (in Person)
 DTSTART;TZID=America/New_York:20270117T150000
 DTEND;TZID=America/New_York:20270117T160000
@@ -100,7 +100,7 @@ DESCRIPTION:Third Sunday monthly\; free\; call Suzi Richter 216-930-4866.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve025b8a-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Cemeteries Grief Support Group (Virtual)
 DTSTART;TZID=America/New_York:20270117T170000
 DTEND;TZID=America/New_York:20270117T180000
@@ -113,11 +113,11 @@ DESCRIPTION:Third Sunday monthly\; free\; call Suzi Richter 216-930-4866.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve7f1a3a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -126,11 +126,11 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve864467-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T140000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -139,11 +139,11 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eveb6a090-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Loaves and Fishes Food Pantry Walk-Ins
 DTSTART;TZID=America/New_York:20261226T120000
 DTEND;TZID=America/New_York:20261226T140000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
  ource: SS. Robert & William family bulletin\, Dec 27\, 2026\, page 4. ht
@@ -152,11 +152,11 @@ DESCRIPTION:Residents of Euclid\, Richmond Heights\, Willoughby Hills.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eved02f97-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Community Meal
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:SS. Robert & William Family of Parishes
 DESCRIPTION:Free hot meals for SRW and SJC.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: SS. Robert & William family bulletin\, Dec 2
@@ -165,7 +165,7 @@ DESCRIPTION:Free hot meals for SRW and SJC.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-47-eve0e25ca-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Nurturing the Catholic Marriage Covenant: Recommitting to the Fai
  th at SS. Robert & William
 DTSTART;TZID=America/New_York:20261231T180000

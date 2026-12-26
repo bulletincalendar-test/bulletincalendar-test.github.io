@@ -23,4 +23,335 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-41-eve317a74-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:12Th Annual International Nativity Display at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T160000
+LOCATION:Bishop Brossart High School\, Sts. Peter and Paul\, Sts. Peter a
+ nd Paul\, California\, OH
+DESCRIPTION:Free and open to public\; nativity sets from 88 countries.\nS
+ ource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 6. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%
+ 2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5
+ mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve805430-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Boys Basketball Alumni Night at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261228T193000
+DTEND;TZID=America/New_York:20261228T203000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Dave Schabell Holiday Classic\; alumni free admission.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Sts. Peter and Paul f
+ amily bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.
+ com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k
+ 4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2y
+ F6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-liteb3244-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Vigil Mass\; Diane Haubner +.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\,
+  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
+ =iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKu
+ vKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-lit18af69-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Holy Day Mass\; Donnie & Brian Lauer +.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Sts. Peter and Paul family bulletin\
+ , Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
+ p?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%
+ 2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve8daf7f-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Historical Jesus with Sr. Lynn at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T120000
+LOCATION:Library\, Sts. Peter and Paul\, Sts. Peter and Paul\, California
+ \, OH
+DESCRIPTION:Morning session.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 
+ 3. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oFsCD
+ n501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6Qfje
+ J%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-evefc5e06-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Historical Jesus with Sr. Lynn at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Library\, Sts. Peter and Paul\, Sts. Peter and Paul\, California
+ \, OH
+DESCRIPTION:Evening session.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 
+ 3. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oFsCD
+ n501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6Qfje
+ J%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve54a269-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mobile Blood Drive at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270108T110000
+DTEND;TZID=America/New_York:20270108T170000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Sign up\; contact Jenna Verst 859-760-8228.\nSource: Sts. Pet
+ er and Paul family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.
+ discovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEz
+ Zj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%
+ 2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve6cc5bf-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:VIRTUS Training at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T120000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Set up online account at virtusonline.org first.\nSource: Sts
+ . Peter and Paul family bulletin\, Dec 27\, 2026\, page 2. https://bulle
+ tins.discovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%
+ 2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2X
+ fxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve5c03e0-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Book Club: The Correspondent at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:Parish Office Meeting Room\, Sts. Peter and Paul\, Sts. Peter an
+ d Paul\, California\, OH
+DESCRIPTION:Contact Michelle Dreyer to join email list.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Sts. Peter and Paul family bulle
+ tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghl
+ CF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eved4fded-20270122@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Foresters Men's Stag at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T230000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Source: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=iaHyop
+ 5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6b
+ B6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-con5378c5-20270125@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Reconciliation at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T193000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Parish First Reconciliation service.\nEnd time not printed\, 
+ so it is set to 30 minutes.\nSource: Sts. Peter and Paul family bulletin
+ \, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.p
+ hp?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4
+ %2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-fela464c9-20270128@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Senior Citizens Meeting at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270128T103000
+DTEND;TZID=America/New_York:20270128T113000
+LOCATION:School Library\, Sts. Peter and Paul\, Sts. Peter and Paul\, Cal
+ ifornia\, OH
+DESCRIPTION:Food and gifts provided.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026
+ \, page 2. https://bulletins.discovermass.com/download.php?bulletin=iaHy
+ op5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB
+ 6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve7b770b-20270130@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Living Marriage as Sacrament Program at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Barbara's Sterling Center\, Erlanger\, Sts. Peter and Paul\,
+  Sts. Peter and Paul\, California\, OH
+DESCRIPTION:One-day marriage prep\; space limited\, register early.\nNo t
+ ime printed.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 202
+ 6\, page 6. https://bulletins.discovermass.com/download.php?bulletin=iaH
+ yop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuw
+ B6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-lita2f9e9-20270205@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270205T064500
+DTEND;TZID=America/New_York:20270205T074500
+LOCATION:St. Francis of Assisi Chapel\, Sts. Peter and Paul\, Sts. Peter 
+ and Paul\, California\, OH
+DESCRIPTION:First Friday Mass.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, pag
+ e 6. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oFs
+ CDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6Qf
+ jeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-lit4466d6-20270210@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ash Wednesday Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270210T090000
+DTEND;TZID=America/New_York:20270210T100000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Ash Wednesday Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oF
+ sCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6Q
+ fjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-lit8cf968-20270210@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ash Wednesday Mass at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270210T190000
+DTEND;TZID=America/New_York:20270210T200000
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Ash Wednesday Mass.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oF
+ sCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6Q
+ fjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-you2a7a88-20270219@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Teen Summit at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+LOCATION:Thomas More University\, Sts. Peter and Paul\, Sts. Peter and Pa
+ ul\, California\, OH
+DESCRIPTION:3-day Eucharistic retreat for high school students\, Feb 19-2
+ 1.\nNo time printed.\nSource: Sts. Peter and Paul family bulletin\, Dec 
+ 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdV
+ sSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve52c251-20270220@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Men's Conference at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T153000
+LOCATION:Lawrenceburg Event Center\, Lawrenceburg\, Indiana\, Sts. Peter 
+ and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Men ages 13 and up\; register at e6catholicmensconference.com
+ .\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, page 7.
+  https://bulletins.discovermass.com/download.php?bulletin=iaHyop5oFsCDn5
+ 01U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%
+ 2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-eve12b844-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Scrip Gift Certificate Sales at Sts. Peter and Paul
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
+LOCATION:Back of Church\, Sts. Peter and Paul\, Sts. Peter and Paul\, Cal
+ ifornia\, OH
+DESCRIPTION:Gift certificates sold first Sunday of each month.\nNo time p
+ rinted.\nSource: Sts. Peter and Paul family bulletin\, Dec 27\, 2026\, p
+ age 6. https://bulletins.discovermass.com/download.php?bulletin=iaHyop5o
+ FsCDn501U%2BU%2BnnZ%2FdEzZj0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6
+ QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJtAl3dC2yF6w%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-dea652bd4-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T141500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Parish Office\, Sts. Peter and Paul\, Sts. Peter and Paul\, Cali
+ fornia\, OH
+DESCRIPTION:Submit bulletin items by Monday 2 PM.\nSource: Sts. Peter and
+  Paul family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discov
+ ermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj0AT8
+ a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2BLpJt
+ Al3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-con681155-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T184000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Call Rev. Phillip Devous for other times.\nSource: Sts. Peter
+  and Paul family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.di
+ scovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj
+ 0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2B
+ LpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-con8bfc82-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Call Rev. Phillip Devous for other times.\nSource: Sts. Peter
+  and Paul family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.di
+ scovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj
+ 0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2B
+ LpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-41-con39557e-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sts. Peter and Paul
+DTSTART;TZID=America/New_York:20261227T080000
+DTEND;TZID=America/New_York:20261227T085000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Sts. Peter and Paul\, Sts. Peter and Paul\, California\, OH
+DESCRIPTION:Call Rev. Phillip Devous for other times.\nSource: Sts. Peter
+  and Paul family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.di
+ scovermass.com/download.php?bulletin=iaHyop5oFsCDn501U%2BU%2BnnZ%2FdEzZj
+ 0AT8a4a7K1k4DbD%2FHghlCF4%2FAcdVsSKuvKuwB6bB6QfjeJ%2FL5mK7Vdden2XfxXK%2B
+ LpJtAl3dC2yF6w%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

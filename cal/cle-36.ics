@@ -23,4 +23,83 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-36-lita20458-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T093000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Cleveland\
+ , OH
+DESCRIPTION:Seventh Day within the Octave of the Nativity.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel\, Cl
+ eveland family bulletin\, Dec 27\, 2026\, page 4. https://container.pari
+ shesonline.com/bulletins/14/0582/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-36-lit827f07-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Cleveland\
+ , OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Mount Carmel\, Cleveland family bulletin
+ \, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletin
+ s/14/0582/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-36-lit6f743c-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Cleveland\
+ , OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Our Lady of Mount Carmel\, Cleveland family bulletin\,
+  Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/
+ 14/0582/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-36-lit66597a-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T180000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Cleveland\
+ , OH
+DESCRIPTION:Epiphany of the Lord.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: Our Lady of Mount Carmel\, Cleveland family bulletin\,
+  Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins/
+ 14/0582/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-36-fel420031-20270117@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Grief Support Group (In-Person)
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+LOCATION:Our Lady of Mount Carmel\, Cleveland Family of Parishes
+DESCRIPTION:Catholic Cemeteries Association\; 3rd Sundays monthly.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Our Lady of Mount Car
+ mel\, Cleveland family bulletin\, Dec 27\, 2026\, page 4. https://contai
+ ner.parishesonline.com/bulletins/14/0582/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-36-felfd0f44-20270117@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Grief Support Group (Virtual)
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:Our Lady of Mount Carmel\, Cleveland Family of Parishes
+DESCRIPTION:Catholic Cemeteries Association\; 3rd Sundays monthly.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Our Lady of Mount Car
+ mel\, Cleveland family bulletin\, Dec 27\, 2026\, page 4. https://contai
+ ner.parishesonline.com/bulletins/14/0582/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

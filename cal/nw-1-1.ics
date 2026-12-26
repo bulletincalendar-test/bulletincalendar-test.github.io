@@ -24,116 +24,126 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-1-lita6ee1d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-lit6631f5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-lit0d69c8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:NW-1-dea396b03-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Due
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T081500
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:For Jan 10 bulletin\; email bulletin.holycrossfop@gmail.com.\
+ nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 6. https://fi
+ les.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-litab78f8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Mass at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Vigil of Solemnity of Mary.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, pag
+ e 6. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit7fd7e5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 202
+ 6\, page 6. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52e
+ e19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-lit6caf3f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Holy Trinity
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T110000
-LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:NW-1-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Andre Bessette Relic Mass
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\
+ , 2026\, page 13. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youb010cb-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:High School Lunches (9Th-12th)
-DTSTART;TZID=America/New_York:20270111T111800
-DTEND;TZID=America/New_York:20270111T114500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261221T111800
-EXDATE;TZID=America/New_York:20261228T111800
-EXDATE;TZID=America/New_York:20270104T111800
-LOCATION:The Fr. Yauss
-DESCRIPTION:No lunches Dec 21\, Dec 28\, Jan 4.\nSource: Holy Cross famil
- y bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/uplo
- ads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+UID:NW-1-fela7d08d-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Social Group at Holy Trinity
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:St. Isidore Room\, Grotto\, Holy Trinity\, 120 E Main St\, Coldw
+ ater\, OH 45828
+DESCRIPTION:Holy Cross women welcome\; check MyParish App.\nNo time print
+ ed.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 7. https:
+ //files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnoffi
+ cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youa6f96f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christ & Coffee (7Th-12th)
-DTSTART;TZID=America/New_York:20261229T071500
-DTEND;TZID=America/New_York:20261229T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:Rooster Joe
-DESCRIPTION:No Christ & Coffee Dec 22 or Dec 29.\nSource: Holy Cross fami
- ly bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upl
- oads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin be
- fore you go.
+UID:NW-1-eve320259-20270130@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Retreat at Holy Trinity
+DTSTART;TZID=America/New_York:20270130T083000
+DTEND;TZID=America/New_York:20270130T093000
+LOCATION:Grotto\, Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:25 men 21+\, free\, meals\; overnight in Father Yauss Buildin
+ g.\nEnd time not printed\, so it is set to 1 hour.\nSource: Holy Cross f
+ amily bulletin\, Dec 27\, 2026\, page 8. https://files.cdn-files-a.com/u
+ ploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-eve204b46-20270206@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Welcome Retreat at Holy Trinity
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+LOCATION:Grotto\, Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Feb 6-7\; free overnight\; registration opens Jan 2 at 8 am.\
+ nNo time printed.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, 
+ page 8. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b
+ 2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-eve145ae5-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Second Grade Retreat
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:Coldwater High School\; parents encouraged.\nSource: Holy Cro
+ ss family bulletin\, Dec 27\, 2026\, page 11. https://files.cdn-files-a.
+ com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-adodf1f5e-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Holy Trinity
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T114500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
-DESCRIPTION:Regular weekly adoration.\nSource: Holy Cross family bulletin
- \, Dec 20\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874
- /normal_6b2459576f876.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_
+ 6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-evea25e0b-20270207@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Children's Liturgy of the Word (Ages 3-K) at Holy Trinity
+DTSTART;TZID=America/New_York:20270207T080000
+DTEND;TZID=America/New_York:20270207T090000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270322T045959Z
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Starting Feb 7 through Mar 21\; also 10 am Mass.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\
+ , Dec 27\, 2026\, page 11. https://files.cdn-files-a.com/uploads/6703874
+ /normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

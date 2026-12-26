@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-15-lit207d88-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T060000
 DTEND;TZID=America/New_York:20261231T070000
@@ -37,7 +37,7 @@ DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-lit80e16a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T123000
@@ -49,7 +49,7 @@ DESCRIPTION:Parish office closed.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-lit49b636-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day Mass\; parish office closed.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-litcc37d5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -74,7 +74,7 @@ DESCRIPTION:Holy day Mass with music\; parish office closed.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-eveacc6ec-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Spirituality Group at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T130000
@@ -87,7 +87,7 @@ DESCRIPTION:Meets every other Friday.\nSource: Jesuit Parish Family famil
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-deadec561-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Winter Retreat Registration Deadline at St. Francis Xavier
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -99,7 +99,7 @@ DESCRIPTION:Scan QR code to register.\nNo time printed.\nSource: Jesuit P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-eve139487-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Love in Action: Catholic Social Teaching 101 at St. Francis Xavie
  r
 DTSTART;TZID=America/New_York:20270119T190000
@@ -113,7 +113,7 @@ DESCRIPTION:Part 1 of 3-part series\; Zoom link by email.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-evedc6198-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Family Winter Retreat at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270123T083000
 DTEND;TZID=America/New_York:20270123T150000
@@ -125,12 +125,12 @@ DESCRIPTION:Saturday retreat day\; register by Jan 11.\nSource: Jesuit Pa
  letin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-15-ado37f9ed-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:S-15-ado37f9ed-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
 DESCRIPTION:Monday through Friday.\nSource: Jesuit Parish Family family b
  ulletin\, Dec 27\, 2026\, page 1. https://stxchurch.org/wp-content/uploa
@@ -138,11 +138,11 @@ DESCRIPTION:Monday through Friday.\nSource: Jesuit Parish Family family b
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-con9b303f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 45202
 DESCRIPTION:Saturday confession only.\nSource: Jesuit Parish Family famil
  y bulletin\, Dec 27\, 2026\, page 1. https://stxchurch.org/wp-content/up
@@ -151,11 +151,11 @@ DESCRIPTION:Saturday confession only.\nSource: Jesuit Parish Family famil
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-adof7f48d-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Tuesday Adoration and Benediction at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T183000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Francis Xavier\, 611 Sycamore St\, Cincinnati\, OH 
  45202
 DESCRIPTION:Confession available throughout the hour\; Jan 5 first.\nSour
@@ -165,7 +165,7 @@ DESCRIPTION:Confession available throughout the hour\; Jan 5 first.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-15-fel29fd8a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Book Club at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261229T143000
 DTEND;TZID=America/New_York:20261229T153000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-13-lit872b94-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -40,11 +40,11 @@ DESCRIPTION:Solemnity of Mary\, for all parishioners.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-adoc5f5be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary & Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Immaculate Heart of Mary Campus\, Immaculate Heart of Mary\, Imm
  aculate Heart of Mary\, Austintown\, OH
 DESCRIPTION:Adoration begins with the Rosary.\nEnd time not printed\, so 
@@ -56,7 +56,7 @@ DESCRIPTION:Adoration begins with the Rosary.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-13-eve45b4de-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Bible Study at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T110000

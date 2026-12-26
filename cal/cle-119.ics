@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-119-lit2c1247-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261231T203000
 DTEND;TZID=America/New_York:20261231T213000
@@ -38,8 +38,8 @@ DESCRIPTION:New Year's Eve Mass\; Living and Deceased of the Parish.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-lit007d9e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of Mary\, Holy Mother of God at St. Jude in Elyria
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Jude in Elyria\, St. Jude in Elyria\, Elyria\, OH
@@ -51,7 +51,7 @@ DESCRIPTION:Holy day Mass\; Religious Vocations intention.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-you765a8c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Boy Scouts at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -64,7 +64,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-lit5c9ffb-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Chaplet at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -76,7 +76,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-eved9d660-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Helping Hands Food Collection at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -89,7 +89,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-eve3dc0fe-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Helping Hands Food Collection at St. Jude in Elyria
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -101,7 +101,7 @@ DESCRIPTION:No time printed.\nSource: St. Jude in Elyria family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-eve9051c5-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
@@ -113,7 +113,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-lit4e6557-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No Morning Mass at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T093000
@@ -125,7 +125,7 @@ DESCRIPTION:No 8:30AM Mass this day.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-eve3f9d2a-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pre-Baptismal Class at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -138,7 +138,7 @@ DESCRIPTION:Register by calling rectory\; parents and godparents.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-evedfade3-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Theology on the Rocks West
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -151,7 +151,7 @@ DESCRIPTION:Adults 40+\; $15\; vocations talk by Fr. Eric Garris.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-lit252acf-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Charismatic Healing Mass
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -164,11 +164,11 @@ DESCRIPTION:Praise 7:00\, liturgy 7:30\; healing prayer teams after.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-eve51e9c2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Jude in Elyria\, St. Jude in Elyria\, Elyria\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
  ude in Elyria family bulletin\, Dec 27\, 2026\, page 3. https://containe
@@ -177,11 +177,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-lit9f6b17-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Jude in Elyria\, St. Jude in Elyria\, Elyria\, OH
 DESCRIPTION:During 11:00 am Mass.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Jude in Elyria family bulletin\, Dec 27\, 2026\, p
@@ -190,11 +190,11 @@ DESCRIPTION:During 11:00 am Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-fel28150c-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:AA at St. Jude in Elyria
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261227T193000
 DTEND;TZID=America/New_York:20261227T203000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Family Center\, St. Jude in Elyria\, St. Jude in Elyria\, Elyria
  \, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
@@ -204,11 +204,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-concb1acf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Jude in Elyria\, St. Jude in Elyria\, Elyria\, OH
 DESCRIPTION:Other times by appointment.\nSource: St. Jude in Elyria famil
  y bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.co
@@ -217,11 +217,11 @@ DESCRIPTION:Other times by appointment.\nSource: St. Jude in Elyria famil
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-adof95ee5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Jude in Elyria
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T100000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Jude in Elyria\, St. Jude in Elyria\, Elyria\, OH
 DESCRIPTION:Source: St. Jude in Elyria family bulletin\, Dec 27\, 2026\, 
  page 1. https://container.parishesonline.com/bulletins/14/1352/20261227B
@@ -229,11 +229,11 @@ DESCRIPTION:Source: St. Jude in Elyria family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-119-fela75634-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grief Support Group
 DTSTART;TZID=America/New_York:20270117T150000
 DTEND;TZID=America/New_York:20270117T160000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270325T045959Z
 LOCATION:St. Jude in Elyria Family of Parishes
 DESCRIPTION:In-person 3 PM\; virtual 5 PM\; free\; next Jan 17.\nEnd time
   not printed\, so it is set to 1 hour.\nSource: St. Jude in Elyria famil

@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-1-lit5552dc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at Cathedral Basilica of the Assumption
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Cathedral Basilica of the Assumption\, Cathedral Basilica of the
-  Assumption\, Covington\, OH
-DESCRIPTION:Intention of Mary Harris.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: Cathedral Basilica of the Assumption family bullet
- in\, Dec 20\, 2026\, page 3. https://covcathedral.com/wp-content/uploads
- /2026/12/CAthedral-Bulletin-4th-Sunday-of-Advent_12-20-2026.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-1-lit330161-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at Cathedral Basilica of the Assumption
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Cathedral Basilica of the Assumption\, Cathedral Basilica of the
-  Assumption\, Covington\, OH
-DESCRIPTION:Intention of Alfred and Reba Lehman.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Cathedral Basilica of the Assumption fa
- mily bulletin\, Dec 20\, 2026\, page 3. https://covcathedral.com/wp-cont
- ent/uploads/2026/12/CAthedral-Bulletin-4th-Sunday-of-Advent_12-20-2026.p
- df\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-1-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -65,13 +37,12 @@ DESCRIPTION:Marriage renewal weekend\; call 513-286-3013.\nNo time printe
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-1-condfa26c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Cathedral Basilica of the Assumpti
- on
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:COV-1-condfa26c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of the Assumption
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Cathedral\, Cathedral Basilica of the Assumption\, Cathedral Bas
  ilica of the Assumption\, Covington\, OH
 DESCRIPTION:Also anytime by appointment.\nSource: Cathedral Basilica of t
@@ -81,12 +52,11 @@ DESCRIPTION:Also anytime by appointment.\nSource: Cathedral Basilica of t
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-1-con710d2c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Cathedral Basilica of the Assumpti
- on
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of the Assumption
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Cathedral\, Cathedral Basilica of the Assumption\, Cathedral Bas
  ilica of the Assumption\, Covington\, OH
 DESCRIPTION:Also anytime by appointment.\nSource: Cathedral Basilica of t

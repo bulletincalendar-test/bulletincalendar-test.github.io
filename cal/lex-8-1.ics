@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-8-litd26faa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Lawrence Mission
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Lawrence Mission
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Lawrence Mission\, St. Lawrence Mission\, Greenup\, OH

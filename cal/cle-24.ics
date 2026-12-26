@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-24-litdb6187-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Wine at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261227T070000
 DTEND;TZID=America/New_York:20261227T080000
@@ -39,7 +39,7 @@ DESCRIPTION:Feast of St. John\; bring your own wine bottles.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-litae0a76-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Wine at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -53,7 +53,7 @@ DESCRIPTION:Feast of St. John\; bring your own wine bottles.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit2af36f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Wine at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261227T121500
 DTEND;TZID=America/New_York:20261227T131500
@@ -67,7 +67,7 @@ DESCRIPTION:Feast of St. John\; bring your own wine bottles.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-ado75fff0-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour of Reparation to the Holy Face at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T093000
@@ -80,7 +80,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lite622de-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Anticipated Mass: Solemnity of Mary\, Holy Mother of God at Mary 
  Queen of Peace
 DTSTART;TZID=America/New_York:20261231T163000
@@ -95,8 +95,8 @@ DESCRIPTION:Anticipated Mass\; Holy Day of Obligation Jan 1.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-ado3eac1f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T234500
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -108,8 +108,8 @@ DESCRIPTION:New Year's Eve adoration.\nSource: Mary Queen of Peace family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-conf8e150-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T234500
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -121,7 +121,7 @@ DESCRIPTION:New Year's Eve confessions.\nSource: Mary Queen of Peace fami
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit791737-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Praying of Te Deum (Indulgenced Act) at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261231T234500
 DTEND;TZID=America/New_York:20270101T004500
@@ -135,7 +135,7 @@ DESCRIPTION:Indulgenced act\; bulletin text says about 11:50 PM.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit65aae3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Midnight Latin Novus Ordo Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T000000
 DTEND;TZID=America/New_York:20270101T010000
@@ -149,7 +149,7 @@ DESCRIPTION:Solemnity of Mary\; Holy Day of Obligation.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit1a0e39-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Praying of Veni Creator Spiritus (Indulgenced Act) at Mary Queen 
  of Peace
 DTSTART;TZID=America/New_York:20270101T004500
@@ -164,7 +164,7 @@ DESCRIPTION:Indulgenced act for January 1 after Midnight Mass.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-feldd72c0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Social at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T010000
 DTEND;TZID=America/New_York:20270101T020000
@@ -177,8 +177,8 @@ DESCRIPTION:New Year's toast after Midnight Mass.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-con73635c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T060000
 DTEND;TZID=America/New_York:20270101T063000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -190,9 +190,8 @@ DESCRIPTION:First Friday confessions.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit5e26d1-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass for Solemnity of Mary\, Holy Mother of God at Mary Queen of 
- Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T063000
 DTEND;TZID=America/New_York:20270101T073000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -204,8 +203,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-adocaf984-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T083000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -217,8 +216,8 @@ DESCRIPTION:First Friday adoration.\nSource: Mary Queen of Peace family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-con9bcd6d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T083000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -230,9 +229,8 @@ DESCRIPTION:First Friday confessions.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-litecc797-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass for Solemnity of Mary\, Holy Mother of God at Mary Queen of 
- Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -244,8 +242,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-ado1c535e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -257,8 +255,8 @@ DESCRIPTION:First Friday adoration.\nSource: Mary Queen of Peace family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-con759fbc-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -270,7 +268,7 @@ DESCRIPTION:First Friday confessions.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-litb478a8-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass for Solemnity of Mary\, Holy Mother of God (Latin Novus Ordo
  ) at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270101T110000
@@ -284,8 +282,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-con42d09a-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T080000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -297,8 +295,8 @@ DESCRIPTION:First Saturday confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-ado6cc3ae-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T084500
 DTEND;TZID=America/New_York:20270102T094500
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -310,7 +308,7 @@ DESCRIPTION:First Saturday adoration.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit27caee-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Rosary for First Saturday at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T091500
 DTEND;TZID=America/New_York:20270102T101500
@@ -323,7 +321,7 @@ DESCRIPTION:First Saturday Rosary.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-ado15193e-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T093500
 DTEND;TZID=America/New_York:20270102T103500
@@ -336,7 +334,7 @@ DESCRIPTION:First Saturday Benediction.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-fela83eef-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer Group at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
@@ -349,9 +347,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lita8b977-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass: Solemnity of the Epiphany of the Lord at Mary Queen o
- f Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Vigil Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -363,9 +360,8 @@ DESCRIPTION:Epiphany Vigil Mass\; Holy Day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit4b6e1f-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass: Solemnity of the Epiphany of the Lord at Mary Queen of Peac
- e
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270103T063000
 DTEND;TZID=America/New_York:20270103T073000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -377,9 +373,8 @@ DESCRIPTION:Epiphany Holy Day Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lita0b0da-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass: Solemnity of the Epiphany of the Lord at Mary Queen of Peac
- e
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
@@ -391,7 +386,7 @@ DESCRIPTION:Epiphany Holy Day Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit474aba-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass: Solemnity of the Epiphany of the Lord (Latin Novus Ordo) at
   Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270103T110000
@@ -405,7 +400,7 @@ DESCRIPTION:Epiphany Holy Day Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit777fae-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Epiphany Water at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270105T064500
 DTEND;TZID=America/New_York:20270105T074500
@@ -419,7 +414,7 @@ DESCRIPTION:Bring labeled salt and water in gallon-plus containers\; arri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-lit6743ce-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Epiphany Water at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T190000
@@ -433,7 +428,7 @@ DESCRIPTION:Bring labeled salt and water in gallon-plus containers\; arri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-you91b51d-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Free Throw Competition at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270108T143000
 DTEND;TZID=America/New_York:20270108T153000
@@ -446,7 +441,7 @@ DESCRIPTION:Ages 9 to 12\; enter back doors\, go down steps.\nSource: Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-fel9a6c69-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Arroz Cook-Off at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -459,7 +454,7 @@ DESCRIPTION:Rescheduled from November\; enter by contacting the school.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-felb08c39-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vincent DeMio Memorial Gala at Mary Queen of Peace
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -470,12 +465,12 @@ DESCRIPTION:Immaculate Conception Oratory music\; suggested $50 donation.
  /20261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-24-cone4d99c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:CLE-24-cone4d99c-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T090000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
   OH
 DESCRIPTION:Weekday confessions.\nEnd time not printed\, so it is set to 
@@ -485,11 +480,11 @@ DESCRIPTION:Weekday confessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-con81d114-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261226T084500
 DTEND;TZID=America/New_York:20261226T091500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
   OH
 DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
@@ -499,11 +494,11 @@ DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-cone9b41d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Mary Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Mary Queen of Peace\, Mary Queen of Peace\, Cleveland\,
   OH
 DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
@@ -513,7 +508,7 @@ DESCRIPTION:Saturday confessions.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-24-felaa3901-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Community Meal at Mary Queen of Peace
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T140000

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-6-litc35d0e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Teresa of the Infant Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Teresa of the Infant Jesus
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
@@ -38,12 +38,12 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-evef041f0-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Council 15424 Meeting at St. Teresa of the In
  fant Jesus
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=4MO;UNTIL=20270324
 LOCATION:St. Teresa of the Infant Jesus\, 6925 W US-36\, Covington\, OH 4
  5318
 DESCRIPTION:Monthly meeting.\nNo time printed.\nSource: Our Lady of Fatim

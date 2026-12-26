@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:EVV-25-lit3d09a9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Joseph\, St. Joseph\, Evansville\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:World Day of Prayer for Peace.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-25-lit107ccf-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Joseph\, St. Joseph\, Evansville\, OH

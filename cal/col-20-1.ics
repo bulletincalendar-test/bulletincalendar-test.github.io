@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-20-lit7499b0-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Vigil Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:Vigil of Solemnity of Mary\, holy day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-litd5f74e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
@@ -49,11 +49,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con6241cf-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: St. Bernadette family bulletin\, Dec 27\, 2026\, pag
@@ -62,11 +62,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-conbb1506-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270105T113000
 DTEND;TZID=America/New_York:20270105T120000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:First Tuesdays confessions.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 27\, 20
@@ -75,11 +75,11 @@ DESCRIPTION:First Tuesdays confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-adocf480e-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Holy Hour at St. Joseph
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:First Thursdays\; starts after NOON Mass.\nNo time printed.\n
  Source: St. Bernadette family bulletin\, Dec 27\, 2026\, page 2. https:/
@@ -87,12 +87,12 @@ DESCRIPTION:First Thursdays\; starts after NOON Mass.\nNo time printed.\n
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-20-ado59d83c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-20-ado59d83c-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Quiet Hour at St. Joseph
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T130000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Sugar Grove\, OH
 DESCRIPTION:Church open for silent prayer.\nSource: St. Bernadette family
   bulletin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/11858/bu

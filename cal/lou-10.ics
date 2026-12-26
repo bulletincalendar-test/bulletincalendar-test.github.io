@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-10-litebded8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Boniface\, St. Boniface\, Louisville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Boniface family bulletin\, Dec 20\, 2026\, page 4. h
- ttps://www.stbonifaceparish.com/uploads/3/9/2/0/39209415/122026b.pdf\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-10-lit850361-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Boniface
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Boniface
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Boniface\, St. Boniface\, Louisville\, OH

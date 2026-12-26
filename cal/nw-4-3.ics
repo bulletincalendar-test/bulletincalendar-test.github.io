@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-4-litccc149-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass: Mary\, Mother of God at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
@@ -38,8 +38,8 @@ DESCRIPTION:Holy Day vigil\; intention Nancy Eyink birthday.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con7af1e8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T084000
 DTEND;TZID=America/New_York:20261231T091000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
@@ -51,8 +51,8 @@ DESCRIPTION:No St. Lawrence confession Dec 31.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit673003-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass: Mary\, Mother of God at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
@@ -64,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -76,7 +76,7 @@ DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pregnancy Loss and Infertility Small Group
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -88,7 +88,7 @@ DESCRIPTION:First meeting\; contact Christen and Sydney.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T193000
@@ -101,7 +101,7 @@ DESCRIPTION:$85/couple\; doors open 6:30pm.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -113,11 +113,11 @@ DESCRIPTION:Feb 19–21\; apply early\, weekends fill quickly.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-cond56e50-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
 DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
   family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
@@ -126,11 +126,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con26d329-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
 DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
   family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
@@ -138,12 +138,12 @@ DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-4-eve6a7d4c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:NW-4-eve6a7d4c-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T110000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, 116 N Mill St\, Botkins\, OH 45306
 DESCRIPTION:Printed Dec 28–Jan 1 only.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Holy Face of Jesus Parish family bulletin\, Dec 2
@@ -153,7 +153,7 @@ DESCRIPTION:Printed Dec 28–Jan 1 only.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve929804-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Rosary at Immaculate Conception
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T170000

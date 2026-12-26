@@ -23,4 +23,115 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-163-lit8dcf4e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-lit036a91-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-litffe5b1-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270101T113000
+DTEND;TZID=America/New_York:20270101T123000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-lit2be036-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270103T083000
+DTEND;TZID=America/New_York:20270103T093000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Epiphany Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-lit75c73d-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Epiphany Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-lit5aa71d-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Stanislaus
+DTSTART;TZID=America/New_York:20270103T113000
+DTEND;TZID=America/New_York:20270103T123000
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Epiphany Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27\, 2026\, 
+ page 2. https://container.parishesonline.com/bulletins/14/0242/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-con6eb085-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Stanislaus
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:Saturday confession.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Stanislaus\, Cleveland family bulletin\, Dec 27
+ \, 2026\, page 2. https://container.parishesonline.com/bulletins/14/0242
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-con8db22a-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Stanislaus
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T090000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:First Saturdays of each month.\nEnd time not printed\, so it 
+ is set to 30 minutes.\nSource: St. Stanislaus\, Cleveland family bulleti
+ n\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulleti
+ ns/14/0242/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-163-litd413cc-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Saint Anthony Novena at St. Stanislaus
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
+LOCATION:St. Stanislaus\, St. Stanislaus\, Cleveland\, OH
+DESCRIPTION:After 7 PM Mass.\nNo time printed.\nSource: St. Stanislaus\, 
+ Cleveland family bulletin\, Dec 27\, 2026\, page 2. https://container.pa
+ rishesonline.com/bulletins/14/0242/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

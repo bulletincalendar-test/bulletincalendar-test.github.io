@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-4-litc88d44-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Our Lady of the Valley
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
-DESCRIPTION:Christmas Day Mass\, English.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: Queen of Apostles family bulletin\, Dec 27\, 2
- 026\, page 6. https://bulletins.discovermass.com/download.php?bulletin=f
- k4FJNqarI3sbeZHDBMeQnPAhLVJNLaEHsqrUHohfzhTDRBzUTP2rmLYx1KunqY%2FB6PdWZX
- VBcaunBngIjKamN0yr%2Bv5CEDRLTM3gQygAuc%3D\nUnofficial. Check the bulleti
- n before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-4-lit57ff30-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil of Solemnity of Mary at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -53,7 +39,7 @@ DESCRIPTION:Vigil Mass\, English.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-lit89ecb7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +53,7 @@ DESCRIPTION:Holy day Mass\, English.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Home Blessing Materials
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -81,7 +67,7 @@ DESCRIPTION:Materials available at Masses\; take home to bless homes.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-dea0afc2e-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Meatloaf Drop-Off at Our Lady of the Valley
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -95,7 +81,7 @@ DESCRIPTION:Drop off frozen meatloaves before Masses\, Jan 9/10.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-fel50fd58-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Luncheon
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T124500
@@ -108,7 +94,7 @@ DESCRIPTION:OCIA reconvenes\; light luncheon most Sundays.\nSource: Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-eve354cbd-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Faith Formation
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -121,7 +107,7 @@ DESCRIPTION:Reconvenes January 10\, 2027.\nNo time printed.\nSource: Quee
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-deab50bc5-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Return Keep Christ in Christmas Signs
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -134,11 +120,11 @@ DESCRIPTION:Return signs to church by this Sunday.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-con4a5259-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Our Lady of the Valley
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
 DESCRIPTION:Saturday confessions.\nSource: Queen of Apostles family bulle
  tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
@@ -148,11 +134,11 @@ DESCRIPTION:Saturday confessions.\nSource: Queen of Apostles family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:S-4-ado1bf0f8-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Our Lady of the Valley
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Valley\, 330 W Vine St\, Cincinnati\, OH 45215
 DESCRIPTION:Third Wednesday of the month.\nSource: Queen of Apostles fami
  ly bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com

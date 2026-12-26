@@ -25,55 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-28-litdc1062-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Midnight Mass at Our Lady\, Queen of the Most Holy Rosa
- ry Cathedral
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
- Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
-DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral family bul
- letin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/downl
- oad.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxCenOhp
- 3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnofficia
- l. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-28-lit5e21dc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:Sts. Adalbert & Hedwig
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral famil
- y bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/
- download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxC
- enOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-28-lit55a924-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Our Lady\, Queen of the Most Holy Rosary Ca
- thedral
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
- Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Our Lady\, Queen of the Most Holy Rosary Cathedral famil
- y bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/
- download.php?bulletin=5oCfZvXZhSqLioHkwMXLoe77clo2icSHs47oMg6ubDULC0tnxC
- enOhp3K5o0VZ%2B17QpXVOQ%2FhHh6UbZgrWzah0sEfJOkKbpz%2BHjudrXPeQM%3D\nUnof
- ficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-28-lit6b880d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:Sts. Adalbert & Hedwig
@@ -86,9 +40,9 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-lit6a8bdb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Our Lady\, Queen of the
-  Most Holy Rosary Cathedral
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady\, Queen of the Most Holy Ro
+ sary Cathedral
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
@@ -102,7 +56,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-evef51437-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Class at Our Lady\, Queen of the Most Holy Rosary Cathedral
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -117,7 +71,7 @@ DESCRIPTION:Classes resume Wednesday evening.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-eve819c2e-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Carol Singalong at Our Lady\, Queen of the Most Holy Rosary Cathe
  dral
 DTSTART;TZID=America/New_York:20270108T150000
@@ -133,7 +87,7 @@ DESCRIPTION:Christmas and Epiphany carols on Skinner Organ.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-litf3506b-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemn Vespers at Our Lady\, Queen of the Most Holy Rosary Cathed
  ral
 DTSTART;TZID=America/New_York:20270108T160000
@@ -150,7 +104,7 @@ DESCRIPTION:Evening Prayer with chanted psalms and Christmas music.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-fel25dcef-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Cookie Reception at Our Lady\, Queen of the Most Holy R
  osary Cathedral
 DTSTART;VALUE=DATE:20270108
@@ -167,7 +121,7 @@ DESCRIPTION:Follows Solemn Vespers.\nNo time printed.\nSource: Our Lady\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-you6e3a11-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Religious Education Resumes at Our Lady\, Queen of the
   Most Holy Rosary Cathedral
 DTSTART;TZID=America/New_York:20270110T084500
@@ -183,7 +137,7 @@ DESCRIPTION:Classes resume Sunday morning.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-lita2b589-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of the Luminous Mysteries Murals at Our Lady\, Queen of 
  the Most Holy Rosary Cathedral
 DTSTART;TZID=America/New_York:20270110T100000
@@ -199,7 +153,7 @@ DESCRIPTION:Bishop Thomas blesses murals during Mass.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-evedbe15f-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Share Your Faith Day
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -213,11 +167,11 @@ DESCRIPTION:Diocese event\; tickets $13.91 including fees.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-conf058c9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Sts. Adalbert & Hedwig
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: Our Lady\, Queen of the Most Holy Rosary Ca
@@ -228,11 +182,11 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-con58e99b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady\, Queen of the Most Holy Rosary Cathedral
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady\, Queen of the Most Holy Rosary Cathedral\, Our Lady\, 
  Queen of the Most Holy Rosary Cathedral\, Toledo\, OH
 DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
@@ -244,7 +198,7 @@ DESCRIPTION:Regular Saturday confession.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-28-eve618e74-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Luminous Mysteries Rosary at Our Lady\, Queen of the Most Holy Ro
  sary Cathedral
 DTSTART;TZID=America/New_York:20261231T183000

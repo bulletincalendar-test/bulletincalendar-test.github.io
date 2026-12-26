@@ -23,4 +23,209 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-41-lit4af0b4-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Spanish Rosary at St. Caspar
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T180000
+LOCATION:South Wing\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Sunday Spanish rosary.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4m5KFCm
+ 4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFg
+ dieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lit2fe8f9-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass – St. Sylvester I at St. Caspar
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Intention: Mike Mack.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, page 2. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4m5KFCm4
+ Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgd
+ ieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lita0386d-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at St. Caspar
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Intention: Diane Juarez & her children.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\
+ , 2026\, page 2. https://bulletins.discovermass.com/download.php?bulleti
+ n=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopL
+ tZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-adoe703dd-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Caspar
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:No adoration on New Year's Day.\nNo time printed.\nSource: St
+ . Caspar family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.dis
+ covermass.com/download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdca
+ Ox5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrt
+ bxv65D8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lit4dd3a7-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Caspar
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:For St. Caspar parishioners.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4
+ m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1E
+ HDHaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lit6c39c6-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Caspar
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Intention: Joanne Miller.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, page 
+ 2. https://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4m5K
+ FCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDH
+ aFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lit31c83f-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Caspar
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Intention: Isabel Andrade.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, page
+  2. https://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4m5
+ KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHD
+ HaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-eve8abc23-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Breakfast at St. Caspar
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:Parish Life Center\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Donations support seminarians.\nSource: St. Caspar family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FK
+ MDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-eved87aba-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Guadalupe Society at St. Caspar
+DTSTART;TZID=America/New_York:20270103T160000
+DTEND;TZID=America/New_York:20270103T170000
+LOCATION:North Wing\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ aspar family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5
+ %2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv
+ 65D8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-lit4783b7-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Spanish Rosary at St. Caspar
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T180000
+LOCATION:South Wing\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. C
+ aspar family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5
+ %2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv
+ 65D8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-dea0f1c6a-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline for January 3 Items at St. Caspar
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T101500
+LOCATION:Parish Office\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Items for January 3 bulletin.\nSource: St. Caspar family bull
+ etin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKM
+ DbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-dea8c7942-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Perpetuate the Gift Deadline at St. Caspar
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Gifts Sept 20 to Dec 31 count.\nNo time printed.\nSource: St.
+  Caspar family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
+ overmass.com/download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaO
+ x5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtb
+ xv65D8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-dea285275-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:2026 Contributions Deadline at St. Caspar
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Later gifts recorded in 2027.\nNo time printed.\nSource: St. 
+ Caspar family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.disco
+ vermass.com/download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx
+ 5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbx
+ v65D8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-eveef5584-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Tuesday Bible Study at St. Caspar
+DTSTART;TZID=America/New_York:20270105T103000
+DTEND;TZID=America/New_York:20270105T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261229T103000
+LOCATION:St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:No Bible Study Dec 29.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Caspar family bulletin\, Dec 27\, 2026\, page 5. 
+ https://bulletins.discovermass.com/download.php?bulletin=l8GDqnzA4m5KFCm
+ 4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQYRs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFg
+ dieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-41-fel0969e7-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Cardio Drumming at St. Caspar
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Parish Life Center\, St. Caspar\, St. Caspar\, Wauseon\, OH
+DESCRIPTION:Break Dec 22 and 29\; resumes Jan 5.\nSource: St. Caspar fami
+ ly bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com
+ /download.php?bulletin=l8GDqnzA4m5KFCm4Zvg4ohxlhhj%2FhdCdcaOx5%2BMP3ekQY
+ Rs%2FKMDbHVFuEc90FopLtZdeYqpMS1EHDHaFgdieuJrXXvJ%2BUTa0mbrtbxv65D8%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

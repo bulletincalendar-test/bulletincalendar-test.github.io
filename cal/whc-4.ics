@@ -24,36 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-4-litbb0319-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Ann
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Ann\, St. Ann\, Shinnston\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Ann family bulletin\, Dec 20\, 2026\, page 1. https:
- //stannshinnston.com/download/december-20/?wpdmdl=652&refresh=6b2d856d53
- ba81798145389\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:WHC-4-lit85e5a5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at St. Ann
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T190000
-LOCATION:St. Ann\, St. Ann\, Shinnston\, OH
-DESCRIPTION:Carolyn Moschella intention.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Ann family bulletin\, Dec 20\, 2026\, page 
- 1. https://stannshinnston.com/download/december-20/?wpdmdl=652&refresh=6
- b2d856d53ba81798145389\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-4-adodb50ea-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Ann
 DTSTART;TZID=America/New_York:20261227T060000
 DTEND;TZID=America/New_York:20261227T070000
-RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261225T060000
 EXDATE;TZID=America/New_York:20270101T060000
 LOCATION:St. Margaret of Castello Adoration Chapel\, St. Ann\, St. Ann\, 
@@ -66,11 +42,11 @@ DESCRIPTION:Closed Fri Dec 25 and Jan 1\; Runs past midnight\, until 00:0
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-4-con016fc0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Ann
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Ann
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Ann\, St. Ann\, Shinnston\, OH
 DESCRIPTION:Also by appointment\; call Fr. Joe.\nSource: St. Ann family b
  ulletin\, Dec 20\, 2026\, page 2. https://stannshinnston.com/download/de

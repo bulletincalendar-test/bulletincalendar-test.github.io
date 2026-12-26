@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-lit771a37-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:Midnight Mass\; carols at 11:30 p.m.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: NWV family bulletin\, Dec 20\, 2026\, p
- age 9. https://files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a
- 94.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-litca278a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 9. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-5-lit55188e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Remy
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 9. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-lit38d1a1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Feast of St. Stephen Mass at St. Remy
 DTSTART;TZID=America/New_York:20261226T081500
 DTEND;TZID=America/New_York:20261226T091500
@@ -73,7 +37,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit536852-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Innocents Mass at St. Remy
 DTSTART;TZID=America/New_York:20261228T081500
 DTEND;TZID=America/New_York:20261228T091500
@@ -85,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lite2441b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Candlelight Mass at St. Remy
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -97,8 +61,8 @@ DESCRIPTION:Solemnity of Mary holy day Mass.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-litc0e180-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
@@ -109,8 +73,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-lit9527c2-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Remy
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
@@ -121,11 +85,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con9795f9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -133,11 +97,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67f621-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Remy
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Remy
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Remy\, 108 E Main St\, Russia\, OH 45363
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 9. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-28-lit706f1f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Good Shepherd
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Good Shepherd\, Good Shepherd\, Louisville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Good Shepherd family bulletin\, Dec 27\, 2026\, page 3. 
- https://files.ecatholic.com/2981/bulletins/20261227.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-28-lite147d2-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -49,7 +37,7 @@ DESCRIPTION:Octave of Nativity\; Solemnity of Mary\, Mother of God.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-28-fel945a1b-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies of Good Shepherd January Meeting at Good Shepherd
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
@@ -61,7 +49,7 @@ DESCRIPTION:New member outreach\; new year begins.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-28-eve937b86-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Card Party for a Cause at Good Shepherd
 DTSTART;TZID=America/New_York:20270112T103000
 DTEND;TZID=America/New_York:20270112T113000
@@ -73,11 +61,11 @@ DESCRIPTION:$8 includes lunch\; 50% benefits Catholic Women of Africa.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-28-conf9c678-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Good Shepherd
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Good Shepherd\, Good Shepherd\, Louisville\, OH
 DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma
  ss time printed.\nSource: Good Shepherd family bulletin\, Dec 27\, 2026\
@@ -86,11 +74,11 @@ DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-28-ado22c36e-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Good Shepherd
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T093000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:Church\, Good Shepherd\, Good Shepherd\, Louisville\, OH
 DESCRIPTION:Resumes Jan 6\; after morning Mass.\nSource: Good Shepherd fa
  mily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/2981

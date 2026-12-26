@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-15-lit6a2432-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - the Nativity of the Lord at St. Mary
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-LOCATION:Church\, St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Intention of Celebrant.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3
- yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7
- mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-15-lit9bec3d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - the Nativity of the Lord at St. Mary
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:Church\, St. Mary\, St. Mary\, Griffith\, OH
-DESCRIPTION:Intention of Celebrant.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 2. h
- ttps://bulletins.discovermass.com/download.php?bulletin=KIq%2BLfvgTKSFC3
- yvLKbphWPQFu1N7C7VsimuB5Re4MDOXd4RC12TfNDxs754DQDOKCkibMXfHkgH3%2BP7QCW7
- mk22gLbmmF16ElG9yzh7OLw%3D\nUnofficial. Check the bulletin before you go
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-15-eve2b0ebd-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Bingo at St. Mary
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T133000
@@ -68,7 +40,7 @@ DESCRIPTION:Prepaid reservation\; set-up includes lunch and dessert.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-evef861dc-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Classes Begin at St. Mary
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
@@ -82,7 +54,7 @@ DESCRIPTION:Classes resume after Christmas break.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-evea130a3-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Club Officers Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -95,7 +67,7 @@ DESCRIPTION:Officers meeting.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-eveafbbb3-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Society Meeting at St. Mary
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T100000
@@ -109,7 +81,7 @@ DESCRIPTION:Rosary Society meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-evefbeb02-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:March for Life Indianapolis Pilgrimage
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -122,7 +94,7 @@ DESCRIPTION:Bus $40 adults\, $10 ages 5-18\; register online.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-eved6ef34-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Soup\, Chili\, and Salad Buffet Fundraiser at St. Mary
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -135,11 +107,11 @@ DESCRIPTION:Rosary Society fundraiser\; more details to follow.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-con277664-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Griffith\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Mary family bulleti
  n\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com/download.
@@ -149,11 +121,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Mary family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-15-eve88c175-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Ann's Quilting Club
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T120000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270325T045959Z
 LOCATION:Church Hall\, St. Ann
 DESCRIPTION:Meets second and fourth Tuesdays.\nSource: St. Mary family bu
  lletin\, Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/down

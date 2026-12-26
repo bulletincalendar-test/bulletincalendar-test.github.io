@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LOU-34-lit7a0cf0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Ignatius Martyr
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -38,7 +38,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-34-lit79832b-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Saturday Mass (Combined English) at St. Ignatius Martyr
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -51,7 +51,7 @@ DESCRIPTION:Combined Saturday Mass held at St. Ignatius.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-34-lite0d61d-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Saturday Mass (Combined English) at St. Ignatius Martyr
 DTSTART;TZID=America/New_York:20270206T160000
 DTEND;TZID=America/New_York:20270206T170000
@@ -64,11 +64,11 @@ DESCRIPTION:Combined Saturday Mass held at St. Ignatius.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-34-felc4a813-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Bartholomew Bingo
 DTSTART;TZID=America/New_York:20261227T123000
 DTEND;TZID=America/New_York:20261227T133000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Jeffersontown Bingo Hall\, 9125 Galene Dr.
 DESCRIPTION:Doors 12:30\; preliminary games 2 pm.\nEnd time not printed\,
   so it is set to 1 hour.\nSource: St. Ignatius Martyr family bulletin\, 

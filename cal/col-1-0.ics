@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-1-lit740b6e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at Our Lady of Lourdes
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
@@ -38,11 +38,11 @@ DESCRIPTION:Vigil for Solemnity of Mary\, Holy Day.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-1-fel8d7a2b-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer and Fellowship at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270109T073000
 DTEND;TZID=America/New_York:20270109T083000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Ada\, OH
 DESCRIPTION:Next meeting January 9.\nSource: Our Lady\, the Immaculate Co
  nception family bulletin\, Dec 27\, 2026\, page 3. https://files.ecathol

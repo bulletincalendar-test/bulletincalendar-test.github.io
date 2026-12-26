@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-45-lit59bbd7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass – Mary\, Mother of God at St. Therese
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Therese
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
@@ -39,8 +39,8 @@ DESCRIPTION:Solemnity vigil\; New Year's Eve.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-litd8e95c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass – Solemnity of Mary\, Mother of God at St. Therese
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Therese
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
@@ -53,8 +53,8 @@ DESCRIPTION:Holy Day of Obligation\; For the People of the Parish.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-lit3cca11-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass – Solemnity of Mary\, Mother of God at St. Therese
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Therese
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Therese\, St. Therese\, Southgate\, OH
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Day of Obligation\; Mayer & Heideman Families.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-lit02a73f-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Memorial Remembrance Mass at St. Therese
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
@@ -81,7 +81,7 @@ DESCRIPTION:Epiphany of the Lord\; remembrance for decorations donation.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-evea41601-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Newport Central Catholic Men's Stag
 DTSTART;TZID=America/New_York:20270123T190000
 DTEND;TZID=America/New_York:20270123T230000
@@ -94,7 +94,7 @@ DESCRIPTION:Cash only\; $25\, $15 seniors (65+).\nSource: St. Therese fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Living Marriage as Sacrament Program
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -107,7 +107,7 @@ DESCRIPTION:One-day marriage prep\; register early.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -121,7 +121,7 @@ DESCRIPTION:Feb 19-21\; apply early\, weekends fill quickly.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -135,7 +135,7 @@ DESCRIPTION:Theme "Broken to Blessed"\; Mass and confession offered.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-45-eved91ac9-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Beginnings: A Journey Toward Healing and Hope
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122

@@ -24,22 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-21-lit644be6-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Epiphany of the Lord
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
-DESCRIPTION:Solemnity of the Nativity\, English.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: Epiphany of the Lord family bulletin\, 
- Dec 20\, 2026\, page 7. https://epiphanychurchmoorefield.org/download/de
- cember-20-2026/?wpdmdl=342&refresh=6b29ab43d47e81797892931\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-21-litecc70d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Epiphany of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
@@ -51,11 +38,11 @@ DESCRIPTION:Bilingual Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-conef87bd-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Epiphany of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
 DESCRIPTION:Or by appointment.\nSource: Epiphany of the Lord family bulle
  tin\, Dec 20\, 2026\, page 1. https://epiphanychurchmoorefield.org/downl
@@ -64,11 +51,11 @@ DESCRIPTION:Or by appointment.\nSource: Epiphany of the Lord family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-21-ado89bdc5-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Epiphany of the Lord
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Epiphany of the Lord\, Epiphany of the Lord\, Moorefield\, OH
 DESCRIPTION:Followed by Noon Mass.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: Epiphany of the Lord family bulletin\, Dec 20\, 2026\

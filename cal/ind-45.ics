@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-45-litd2cde8-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass for Solemnity of Mother of God at St. Agnes
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Agnes
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
@@ -37,7 +37,7 @@ DESCRIPTION:Holy Day Mass\; Msgr. Easton.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve05a5c5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PLC Open House at St. Agnes
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -49,7 +49,7 @@ DESCRIPTION:Brunch-style\, after Mass\; bring food optional.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve4beab8-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Decoration Donations for Bazaar at St. Agnes
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -61,7 +61,7 @@ DESCRIPTION:Donations accepted from Jan 2\; call Pam Tyree.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-lit66dc87-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Agnes
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -74,8 +74,8 @@ DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-litc5be1c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Feast of the Epiphany at St. Agnes
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Agnes
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T090000
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
@@ -86,8 +86,8 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-lit36b33b-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Feast of the Epiphany at St. Agnes
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Agnes
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
@@ -98,7 +98,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evea97fac-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Staff Meeting at St. Agnes
 DTSTART;TZID=America/New_York:20270106T103000
 DTEND;TZID=America/New_York:20270106T113000
@@ -110,7 +110,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-lit664293-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Agnes
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -122,7 +122,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-fel764931-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Endow Ladies Group at St. Agnes
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -134,7 +134,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-ado68bcdb-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Agnes
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T203000
@@ -146,7 +146,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve6a3a6b-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Burger-Brown Wedding Rehearsal at St. Agnes
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T180000
@@ -158,7 +158,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evef34fa2-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Burger-Brown Wedding at St. Agnes
 DTSTART;TZID=America/New_York:20270109T140000
 DTEND;TZID=America/New_York:20270109T150000
@@ -170,7 +170,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evef3f6d7-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressures at St. Agnes
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T190000
@@ -182,7 +182,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evef5efab-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressures at St. Agnes
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T100000
@@ -194,7 +194,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve8f6ffe-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressures at St. Agnes
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T123000
@@ -206,7 +206,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-you5224dc-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Lock-In (March for Life Rally)
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T180000
@@ -218,7 +218,7 @@ DESCRIPTION:Middle and high school students.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-you858bd2-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:March for Life Departure at St. Agnes
 DTSTART;TZID=America/New_York:20270120T073000
 DTEND;TZID=America/New_York:20270120T083000
@@ -230,7 +230,7 @@ DESCRIPTION:Excused absence note\; text Adrianne if attending.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -242,11 +242,11 @@ DESCRIPTION:Theme: Broken to Blessed\; Dec discount code CHRISTMAS.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-cone61287-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Agnes
 DTSTART;TZID=America/New_York:20261226T161500
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Agnes family bullet
  in\, Jan 3\, 2027\, page 1. https://files.ecatholic.com/25694/bulletins/
@@ -254,11 +254,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Agnes family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-lit3adbed-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Morning Prayer at St. Agnes
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Agnes\, St. Agnes\, Nashville\, OH
 DESCRIPTION:No Morning Prayer until Jan 4\; resumes Jan 4.\nEnd time not 
  printed\, so it is set to 1 hour.\nSource: St. Agnes family bulletin\, J
@@ -266,12 +266,12 @@ DESCRIPTION:No Morning Prayer until Jan 4\; resumes Jan 4.\nEnd time not
  27.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-evebafd9b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-45-evebafd9b-20270122@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Mother's Cupboard Serving
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=MONTHLY;BYDAY=4FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+RRULE:FREQ=MONTHLY;BYDAY=4FR;UNTIL=20270324
 LOCATION:Mother's Cupboard
 DESCRIPTION:Starts 2027\; also second Wednesday of month.\nNo time printe
  d.\nSource: St. Agnes family bulletin\, Jan 3\, 2027\, page 2. https://f
@@ -280,11 +280,11 @@ DESCRIPTION:Starts 2027\; also second Wednesday of month.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-dea2066a5-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline at St. Agnes
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Agnes\, St. Agnes\, Nashville\, OH
 DESCRIPTION:Send to bulletin@stagnescatholicnashville.org.\nSource: St. A
  gnes family bulletin\, Jan 3\, 2027\, page 1. https://files.ecatholic.co
@@ -293,7 +293,7 @@ DESCRIPTION:Send to bulletin@stagnescatholicnashville.org.\nSource: St. A
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-ado932fa6-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour for Vocations at St. Agnes
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T203000
@@ -307,7 +307,7 @@ DESCRIPTION:Prayer for vocations.\nListed on this weekday in more than on
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve0a535b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Teacher Meeting at St. Agnes
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T100000
@@ -321,7 +321,7 @@ DESCRIPTION:No Religious Education Classes that day.\nListed on this week
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eveb0f6be-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Choir Practice at St. Agnes
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T123000
@@ -335,7 +335,7 @@ DESCRIPTION:Also Jan 10.\nListed on this weekday in more than one week\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-evefd38ce-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgy Meeting at St. Agnes
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -348,7 +348,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve86fc9d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SoulCore at St. Agnes
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
@@ -361,7 +361,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-you5fff32-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group at St. Agnes
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
@@ -374,7 +374,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve415d83-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Rehearsal at St. Agnes
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -386,11 +386,11 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
  /bulletins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-45-evec3be89-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-45-evec3be89-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies Bible Study at St. Agnes
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270117T045959Z
 LOCATION:Parish Hall\, St. Agnes\, St. Agnes\, Nashville\, OH
 DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
@@ -400,7 +400,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-45-eve3e7869-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Ministry at St. Agnes
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000

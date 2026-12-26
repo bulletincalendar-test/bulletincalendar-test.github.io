@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-24-lit819b90-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Michael Parish
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:Intention: The Sacred Heart Society.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Michael Parish family bulletin\, De
- c 20\, 2026\, page 2. https://www.stmichaelcanfield.org/_files/ugd/d2aac
- f_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-24-litb6c299-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Michael Parish
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
-DESCRIPTION:Intention: The People of the Parish.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Michael Parish family bulletin\, De
- c 20\, 2026\, page 2. https://www.stmichaelcanfield.org/_files/ugd/d2aac
- f_c41bd3d9d1504109b7586555a2870b93.pdf\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-24-litebd023-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Daily Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T090000
@@ -64,7 +38,7 @@ DESCRIPTION:Facilities closed\; office reopens Jan 4 at 8:30am.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-lit4e2a6c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Daily Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20261229T080000
 DTEND;TZID=America/New_York:20261229T090000
@@ -77,7 +51,7 @@ DESCRIPTION:Facilities closed\; office reopens Jan 4 at 8:30am.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-litc3a584-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Daily Mass at St. Michael Parish
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T090000
@@ -90,7 +64,7 @@ DESCRIPTION:Facilities closed\; office reopens Jan 4 at 8:30am.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-lit6b2762-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at St. Michael Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -102,7 +76,7 @@ DESCRIPTION:No Mass Jan 1\, 2027.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-evef3e520-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Save the Date Event at St. Michael Parish
 DTSTART;TZID=America/New_York:20270206T170000
 DTEND;TZID=America/New_York:20270206T180000
@@ -116,11 +90,11 @@ DESCRIPTION:Area restaurant stations\, open bar\, 50/50 raffle\, $6\,000
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-24-conb7c454-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Michael Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Michael Parish
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261226T150000
 LOCATION:St. Michael Parish\, St. Michael Parish\, Canfield\, OH
 DESCRIPTION:No Reconciliation Dec 26.\nEnd time not printed\, so it is se

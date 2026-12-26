@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-19-eve23a31c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Altar & Rosary Meeting at St. Joseph (Maximo)
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -39,7 +39,7 @@ DESCRIPTION:Cancelled for today.\nNo time printed.\nSource: Catholic Comm
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-lit568add-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Service for Vocations at St. Joseph (Maximo)
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T193000
@@ -53,7 +53,7 @@ DESCRIPTION:Prayer service for vocations.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eve8a093f-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Altar & Rosary Meeting at St. Joseph (Maximo)
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -67,11 +67,11 @@ DESCRIPTION:Held after Mass.\nNo time printed.\nSource: Catholic Communit
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-ado2e6a70-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph (Maximo)
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph (Maximo)
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T170000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph (Maximo)\, St. Joseph (Maximo)\, Maximo\, OH
 DESCRIPTION:First Fridays.\nSource: Catholic Community Serving Alliance\,
   Maximo and Sebring family bulletin\, Dec 20\, 2026\, page 1. https://bu

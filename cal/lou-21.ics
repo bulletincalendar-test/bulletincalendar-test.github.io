@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-21-lit2fa5b4-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Edward
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Edward\, St. Edward\, Louisville\, OH
-DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
- bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
- 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
- hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-21-lit1053ba-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Edward
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:St. Edward\, St. Edward\, Louisville\, OH
-DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. https://
- bulletins.discovermass.com/download.php?bulletin=f%2F5LpBPK6qtmcPulhfGX%
- 2Fowj2OnZNKo%2Bh4UQpP7aX4I9%2FHYW2WHII5oSIiuum3iJWoK2bFPDkhpsnlst6CKj2Pw
- hn%2BC3iUUH9CK3j%2BwdnWs%3D\nUnofficial. Check the bulletin before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-21-evee7afdf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Bible Study at St. Edward
 DTSTART;TZID=America/New_York:20261226T084500
 DTEND;TZID=America/New_York:20261226T094500
@@ -66,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-you1e7379-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hispanic Kids Choir Practice at St. Edward
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T190000
@@ -79,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. E
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-adob5acc5-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No Adoration or Confessions at St. Edward
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -92,7 +64,7 @@ DESCRIPTION:No adoration or confessions this day.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-fel393591-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Clergy Appreciation Dinner
 DTSTART;TZID=America/New_York:20270124T160000
 DTEND;TZID=America/New_York:20270124T180000
@@ -105,11 +77,11 @@ DESCRIPTION:Tickets $30\; contact Bill Ward 502-836-0678.\nSource: St. Ed
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con850c1c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270325T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, OH
 DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
@@ -120,11 +92,11 @@ DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con61d42c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, OH
 DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
   set to 30 minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\
@@ -135,11 +107,11 @@ DESCRIPTION:Regular weekly penance time.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-21-con86abd8-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261227T114500
 DTEND;TZID=America/New_York:20261227T121500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Edward\, St. Edward\, Louisville\, OH
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: St. Edward family bulletin\, Dec 20\, 2026\, page 2. 

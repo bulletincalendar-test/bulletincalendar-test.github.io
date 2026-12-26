@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-18-lit226666-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Anticipatory Mass: Feast of Jesus\, Mary & Joseph at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T180000
@@ -37,7 +37,7 @@ DESCRIPTION:For Christmas Novena intentions.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-18-lit324bea-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Feast of the Holy Innocents Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -49,8 +49,8 @@ DESCRIPTION:For Christmas Novena intentions.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-18-lit04eca6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass: Solemnity of Mary\, Holy Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Joseph\, St. Joseph\, Somerset\, OH
@@ -61,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation\; for World Peace.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-18-lit93ae66-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -74,8 +74,8 @@ DESCRIPTION:Holy Day of Obligation\; for Christmas Novena intentions.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-18-lit1b9d41-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass: Solemnity of the Epiphany of the Lord at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Vigil Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T180000
 LOCATION:Holy Trinity\, Holy Trinity\, Somerset\, OH
@@ -86,7 +86,7 @@ DESCRIPTION:For Christmas Novena intentions.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-18-cond64df0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000

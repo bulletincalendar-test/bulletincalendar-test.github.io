@@ -23,4 +23,162 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-40-lit94a232-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20261227T070000
+DTEND;TZID=America/New_York:20261227T080000
+LOCATION:CHURCH\, St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, F
+ ort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL
+ 17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3G
+ DfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-dead3e391-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:End of Year Contributions at St. Joseph Hessen Cassel
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+LOCATION:St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, Fort Wayne
+ \, OH
+DESCRIPTION:Turn in 2026 contributions by this weekend.\nNo time printed.
+ \nSource: St. Joseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, p
+ age 2. https://bulletins.discovermass.com/download.php?bulletin=wPLLr4f9
+ UW1F2tYNaFNIMiL17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrA
+ PamPqSYp7otUb3GDfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-eveaa83f7-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bible Study at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20261229T091500
+DTEND;TZID=America/New_York:20261229T101500
+LOCATION:COMMUNITY ROOM\, St. Joseph Hessen Cassel\, St. Joseph Hessen Ca
+ ssel\, Fort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL
+ 17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3G
+ DfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-ado0201fc-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T180000
+LOCATION:CHURCH\, St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, F
+ ort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL
+ 17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3G
+ DfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-litd4d301-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, Fort Wayne
+ \, OH
+DESCRIPTION:Seventh day within the Octave of Christmas.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Joseph - Hessen Cassel famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
+ download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL17lbL2EQ6gNaRjh7cFOkqK0v%2B
+ pykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3GDfnMyn9yb9I6Zi0DwVy8%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-lit7ca5bf-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, Fort Wayne
+ \, OH
+DESCRIPTION:Holy day Mass\; intention: Our Parish Family.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Joseph - Hessen Cassel fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.co
+ m/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL17lbL2EQ6gNaRjh7cFOkqK0v%
+ 2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3GDfnMyn9yb9I6Zi0DwVy8%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-lit12ad87-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, Fort Wayne
+ \, OH
+DESCRIPTION:Intention: †Eileen Schuhler.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Joseph - Hessen Cassel family bulletin\, De
+ c 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bu
+ lletin=wPLLr4f9UW1F2tYNaFNIMiL17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%
+ 2B4ANdLlW%2FdrAPamPqSYp7otUb3GDfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-litbe093e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary for Life at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T180000
+LOCATION:CHURCH\, St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, F
+ ort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL
+ 17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3G
+ DfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-eved24891-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Food Bank
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Joseph - Hessen Cassel Family of Parishes
+DESCRIPTION:Drive-thru food bank.\nSource: St. Joseph - Hessen Cassel fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.co
+ m/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL17lbL2EQ6gNaRjh7cFOkqK0v%
+ 2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3GDfnMyn9yb9I6Zi0DwVy8%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-conde7575-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T163000
+LOCATION:CHURCH\, St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, F
+ ort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. Joseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFN
+ IMiL17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7ot
+ Ub3GDfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-40-lit2da1fc-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at St. Joseph Hessen Cassel
+DTSTART;TZID=America/New_York:20270103T070000
+DTEND;TZID=America/New_York:20270103T080000
+LOCATION:CHURCH\, St. Joseph Hessen Cassel\, St. Joseph Hessen Cassel\, F
+ ort Wayne\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
+ oseph - Hessen Cassel family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=wPLLr4f9UW1F2tYNaFNIMiL
+ 17lbL2EQ6gNaRjh7cFOkqK0v%2BpykIUMEi%2FXO3%2B4ANdLlW%2FdrAPamPqSYp7otUb3G
+ DfnMyn9yb9I6Zi0DwVy8%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

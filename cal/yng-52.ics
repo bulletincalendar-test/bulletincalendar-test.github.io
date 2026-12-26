@@ -24,196 +24,194 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-52-lit661e22-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
+UID:YNG-52-eve710b02-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish Office Closed at St. Patrick Parish
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Parish Office\, St. Patrick Parish\, St. Patrick Parish\, Hubbar
+ d\, OH
+DESCRIPTION:Reopens Monday\, January 4\, 2027.\nNo time printed.\nSource:
+  St. Patrick Parish family bulletin\, Dec 27\, 2026\, page 2. https://ww
+ w.stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-lit7b3198-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:No Mass at St. Patrick Parish
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Patrick Parish family bulletin\, Dec 20\, 2026\, p
- age 2. https://www.stpatshub.org/wp-content/uploads/Bulletins/20261220B.
- pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No Mass\; Feast of the Holy Innocents.\nNo time printed.\nSou
+ rce: St. Patrick Parish family bulletin\, Dec 27\, 2026\, page 3. https:
+ //www.stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-deaf7dbf9-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Last Day for 2026 Tax-Year Church Contributions at St. Patrick Pa
- rish
+DTSTAMP:20261226T173044Z
+SUMMARY:2026 Church Contributions Deadline at St. Patrick Parish
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Later contributions credited to 2027.\nNo time printed.\nSour
- ce: St. Patrick Parish family bulletin\, Dec 20\, 2026\, page 6. https:/
- /www.stpatshub.org/wp-content/uploads/Bulletins/20261220B.pdf\nUnofficia
- l. Check the bulletin before you go.
+DESCRIPTION:Last day for 2026 tax-year contributions.\nNo time printed.\n
+ Source: St. Patrick Parish family bulletin\, Dec 27\, 2026\, page 6. htt
+ ps://www.stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-litc4615f-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:No Mass at St. Patrick Parish
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
+DESCRIPTION:No Mass on New Year's Eve.\nNo time printed.\nSource: St. Pat
+ rick Parish family bulletin\, Dec 27\, 2026\, page 3. https://www.stpats
+ hub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-litfcc664-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Day Mass at St. Patrick Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at St. Patrick Parish
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Solemnity of Mary\, New Year's Day.\nEnd time not printed\, s
- o it is set to 1 hour.\nSource: St. Patrick Parish family bulletin\, Dec
-  20\, 2026\, page 2. https://www.stpatshub.org/wp-content/uploads/Bullet
- ins/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-fel68c7cf-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Brunch & Bubbly
-DTSTART;TZID=America/New_York:20270103T093000
-DTEND;TZID=America/New_York:20270103T103000
-LOCATION:St. Patrick Parish Family of Parishes
-DESCRIPTION:St. Anthony\, Sharon PA\; $15 per person\; reserve by 12/27.\
- nEnd time not printed\, so it is set to 1 hour.\nSource: St. Patrick Par
- ish family bulletin\, Dec 20\, 2026\, page 6. https://www.stpatshub.org/
- wp-content/uploads/Bulletins/20261220B.pdf\nUnofficial. Check the bullet
- in before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God\; holyday of obligation.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: St. Patrick Paris
+ h family bulletin\, Dec 27\, 2026\, page 2. https://www.stpatshub.org/wp
+ -content/uploads/Bulletins/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-you06a959-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Life Night (LIFE Teen) at St. Patrick Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Life Teen Life Night at St. Patrick Parish
 DTSTART;TZID=America/New_York:20270103T170000
-DTEND;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
 LOCATION:Parish Center\, St. Patrick Parish\, St. Patrick Parish\, Hubbar
  d\, OH
-DESCRIPTION:Dinner for high schoolers and 7th/8th graders.\nEnd time not 
- printed\, so it is set to 1 hour.\nSource: St. Patrick Parish family bul
- letin\, Dec 20\, 2026\, page 5. https://www.stpatshub.org/wp-content/upl
- oads/Bulletins/20261220B.pdf\nUnofficial. Check the bulletin before you 
- go.
+DESCRIPTION:Dinner 5:00 PM\; theme To This End\, Intercessory Prayer.\nSo
+ urce: St. Patrick Parish family bulletin\, Dec 27\, 2026\, page 5. https
+ ://www.stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-deab19beb-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at St. Patrick Parish
+DTSTART;TZID=America/New_York:20270104T080000
+DTEND;TZID=America/New_York:20270104T081500
+LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
+DESCRIPTION:For Jan 10 bulletin\; email klucci@stpatshub.org.\nSource: St
+ . Patrick Parish family bulletin\, Dec 27\, 2026\, page 4. https://www.s
+ tpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-adoe4bcfa-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Patrick Parish
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T120000
+LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
+DESCRIPTION:Benediction of the Blessed Sacrament at 12:00 PM.\nSource: St
+ . Patrick Parish family bulletin\, Dec 27\, 2026\, page 3. https://www.s
+ tpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-eve2a3a27-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:January Food Pantry at St. Patrick Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Food Pantry and Emergency Outreach Ministry at St. Patrick Parish
 DTSTART;TZID=America/New_York:20270109T073000
 DTEND;TZID=America/New_York:20270109T093000
-LOCATION:Parish Center\, St. Patrick Parish\, St. Patrick Parish\, Hubbar
- d\, OH
-DESCRIPTION:Featured donation: oatmeal.\nSource: St. Patrick Parish famil
- y bulletin\, Dec 20\, 2026\, page 5. https://www.stpatshub.org/wp-conten
- t/uploads/Bulletins/20261220B.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-dea78e44d-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Stocking Stuffer Tickets and Payment Due at St. Patrick Parish
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-LOCATION:Office\, St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Return tickets and payment by this date.\nNo time printed.\nS
- ource: St. Patrick Parish family bulletin\, Dec 20\, 2026\, page 5. http
- s://www.stpatshub.org/wp-content/uploads/Bulletins/20261220B.pdf\nUnoffi
- cial. Check the bulletin before you go.
+LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
+DESCRIPTION:Nonperishable food and toiletry donations welcome.\nSource: S
+ t. Patrick Parish family bulletin\, Dec 27\, 2026\, page 5. https://www.
+ stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-eve5c8714-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fish Dinner Volunteer Meeting at St. Patrick Parish
 DTSTART;TZID=America/New_York:20270119T183000
 DTEND;TZID=America/New_York:20270119T193000
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Call parish office to volunteer.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: St. Patrick Parish family bulletin\, Dec 20
- \, 2026\, page 6. https://www.stpatshub.org/wp-content/uploads/Bulletins
- /20261220B.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Call Parish Office to get on volunteer list.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Patrick Parish family bulle
+ tin\, Dec 27\, 2026\, page 6. https://www.stpatshub.org/wp-content/uploa
+ ds/Bulletins/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-eve966efe-20270212@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fish Dinners Begin at St. Patrick Parish
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Fridays during Lent.\nNo time printed.\nSource: St. Patrick P
- arish family bulletin\, Dec 20\, 2026\, page 6. https://www.stpatshub.or
- g/wp-content/uploads/Bulletins/20261220B.pdf\nUnofficial. Check the bull
- etin before you go.
+DESCRIPTION:Early Lent start this year\; Easter is March 28.\nNo time pri
+ nted.\nSource: St. Patrick Parish family bulletin\, Dec 27\, 2026\, page
+  6. https://www.stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-you67f5ee-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:PSR at St. Patrick Parish
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T101500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T090000
+EXDATE;TZID=America/New_York:20270103T090000
+LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
+DESCRIPTION:No PSR Dec 27 and Jan 3.\nSource: St. Patrick Parish family b
+ ulletin\, Dec 27\, 2026\, page 4. https://www.stpatshub.org/wp-content/u
+ ploads/Bulletins/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:YNG-52-dea1c2f14-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Pot of Gold Entries Due at St. Patrick Parish
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Parish Office\, St. Patrick Parish\, St. Patrick Parish\, Hubbar
+ d\, OH
+DESCRIPTION:Envelopes must be in office by noon Mondays.\nSource: St. Pat
+ rick Parish family bulletin\, Dec 27\, 2026\, page 4. https://www.stpats
+ hub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-eve806e8f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at St. Patrick Parish
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
 DESCRIPTION:For information call Deacon Bob.\nNo time printed.\nSource: S
- t. Patrick Parish family bulletin\, Dec 20\, 2026\, page 7. https://www.
- stpatshub.org/wp-content/uploads/Bulletins/20261220B.pdf\nUnofficial. Ch
+ t. Patrick Parish family bulletin\, Dec 27\, 2026\, page 7. https://www.
+ stpatshub.org/wp-content/uploads/Bulletins/20261227B.pdf\nUnofficial. Ch
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-52-con28bd16-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Patrick Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Patrick Parish
 DTSTART;TZID=America/New_York:20270102T151500
 DTEND;TZID=America/New_York:20270102T154500
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
 DESCRIPTION:Regular confession times.\nEnd time not printed\, so it is se
- t to 30 minutes.\nSource: St. Patrick Parish family bulletin\, Dec 20\, 
+ t to 30 minutes.\nSource: St. Patrick Parish family bulletin\, Dec 27\, 
  2026\, page 7. https://www.stpatshub.org/wp-content/uploads/Bulletins/20
- 261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-you4fc9bf-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Youth Choir (Grades 1-4) at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261230T160000
-DTEND;TZID=America/New_York:20261230T163000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:C\, St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Weekly choir rehearsal.\nListed on this weekday in more than 
- one week\, so shown weekly.\nSource: St. Patrick Parish family bulletin\
- , Dec 20\, 2026\, page 4. https://www.stpatshub.org/wp-content/uploads/B
- ulletins/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-you5b60a3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Youth Choir (Grades 5-8) at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261230T163000
-DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:C\, St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Weekly choir rehearsal.\nListed on this weekday in more than 
- one week\, so shown weekly.\nSource: St. Patrick Parish family bulletin\
- , Dec 20\, 2026\, page 4. https://www.stpatshub.org/wp-content/uploads/B
- ulletins/20261220B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-evedfe8a7-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bell Choir at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261230T173000
-DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:C\, St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Weekly bell choir rehearsal.\nListed on this weekday in more 
- than one week\, so shown weekly.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Patrick Parish family bulletin\, Dec 20\, 2026\, p
- age 4. https://www.stpatshub.org/wp-content/uploads/Bulletins/20261220B.
- pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-52-eve48ce10-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adult Choir at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261230T183000
-DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270103T045959Z
-LOCATION:C\, St. Patrick Parish\, St. Patrick Parish\, Hubbard\, OH
-DESCRIPTION:Weekly adult choir rehearsal.\nListed on this weekday in more
-  than one week\, so shown weekly.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: St. Patrick Parish family bulletin\, Dec 20\, 2026\, 
- page 4. https://www.stpatshub.org/wp-content/uploads/Bulletins/20261220B
- .pdf\nUnofficial. Check the bulletin before you go.
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

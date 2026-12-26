@@ -23,4 +23,44 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-5-litcc483b-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Philomena
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Philomena Church\, St. Philomena\, St. Philomena\, East Clev
+ eland\, OH
+DESCRIPTION:Vigil\, Solemnity of Mary\; presider's intention.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Communion of Saints family
+  bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com
+ /bulletins/14/0414/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-5-lit6c6d99-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Philomena
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:St. Philomena Church\, St. Philomena\, St. Philomena\, East Clev
+ eland\, OH
+DESCRIPTION:Epiphany\; pro populo.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Communion of Saints family bulletin\, Dec 27\, 2026\,
+  page 6. https://container.parishesonline.com/bulletins/14/0414/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-5-eve20db31-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult Faith Formation at St. Philomena
+DTSTART;TZID=America/New_York:20270103T111500
+DTEND;TZID=America/New_York:20270103T121500
+LOCATION:St. Philomena Church\, St. Philomena\, St. Philomena\, East Clev
+ eland\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Commu
+ nion of Saints family bulletin\, Dec 27\, 2026\, page 6. https://contain
+ er.parishesonline.com/bulletins/14/0414/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

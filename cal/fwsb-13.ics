@@ -24,26 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-13-litd8da5d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Spanish) at Our Lady of Hungary
-DTSTART;TZID=America/New_York:20261225T173000
-DTEND;TZID=America/New_York:20261225T183000
-LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
-DESCRIPTION:Intention: Garab-Bella 72nd anniversary\, Domonkos family.\nE
- nd time not printed\, so it is set to 1 hour.\nSource: Our Lady of Hunga
- ry family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discoverm
- ass.com/download.php?bulletin=QwY0dgDZKUIJxGoJg9t3e2ELDQ%2BXzog4nyJL9EQN
- 3OTf8Yt4lNSbI1etbKqXNnq5Bma0VOdqvekuAxdYpR4VIdm8koaCs7R%2BtI83Z8VvxI8%3D
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-13-con664d69-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20261229T181500
 DTEND;TZID=America/New_York:20261229T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -53,11 +39,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-ado84fb5f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Our Lady of Hungary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20261229T181500
 DTEND;TZID=America/New_York:20261229T191500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
 DESCRIPTION:Regular weekly adoration time.\nSource: Our Lady of Hungary f
  amily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.
@@ -67,11 +53,11 @@ DESCRIPTION:Regular weekly adoration time.\nSource: Our Lady of Hungary f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-con804578-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -81,11 +67,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-con4c5ad8-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
 DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary 
  family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass
@@ -95,11 +81,11 @@ DESCRIPTION:Regular weekly confession time.\nSource: Our Lady of Hungary
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-13-ado4a4b57-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration (First Friday) at Our Lady of Hungary
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Adoration at Our Lady of Hungary
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Hungary\, Our Lady of Hungary\, South Bend\, OH
 DESCRIPTION:First Friday overnight adoration\, 7:00 p.m. to 4:00 a.m.\; R
  uns past midnight\, until 04:00 the next day.\nEnd time not printed\, so

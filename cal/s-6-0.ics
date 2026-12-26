@@ -25,14 +25,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-6-litec75a9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:World Day of Peace Mass at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Church of the Resurrection\, 1619 California Ave\, Cincinnati\, 
  OH 45237
 DESCRIPTION:Peace and Faithful Citizenship.\nSource: Posted by Archdioces
- e of Cincinnati. https://resources.catholicaoc.org/events\nUnofficial. C
- heck the bulletin before you go.
+ e of Cincinnati. https://resources.catholicaoc.org/event/world-day-of-pe
+ ace-mass\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,491 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-52-lit8f5036-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Holy day Mass\; Stephen Baldwin †.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027\,
+  page 2. https://bulletins.discovermass.com/download.php?bulletin=1fYcfr
+ dwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2
+ Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-litcee4c0-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:SSPP Church
+DESCRIPTION:Holy day Mass\; Mary Jane Kline †\; incense used.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\,
+  Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download.php?
+ bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFp
+ dOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-adobd9d06-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Hour
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:SSPP Church
+DESCRIPTION:New Year's Eve holy hour.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 4. 
+ https://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7
+ bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5
+ eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve3c64f0-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Happy Holy Celebration
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T210000
+LOCATION:Fr. Rieder Auditorium
+DESCRIPTION:New Year's Eve family celebration with food\, games\, dancing
+ .\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 4. https://bul
+ letins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBW
+ VhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ
+ 18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-lite0dfa5-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Holy day Mass\; Patricia Jackson †\; incense used.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\
+ , Jan 3\, 2027\, page 2. https://bulletins.discovermass.com/download.php
+ ?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOF
+ pdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-lit364add-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass (Spanish)\, Solemnity of Mary at St. Mary
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Holy day Mass in Spanish.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 2. 
+ https://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7
+ bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5
+ eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eved61786-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Christmas Open House
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T100000
+LOCATION:Rectory on Cherry St
+DESCRIPTION:Rectory open house\; enter through handicap door by church.\n
+ Source: St. Mary family bulletin\, Jan 3\, 2027\, page 4. https://bullet
+ ins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhE
+ TUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r
+ 1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve390722-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Red Cross Blood Drive
+DTSTART;TZID=America/New_York:20270103T071500
+DTEND;TZID=America/New_York:20270103T121500
+LOCATION:SSPP/Fr Gollner Hall
+DESCRIPTION:Appointments recommended.\nSource: St. Mary family bulletin\,
+  Jan 3\, 2027\, page 4. https://bulletins.discovermass.com/download.php?
+ bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFp
+ dOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-you1393f2-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Family Faith Formation\, All Grades at St. Mary
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:SM School Bldg\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Sunday faith formation classes.\nSource: St. Mary family bull
+ etin\, Jan 3\, 2027\, page 4. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL
+ %2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve47ee0d-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Q&A Night at St. Mary
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T193000
+LOCATION:Assumption Hall\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Both parishes welcome\; email questions beforehand.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin
+ \, Jan 3\, 2027\, page 6. https://bulletins.discovermass.com/download.ph
+ p?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BO
+ FpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve6e7bd8-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Morning Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T100000
+LOCATION:Assumption Hall\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZd
+ Bs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB
+ 4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve3af289-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fidelis & Fraternus
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+LOCATION:St. Elizabeth\, FW
+DESCRIPTION:Next meeting after Dec 29 cancellation.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2
+ 027\, page 4. https://bulletins.discovermass.com/download.php?bulletin=1
+ fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1Yq
+ OGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve50983d-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Exemplification of Charity\, Unity and Fraternity Degree
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Knights of Columbus Council 1014\; men 18+ welcome.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin
+ \, Jan 3\, 2027\, page 5. https://bulletins.discovermass.com/download.ph
+ p?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BO
+ FpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-evecce8c6-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OCIA: The Holy Eucharist\, Christ Feeds Us
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T190000
+LOCATION:SSPP/Fr Gollner Hall
+DESCRIPTION:Anyone interested welcome to attend.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027
+ \, page 4. https://bulletins.discovermass.com/download.php?bulletin=1fYc
+ frdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ
+ %2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-litdedce0-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass with Grade 8 Leading
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:SSPP Church
+DESCRIPTION:Huntington Catholic School Mass\; time not printed.\nNo time 
+ printed.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 5. http
+ s://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYF
+ tNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ
+ 7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-you071338-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:7/8Th Grade Faith Formation at St. Mary
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T103000
+LOCATION:SM School Bldg\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Sunday faith formation class.\nSource: St. Mary family bullet
+ in\, Jan 3\, 2027\, page 4. https://bulletins.discovermass.com/download.
+ php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2
+ BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-fel2baa3a-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Coffee\, Donuts and More at St. Mary
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Assumption Hall\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:After 11am Mass\; all are welcome.\nNo time printed.\nSource:
+  St. Mary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.dis
+ covermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEk
+ H9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2Fy
+ W2yIEB4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve5d3384-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Hope in the Storm Mental Health Spiritual Support Group
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T200000
+LOCATION:St. Mary Family of Parishes
+DESCRIPTION:Blessed Fr. Solanus Casey Center\, 765 Poplar St.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin\,
+  Jan 3\, 2027\, page 7. https://bulletins.discovermass.com/download.php?
+ bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFp
+ dOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve10bb6f-20270124@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Free Throw Championship at St. Mary
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T143000
+LOCATION:St. Mary Gym\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Ages 9-14\; register by 1pm\; bring birth certificate.\nSourc
+ e: St. Mary family bulletin\, Jan 3\, 2027\, page 5. https://bulletins.d
+ iscovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7l
+ EkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2
+ FyW2yIEB4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-conf9a45a-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Also confessions before each weekday Mass.\nSource: St. Mary 
+ family bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.
+ com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6V
+ fU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-con38e775-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Source: St. Mary family bulletin\, Jan 3\, 2027\, page 2. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMY
+ FtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBU
+ J7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-condb7bd2-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Source: St. Mary family bulletin\, Jan 3\, 2027\, page 2. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMY
+ FtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBU
+ J7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-adofc2790-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T173000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:All-day Friday adoration\; all day Jan 8.\nSource: St. Mary f
+ amily bulletin\, Jan 3\, 2027\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6Vf
+ U%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-con4f3e94-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T091500
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:SSPP Church
+DESCRIPTION:Also before each weekday Mass.\nSource: St. Mary family bulle
+ tin\, Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download
+ .php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%
+ 2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-con240cc0-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:SSPP Church
+DESCRIPTION:Source: St. Mary family bulletin\, Jan 3\, 2027\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7bMY
+ FtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBU
+ J7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-ado667965-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261230T091000
+DTEND;TZID=America/New_York:20261230T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:SSPP Church
+DESCRIPTION:All-day Wednesday adoration.\nSource: St. Mary family bulleti
+ n\, Jan 3\, 2027\, page 3. https://bulletins.discovermass.com/download.p
+ hp?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2B
+ OFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-ado9e66c3-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession
+DTSTART;TZID=America/New_York:20261226T071500
+DTEND;TZID=America/New_York:20261226T074500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:SSPP Church
+DESCRIPTION:Saturday adoration and confession.\nSource: St. Mary family b
+ ulletin\, Jan 3\, 2027\, page 4. https://bulletins.discovermass.com/down
+ load.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6px
+ FOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve96a418-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Discipleship Group at St. Mary
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:St. Mary Church\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Dec 28 and Jan 4 listed.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027\, page 4. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=1fYcfrdwHf97vs7b
+ MYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5e
+ BUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve7f1a3a-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:JOY Group
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:SSPP/BFSC Ctr
+DESCRIPTION:No Fidelis & Fraternus Dec 29\; next meeting Jan 5.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Mary family bulletin
+ \, Jan 3\, 2027\, page 4. https://bulletins.discovermass.com/download.ph
+ p?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BO
+ FpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-lit912bd9-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary
+DTSTART;TZID=America/New_York:20270106T174500
+DTEND;TZID=America/New_York:20270106T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261230T174500
+LOCATION:SSPP Church
+DESCRIPTION:No OCIA Dec 30\; next meeting Jan 6.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Mary family bulletin\, Jan 3\, 2027
+ \, page 4. https://bulletins.discovermass.com/download.php?bulletin=1fYc
+ frdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ
+ %2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve98f639-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Widows of Prayer
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T140000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:SSPP/BFSC Ctr
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZd
+ Bs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB
+ 4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eved02f97-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Digging Deeper
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:SSPP/BFSC Ctr
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZd
+ Bs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB
+ 4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve03af57-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:SSPP Choir Practice
+DTSTART;TZID=America/New_York:20261231T193000
+DTEND;TZID=America/New_York:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:SSPP Church
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZd
+ Bs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB
+ 4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eveaa52a8-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Evening Bible Study
+DTSTART;TZID=America/New_York:20261231T194500
+DTEND;TZID=America/New_York:20261231T204500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:SSPP/BFSC Ctr
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary family bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discoverm
+ ass.com/download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZd
+ Bs6VfU%2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB
+ 4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-52-eve1c868a-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Morning Bible Study at St. Mary
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270117T045959Z
+LOCATION:Assumption Hall\, St. Mary\, St. Mary\, Huntington\, OH
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary fam
+ ily bulletin\, Jan 3\, 2027\, page 4. https://bulletins.discovermass.com
+ /download.php?bulletin=1fYcfrdwHf97vs7bMYFtNEKjBWVhETUV7lEkH9ZzZdBs6VfU%
+ 2B6pxFOL%2BOFpdOM0r9C1YqOGZ%2Fq3SADAQ5eBUJ7D12aYQ18r1JH%2FyW2yIEB4%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

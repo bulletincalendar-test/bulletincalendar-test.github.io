@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-141-litc20a05-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Matthias
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Matthias
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Matthias\, St. Matthias\, Parma\, OH
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-eve735919-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressure Checks at St. Matthias
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -53,7 +53,7 @@ DESCRIPTION:JAM medical personnel\, free checks after Mass.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-evef35be3-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressure Checks at St. Matthias
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -67,7 +67,7 @@ DESCRIPTION:JAM medical personnel\, free checks after Mass.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-fel0c611e-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Party at St. Matthias
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T193000
@@ -80,7 +80,7 @@ DESCRIPTION:Source: St. Matthias family bulletin\, Dec 27\, 2026\, page 7
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-fel60f409-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Party Bowling
 DTSTART;TZID=America/New_York:20270109T181500
 DTEND;TZID=America/New_York:20270109T191500
@@ -94,7 +94,7 @@ DESCRIPTION:Bowling at Seven Hills Lanes.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-lit8b5aae-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Anointing of the Sick at St. Matthias
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -107,7 +107,7 @@ DESCRIPTION:After 10:00 AM Mass.\nNo time printed.\nSource: St. Matthias
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-fel331701-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donuts at St. Matthias
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -120,7 +120,7 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Matthias family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-felbd36f3-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donuts at St. Matthias
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -133,7 +133,7 @@ DESCRIPTION:After Mass.\nNo time printed.\nSource: St. Matthias family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-evee80599-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Metanoia Project (Tuesday Night Teachings) at St. Matthias
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T203000
@@ -147,11 +147,11 @@ DESCRIPTION:Starts Dec 29\; through Mar 16.\nSource: St. Matthias family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-con2199bf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Matthias
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Matthias\, St. Matthias\, Parma\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Matthias family bul
  letin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com/downl
@@ -161,11 +161,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Matthias family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-adod9c898-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Matthias
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Matthias\, St. Matthias\, Parma\, OH
 DESCRIPTION:Weekly adoration.\nSource: St. Matthias family bulletin\, Dec
   27\, 2026\, page 7. https://bulletins.discovermass.com/download.php?bul
@@ -175,11 +175,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. Matthias family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-eve9737e3-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible in a Year at St. Matthias
 DTSTART;TZID=America/New_York:20261227T190000
 DTEND;TZID=America/New_York:20261227T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Matthias\, St. Matthias\, Parma\, OH
 DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
  \nSource: St. Matthias family bulletin\, Dec 27\, 2026\, page 3. https:/
@@ -189,7 +189,7 @@ DESCRIPTION:Weekly study.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-141-eve10963b-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Whole Family Catechesis at St. Matthias
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T193000

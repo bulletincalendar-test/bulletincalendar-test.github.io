@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-31-lit240003-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (English) at Holy Name
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Holy Name\, Holy Name\, Louisville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, page 4. http
- s://files.ecatholic.com/37049/bulletins/20261213.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-31-lit315af3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass (Spanish) at Holy Name
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -49,8 +37,8 @@ DESCRIPTION:Spanish Mass on New Year's Eve.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-lit14c0e7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Name
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Name
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Holy Name\, Holy Name\, Louisville\, OH
@@ -61,7 +49,7 @@ DESCRIPTION:English Mass on New Year's Day.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-evea0eed6-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Book Club: The Inner Castle at Holy Name
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
@@ -73,11 +61,11 @@ DESCRIPTION:Discussing St. Teresa of Avila's book.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-conf35d68-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Name
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Name
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Name\, Holy Name\, Louisville\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, page 1. 
@@ -86,11 +74,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-conf70b9d-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Name
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Name
 DTSTART;TZID=America/New_York:20261227T210000
 DTEND;TZID=America/New_York:20261227T213000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Name\, Holy Name\, Louisville\, OH
 DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
  0 minutes.\nSource: Holy Name family bulletin\, Dec 13\, 2026\, page 1. 
@@ -99,11 +87,11 @@ DESCRIPTION:Sunday confessions.\nEnd time not printed\, so it is set to 3
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-evedf552d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at Holy Name
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Parish House\, Holy Name\, Holy Name\, Louisville\, OH
 DESCRIPTION:Thursday evenings with Deacon Jim.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026
@@ -111,12 +99,12 @@ DESCRIPTION:Thursday evenings with Deacon Jim.\nEnd time not printed\, so
  fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-31-eve58207e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:AA at Holy Name
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:LOU-31-eve58207e-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at Holy Name
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Undercroft\, Holy Name\, Holy Name\, Louisville\, OH
 DESCRIPTION:Weekly Alcoholics Anonymous meeting.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 20
@@ -125,11 +113,11 @@ DESCRIPTION:Weekly Alcoholics Anonymous meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-eveb38e39-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Meetings After Mass at Holy Name
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Rectory\, Holy Name\, Holy Name\, Louisville\, OH
 DESCRIPTION:Sundays after 4:30 p.m. Mass.\nNo time printed.\nSource: Holy
   Name family bulletin\, Dec 13\, 2026\, page 3. https://files.ecatholic.
@@ -138,11 +126,11 @@ DESCRIPTION:Sundays after 4:30 p.m. Mass.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-eve128dc6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parents of Addicted Loved Ones (PAL)
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T163000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Name Family of Parishes
 DESCRIPTION:Support group for families.\nSource: Holy Name family bulleti
  n\, Dec 13\, 2026\, page 2. https://files.ecatholic.com/37049/bulletins/
@@ -150,11 +138,11 @@ DESCRIPTION:Support group for families.\nSource: Holy Name family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-31-eveaee913-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study with Father Joe Rankin
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Holy Name Family of Parishes
 DESCRIPTION:Weekly study at St. Rita Church.\nEnd time not printed\, so i
  t is set to 1 hour.\nSource: Holy Name family bulletin\, Dec 13\, 2026\,

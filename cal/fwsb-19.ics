@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-19-litf02c83-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Sacred Heart\, Sacred Heart\, Warsaw\, OH
-DESCRIPTION:Christmas Midnight Mass.\nEnd time not printed\, so it is set
-  to 1 hour.\nSource: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 20
- 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=r1
- yIAZIXAmkW3s0L9feE37%2F6wwxYpuEHyc4RFRev4l4kXI919ppjyTgWc0MGxImmtRGNB1kQ
- lIIqWpCYUYJSQsG%2F8PwkT5YYtCxAEE%2BPS3U%3D\nUnofficial. Check the bullet
- in before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-19-lit04be9d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Sacred Heart\, Sacred Heart\, Warsaw\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026\, 
- page 3. https://bulletins.discovermass.com/download.php?bulletin=r1yIAZI
- XAmkW3s0L9feE37%2F6wwxYpuEHyc4RFRev4l4kXI919ppjyTgWc0MGxImmtRGNB1kQlIIqW
- pCYUYJSQsG%2F8PwkT5YYtCxAEE%2BPS3U%3D\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-19-eve6b88f6-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour for Vocations
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T160000
@@ -67,7 +39,7 @@ DESCRIPTION:Cupertino Classic day\; park at Marian High School.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-lit801ab4-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Mass for Vocations
 DTSTART;TZID=America/New_York:20261228T160000
 DTEND;TZID=America/New_York:20261228T170000
@@ -81,7 +53,7 @@ DESCRIPTION:Cupertino Classic day\; park at Marian High School.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-eve88ee76-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cupertino Classic
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T193000
@@ -95,7 +67,7 @@ DESCRIPTION:Priests and seminarians vs. basketball\; doors 6:00 pm.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-lita6baa2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -109,7 +81,7 @@ DESCRIPTION:Mass on New Year's Eve.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-lit2d8e33-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -123,7 +95,7 @@ DESCRIPTION:Mass on New Year's Day.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-dea8923ee-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Prep Retreat Registration Deadline at Sacred Heart
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
@@ -137,7 +109,7 @@ DESCRIPTION:Register by emailing i.list@shcwarsaw.org.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-evebd3654-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Preparation Retreat at Sacred Heart
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T123000
@@ -150,7 +122,7 @@ DESCRIPTION:Required for first two children\; parents attend.\nSource: Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-eveca1553-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Begins
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -164,7 +136,7 @@ DESCRIPTION:Men's fraternities of 4 to 6\; runs through March 28.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-eveb9eea5-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Rescue Project at Sacred Heart
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
@@ -177,11 +149,11 @@ DESCRIPTION:Eight weeks of dinner\, short film\, discussion\; $20.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con6eca24-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261227T073000
 DTEND;TZID=America/New_York:20261227T080000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -191,11 +163,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-conda6272-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -205,11 +177,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con1e5906-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T073000
 DTEND;TZID=America/New_York:20261231T080000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -219,11 +191,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con30a8bc-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -233,11 +205,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con9e3922-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -247,11 +219,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-con51f605-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
  \, page 2. https://bulletins.discovermass.com/download.php?bulletin=r1yI
@@ -261,11 +233,11 @@ DESCRIPTION:Source: Sacred Heart\, Warsaw family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-ado0854f1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Rosary at 7:30 pm.\nSource: Sacred Heart\, Warsaw family bull
  etin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/downlo
@@ -275,11 +247,11 @@ DESCRIPTION:Rosary at 7:30 pm.\nSource: Sacred Heart\, Warsaw family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-19-ado1e4e33-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Church and Chapel\, Sacred Heart\, Sacred Heart\, Warsaw\, OH
 DESCRIPTION:Overnight adoration\; church until 7:00 pm\, then chapel\; Ru
  ns past midnight\, until 07:45 the next day.\nEnd time not printed\, so 

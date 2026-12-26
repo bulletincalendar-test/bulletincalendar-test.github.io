@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-26-lite08f25-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. John the Evangelist
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
- ist\, Carrollton\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. John the Evangelist family bulletin\, Dec 20\, 2026\
- , page 2. https://bulletins.discovermass.com/download.php?bulletin=Yj6pV
- HrtU1Xxce9kzJBIcz8ZyzMegxaMObVbul1kytTGWP79qsmU4%2FzZneh4RlSkD18ymhd7GSF
- GR62LGdXBOoouRUjflGKx9zfzSuLOkr0%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-26-lit529283-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Daily Mass - St Stephen at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -55,8 +40,8 @@ DESCRIPTION:Feast of St. Stephen Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-lite8b570-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass - Mary\, Mother of God at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
@@ -70,8 +55,8 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-lit546d41-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - Mary\, Mother of God at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
@@ -85,8 +70,8 @@ DESCRIPTION:Holy day of obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-lit85052b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - Mary\, Mother of God at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
@@ -100,7 +85,7 @@ DESCRIPTION:Holy day of obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-lit00eb61-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spanish Mass - Mary\, Mother of God at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -115,7 +100,7 @@ DESCRIPTION:Spanish Mass\, holy day of obligation.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-eve347488-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marriage Prep at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T130000
@@ -129,7 +114,7 @@ DESCRIPTION:Marriage preparation session.\nSource: St. John the Evangelis
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-eve6be67f-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study - Salvation History at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T210000
@@ -143,11 +128,11 @@ DESCRIPTION:Journey through Salvation History begins.\nSource: St. John t
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-con1531a6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261226T155000
 DTEND;TZID=America/New_York:20261226T162000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. John the Evangelist
@@ -158,11 +143,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. John the Evangelist
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-con4105c6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T092000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:Regular Sunday confession.\nSource: St. John the Evangelist f
@@ -173,11 +158,11 @@ DESCRIPTION:Regular Sunday confession.\nSource: St. John the Evangelist f
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-ado3782f0-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration & Benediction at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:Weekly adoration and benediction.\nSource: St. John the Evang
@@ -188,11 +173,11 @@ DESCRIPTION:Weekly adoration and benediction.\nSource: St. John the Evang
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-con1bfa23-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270104T191500
 DTEND;TZID=America/New_York:20270104T194500
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:First Monday confession.\nSource: St. John the Evangelist fam
@@ -203,11 +188,11 @@ DESCRIPTION:First Monday confession.\nSource: St. John the Evangelist fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-con02da97-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T114500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:First Friday confession.\nSource: St. John the Evangelist fam
@@ -218,11 +203,11 @@ DESCRIPTION:First Friday confession.\nSource: St. John the Evangelist fam
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-ado7e72a7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:First Friday adoration.\nSource: St. John the Evangelist fami
@@ -233,11 +218,11 @@ DESCRIPTION:First Friday adoration.\nSource: St. John the Evangelist fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-con421e65-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270109T094500
 DTEND;TZID=America/New_York:20270109T101500
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270325T045959Z
 LOCATION:St. John Church\, St. John the Evangelist\, St. John the Evangel
  ist\, Carrollton\, OH
 DESCRIPTION:Second Saturday confession after 9 AM Mass.\nSource: St. John
@@ -248,7 +233,7 @@ DESCRIPTION:Second Saturday confession after 9 AM Mass.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-26-eve0c4b3a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Growing in Discipleship - Catechesis at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T210000

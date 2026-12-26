@@ -24,45 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-9-lit595e50-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. John
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:Christmas hymns begin 11:30 PM.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. John Bellaire and St. Mary Shadyside fam
- ily bulletin\, Dec 20\, 2026\, page 3. https://bnspcatholic.org/wp-conte
- nt/uploads/2026/12/12-20-2026.pdf\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-9-litdb18ad-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. John
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. John\, St. John\, Bellaire\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bellaire and St. Mary Shadyside family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://bnspcatholic.org/wp-content/uploads/2026/12/12-20-2026.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:STB-9-litf1b0a3-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Mary\, St. Mary\, Shadyside\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
- ohn Bellaire and St. Mary Shadyside family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://bnspcatholic.org/wp-content/uploads/2026/12/12-20-2026.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-9-litdc4967-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Triduum in Honor of St. John\, Apostle & Evangelist Begins at St.
   John
 DTSTART;TZID=America/New_York:20261227T180000
@@ -76,7 +39,7 @@ DESCRIPTION:Evening Prayer\; Triduum begins.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Diocesan/Parish Share Campaign Ends
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -88,7 +51,7 @@ DESCRIPTION:St. John still needs $12\,500.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-eveaa7350-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:March for Life at St. John
 DTSTART;TZID=America/New_York:20270122T050000
 DTEND;TZID=America/New_York:20270122T220000
@@ -100,11 +63,11 @@ DESCRIPTION:Charter bus from St. John's\; $75/person.\nSource: St. John B
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con7b2d23-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Shadyside\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
   Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
@@ -113,11 +76,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con7358c5-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
   Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
@@ -126,11 +89,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-conc08932-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John
 DTSTART;TZID=America/New_York:20261228T163000
 DTEND;TZID=America/New_York:20261228T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
   Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
@@ -139,11 +102,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-9-con51a847-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Shadyside\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
   Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi
@@ -151,12 +114,12 @@ DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
  ulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:STB-9-conb75d85-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:STB-9-conb75d85-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T074500
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261230T073000
+DTEND;TZID=America/New_York:20261230T074500
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270325T045959Z
 LOCATION:St. John\, St. John\, Bellaire\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. John Bellaire and St. Mary
   Shadyside family bulletin\, Dec 20\, 2026\, page 1. https://bnspcatholi

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-6-lit6f4713-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
@@ -37,7 +37,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-eved93f55-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Stella Maris Men's Conference at St. Mary
 DTSTART;TZID=America/New_York:20270206T080000
 DTEND;TZID=America/New_York:20270206T150000
@@ -49,8 +49,8 @@ DESCRIPTION:Fr. Wade Menezes speaks\; early registration recommended.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-deacfa5fb-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Materials Due
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 LOCATION:Stella Maris Family of Parishes
@@ -61,11 +61,11 @@ DESCRIPTION:Submit articles to rwilliams@stellamarisfamily.org.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-con83f95c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
 DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
  ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30362/bull
@@ -73,8 +73,8 @@ DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-ado6febd3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T190000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270105T045959Z

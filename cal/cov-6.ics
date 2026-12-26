@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COV-6-lit15781f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Midnight Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Augustine\, St. Augustine\, Covington\, OH
-DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page 2. https
- ://bulletins.discovermass.com/download.php?bulletin=wSeWeZkLopAZI%2FI1Ft
- 4OnxxwuXWcbMWlmH0B8FoyC0ZTWptaGZGUAVlU3r9uYwuRkkLi9COMrHf6SiyYN42III1ZnZ
- aLFukRk5tAu51o5Ug%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COV-6-litb5a128-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Augustine
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Augustine\, St. Augustine\, Covington\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Augustine family bulletin\, Dec 20\, 2026\, page 2. 
- https://bulletins.discovermass.com/download.php?bulletin=wSeWeZkLopAZI%2
- FI1Ft4OnxxwuXWcbMWlmH0B8FoyC0ZTWptaGZGUAVlU3r9uYwuRkkLi9COMrHf6SiyYN42II
- I1ZnZaLFukRk5tAu51o5Ug%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COV-6-eve6e7a31-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T113000
@@ -64,7 +38,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve676275-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T203000
@@ -77,7 +51,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve1de917-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Retrouvaille Weekend
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -91,7 +65,7 @@ DESCRIPTION:Marriage renewal program\; registration 513-286-3013.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve8715f2-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Tuesday Bible Study at St. Augustine
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -105,7 +79,7 @@ DESCRIPTION:Resumes after Advent break.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-evec4a6a1-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270120T090000
 DTEND;TZID=America/New_York:20270120T113000
@@ -118,7 +92,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve4dfc5c-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T203000
@@ -131,7 +105,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eved1f691-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Retreat
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -145,7 +119,7 @@ DESCRIPTION:Spiritual directors Fr. Michael Barth & Sr. Ruth Lubbers.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-dea56b29e-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Living Marriage as Sacrament Program
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -159,7 +133,7 @@ DESCRIPTION:Marriage preparation\; register early\, space limited.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve82a0a1-20270202@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270202T090000
 DTEND;TZID=America/New_York:20270202T113000
@@ -172,7 +146,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve10ecb1-20270202@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:VIRTUS Training
 DTSTART;TZID=America/New_York:20270202T180000
 DTEND;TZID=America/New_York:20270202T203000
@@ -185,7 +159,7 @@ DESCRIPTION:Diocesan Curia\, Bishop Howard Memorial Auditorium.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-eve90a934-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Retreat
 DTSTART;TZID=America/New_York:20270206T080000
 DTEND;TZID=America/New_York:20270206T163000
@@ -198,11 +172,11 @@ DESCRIPTION:Palanca\, Adoration\, reconciliation\; cost $65.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-ado6811c9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition/Adoration at St. Augustine
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20261229T070000
 DTEND;TZID=America/New_York:20261229T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Augustine\, St. Augustine\, Covington\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. Augustine family bulle
  tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -212,11 +186,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Augustine family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-adod089f4-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition/Adoration at St. Augustine
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Augustine
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T150000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Augustine\, St. Augustine\, Covington\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. Augustine family bulle
  tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -226,11 +200,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Augustine family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-6-con3102e2-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Penance at St. Augustine
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Augustine
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Augustine\, St. Augustine\, Covington\, OH
 DESCRIPTION:Regular weekly confession\; anytime upon request.\nSource: St
  . Augustine family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.

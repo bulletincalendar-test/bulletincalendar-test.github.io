@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-5-lit700fad-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Pray the Rosary at Cathedral Basilica of St. Peter in Chains
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20261227T092000
 DTEND;TZID=America/New_York:20261227T102000
 LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
@@ -40,7 +40,7 @@ DESCRIPTION:Sunday Rosary before weekend Masses.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-fel49d4cb-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at Cathedral Basilica of St. Peter in Chains
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -55,9 +55,9 @@ DESCRIPTION:After the 10:00 AM Mass.\nNo time printed.\nSource: Cathedral
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-litac1e64-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Vigil Mass: Solemnity of Mary\, Mother of God at Cathedr
- al Basilica of St. Peter in Chains
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Cathedral Basilica of St. Pete
+ r in Chains
 DTSTART;TZID=America/New_York:20261231T171500
 DTEND;TZID=America/New_York:20261231T181500
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
@@ -71,9 +71,9 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-lit9b13db-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Cathedral Basilica of S
- t. Peter in Chains
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Cathedral Basilica of St. Peter in C
+ hains
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
@@ -87,7 +87,7 @@ DESCRIPTION:Holy Day of Obligation\; no confessions.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-eve2f5225-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Tour of the Cathedral at Cathedral Basilica of St. Peter 
  in Chains
 DTSTART;VALUE=DATE:20270110
@@ -103,7 +103,7 @@ DESCRIPTION:Following the 10:00 AM Mass.\nNo time printed.\nSource: Cathe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-eve3fd9ed-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Meeting at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T190000
@@ -118,8 +118,8 @@ DESCRIPTION:Topic: Virtue and Sin\; Heaven and Hell.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-lit3200a7-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Pray the Rosary at Cathedral Basilica of St. Peter in Chains
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20270124T092000
 DTEND;TZID=America/New_York:20270124T102000
 LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
@@ -133,7 +133,7 @@ DESCRIPTION:Sunday Rosary before weekend Masses.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-fel065fd1-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at Cathedral Basilica of St. Peter in Chains
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -148,12 +148,11 @@ DESCRIPTION:After the 10:00 AM Mass.\nNo time printed.\nSource: Cathedral
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-ado0fc7ef-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at Cathedral Basilica of St. Peter in Chai
- ns
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Blessed Sacrament Chapel\, Cathedral Basilica of St. Peter in Ch
  ains\, 325 W 8th St\, Cincinnati\, OH 45202
 DESCRIPTION:Ends with Benediction\; Divine Mercy Chaplet 3:00 PM.\nSource
@@ -164,12 +163,13 @@ DESCRIPTION:Ends with Benediction\; Divine Mercy Chaplet 3:00 PM.\nSource
  tin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-5-con9b7352-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323
+UID:S-5-con9b7352-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of St. Peter in Chains
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324
+EXDATE;VALUE=DATE:20270101
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
  nnati\, OH 45202
 DESCRIPTION:After the 7:00 AM Mass.\nNo time printed.\nSource: Cathedral 
@@ -180,12 +180,12 @@ DESCRIPTION:After the 7:00 AM Mass.\nNo time printed.\nSource: Cathedral
  ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-5-cona686da-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T123000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:S-5-cona686da-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T123000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
  nnati\, OH 45202
 DESCRIPTION:Midday confession.\nSource: Cathedral Basilica of St. Peter i
@@ -195,12 +195,12 @@ DESCRIPTION:Midday confession.\nSource: Cathedral Basilica of St. Peter i
  VzAnE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-5-condf59ed-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
-DTSTART;TZID=America/New_York:20261225T163000
-DTEND;TZID=America/New_York:20261225T170000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:S-5-condf59ed-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of St. Peter in Chains
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T170000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
  nnati\, OH 45202
 DESCRIPTION:Late afternoon confession.\nSource: Cathedral Basilica of St.
@@ -211,11 +211,11 @@ DESCRIPTION:Late afternoon confession.\nSource: Cathedral Basilica of St.
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-conc76d51-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Cathedral Basilica of St. Peter in Chains
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20261226T120000
 DTEND;TZID=America/New_York:20261226T140000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Cathedral Basilica of St. Peter in Chains\, 325 W 8th St\, Cinci
  nnati\, OH 45202
 DESCRIPTION:Saturday confession.\nSource: Cathedral Basilica of St. Peter
@@ -226,7 +226,7 @@ DESCRIPTION:Saturday confession.\nSource: Cathedral Basilica of St. Peter
 END:VEVENT
 BEGIN:VEVENT
 UID:S-5-eve71f094-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Serra Club Meeting at Cathedral Basilica of St. Peter in Chains
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000

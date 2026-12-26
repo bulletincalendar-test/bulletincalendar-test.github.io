@@ -25,64 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-30-litf2d9bf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Peter\, St. Peter\, Mansfield\, OH
-DESCRIPTION:Listed under Vigil Mass heading.\nEnd time not printed\, so i
- t is set to 1 hour.\nSource: Resurrection\, St. Mary of the Snows and St
- . Peter family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
- overmass.com/download.php?bulletin=J7Cb8bwSrB8AxGRLJIkP68mUp6v65%2BXoqVV
- OJA8on4SqjD2YSeso4JnGt6%2BbZArPROAP0ePZOUbeOgFTljVj7GQZ6USPTlHfnTaq%2B9Y
- H2t8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-30-lit0e9a06-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Mary of the Snows
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary of the Snows\, St. Mary of the Snows\, Mansfield\, OH
-DESCRIPTION:Christmas Day Mass at 9:00 am.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Resurrection\, St. Mary of the Snows and St. 
- Peter family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=J7Cb8bwSrB8AxGRLJIkP68mUp6v65%2BXoqVVOJ
- A8on4SqjD2YSeso4JnGt6%2BbZArPROAP0ePZOUbeOgFTljVj7GQZ6USPTlHfnTaq%2B9YH2
- t8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-30-litd505de-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Resurrection
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Resurrection\, Resurrection\, Lexington\, OH
-DESCRIPTION:Christmas Day Mass at 9:00 am.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: Resurrection\, St. Mary of the Snows and St. 
- Peter family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=J7Cb8bwSrB8AxGRLJIkP68mUp6v65%2BXoqVVOJ
- A8on4SqjD2YSeso4JnGt6%2BbZArPROAP0ePZOUbeOgFTljVj7GQZ6USPTlHfnTaq%2B9YH2
- t8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-30-litce35a1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Peter\, St. Peter\, Mansfield\, OH
-DESCRIPTION:Christmas Day Mass at 10:00 am.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: Resurrection\, St. Mary of the Snows and St.
-  Peter family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
- vermass.com/download.php?bulletin=J7Cb8bwSrB8AxGRLJIkP68mUp6v65%2BXoqVVO
- JA8on4SqjD2YSeso4JnGt6%2BbZArPROAP0ePZOUbeOgFTljVj7GQZ6USPTlHfnTaq%2B9YH
- 2t8%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-30-fel2afee2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -97,7 +41,7 @@ DESCRIPTION:Calendar entry for all parishes.\nNo time printed.\nSource: R
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-lite7ae4f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -112,7 +56,7 @@ DESCRIPTION:Calendar entry\; Mass times not printed.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-eve4f6731-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PSR
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -127,7 +71,7 @@ DESCRIPTION:Calendar entry for all parishes.\nNo time printed.\nSource: R
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-lit6bd4c1-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Mass (Grade 6) at St. Mary of the Snows
 DTSTART;TZID=America/New_York:20270106T094500
 DTEND;TZID=America/New_York:20270106T104500
@@ -141,7 +85,7 @@ DESCRIPTION:School Mass for grade 6.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-evefa34d5-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:House Time (Protecting God's Children)
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -156,7 +100,7 @@ DESCRIPTION:Mandatory safety training for grades K-8.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-eve5cef13-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:K-2 Christmas Program at St. Mary of the Snows
 DTSTART;TZID=America/New_York:20270108T133000
 DTEND;TZID=America/New_York:20270108T143000
@@ -170,11 +114,11 @@ DESCRIPTION:Parent program for kindergarten through grade 2.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-ado4f8d43-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition of the Blessed Sacrament at Resurrection
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Resurrection
 DTSTART;TZID=America/New_York:20261228T083000
 DTEND;TZID=America/New_York:20261228T120000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Resurrection\, Resurrection\, Lexington\, OH
 DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\, 
  St. Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, pa
@@ -185,11 +129,11 @@ DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-adoe236c2-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition of the Blessed Sacrament at St. Mary of the Snows
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary of the Snows
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Snows\, St. Mary of the Snows\, Mansfield\, OH
 DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\, 
  St. Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, pa
@@ -200,11 +144,11 @@ DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-adod4cd49-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition of the Blessed Sacrament at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, St. Peter\, Mansfield\, OH
 DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\, 
  St. Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, pa
@@ -215,11 +159,11 @@ DESCRIPTION:Unless special Mass or parish event.\nSource: Resurrection\,
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-con31da3d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Snows
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Snows\, St. Mary of the Snows\, Mansfield\, OH
 DESCRIPTION:Regular Saturday confession times.\nSource: Resurrection\, St
  . Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, page
@@ -230,11 +174,11 @@ DESCRIPTION:Regular Saturday confession times.\nSource: Resurrection\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-con118457-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T165000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, St. Peter\, Mansfield\, OH
 DESCRIPTION:Regular Saturday confession times.\nSource: Resurrection\, St
  . Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, page
@@ -245,11 +189,11 @@ DESCRIPTION:Regular Saturday confession times.\nSource: Resurrection\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-30-con46799f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Resurrection
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T175000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Resurrection\, Resurrection\, Lexington\, OH
 DESCRIPTION:Regular Saturday confession times.\nSource: Resurrection\, St
  . Mary of the Snows and St. Peter family bulletin\, Dec 20\, 2026\, page

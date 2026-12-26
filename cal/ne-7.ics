@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NE-7-lit60e2ec-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Helen
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
-DESCRIPTION:Carols at 11:30 pm.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 2
- 026\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-lit2759f8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
-DESCRIPTION:Carols at 8:30 am.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: Bread of Life / Pan de Vida family bulletin\, Dec 20\, 20
- 26\, page 2. https://stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NE-7-litd78e33-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Holy Angels
-DTSTART;TZID=America/New_York:20261225T104500
-DTEND;TZID=America/New_York:20261225T114500
-LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
-  of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 2. https:/
- /stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-7-eve9c11bf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T180000
@@ -73,7 +37,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-evea94a9e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T180000
@@ -85,7 +49,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve52469c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Open House at St. Mary
 DTSTART;TZID=America/New_York:20261228T153000
 DTEND;TZID=America/New_York:20261228T173000
@@ -97,7 +61,7 @@ DESCRIPTION:Historic Twin Towers\, large Nativity\, decorated church.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-dea598c34-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Flower & Environment Fund Contribution Deadline at St. Helen
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -109,7 +73,7 @@ DESCRIPTION:Gifts acknowledged in bulletin if received by this date.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve8ce4b8-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Casserole Collection for St. Vincent de Paul at Immaculate Concep
  tion
 DTSTART;TZID=America/New_York:20270105T170000
@@ -123,7 +87,7 @@ DESCRIPTION:Monthly casseroles for St. Vincent DePaul guests.\nSource: Br
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-dea3366d7-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Address Change Deadline for Tax Letters at Immaculate Conception
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -135,7 +99,7 @@ DESCRIPTION:Send address changes to Martha before tax letters mailed.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-fel3168eb-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Helen Athletics Fish Fry at St. Helen
 DTSTART;TZID=America/New_York:20270123T170000
 DTEND;TZID=America/New_York:20270123T230000
@@ -148,11 +112,11 @@ DESCRIPTION:Carry-out 5-6 pm\; presale tickets at sthelensports.org.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve2c7e47-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Workshop at Immaculate Conception
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T103000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, 2300 S Smithville Rd\, Dayton\, OH 45420
 DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family b
@@ -161,11 +125,11 @@ DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve62fda1-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Workshop at St. Helen
 DTSTART;TZID=America/New_York:20270117T130000
 DTEND;TZID=America/New_York:20270117T140000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270325T045959Z
 LOCATION:St. Helen\, 605 Granville Pl\, Dayton\, OH 45431
 DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Bread of Life / Pan de Vida family b
@@ -174,8 +138,8 @@ DESCRIPTION:Required for baptism\; register online.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-con9c7878-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation & Adoration at St. Anthony
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Anthony
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270103T045959Z
@@ -188,7 +152,7 @@ DESCRIPTION:With Fr. Patrick Combs.\nListed on this weekday in more than
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-7-eve19bc6f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgy of the Hours\, Scripture Discussion & Faith Sharing at St
  . Anthony
 DTSTART;TZID=America/New_York:20261229T190000

@@ -23,4 +23,296 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-171-lit7eb1e8-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Holy Day Vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Vincent De Paul\, Akron family bulletin\, Dec 27\, 
+ 2026\, page 1. https://container.parishesonline.com/bulletins/14/1794/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-lit597493-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass\, Solemnity of Mary\, Mother of God at St. Vi
+ ncent De Paul
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Vincent De Paul\, Akron family bulletin\, Dec 27\, 2026\,
+  page 1. https://container.parishesonline.com/bulletins/14/1794/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve214a60-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:SVdP Women's Auxiliary Packing at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261228T093000
+DTEND;TZID=America/New_York:20261228T103000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve0d7815-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Communications Commission at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T180000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-evecf4293-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus General Meeting at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+LOCATION:Scullen Room\, St. Vincent De Paul\, St. Vincent De Paul\, Akron
+ \, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-evea61576-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Guitar Practice for Mass at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Church\, St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve87e42d-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Canticum Novum Chamber Choir at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T203000
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve2938e8-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Guitar Practice Before Mass at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20270102T160000
+DTEND;TZID=America/New_York:20270102T170000
+LOCATION:Church\, St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve2ae545-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Exploring Catholicism/OCIA at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20270103T121000
+DTEND;TZID=America/New_York:20270103T131000
+LOCATION:Rectory\, St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. V
+ incent De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 8. https:/
+ /container.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eveb24925-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Pilgrimage to Spain and Rome Informational Meeting at St. Vincent
+  De Paul
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+LOCATION:Scullen Room\, St. Vincent De Paul\, St. Vincent De Paul\, Akron
+ \, OH
+DESCRIPTION:Pilgrimage June 14-22\, 2027.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Vincent De Paul\, Akron family bulletin\, 
+ Dec 27\, 2026\, page 8. https://container.parishesonline.com/bulletins/1
+ 4/1794/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-fela4fb71-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish New Members Dinner with the Pastor at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20270123T181500
+DTEND;TZID=America/New_York:20270123T191500
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Follows 5 p.m. Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Vincent De Paul\, Akron family bulletin\, Dec 27\, 
+ 2026\, page 6. https://container.parishesonline.com/bulletins/14/1794/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-evef9ec99-20270131@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:School Open House PreK-Grade 8 at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20270131T120000
+DTEND;TZID=America/New_York:20270131T133000
+LOCATION:St. Vincent de Paul Parish School\, St. Vincent De Paul\, St. Vi
+ ncent De Paul\, Akron\, OH
+DESCRIPTION:Follows 11 a.m. Mass.\nSource: St. Vincent De Paul\, Akron fa
+ mily bulletin\, Dec 27\, 2026\, page 7. https://container.parishesonline
+ .com/bulletins/14/1794/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-dea951dce-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prime Timers Canyon Spirit Train Reservation Deadline at St. Vinc
+ ent De Paul
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:20% deposit due.\nNo time printed.\nSource: St. Vincent De Pa
+ ul\, Akron family bulletin\, Dec 27\, 2026\, page 10. https://container.
+ parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-dea31a0ac-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Come from Away Reservation Deadline at St. Vincent De Paul
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Prime Timers tickets.\nNo time printed.\nSource: St. Vincent 
+ De Paul\, Akron family bulletin\, Dec 27\, 2026\, page 10. https://conta
+ iner.parishesonline.com/bulletins/14/1794/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eve0791a0-20270124@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Come from Away Matinee\, Prime Timers
+DTSTART;TZID=America/New_York:20270124T143000
+DTEND;TZID=America/New_York:20270124T153000
+LOCATION:St. Vincent De Paul\, Akron Family of Parishes
+DESCRIPTION:Weathervane Playhouse\, tickets $34.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: St. Vincent De Paul\, Akron family bull
+ etin\, Dec 27\, 2026\, page 10. https://container.parishesonline.com/bul
+ letins/14/1794/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-deaef9738-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Due for Jan 10 Bulletin at St. Vincent De Pa
+ ul
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:No time printed.\nSource: St. Vincent De Paul\, Akron family 
+ bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/
+ bulletins/14/1794/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-dea77f253-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Due for Jan 17 Bulletin at St. Vincent De Pa
+ ul
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:No time printed.\nSource: St. Vincent De Paul\, Akron family 
+ bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/
+ bulletins/14/1794/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-con5443b0-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Source: St. Vincent De Paul\, Akron family bulletin\, Dec 27\
+ , 2026\, page 1. https://container.parishesonline.com/bulletins/14/1794/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-adoc9b229-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Source: St. Vincent De Paul\, Akron family bulletin\, Dec 27\
+ , 2026\, page 1. https://container.parishesonline.com/bulletins/14/1794/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-evef04a26-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Open Gym for Adults\, Half Court Basketball at St. Vincent De Pau
+ l
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T220000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Listed Dec 27 and Jan 3.\nSource: St. Vincent De Paul\, Akron
+  family bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonl
+ ine.com/bulletins/14/1794/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-eveb676d7-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Case for Jesus Study at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270205T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Starting Jan 7\; through Feb 4.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. Vincent De Paul\, Akron family bulletin\
+ , Dec 27\, 2026\, page 7. https://container.parishesonline.com/bulletins
+ /14/1794/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-you8c6f2a-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Gospel Explorers Children's Liturgy of the Word at St. Vincent De
+  Paul
+DTSTART;TZID=America/New_York:20270110T083000
+DTEND;TZID=America/New_York:20270110T093000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270325T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Also 11 a.m. Mass\; through May.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Vincent De Paul\, Akron family bulletin
+ \, Dec 27\, 2026\, page 7. https://container.parishesonline.com/bulletin
+ s/14/1794/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-171-cona6af84-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Confessions at St. Vincent De Paul
+DTSTART;TZID=America/New_York:20261231T153000
+DTEND;TZID=America/New_York:20261231T163000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270205T045959Z
+LOCATION:St. Vincent De Paul\, St. Vincent De Paul\, Akron\, OH
+DESCRIPTION:Before New Year's Eve Mass.\nStart time worked out from the M
+ ass time printed. Listed on this weekday in more than one week\, so show
+ n weekly.\nSource: St. Vincent De Paul\, Akron family bulletin\, Dec 27\
+ , 2026\, page 1. https://container.parishesonline.com/bulletins/14/1794/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

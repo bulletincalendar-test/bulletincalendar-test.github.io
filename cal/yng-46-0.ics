@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-19-eve8703ec-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Make and Take at St. Joseph (Alliance)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -39,7 +39,7 @@ DESCRIPTION:Epiphany make and take activity.\nNo time printed.\nSource: C
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-dea697206-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pastoral Council Member Contact Deadline at St. Joseph (Alliance)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -54,7 +54,7 @@ DESCRIPTION:Contact parish office or current council members.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-you7cebb1-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth & Young Adult Gathering at St. Joseph (Alliance)
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T160000
@@ -69,7 +69,7 @@ DESCRIPTION:Lunch provided\; Mass at 4:00 pm that day.\nSource: Catholic
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-felec0079-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Euchre Resumes at St. Joseph (Alliance)
 DTSTART;TZID=America/New_York:20270129T163000
 DTEND;TZID=America/New_York:20270129T173000
@@ -85,11 +85,11 @@ DESCRIPTION:Doors open 4:30\; no euchre in December.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-ado985616-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph (Alliance)
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph (Alliance)
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270325T045959Z
 LOCATION:Dominic Chapel\, St. Joseph (Alliance)\, St. Joseph (Alliance)\,
   Alliance\, OH
 DESCRIPTION:Monday 9am through Thursday midnight\; Runs past midnight\, u
@@ -102,11 +102,11 @@ DESCRIPTION:Monday 9am through Thursday midnight\; Runs past midnight\, u
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eved3f73c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study Group at St. Joseph (Alliance)
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Schwartz Center\, St. Joseph (Alliance)\, St. Joseph (Alliance)\
  , Alliance\, OH
 DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
@@ -118,7 +118,7 @@ DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-fel317f25-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:December Fellowship Wednesday at St. Joseph (Alliance)
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T160000

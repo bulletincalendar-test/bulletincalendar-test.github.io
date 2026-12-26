@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-20-lit16bc07-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
-DESCRIPTION:Printed as Midnight Mass\, Thursday\, December 24.\nEnd time 
- not printed\, so it is set to 1 hour.\nSource: St. Bernard family bullet
- in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=xb3hIWSZZXsx10yB%2BcbOcPjsRxcPXOQ%2FHdV7N3ekdjDdSNvXffjL4C
- AwkVjeZfu51tfibhSxcO8F9EzleebNbW%2BLEhUjrJHzqh4MDoQLAiI%3D\nUnofficial. 
- Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-20-lit74c78c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
-DESCRIPTION:Pro populo intention.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 2. 
- https://bulletins.discovermass.com/download.php?bulletin=xb3hIWSZZXsx10y
- B%2BcbOcPjsRxcPXOQ%2FHdV7N3ekdjDdSNvXffjL4CAwkVjeZfu51tfibhSxcO8F9Ezleeb
- NbW%2BLEhUjrJHzqh4MDoQLAiI%3D\nUnofficial. Check the bulletin before you
-  go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-20-fel5f80ff-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary Dinner at St. Bernard
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T140000
@@ -68,7 +40,7 @@ DESCRIPTION:New Year's Day dinner.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-eve36e92a-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Becoming Catholic and Adult Catechesis Movie Night at St. Bernard
 DTSTART;TZID=America/New_York:20270105T184500
 DTEND;TZID=America/New_York:20270105T204500
@@ -81,7 +53,7 @@ DESCRIPTION:Printed as 2026\; Tuesday matches 2027.\nSource: St. Bernard
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-dea20b21b-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Nicholas Fund Wish Program Deadline at St. Bernard
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -95,7 +67,7 @@ DESCRIPTION:Submit request forms in red mailbox.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-eveda59ce-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Free-Throw Competition at St. Bernard
 DTSTART;TZID=America/New_York:20270110T133000
 DTEND;TZID=America/New_York:20270110T143000
@@ -109,7 +81,7 @@ DESCRIPTION:Knights of Columbus #1591.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-fel2640f7-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Parish Breakfast at St. Bernard
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -122,7 +94,7 @@ DESCRIPTION:After 9:30 am Mass.\nNo time printed.\nSource: St. Bernard fa
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-fel3a8c06-20270128@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faithful Friends in Touch Lunch at St. Bernard
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
@@ -136,7 +108,7 @@ DESCRIPTION:Group returns after November and December break.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-you56ca8d-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Destination Jesus 2027
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -149,11 +121,11 @@ DESCRIPTION:High school event February 13 and 14\; no cost.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-con055ff9-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession and Adoration at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261228T071500
 DTEND;TZID=America/New_York:20261228T075500
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\, 
  Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
@@ -163,11 +135,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-con40e7f6-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession and Adoration at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261229T171500
 DTEND;TZID=America/New_York:20261229T175000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\, 
  Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
@@ -177,11 +149,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-cona897eb-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession and Adoration at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\, 
  Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
@@ -191,11 +163,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-con4da1cb-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession and Adoration at St. Bernard
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T091500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
 DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\, 
  Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
@@ -205,11 +177,11 @@ DESCRIPTION:Regular weekly times.\nSource: St. Bernard family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-fel898a5c-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies Luncheon
 DTSTART;TZID=America/New_York:20270104T130000
 DTEND;TZID=America/New_York:20270104T140000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:Pizza Hut\, Crawfordsville
 DESCRIPTION:First Monday of each month.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, pa
@@ -220,11 +192,11 @@ DESCRIPTION:First Monday of each month.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-20-evedbdcab-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hope and Healing Grief Support Group at St. Bernard
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324
 LOCATION:St. Bernard\, St. Bernard\, Crawfordsville\, OH
 DESCRIPTION:Meets third Thursday\; no time printed.\nNo time printed.\nSo
  urce: St. Bernard family bulletin\, Dec 20\, 2026\, page 5. https://bull

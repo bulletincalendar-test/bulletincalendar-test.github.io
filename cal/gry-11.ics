@@ -24,95 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-11-eve451dc4-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Carols
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Mary of the Lake
-DESCRIPTION:Carols followed by Mass at 9:00 a.m.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Joseph the Worker family bulletin\,
-  Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php
- ?bulletin=eTxHRcR%2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2B
- P%2FyBFI2GUQo4od6AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-11-lit4c5e0c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph the Worker family bulletin\, Dec 20\, 2026\, 
- page 6. https://bulletins.discovermass.com/download.php?bulletin=eTxHRcR
- %2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2BP%2FyBFI2GUQo4od6
- AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-11-lit020874-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph the Worker family bulletin\, Dec 20\, 2026\, 
- page 6. https://bulletins.discovermass.com/download.php?bulletin=eTxHRcR
- %2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2BP%2FyBFI2GUQo4od6
- AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-11-lit6e11f3-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Spanish) at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
-DESCRIPTION:Spanish Christmas Day Mass.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Joseph the Worker family bulletin\, Dec 20\,
-  2026\, page 6. https://bulletins.discovermass.com/download.php?bulletin
- =eTxHRcR%2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2BP%2FyBFI2
- GUQo4od6AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-11-litf62377-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Cathedral of the Holy Angels
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Joseph the Worker family bulletin\, Dec 20\, 2026\, 
- page 6. https://bulletins.discovermass.com/download.php?bulletin=eTxHRcR
- %2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2BP%2FyBFI2GUQo4od6
- AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-11-litd704aa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Mass at St. Joseph the Worke
- r
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
-DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: St. Joseph the Worker family bulletin\, Dec 20\, 2026\,
-  page 6. https://bulletins.discovermass.com/download.php?bulletin=eTxHRc
- R%2FWIco%2BNb48a4tN2rdbskSLvrAH3WgvEu0iVdJLEIM%2BQEZR%2BP%2FyBFI2GUQo4od
- 6AmeBRxUzQ0SPWEidTDsF%2BHBUhsvmGOIjFLiiyI%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-11-lita043ca-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Mass at St. Joseph the Worke
- r
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
@@ -125,9 +39,8 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit45c8e4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Mass (Spanish) at St. Joseph
-  the Worker
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Joseph the Worker
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
@@ -140,8 +53,8 @@ DESCRIPTION:Spanish New Year's Day Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-lit78835a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Blessed Virgin Mary Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Cathedral of the Holy Angels
@@ -153,12 +66,12 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-11-con959284-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:GRY-11-con959284-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261225T183000
-DTEND;TZID=America/New_York:20261225T193000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
 DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
  , Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.ph
@@ -167,12 +80,12 @@ DESCRIPTION:Every Friday.\nSource: St. Joseph the Worker family bulletin\
  l. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-11-adoa425d9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph the Worker
-DTSTART;TZID=America/New_York:20261225T183000
-DTEND;TZID=America/New_York:20261225T193000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:GRY-11-adoa425d9-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph the Worker
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T193000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph the Worker\, St. Joseph the Worker\, Gary\, OH
 DESCRIPTION:Every Friday\; Spanish also welcome.\nSource: St. Joseph the 
  Worker family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disco
@@ -182,11 +95,11 @@ DESCRIPTION:Every Friday\; Spanish also welcome.\nSource: St. Joseph the
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-adoe5eb8d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
 LOCATION:Cathedral of the Holy Angels
 DESCRIPTION:First Fridays\, after the 9:00 a.m. Mass.\nNo time printed.\n
  Source: St. Joseph the Worker family bulletin\, Dec 20\, 2026\, page 2. 
@@ -197,11 +110,11 @@ DESCRIPTION:First Fridays\, after the 9:00 a.m. Mass.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-con9fe108-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T123000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Cathedral of the Holy Angels
 DESCRIPTION:First Fridays of the month.\nSource: St. Joseph the Worker fa
  mily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.c
@@ -211,11 +124,11 @@ DESCRIPTION:First Fridays of the month.\nSource: St. Joseph the Worker fa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-ado764344-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T193000
-RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Lake
 DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
  amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.
@@ -225,11 +138,11 @@ DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-11-con62b9f2-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T193000
-RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Lake
 DESCRIPTION:Second Fridays of the month.\nSource: St. Joseph the Worker f
  amily bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.

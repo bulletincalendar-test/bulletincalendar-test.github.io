@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-18-lit4c3cfa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Patrick Mission
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -38,11 +38,11 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-eve4ae3f8-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Gabriel Project Walk-In Service at St. Patrick Mission
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324
 LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
 DESCRIPTION:Free diapers\, wipes\, clothes\, baby essentials.\nNo time pr
  inted.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, page 3

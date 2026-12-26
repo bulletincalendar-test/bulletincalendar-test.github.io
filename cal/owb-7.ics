@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-7-lit10d0a3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Mary of the Woods
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -37,7 +37,7 @@ DESCRIPTION:Fr. Mike Williams celebrant\; Mary the Mother of God.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-lit9f2458-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -50,11 +50,11 @@ DESCRIPTION:Fr. Mike Williams celebrant\; Mary the Mother of God.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con3b5120-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Woods
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Woods\, St. Mary of the Woods\, Hardinsburg\, OH
 DESCRIPTION:Saturday confession at St. Mary.\nSource: St. Anthony family 
  bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/35991/bul
@@ -62,11 +62,11 @@ DESCRIPTION:Saturday confession at St. Mary.\nSource: St. Anthony family
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con3951a1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20261226T171500
 DTEND;TZID=America/New_York:20261226T174500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:Saturday confession at St. Anthony.\nSource: St. Anthony fami
@@ -75,11 +75,11 @@ DESCRIPTION:Saturday confession at St. Anthony.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con78a7b4-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Woods
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324
 LOCATION:St. Mary of the Woods\, St. Mary of the Woods\, Hardinsburg\, OH
 DESCRIPTION:Half an hour before Holy Mass.\nNo time printed.\nSource: St.
   Anthony family bulletin\, Dec 27\, 2026\, page 1. https://files.ecathol
@@ -88,11 +88,11 @@ DESCRIPTION:Half an hour before Holy Mass.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con6648ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:After 8AM Mass at St. Anthony.\nStart time worked out from th
@@ -102,11 +102,11 @@ DESCRIPTION:After 8AM Mass at St. Anthony.\nStart time worked out from th
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-ado8fcec5-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary of the Woods
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary of the Woods
 DTSTART;TZID=America/New_York:20270107T123000
 DTEND;TZID=America/New_York:20270107T130000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Woods\, St. Mary of the Woods\, Hardinsburg\, OH
 DESCRIPTION:After Holy Mass.\nStart time worked out from the Mass time pr
  inted.\nSource: St. Anthony family bulletin\, Dec 27\, 2026\, page 1. ht
@@ -115,11 +115,11 @@ DESCRIPTION:After Holy Mass.\nStart time worked out from the Mass time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-ado4a3ebb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Anthony the Abbot\, St. Anthony
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Anthony the Abbot\, St. Anthony
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:Follows 8AM Mass.\nNo time printed.\nSource: St. Anthony fami
@@ -128,7 +128,7 @@ DESCRIPTION:Follows 8AM Mass.\nNo time printed.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-youe258cc-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PREP Class
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T190000

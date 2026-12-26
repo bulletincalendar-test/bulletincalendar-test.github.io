@@ -23,4 +23,208 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-25-lit6a7bf2-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Mary Queen of the Apostles family bulletin\, Dec 27\, 2
+ 026\, page 3. https://container.parishesonline.com/bulletins/14/0571/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-dea305e79-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Year-End Giving Deadline at Mary Queen of the Apostles
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Mailed donations postmarked by Dec 31 count for 2026.\nNo tim
+ e printed.\nSource: Mary Queen of the Apostles family bulletin\, Dec 27\
+ , 2026\, page 4. https://container.parishesonline.com/bulletins/14/0571/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-lit27f247-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Mary Queen of the Apostles family bulletin\, Dec 27\, 2026\, 
+ page 3. https://container.parishesonline.com/bulletins/14/0571/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-evecc97f4-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Spirituality Group at Mary Queen of the Apostles
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Replaces usual 1st/3rd Saturday\; all men welcome.\nNo time p
+ rinted.\nSource: Mary Queen of the Apostles family bulletin\, Dec 27\, 2
+ 026\, page 3. https://container.parishesonline.com/bulletins/14/0571/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-lit252acf-20270115@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Renewal Ministries Charismatic Healing Mass
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T200000
+LOCATION:St. Julie Billiart Parish\, North Ridgeville
+DESCRIPTION:Liturgy 7:30PM\; healing prayer teams after Mass.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Mary Queen of the Apostles
+  family bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonl
+ ine.com/bulletins/14/0571/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-eve6146e1-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Spirituality Group at Mary Queen of the Apostles
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Replaces usual 1st/3rd Saturday\; all men welcome.\nNo time p
+ rinted.\nSource: Mary Queen of the Apostles family bulletin\, Dec 27\, 2
+ 026\, page 3. https://container.parishesonline.com/bulletins/14/0571/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Retrouvaille Marriage Weekend
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Mary Queen of the Apostles Family of Parishes
+DESCRIPTION:Weekend Jan 29-31\; call 216.509.0301.\nNo time printed.\nSou
+ rce: Mary Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 4
+ . https://container.parishesonline.com/bulletins/14/0571/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-lit045e46-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Miraculous Medal Novena at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary 
+ Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 1. https://
+ container.parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-eve4b27c1-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish School of Religion at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261228T190000
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Sept-May\; no class Dec 28\; resumes Jan 4.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Mary Queen of the Apostles famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.co
+ m/bulletins/14/0571/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-lit5a296a-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20261229T083000
+DTEND;TZID=America/New_York:20261229T093000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary 
+ Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 1. https://
+ container.parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-litcbbe16-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T130000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary 
+ Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 1. https://
+ container.parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-ado9743e7-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20270107T083000
+DTEND;TZID=America/New_York:20270107T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261231T083000
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:No adoration Dec 31\; resumes Jan 7.\nSource: Mary Queen of t
+ he Apostles family bulletin\, Dec 27\, 2026\, page 1. https://container.
+ parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-cone9d3ef-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Mary Queen of the Apostles\, Mary Queen of the Apostles\, Brook 
+ Park\, OH
+DESCRIPTION:Or by appointment.\nSource: Mary Queen of the Apostles family
+  bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com
+ /bulletins/14/0571/20261227B.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-eve088b48-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women of Faith at Mary Queen of the Apostles
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Ministry Wing\, Mary Queen of the Apostles\, Mary Queen of the A
+ postles\, Brook Park\, OH
+DESCRIPTION:Starting Jan 7\; no cost\; register at x202.\nSource: Mary Qu
+ een of the Apostles family bulletin\, Dec 27\, 2026\, page 4. https://co
+ ntainer.parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-25-eve454543-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Following Christ
+DTSTART;TZID=America/New_York:20270106T123000
+DTEND;TZID=America/New_York:20270106T143000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270304T045959Z
+LOCATION:St. Bridget of Kildare Parish Hall
+DESCRIPTION:Starting Jan 6\; through Mar 3\; light snacks.\nSource: Mary 
+ Queen of the Apostles family bulletin\, Dec 27\, 2026\, page 4. https://
+ container.parishesonline.com/bulletins/14/0571/20261227B.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

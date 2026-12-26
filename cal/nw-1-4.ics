@@ -24,82 +24,176 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-1-lita99852-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:NW-1-dea396b03-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Due
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T081500
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:For Jan 10 bulletin\; email bulletin.holycrossfop@gmail.com.\
+ nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 6. https://fi
+ les.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit8e9621-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 202
+ 6\, page 6. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52e
+ e19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youb010cb-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:High School Lunches (9Th-12th)
-DTSTART;TZID=America/New_York:20270111T111800
-DTEND;TZID=America/New_York:20270111T114500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261221T111800
-EXDATE;TZID=America/New_York:20261228T111800
-EXDATE;TZID=America/New_York:20270104T111800
-LOCATION:The Fr. Yauss
-DESCRIPTION:No lunches Dec 21\, Dec 28\, Jan 4.\nSource: Holy Cross famil
- y bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/uplo
- ads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin bef
+UID:NW-1-litca1326-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 202
+ 6\, page 6. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52e
+ e19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit6991da-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Water Blessing at St. Joseph
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:After 9 am Mass\; bring own water and salt.\nNo time printed.
+ \nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 6. https://f
+ iles.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Andre Bessette Relic Mass
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\
+ , 2026\, page 13. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-cona9b5e5-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary & Confessions at St. Joseph
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T193000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Vigil of Two Hearts\; date changed to Friday Jan 8.\nEnd time
+  not printed\, so it is set to 30 minutes.\nSource: Holy Cross family bu
+ lletin\, Dec 27\, 2026\, page 5. https://files.cdn-files-a.com/uploads/6
+ 703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit244baf-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil of Two Hearts Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T210000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Followed by Exposition of the Blessed Sacrament.\nEnd time no
+ t printed\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\
+ , Dec 27\, 2026\, page 5. https://files.cdn-files-a.com/uploads/6703874/
+ normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-adoa3f21a-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil of Two Hearts Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270108T203000
+DTEND;TZID=America/New_York:20270108T213000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Overnight\; continues Jan 9 until 8:40 am\; Runs past midnigh
+ t\, until 00:00 the next day.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 5. http
+ s://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-litd8f640-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil of Two Hearts Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Saturday Mass after overnight adoration.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27
+ \, 2026\, page 5. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con12418f-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Saturday Vigil of Two Hearts.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: Holy Cross family bulletin\, Dec 27\, 2026
+ \, page 5. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee
+ 19b2f.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you64c20c-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Daughters of the King (7Th-8th Grade) at St. Joseph
+DTSTART;TZID=America/New_York:20270114T181500
+DTEND;TZID=America/New_York:20270114T194500
+LOCATION:St. Joe's Hall\, St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, O
+ H 45846
+DESCRIPTION:RSVP Katie Fortkamp (419) 852-6925.\nSource: Holy Cross famil
+ y bulletin\, Dec 27\, 2026\, page 12. https://files.cdn-files-a.com/uplo
+ ads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin bef
  ore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youa6f96f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christ & Coffee (7Th-12th)
-DTSTART;TZID=America/New_York:20261229T071500
-DTEND;TZID=America/New_York:20261229T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:Rooster Joe
-DESCRIPTION:No Christ & Coffee Dec 22 or Dec 29.\nSource: Holy Cross fami
- ly bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upl
- oads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin be
- fore you go.
+UID:NW-1-eve145ae5-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Second Grade Retreat
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:Coldwater High School\; parents encouraged.\nSource: Holy Cro
+ ss family bulletin\, Dec 27\, 2026\, page 11. https://files.cdn-files-a.
+ com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bull
+ etin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado036f04-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261229T083000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Regular weekly adoration.\nSource: Holy Cross family bulletin
- \, Dec 20\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874
- /normal_6b2459576f876.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_
+ 6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-ado9a21c1-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:First Friday Overnight Adoration at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270101T203000
 DTEND;TZID=America/New_York:20270101T213000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
-DESCRIPTION:Friday 8:30 pm to Saturday 8:30 am\; Runs past midnight\, unt
- il 08:30 the next day.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: Holy Cross family bulletin\, Dec 20\, 2026\, page 2. https://fil
- es.cdn-files-a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial.
-  Check the bulletin before you go.
+DESCRIPTION:Overnight into Saturday\; sign up via QR code\; Runs past mid
+ night\, until 08:30 the next day.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 2. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\n
+ Unofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

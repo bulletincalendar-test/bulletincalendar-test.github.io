@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-112-lite7ef5c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. John Vianne
- y
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John Vianney
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:CH\, St. John Vianney\, St. John Vianney\, Mentor\, OH
@@ -38,8 +37,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-lit5f8af0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. John Vianney
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John Vianney
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:CH\, St. John Vianney\, St. John Vianney\, Mentor\, OH
@@ -50,8 +49,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-litaf0579-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. John Vianney
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John Vianney
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:CH\, St. John Vianney\, St. John Vianney\, Mentor\, OH
@@ -62,7 +61,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-felf313dc-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at St. John Vianney
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -74,7 +73,7 @@ DESCRIPTION:Sponsored by Knights of Columbus Don Bosco Council.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-eve0732d5-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Pressure Screening at St. John Vianney
 DTSTART;TZID=America/New_York:20270103T091500
 DTEND;TZID=America/New_York:20270103T101500
@@ -86,7 +85,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-dea9c9252-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Reverse Advent Calendar Donations Due at St. John Vianney
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -99,7 +98,7 @@ DESCRIPTION:For Fr. Tom's Reverse Advent Calendar.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-eve9e5745-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divorced & Separated Winter Zoom Support Group
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -111,7 +110,7 @@ DESCRIPTION:Free series\, Jan 9 through Feb 27.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-litda8314-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Farewell Mass for Fr. Tom Johns at St. John Vianney
 DTSTART;TZID=America/New_York:20270109T160000
 DTEND;TZID=America/New_York:20270109T170000
@@ -123,7 +122,7 @@ DESCRIPTION:Reception follows at Father Kline Center.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-eve0c147d-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Farewell Reception at St. John Vianney
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -136,7 +135,7 @@ DESCRIPTION:RSVP at Parish Office by noon Jan 4.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-evebab08c-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grade 7 Confirmation Orientation
 DTSTART;TZID=America/New_York:20270110T094500
 DTEND;TZID=America/New_York:20270110T104500
@@ -148,7 +147,7 @@ DESCRIPTION:Parent meeting\; students attend with class.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-lit8b4795-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Farewell Mass for Fr. Tom Johns at St. John Vianney
 DTSTART;TZID=America/New_York:20270110T113000
 DTEND;TZID=America/New_York:20270110T123000
@@ -160,7 +159,7 @@ DESCRIPTION:Reception follows at Father Kline Center.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-evedb5fa1-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Farewell Reception at St. John Vianney
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -173,7 +172,7 @@ DESCRIPTION:Follows 11:30 Mass\; RSVP by Jan 4.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-eve0d50aa-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Home Study Parent and Student Meeting at St. John Vianney
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T193000
@@ -186,7 +185,7 @@ DESCRIPTION:Reconciliation offered\; bring Winter Reflection.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-eve02cdf2-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Prayer Group at St. John Vianney
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T200000
@@ -199,11 +198,11 @@ DESCRIPTION:First 2027 meeting\; examen\; all women welcome.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-cond1dae6-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John Vianney
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John Vianney\, St. John Vianney\, Mentor\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. John Vianney family bulletin\, Dec 27\, 2
@@ -212,11 +211,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-con02691f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John Vianney
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John Vianney\, St. John Vianney\, Mentor\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: St. John Vianney family bulletin\, Dec 27\, 2
@@ -225,11 +224,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-112-youa39c8d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adults Group at St. John Vianney
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261226T190000
 EXDATE;TZID=America/New_York:20270102T190000
 LOCATION:JPII\, St. John Vianney\, St. John Vianney\, Mentor\, OH

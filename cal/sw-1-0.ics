@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-1-litd95644-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at Our Lady of Visit
- ation
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
@@ -40,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-eve83dc21-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Miracles Pilgrimage Informational Meeting at Our Lady
   of Visitation
 DTSTART;TZID=America/New_York:20270111T190000
@@ -56,7 +55,7 @@ DESCRIPTION:Pilgrimage October 18-28\, 2027 with Fr. Jonathan Jergens.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-fel9db769-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Super Bowl Breakfast at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20270213T080000
 DTEND;TZID=America/New_York:20270213T120000
@@ -70,7 +69,7 @@ DESCRIPTION:Free for men and high school young men.\nSource: Divine Mercy
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -83,11 +82,11 @@ DESCRIPTION:Ages 13 and up\; register online.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-you0e62b2-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. John Bosco Youth Ministry at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261228T184500
 DTEND;TZID=America/New_York:20261228T194500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:Weekly youth ministry.\nEnd time not printed\, so it is set t
  o 1 hour.\nSource: Divine Mercy family bulletin\, Dec 27\, 2026\, page 4
@@ -98,11 +97,11 @@ DESCRIPTION:Weekly youth ministry.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-eve885036-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bell Choir at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -112,11 +111,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-lit5381e1-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Seven Sorrows Rosary at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T123000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -126,11 +125,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-ado3ce9e5-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Face of Jesus Adoration at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261229T124500
 DTEND;TZID=America/New_York:20261229T134500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -140,11 +139,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-eve41f144-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -154,11 +153,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-evec5b560-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sagers Adult Faith Formation at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T103000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -168,11 +167,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-adoab71e8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Our Lady of Visitation
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261231T124500
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 27\, 2026\, page 4
  . https://bulletins.discovermass.com/download.php?bulletin=RPCi8C%2BpUaW
@@ -182,11 +181,11 @@ DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 27\, 2026\, page 4
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-eveb4dcbb-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer Group at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261226T063000
 DTEND;TZID=America/New_York:20261226T073000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -196,11 +195,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-lit5fc258-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Communion Service at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
  e Mercy family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.disc
@@ -210,11 +209,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-1-conc4231c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady of Visitation
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
 DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 27\, 2026\, page 2
  . https://bulletins.discovermass.com/download.php?bulletin=RPCi8C%2BpUaW

@@ -24,33 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-130-lit4e248c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Mary\, St. Mary\, Berea\, OH
-DESCRIPTION:Holyday of obligation\; priest intention.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Mary\, Berea family bulletin\,
-  Dec 20\, 2026\, page 3. https://files.ecatholic.com/12892/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-130-litc078ed-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Mary\, St. Mary\, Berea\, OH
-DESCRIPTION:Holyday of obligation\; priest intention.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Mary\, Berea family bulletin\,
-  Dec 20\, 2026\, page 3. https://files.ecatholic.com/12892/bulletins/202
- 61220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-130-con876818-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:No Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:No Confession at St. Mary
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 LOCATION:St. Mary\, St. Mary\, Berea\, OH
@@ -61,7 +37,7 @@ DESCRIPTION:No confessions Saturday Dec 26 at 4pm.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-eve173b34-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Drive
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T180000
@@ -73,7 +49,7 @@ DESCRIPTION:Co-sponsored by Berea Kiwanis\; sign up at RedCrossBlood.org.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you7b4e9b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SMS Free Skate Night
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
@@ -85,7 +61,7 @@ DESCRIPTION:Free admission\; skate rental fee if needed.\nSource: St. Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-dea3c2ba6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Contribution Deadline at St. Mary
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -97,7 +73,7 @@ DESCRIPTION:Gifts must be received by Dec 31 for 2026 statement.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-litf0a2eb-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -109,7 +85,7 @@ DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit334eef-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -121,7 +97,7 @@ DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit9ede16-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
@@ -133,8 +109,8 @@ DESCRIPTION:Holyday of obligation.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-cona067db-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T153000
 LOCATION:St. Mary\, St. Mary\, Berea\, OH
@@ -145,7 +121,7 @@ DESCRIPTION:Solemnity of the Epiphany holiday schedule.\nSource: St. Mary
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit58f496-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -157,7 +133,7 @@ DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit13f1ac-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Our Homes at St. Mary
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -169,7 +145,7 @@ DESCRIPTION:Jan 2 and 3\; receive House Blessing Bag at Mass.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit5b65d8-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
@@ -181,7 +157,7 @@ DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-litd58812-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Mass at St. Mary
 DTSTART;TZID=America/New_York:20270103T103000
 DTEND;TZID=America/New_York:20270103T113000
@@ -193,7 +169,7 @@ DESCRIPTION:Solemnity of the Epiphany.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you3306f4-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Publications Club
 DTSTART;TZID=America/New_York:20270105T074500
 DTEND;TZID=America/New_York:20270105T084500
@@ -204,7 +180,7 @@ DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you44a6ff-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice
 DTSTART;TZID=America/New_York:20270105T121000
 DTEND;TZID=America/New_York:20270105T131000
@@ -216,7 +192,7 @@ DESCRIPTION:School activity.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you87153d-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grades 6-8 Electives
 DTSTART;TZID=America/New_York:20270105T135000
 DTEND;TZID=America/New_York:20270105T143000
@@ -227,7 +203,7 @@ DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chess Club
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -239,7 +215,7 @@ DESCRIPTION:Grades 3-8 with Mrs. Macey at lunch/recess.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-youfa5edf-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Drama Club
 DTSTART;TZID=America/New_York:20270106T153000
 DTEND;TZID=America/New_York:20270106T163000
@@ -250,7 +226,7 @@ DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-eve2d9242-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Alumni Association
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -262,7 +238,7 @@ DESCRIPTION:Tickets on sale now\; scan QR code on school news.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you807df1-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Student Council
 DTSTART;TZID=America/New_York:20270107T080000
 DTEND;TZID=America/New_York:20270107T083000
@@ -273,7 +249,7 @@ DESCRIPTION:School activity.\nSource: St. Mary\, Berea family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you9fd4b7-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice
 DTSTART;TZID=America/New_York:20270107T121000
 DTEND;TZID=America/New_York:20270107T131000
@@ -285,7 +261,7 @@ DESCRIPTION:School activity.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-you0a36fe-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Crochet Club
 DTSTART;TZID=America/New_York:20270107T153000
 DTEND;TZID=America/New_York:20270107T160000
@@ -296,7 +272,7 @@ DESCRIPTION:Grades 6-8\; Mrs. Bratton's Room.\nSource: St. Mary\, Berea f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-lit514aae-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:All School Mass at St. Mary
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T110000
@@ -307,7 +283,7 @@ DESCRIPTION:Weather permitting.\nSource: St. Mary\, Berea family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-130-felec9e08-20270211@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Kalahari Night
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212

@@ -24,24 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-10-litbc9c3e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Leo
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Leo\, St. Leo\, Murray\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026\, page 1. https:
- //stleoky.org/bulletins/current/exports/2026-12-20-stleo-bulletin-websit
- e.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-10-con89ba55-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Leo
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Leo
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Leo\, St. Leo\, Murray\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Leo family bulletin\, Dec 2
  0\, 2026\, page 1. https://stleoky.org/bulletins/current/exports/2026-12
@@ -50,11 +38,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Leo family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-con1bc51f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Leo
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Leo
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T150000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Leo\, St. Leo\, Murray\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Leo family bulletin\, Dec 2
  0\, 2026\, page 1. https://stleoky.org/bulletins/current/exports/2026-12
@@ -63,11 +51,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Leo family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-evefbef78-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Rehearsal at St. Leo
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Leo\, St. Leo\, Murray\, OH
 DESCRIPTION:Lift Your Voice choir\; no formal training required.\nEnd tim
  e not printed\, so it is set to 1 hour.\nSource: St. Leo family bulletin
@@ -77,11 +65,11 @@ DESCRIPTION:Lift Your Voice choir\; no formal training required.\nEnd tim
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-felfa6afd-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Tuesday Nights Game Night at St. Leo
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Leo\, St. Leo\, Murray\, OH
 DESCRIPTION:Hosted by KofC\, Fr. Saffer Council.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec 20\, 2026
@@ -90,11 +78,11 @@ DESCRIPTION:Hosted by KofC\, Fr. Saffer Council.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-10-felb8e358-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:God on Tap
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Tap216\, Murray\, KY
 DESCRIPTION:Faith group for Christians of every tradition.\nEnd time not 
  printed\, so it is set to 1 hour.\nSource: St. Leo family bulletin\, Dec

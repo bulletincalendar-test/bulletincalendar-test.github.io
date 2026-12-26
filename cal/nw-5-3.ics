@@ -24,24 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-litb399fe-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
-DESCRIPTION:Ad orientem.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: NWV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn
- -files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-con5bb7f4-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
  WV family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-a.c
@@ -50,11 +38,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: N
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con560ae4-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T081500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -62,11 +50,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con67797b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T101500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 233 W 3rd St\, Greenville\, OH 45331
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 7. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi

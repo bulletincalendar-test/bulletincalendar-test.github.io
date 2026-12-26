@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-28-evea4ab6e-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Catechesis Relaunch at St. Joseph
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -37,11 +37,11 @@ DESCRIPTION:Spring semester relaunch\; time not printed.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-coneacebb-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261229T071500
 DTEND;TZID=America/New_York:20261229T074500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Elwood\, OH
 DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
  0\, 2026\, page 1. https://files.ecatholic.com/20389/bulletins/20261220.
@@ -49,11 +49,11 @@ DESCRIPTION:Source: St. John the Baptist\, Tipton family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-con8848f0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. John the Baptist\, Tipton Family of Parishes
 DESCRIPTION:Where the Mass is offered\, or by appointment.\nSource: St. J
  ohn the Baptist\, Tipton family bulletin\, Dec 20\, 2026\, page 1. https
@@ -62,7 +62,7 @@ DESCRIPTION:Where the Mass is offered\, or by appointment.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-28-eve0e598a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women of the Bible at St. Joseph
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000

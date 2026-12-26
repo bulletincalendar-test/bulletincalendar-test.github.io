@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-4-lit3866d9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. Anthony of Padua
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-lit7b7549-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary at St. Anthony of Padua
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation\; no 6:30am Friday Mass.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve00efd9-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Online 50/50 Raffle Begins at St. Anthony of Padua
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -62,7 +62,7 @@ DESCRIPTION:Drawing on 4/2.\nNo time printed.\nSource: St. Anthony of Pad
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve145ae5-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Day for Vocations
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -74,7 +74,7 @@ DESCRIPTION:Families with children of all ages.\nSource: St. Anthony of P
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2027 E6 Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -86,11 +86,11 @@ DESCRIPTION:Register at www.e6cmc.com.\nNo time printed.\nSource: St. Ant
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-con818feb-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T173000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Anthony of Padua family bulletin\, Dec 27\, 2026\, page 1. https://fi
@@ -99,11 +99,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-con0c3d66-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
  t. Anthony of Padua family bulletin\, Dec 27\, 2026\, page 1. https://fi
@@ -112,11 +112,11 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-deae0926d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin/announcement Deadline at St. Anthony of Padua
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin/Announcement Deadline at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T121500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
 DESCRIPTION:Source: St. Anthony of Padua family bulletin\, Dec 27\, 2026\
  , page 1. https://files.ecatholic.com/21855/bulletins/20261227.pdf\nUnof
@@ -124,11 +124,11 @@ DESCRIPTION:Source: St. Anthony of Padua family bulletin\, Dec 27\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-evec0e637-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Natural Family Planning Class
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T120000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270325T045959Z
 LOCATION:St. Louis\, Batesville
 DESCRIPTION:$50 fee for materials\; next class Sun Jan 3.\nSource: St. An
  thony of Padua family bulletin\, Dec 27\, 2026\, page 1. https://files.e
@@ -137,8 +137,8 @@ DESCRIPTION:$50 fee for materials\; next class Sun Jan 3.\nSource: St. An
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-4-cond91708-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession & Adoration at St. Anthony of Padua
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T153000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
@@ -151,11 +151,11 @@ DESCRIPTION:Before vigil Mass\; date from schedule layout.\nStart time wo
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-4-ado65c602-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-4-ado65c602-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Anthony of Padua
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T080000
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270110T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Morris\, OH
 DESCRIPTION:Before 8am Mass\; date from schedule layout.\nStart time work

@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-lit0abb4c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Boniface
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356
-DESCRIPTION:Fr. Jacob Schmiesing.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, p
- age 5. https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnoffici
- al. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-6-lite4d61b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Boniface
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Boniface
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Boniface\, 310 S Downing St\, Piqua\, OH 45356

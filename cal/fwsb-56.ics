@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-56-ado89dac9-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration/Confession at St. Mary of the Assumption
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T180000
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
@@ -39,7 +39,7 @@ DESCRIPTION:Adoration and confession.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-litcc2a07-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -53,8 +53,8 @@ DESCRIPTION:New Year's Eve\; Richard & Julianne DesJean †.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-lit2d35ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Mary of the Assumption
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
@@ -67,7 +67,7 @@ DESCRIPTION:Holy Day of Obligation\; People of St. Mary's Parish.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-litb7e383-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass (Woodcrest)
 DTSTART;TZID=America/New_York:20270101T133000
 DTEND;TZID=America/New_York:20270101T143000
@@ -80,7 +80,7 @@ DESCRIPTION:Holy Day of Obligation\; Mary Ann Dale †.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-dea896e1d-20270125@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Whole Hog Sausage Pre-Orders Due at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
@@ -93,7 +93,7 @@ DESCRIPTION:Pre-orders only.\nNo time printed.\nSource: St. Mary of the A
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-deab71e03-20270201@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fall Fest Funding Requests Due at St. Mary of the Assumption
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -107,11 +107,11 @@ DESCRIPTION:Applications available in church\, parish office\, website.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-litb30f86-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sensory-Friendly Mass
 DTSTART;TZID=America/New_York:20261227T133000
 DTEND;TZID=America/New_York:20261227T143000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, Fort Wayne
 DESCRIPTION:Sensory-friendly Mass for children and adults with disabiliti
  es.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Mary of
@@ -121,11 +121,11 @@ DESCRIPTION:Sensory-friendly Mass for children and adults with disabiliti
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-con8af23c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T173000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -136,11 +136,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-cona1da5a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261231T184500
 DTEND;TZID=America/New_York:20261231T191500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -150,12 +150,12 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  fore you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-56-con86ca77-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-56-con86ca77-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary of the Assumption
-DTSTART;TZID=America/New_York:20261225T084500
-DTEND;TZID=America/New_York:20261225T091500
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261226T084500
+DTEND;TZID=America/New_York:20261226T091500
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary of the Assumption\, St. Mary of the Assumption\, Decatu
  r\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -166,8 +166,8 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-56-ado964413-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration/Confession at St. Mary of the Assumption
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Mary of the Assumption
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z

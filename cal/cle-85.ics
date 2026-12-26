@@ -23,4 +23,149 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-85-lit49c5a2-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil of the Solemnity of Mary at St. Clarence
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Clarence\, St. Clarence\, North Olmsted\, OH
+DESCRIPTION:Vigil Mass for Solemnity of Mary\, Mother of God.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Clarence family bullet
+ in\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bullet
+ ins/14/0678/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-lit5cb6e0-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Solemnity of Mary\, Mother of God at St. Clarence
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Clarence\, St. Clarence\, North Olmsted\, OH
+DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Clarence family bulletin\, Dec 27\, 2026\, page 2. https:
+ //container.parishesonline.com/bulletins/14/0678/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-eve2b55d0-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Book Club: The Borrowed Life of Frederick Fife at St. Clarence
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:Classroom Near the Office\, St. Clarence\, St. Clarence\, North 
+ Olmsted\, OH
+DESCRIPTION:Book by Anna Johnston.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Clarence family bulletin\, Dec 27\, 2026\, page 3
+ . https://container.parishesonline.com/bulletins/14/0678/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Theology on the Rocks West: Vocations in Our Diocese
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:West Side Irish American Club\, 8559 Jennings Rd\, Olmsted Twp
+DESCRIPTION:Adults 40+\; $15\; register in advance\; doors 6:30pm.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Clarence family b
+ ulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/b
+ ulletins/14/0678/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-fel6693aa-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Julie and St. Peter Men's Fellowship Breakfast
+DTSTART;TZID=America/New_York:20270116T082000
+DTEND;TZID=America/New_York:20270116T094500
+LOCATION:St. Julie's Church
+DESCRIPTION:Open to men of any parish\; RSVP by Jan 11.\nSource: St. Clar
+ ence family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
+ sonline.com/bulletins/14/0678/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-confd4bb2-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Clarence
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Kevin Chapel\, St. Clarence\, St. Clarence\, North Olmsted\,
+  OH
+DESCRIPTION:Also anytime by appointment.\nEnd time not printed\, so it is
+  set to 30 minutes.\nSource: St. Clarence family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/0678/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-ado9d04a7-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Clarence
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T190000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:Chapel\, St. Clarence\, St. Clarence\, North Olmsted\, OH
+DESCRIPTION:Chaplet of Divine Mercy at 3pm.\nSource: St. Clarence family 
+ bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/
+ bulletins/14/0678/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-eve73a749-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meetings at St. Clarence
+DTSTART;TZID=America/New_York:20261231T203000
+DTEND;TZID=America/New_York:20261231T213000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Lower Mezzanine\, St. Clarence\, St. Clarence\, North Olmsted\, 
+ OH
+DESCRIPTION:Thursday evening meeting.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Clarence family bulletin\, Dec 27\, 2026\, pag
+ e 4. https://container.parishesonline.com/bulletins/14/0678/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-eve7d9fbd-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meetings at St. Clarence
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:Lower Mezzanine\, St. Clarence\, St. Clarence\, North Olmsted\, 
+ OH
+DESCRIPTION:Friday late-morning meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Clarence family bulletin\, Dec 27\, 2026\, 
+ page 4. https://container.parishesonline.com/bulletins/14/0678/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-fel02f2ec-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Widows Support Group at St. Clarence
+DTSTART;TZID=America/New_York:20270104T100000
+DTEND;TZID=America/New_York:20270104T110000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
+LOCATION:Classroom 8\, St. Clarence\, St. Clarence\, North Olmsted\, OH
+DESCRIPTION:Next meeting Jan 4.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Clarence family bulletin\, Dec 27\, 2026\, page 6. h
+ ttps://container.parishesonline.com/bulletins/14/0678/20261227B.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-85-eve76b2dd-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bible Study at St. Clarence
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Gathering Room\, St. Clarence\, St. Clarence\, North Olmsted\, O
+ H
+DESCRIPTION:Sunday Mass readings\, Gospel of Mark\; starting Dec 2.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Clarence family 
+ bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.com/
+ bulletins/14/0678/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
 END:VCALENDAR

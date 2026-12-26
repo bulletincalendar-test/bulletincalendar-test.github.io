@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-109-ado32447c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exposition/Benediction/Novena at St. John Cantius
 DTSTART;TZID=America/New_York:20261228T173000
 DTEND;TZID=America/New_York:20261228T183000
@@ -37,8 +37,8 @@ DESCRIPTION:Feast of the Holy Innocents.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-109-lit5b6f65-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve (Vigil Mass) at St. John Cantius
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. John Cantius
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. John Cantius\, St. John Cantius\, Cleveland\, OH
@@ -50,7 +50,7 @@ DESCRIPTION:Vigil for New Year's Day Holy Day of Obligation.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-109-litf55399-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass (Polish/Latin) at St. John Cantius
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -62,7 +62,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-109-lita89294-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass (English) at St. John Cantius
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000
@@ -74,7 +74,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-109-fel09e85e-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ladies Guild Post-Holiday Meeting
 DTSTART;TZID=America/New_York:20270121T130000
 DTEND;TZID=America/New_York:20270121T140000

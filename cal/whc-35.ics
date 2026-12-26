@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-35-lit68f792-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - Solemnity of Mary\, Mother of God at Sacred Heart Mission
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart Mission
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Sacred Heart Mission\, Sacred Heart Mission\, Salem\, OH
@@ -38,8 +38,8 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-lit69118c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - Solemnity of Mary\, Mother of God at St. James the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. James the Apostle
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. James the Apostle\, St. James the Apostle\, Clarksburg\, OH
@@ -51,7 +51,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-ado5a9de6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. James the Apostle
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -64,8 +64,8 @@ DESCRIPTION:First Friday\; Fr prays for requested intentions at Benedicti
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-lit0a7592-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass - Solemnity of Mary\, Mother of God at St. James the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. James the Apostle
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. James the Apostle\, St. James the Apostle\, Clarksburg\, OH
@@ -77,7 +77,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-eve4f806b-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rel Ed Family Session for Children and Adults
 DTSTART;TZID=America/New_York:20270131T093000
 DTEND;TZID=America/New_York:20270131T104500
@@ -89,7 +89,7 @@ DESCRIPTION:Family session for children and adults.\nSource: St. James th
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-evee3d80e-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rel Ed Luncheon
 DTSTART;TZID=America/New_York:20270131T121500
 DTEND;TZID=America/New_York:20270131T131500
@@ -102,7 +102,7 @@ DESCRIPTION:Rel Ed luncheon.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-evecfd7c8-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rel Ed Game Day
 DTSTART;TZID=America/New_York:20270131T130000
 DTEND;TZID=America/New_York:20270131T150000
@@ -114,12 +114,12 @@ DESCRIPTION:Rel Ed game day.\nSource: St. James the Apostle family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-eve94c367-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. James Health Ministry Walking Program at St. James the Apostl
  e
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE;UNTIL=20270325T045959Z
 LOCATION:Parish Hall/Gym\, St. James the Apostle\, St. James the Apostle\
  , Clarksburg\, OH
 DESCRIPTION:Walking With Jesus\; contact Patty Colanero 304-669-5350.\nEn
@@ -130,11 +130,11 @@ DESCRIPTION:Walking With Jesus\; contact Patty Colanero 304-669-5350.\nEn
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-evef0a709-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Class
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T180000
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270325T045959Z
 LOCATION:Rolland Community Room
 DESCRIPTION:Contact Mike Spatafore 304-641-5764.\nEnd time not printed\, 
  so it is set to 1 hour.\nSource: St. James the Apostle family bulletin\,
@@ -144,11 +144,11 @@ DESCRIPTION:Contact Mike Spatafore 304-641-5764.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-35-con03dc34-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. James the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. James the Apostle
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. James the Apostle\, St. James the Apostle\, Clarksburg\, OH
 DESCRIPTION:Every Saturday\, or by appointment.\nSource: St. James the Ap
  ostle family bulletin\, Dec 27\, 2026\, page 2. https://stjamesparishcla

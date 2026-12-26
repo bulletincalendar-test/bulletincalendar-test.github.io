@@ -23,4 +23,327 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-47-litabe1e1-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\,
+  Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php
+ ?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5
+ kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-lit8b78f3-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=l
+ hyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8o
+ wsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-lit798789-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=l
+ hyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8o
+ wsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve1c8c8b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Volunteer Opportunity
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T190000
+LOCATION:Hope Ministries
+DESCRIPTION:Volunteer opportunity at Hope Ministries.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: St. Joseph\, South Bend family bul
+ letin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZA
+ y6SZ5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-lita6d711-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass\, Holy Hour\, and Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T090000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Saturday Mass with Holy Hour and confession.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Joseph\, South Bend family 
+ bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FR
+ eZAy6SZ5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-evedc5251-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Concert at St. Joseph
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Christmas carols concert.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\,
+  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
+ =lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i
+ 8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-fel965bfd-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Young Adults
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T190000
+LOCATION:Ackles
+DESCRIPTION:Young adults gathering.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2
+ 026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=l
+ hyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8o
+ wsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-evea5de18-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catechesis of the Good Shepherd
+DTSTART;TZID=America/New_York:20270104T093000
+DTEND;TZID=America/New_York:20270104T103000
+LOCATION:Ackles
+DESCRIPTION:Children's catechesis session.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw
+ 6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve09e711-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catechesis of the Good Shepherd
+DTSTART;TZID=America/New_York:20270104T154500
+DTEND;TZID=America/New_York:20270104T164500
+LOCATION:Ackles
+DESCRIPTION:Children's catechesis session.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw
+ 6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve50983d-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Christian Formation Commission
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Ackles
+DESCRIPTION:Commission meeting.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO3
+ p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm7
+ 5qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-litbb7869-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:School Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270106T081500
+DTEND;TZID=America/New_York:20270106T091500
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:School Mass.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026\, page 
+ 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO3p1i5Fs1
+ AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm75qyl4%2
+ FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-felaec1a5-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish Choir Party
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:Ackles
+DESCRIPTION:Parish choir party.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO3
+ p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm7
+ 5qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-lit848df6-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:School Mass at St. Joseph
+DTSTART;TZID=America/New_York:20270107T081500
+DTEND;TZID=America/New_York:20270107T091500
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:School Mass.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026\, page 
+ 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO3p1i5Fs1
+ AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm75qyl4%2
+ FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-adobd32bd-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270107T092000
+DTEND;TZID=America/New_York:20270107T102000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Adoration following school Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, D
+ ec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
+ ulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kc
+ Hw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-con9e28d9-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Hour and Confession at St. Joseph
+DTSTART;TZID=America/New_York:20270109T083000
+DTEND;TZID=America/New_York:20270109T090000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Holy hour with confession available.\nEnd time not printed\, 
+ so it is set to 30 minutes.\nSource: St. Joseph\, South Bend family bull
+ etin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy
+ 6SZ5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve00dc73-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Handbells Rehearsal at St. Joseph
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Handbell rehearsal.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO3
+ p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm7
+ 5qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-evecfb2e9-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Children's Faith Formation
+DTSTART;TZID=America/New_York:20270110T111500
+DTEND;TZID=America/New_York:20270110T121500
+LOCATION:Ackles
+DESCRIPTION:Children's faith formation.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27
+ \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
+ in=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ
+ 1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eveb9c362-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mother/Daughter Princess Tea
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+LOCATION:Gymnasium
+DESCRIPTION:Mother/daughter tea.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=lhyO
+ 3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm
+ 75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-youfd1129-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:High School Youth Group at St. Joseph
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:Church/BMR\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:High school youth group.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\, 
+ 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
+ lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8
+ owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve919ed0-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Volunteer Opportunity: Take Down Christmas at St. Joseph
+DTSTART;TZID=America/New_York:20270110T180000
+DTEND;TZID=America/New_York:20270110T190000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Help take down Christmas decorations.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Joseph\, South Bend family bulleti
+ n\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.
+ php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ
+ 5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-dea4a4660-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:2026 Year-End Contributions Deadline at St. Joseph
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:Contributions dated on or before Dec 31 count for 2026.\nNo t
+ ime printed.\nSource: St. Joseph\, South Bend family bulletin\, Dec 27\,
+  2026\, page 2. https://bulletins.discovermass.com/download.php?bulletin
+ =lhyO3p1i5Fs1AEkfto%2BlWBN8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i
+ 8owsm75qyl4%2FVCksX1BobPuSY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-adoda17bd-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270107T073000
+DTEND;TZID=America/New_York:20270107T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261231T073000
+LOCATION:Church\, St. Joseph\, St. Joseph\, South Bend\, OH
+DESCRIPTION:No adoration Dec 31\; sign up to cover an hour.\nSource: St. 
+ Joseph\, South Bend family bulletin\, Dec 27\, 2026\, page 2. https://bu
+ lletins.discovermass.com/download.php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWBN
+ 8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPuS
+ Y5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-47-eve262b5e-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fiber Arts Group
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T210000
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270325T045959Z
+LOCATION:Ackles Parish Life Center
+DESCRIPTION:All experience levels welcome\; bring a project.\nSource: St.
+  Joseph\, South Bend family bulletin\, Dec 27\, 2026\, page 2. https://b
+ ulletins.discovermass.com/download.php?bulletin=lhyO3p1i5Fs1AEkfto%2BlWB
+ N8FFkmZJ4QZoJuHUqqFjdoCY%2FReZAy6SZ5S5kcHw6YJ1i8owsm75qyl4%2FVCksX1BobPu
+ SY5vkEHy%2F%2BlxJWU2I%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

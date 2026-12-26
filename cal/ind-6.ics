@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-6-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -37,7 +37,7 @@ DESCRIPTION:Mary Mother of God.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-lita137ea-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -49,7 +49,7 @@ DESCRIPTION:Mary Mother of God.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -61,11 +61,11 @@ DESCRIPTION:Mary Mother of God.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-con240cc0-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T180000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo Family of Parishes
 DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 6\, 2026\,
   page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\nUnoff
@@ -73,11 +73,11 @@ DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 6\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-conbc8eda-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo Family of Parishes
 DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 6\, 2026\,
   page 1. https://files.ecatholic.com/14105/bulletins/20261227.pdf\nUnoff
@@ -85,11 +85,11 @@ DESCRIPTION:Source: St. Charles Borromeo family bulletin\, Dec 6\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado6c2de1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261227T000000
 DTEND;TZID=America/New_York:20261227T010000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -98,11 +98,11 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado649be6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261227T010000
 DTEND;TZID=America/New_York:20261227T020000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -111,11 +111,11 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adof71ac2-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T090000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -124,11 +124,11 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado27a7f0-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -137,11 +137,11 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-adoc56181-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261226T010000
 DTEND;TZID=America/New_York:20261226T020000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -150,11 +150,11 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-ado3ce987-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T190000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,5SA;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy Chapel\, St. Nicholas Church
 DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
  es Borromeo family bulletin\, Dec 6\, 2026\, page 2. https://files.ecath
@@ -163,7 +163,7 @@ DESCRIPTION:Open slot\; contact Jennifer 812-584-5073.\nSource: St. Charl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-eve4bd42f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Finance Committee Meeting at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -177,7 +177,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-6-eve48e2b3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council Meeting at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000

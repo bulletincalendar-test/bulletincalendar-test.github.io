@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-16-lit45e385-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (English) at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
- i\, OH 45225
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-16-lit349992-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Sung Latin) at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Sacred Heart\, Sacred Heart\, 2733 Massachusetts Ave\, Cincinnat
- i\, OH 45225
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- hilip Neri family bulletin\, Dec 20\, 2026\, page 2. https://www.oldstma
- rys.org/wp-content/uploads/OSMSH12202026.pdf\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-16-lit0a227c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass (Sung Latin) at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -64,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-fel4d19a5-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Potluck Social at Sacred Heart
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -77,7 +51,7 @@ DESCRIPTION:After 11:00 a.m. Mass\; bring favorite food or beverage.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-16-fele05421-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Oratory at Sacred Heart
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T110000

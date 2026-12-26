@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-67-lit186ed8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Simon the Apostle
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, St. Simon the Apostle\, St. Simon the Apostle\, Indiana
- polis\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
- imon the Apostle family bulletin\, Dec 20\, 2026\, page 4. https://bulle
- tins.discovermass.com/download.php?bulletin=l8BWv%2BiUCpU7ee%2F2Ipn%2BRl
- NDqwlc%2BT5bJT5zPlPPUMKTMI%2Fovy%2FXv3hX9zQ8lixEibd5%2BZLyZt36nvvzXEJXTJ
- wgXaZGwTZcKzcKR5Q8PLo%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-67-lit4ad568-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil of the Solemnity of Mary\, the Holy Mother of God at St. Si
  mon the Apostle
 DTSTART;TZID=America/New_York:20261231T180000
@@ -54,7 +40,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-litaf52b3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, the Holy Mother of God at St. Simon the Apost
  le
 DTSTART;TZID=America/New_York:20270101T100000
@@ -69,7 +55,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. S
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Welcome Weekend
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -83,7 +69,7 @@ DESCRIPTION:Register at saintsimon.org/christ-renews-2.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-eved1f691-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Welcome Weekend
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -97,7 +83,7 @@ DESCRIPTION:Register at saintsimon.org/christ-renews-2.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-eve572b5e-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Couples Dance Lesson & Party at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T204500
@@ -111,11 +97,11 @@ DESCRIPTION:$50 per couple\; lesson 7:00 PM.\nSource: St. Simon the Apost
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-con362a68-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Simon the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270325T045959Z
 LOCATION:St. Simon the Apostle\, St. Simon the Apostle\, Indianapolis\, O
  H
 DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Simon the Apo
@@ -126,11 +112,11 @@ DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Simon the Apo
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-conb3c48c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Simon the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Simon the Apostle\, St. Simon the Apostle\, Indianapolis\, O
  H
 DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Simon the Apo
@@ -141,8 +127,8 @@ DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Simon the Apo
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-ado63bd66-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Simon the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T210000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20261222T045959Z
@@ -156,8 +142,8 @@ DESCRIPTION:Schedule ends December 21 at 9:00 PM.\nSource: St. Simon the
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-67-ado72a17c-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Simon the Apostle
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Simon the Apostle
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20261222T045959Z

@@ -24,48 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-10-lit22d1f9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Candlelight Mass at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
- , Cicero\, Cicero\, OH
-DESCRIPTION:Christmas Day midnight Mass.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\
- , Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20
- 261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-lit7524de-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
- , Cicero\, Cicero\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, Dec 20\
- , 2026\, page 3. https://files.ecatholic.com/17559/bulletins/20261220.pd
- f\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LAF-10-litbb20a2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemn Mass at Sacred Heart of Jesus\, Cicero
-DTSTART;TZID=America/New_York:20261225T170000
-DTEND;TZID=America/New_York:20261225T180000
-LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
- , Cicero\, Cicero\, OH
-DESCRIPTION:Christmas Day Solemn Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Sacred Heart of Jesus\, Cicero family bulletin\, 
- Dec 20\, 2026\, page 3. https://files.ecatholic.com/17559/bulletins/2026
- 1220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-10-litc2e3fd-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Mary Mother of God at Sacred Heart of Jesus\, Cicero
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
@@ -77,7 +38,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-deadf2d25-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2026 Tax Contributions Deadline at Sacred Heart of Jesus\, Cicero
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -90,7 +51,7 @@ DESCRIPTION:Cash\, checks\, electronic giving needed by Dec 31.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-litc2f863-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Devotions at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -103,7 +64,7 @@ DESCRIPTION:11am devotion cancelled\; 7pm held.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit37394b-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20270104T085000
 DTEND;TZID=America/New_York:20270104T095000
@@ -116,7 +77,7 @@ DESCRIPTION:Mary Mother of God holy day Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit3faf97-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T130000
@@ -129,7 +90,7 @@ DESCRIPTION:Mary Mother of God holy day Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-eve73b7b6-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chili Supper at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T200000
@@ -142,11 +103,11 @@ DESCRIPTION:Hosted by Knights of Columbus.\nSource: Sacred Heart of Jesus
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-conc09c0b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, Sacred Heart of Jesus\, Cicero\, Sacred 
  Heart of Jesus\, Cicero\, Cicero\, OH
 DESCRIPTION:Every Saturday.\nSource: Sacred Heart of Jesus\, Cicero famil
@@ -155,11 +116,11 @@ DESCRIPTION:Every Saturday.\nSource: Sacred Heart of Jesus\, Cicero famil
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-cona42317-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, Sacred Heart of Jesus\, Cicero\, Sacred 
  Heart of Jesus\, Cicero\, Cicero\, OH
 DESCRIPTION:Every Wednesday.\nSource: Sacred Heart of Jesus\, Cicero fami
@@ -168,11 +129,11 @@ DESCRIPTION:Every Wednesday.\nSource: Sacred Heart of Jesus\, Cicero fami
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-ado65efe4-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\
  , Cicero\, Cicero\, OH
 DESCRIPTION:Every Tuesday.\nEnd time not printed\, so it is set to 1 hour
@@ -182,11 +143,11 @@ DESCRIPTION:Every Tuesday.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-10-lit4f853c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Devotions at Sacred Heart of Jesus\, Cicero
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart of Jesus\, Cicero\, Sacred Heart of Jesus\, Cicero\
  , Cicero\, OH
 DESCRIPTION:Monthly 11am devotion.\nEnd time not printed\, so it is set t

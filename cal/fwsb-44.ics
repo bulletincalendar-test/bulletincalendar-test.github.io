@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-44-lit7589c6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Regular English Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T103000
@@ -38,8 +38,8 @@ DESCRIPTION:Followed by Eucharistic Adoration until 6:15 p.m.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-adoa0c860-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
@@ -50,7 +50,7 @@ DESCRIPTION:After Mass\; regular schedule.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lit73dc3b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God (Spanish Mass) at St. Jose
  ph
 DTSTART;TZID=America/New_York:20261231T183000
@@ -64,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lit60d005-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction with Blessed Sacrament (Spanish) at St. Joseph
 DTSTART;TZID=America/New_York:20261231T181500
 DTEND;TZID=America/New_York:20261231T191500
@@ -76,7 +76,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lite32dc7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Holy Mother of God (English Mass) at St. Jose
  ph
 DTSTART;TZID=America/New_York:20270101T100000
@@ -90,7 +90,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lit077a1b-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No Religious Services at St. Joseph
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -103,7 +103,7 @@ DESCRIPTION:Priests out of town\; parish office closed Dec 31-Jan 4.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lit8f27b4-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No Religious Services at St. Joseph
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -115,7 +115,7 @@ DESCRIPTION:Priests out of town.\nNo time printed.\nSource: St. Joseph\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baby Bottle Distribution
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -128,7 +128,7 @@ DESCRIPTION:Christ Child Society Baby Bottle Fundraiser 2027.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-evee6832e-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baby Bottle Distribution
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -141,7 +141,7 @@ DESCRIPTION:Christ Child Society Baby Bottle Fundraiser 2027.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-dea18d8a1-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Return Baby Bottles
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -154,7 +154,7 @@ DESCRIPTION:Return filled bottles with spare change\; also Feb 7.\nNo tim
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-deaf9e6f3-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Return Baby Bottles
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -166,7 +166,7 @@ DESCRIPTION:Return filled bottles with spare change.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-deae9dbd7-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Return Baby Bottles
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -178,7 +178,7 @@ DESCRIPTION:Alternate return dates\; also Feb 14.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-deac79b73-20270214@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Return Baby Bottles
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -190,11 +190,11 @@ DESCRIPTION:Alternate return dates.\nNo time printed.\nSource: St. Joseph
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-conb02d86-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T181500
 DTEND;TZID=America/New_York:20261226T184500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:From 6:15 p.m. until last penitent.\nEnd time not printed\, s
  o it is set to 30 minutes.\nSource: St. Joseph\, LaGrange family bulleti
@@ -204,11 +204,11 @@ DESCRIPTION:From 6:15 p.m. until last penitent.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-con2c719e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261227T114500
 DTEND;TZID=America/New_York:20261227T121500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
  \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
@@ -217,11 +217,11 @@ DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-con4a469b-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T092000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
  \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
@@ -230,11 +230,11 @@ DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-con0c3a37-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261231T101500
 DTEND;TZID=America/New_York:20261231T104500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
  \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
@@ -243,11 +243,11 @@ DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-con2efe94-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
  \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
@@ -256,11 +256,11 @@ DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-adoff0e29-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T181500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
  \, page 1. https://www.saintjosephlagrange.org/_files/ugd/4d9236_8e7d905
@@ -269,11 +269,11 @@ DESCRIPTION:Source: St. Joseph\, LaGrange family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lit0d96d4-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:English Mass with Anointing of the Sick at St. Joseph
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T103000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:With Litany to St. Joseph.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 
@@ -283,11 +283,11 @@ DESCRIPTION:With Litany to St. Joseph.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-lita0d694-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spanish Mass with Anointing of the Sick at St. Joseph
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
-RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
  oseph\, LaGrange family bulletin\, Dec 27\, 2026\, page 1. https://www.s
@@ -296,11 +296,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-44-litc15e95-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:English Mass Dedicated to the Sacred Heart of Jesus at St. Joseph
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, LaGrange\, OH
 DESCRIPTION:With litany at the end.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Joseph\, LaGrange family bulletin\, Dec 27\, 202

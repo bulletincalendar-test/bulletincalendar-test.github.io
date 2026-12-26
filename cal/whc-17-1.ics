@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-17-lit922e5e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass at St. Catherine of 
- Siena
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
@@ -40,7 +39,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-adof66bd9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration and Benediction at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -55,9 +54,8 @@ DESCRIPTION:Before New Year's Eve Vigil Mass.\nStart time worked out from
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-lit9788b3-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Epiphany of the Lord Mass at St. Catherine of Si
- ena
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
 LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Ronceverte\, O
@@ -70,7 +68,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-feleb814c-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Officer Meeting
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T160000
@@ -85,8 +83,8 @@ DESCRIPTION:Next officer meeting.\nListed on this weekday in more than on
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-con48c49b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Catherine of Siena
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261227T121500
 DTEND;TZID=America/New_York:20261227T124500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
@@ -101,7 +99,7 @@ DESCRIPTION:Before 1:00pm Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-17-ado6d5e9e-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration and Benediction at St. Catherine of Siena
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T180000

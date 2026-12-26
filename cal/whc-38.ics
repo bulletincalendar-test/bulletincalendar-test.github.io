@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-38-con2a8674-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Bernard Chapel
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Bernard Chapel
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernard Chapel\, St. Bernard Chapel\, Snowshoe\, OH
 DESCRIPTION:Also before each Eucharist or by appointment.\nSource: St. Jo
  hn Neumann family bulletin\, Dec 20\, 2026\, page 2. https://pocahontasc

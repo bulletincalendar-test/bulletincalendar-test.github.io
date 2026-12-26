@@ -23,4 +23,368 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-37-litf9cd76-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass\, the Holy Innocents at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T080000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Office closed.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Our Lady of Mount Carmel\, Wickliffe family bulletin\, Dec 27
+ \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
+ in=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0y
+ E%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-you96ebbf-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CYO Practices at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261228T143000
+DTEND;TZID=America/New_York:20261228T213000
+LOCATION:Gym\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Wick
+ liffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-fel74db79-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Book Club at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Wickliffe\
+ , OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mount Carmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob
+ 05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10N
+ zga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-fel3ee9a3-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Hot Meal Carry-Out at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T173000
+LOCATION:Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Wickliffe\
+ , OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-eve7e5d98-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Legion of Mary at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T184500
+LOCATION:St. Maria Goretti Hall\, Our Lady of Mount Carmel\, Our Lady of 
+ Mount Carmel\, Wickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-evee95c8e-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Medjugorje Group at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:Rectory\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, 
+ Wickliffe\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mount Carmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob
+ 05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10N
+ zga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-eve676843-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men of Praise Meeting at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T213000
+LOCATION:Rectory\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, 
+ Wickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-you9c6bf6-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CYO Practices at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261230T143000
+DTEND;TZID=America/New_York:20261230T213000
+LOCATION:Gym\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, Wick
+ liffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-eve75b198-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prayer for Priests at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+LOCATION:Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-litc81cb9-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Office closed for New Year's Eve.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Our Lady of Mount Carmel\, Wickliffe famil
+ y bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/
+ download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKD
+ ccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-ado044cd4-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of Mount Carmel
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Adoration Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Wickliffe\, OH
+DESCRIPTION:No Exposition\; Adoration Chapel remains open.\nNo time print
+ ed.\nSource: Our Lady of Mount Carmel\, Wickliffe family bulletin\, Dec 
+ 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd
+ 0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-litd0e699-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Holy day\; Children's Liturgy not held.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel\, Wickliffe
+  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9G
+ ZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-litfec71d-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Holy day\; Children's Liturgy not held.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Our Lady of Mount Carmel\, Wickliffe
+  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9G
+ ZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-youe0c6b6-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CYO Basketball Games at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:Community Center\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Wickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-felf09f9c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Hospitality at Our Lady of Mount Carmel
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:St. Maria Goretti Hall\, Our Lady of Mount Carmel\, Our Lady of 
+ Mount Carmel\, Wickliffe\, OH
+DESCRIPTION:After Masses.\nNo time printed.\nSource: Our Lady of Mount Ca
+ rmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBV
+ EecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8
+ SSRjCIMMI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-eve9df75a-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Prayer Group at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270102T070000
+DTEND;TZID=America/New_York:20270102T080000
+LOCATION:Pete Christopher\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Wickliffe\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Mount Carmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob
+ 05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10N
+ zga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-you47e599-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CYO Basketball Games at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T200000
+LOCATION:Community Center\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Wickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-lit0108e2-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Holy day Masses.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Mount Carmel\, Wickliffe family bulletin\, Dec 
+ 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd
+ 0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-lite75d3a-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T110000
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Holy day Masses.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Our Lady of Mount Carmel\, Wickliffe family bulletin\, Dec 
+ 27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bull
+ etin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd
+ 0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-youe1f104-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CYO Basketball Games at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T200000
+LOCATION:Community Center\, Our Lady of Mount Carmel\, Our Lady of Mount 
+ Carmel\, Wickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-fel768bd6-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Hospitality at Our Lady of Mount Carmel
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Maria Goretti Hall\, Our Lady of Mount Carmel\, Our Lady of 
+ Mount Carmel\, Wickliffe\, OH
+DESCRIPTION:After Masses.\nNo time printed.\nSource: Our Lady of Mount Ca
+ rmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBV
+ EecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8
+ SSRjCIMMI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-adodba5cc-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261226T060000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
+LOCATION:Rectory Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount Ca
+ rmel\, Wickliffe\, OH
+DESCRIPTION:24/7 with a code and assigned time.\nSource: Our Lady of Moun
+ t Carmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 1. https://b
+ ulletins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5w
+ AiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAE
+ koU8SSRjCIMMI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-con3215b3-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:Source: Our Lady of Mount Carmel\, Wickliffe family bulletin\
+ , Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.ph
+ p?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJ
+ NYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-con0640ca-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Mount Carmel
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T160000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
+LOCATION:Chapel\, Our Lady of Mount Carmel\, Our Lady of Mount Carmel\, W
+ ickliffe\, OH
+DESCRIPTION:First Fridays only.\nSource: Our Lady of Mount Carmel\, Wickl
+ iffe family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discove
+ rmass.com/download.php?bulletin=yL2vmeckA4Tob05cI8CS7K5wAiBVEecKUIdSy5X0
+ Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga501OAyAEkoU8SSRjCIMMI%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-37-eve2d8509-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Prophets: Messengers of God's Mercy
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270219T045959Z
+LOCATION:St. Joseph Hall (Immaculate Conception)
+DESCRIPTION:Immaculate Conception\; register at parish office.\nListed on
+  this weekday in more than one week\, so shown weekly.\nSource: Our Lady
+  of Mount Carmel\, Wickliffe family bulletin\, Dec 27\, 2026\, page 7. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=yL2vmeckA4Tob05c
+ I8CS7K5wAiBVEecKUIdSy5X0Fv9GZXSZKDccpchreQDwJNYoeQd0yE%2FTJ5DrfyiT10Nzga
+ 501OAyAEkoU8SSRjCIMMI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

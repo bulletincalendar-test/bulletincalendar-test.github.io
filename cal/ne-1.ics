@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-1-lit25c75c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vespers at Sacred Heart
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-ado10bb18-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction at St. Mary
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T210000
@@ -52,7 +52,7 @@ DESCRIPTION:Benediction with incense.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lit12c37d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vespers at Immaculate Conception
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -66,8 +66,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lit740598-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of the Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
@@ -80,8 +80,8 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lit6990e9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
@@ -94,8 +94,8 @@ DESCRIPTION:Holy Day of Obligation\; page 3 lists 9:00 a.m.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-ado9dc543-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270101T090500
 DTEND;TZID=America/New_York:20270101T100500
 LOCATION:St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
@@ -108,7 +108,7 @@ DESCRIPTION:First Friday exposition with incense.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-ado11cca7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction at St. Mary
 DTSTART;TZID=America/New_York:20270101T101500
 DTEND;TZID=America/New_York:20270101T111500
@@ -122,8 +122,8 @@ DESCRIPTION:First Friday Benediction with incense.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-conb2fd2b-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T090500
 DTEND;TZID=America/New_York:20270102T093500
 LOCATION:St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
@@ -136,7 +136,7 @@ DESCRIPTION:First Saturday confessions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-litf66bc9-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vespers at Sacred Heart
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -149,7 +149,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lite36987-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vespers at Immaculate Conception
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
@@ -163,7 +163,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-fel567e7a-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Santa Maria Book Club
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -177,7 +177,7 @@ DESCRIPTION:Discussing Timeless\, Chapters 3-5.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-litdbad90-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vespers at Sacred Heart
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -190,7 +190,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lit935247-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T183000
@@ -205,7 +205,7 @@ DESCRIPTION:Monthly Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-fel68dcce-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Potluck Brunch at St. Mary
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -220,7 +220,7 @@ DESCRIPTION:Coffee and donuts\; bring a dish to share.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lit4cee1d-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T183000
@@ -234,7 +234,7 @@ DESCRIPTION:Monthly Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-dea479815-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Deadline to Request 2026 Contribution Statement at St. Mary
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -248,7 +248,7 @@ DESCRIPTION:Call parish office before this date.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-lite6ff53-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Mass at St. Michael
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T183000
@@ -262,7 +262,7 @@ DESCRIPTION:Monthly Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-youec6bef-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Damascus Winter Camp
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -276,7 +276,7 @@ DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-you031e52-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Damascus Winter Camp
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -290,7 +290,7 @@ DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Damascus Winter Camp
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -304,11 +304,11 @@ DESCRIPTION:Middle and high schoolers\; register at damascus.net/winter-c
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-cona898b1-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
 DESCRIPTION:Regular Wednesday confession.\nSource: Mary\, Queen of Angels
   family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermas
@@ -317,12 +317,12 @@ DESCRIPTION:Regular Wednesday confession.\nSource: Mary\, Queen of Angels
  3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-1-con6f9af7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:NE-1-con6f9af7-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
-DTSTART;TZID=America/New_York:20261225T091000
-DTEND;TZID=America/New_York:20261225T101000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T091000
+DTEND;TZID=America/New_York:20270101T101000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
 DESCRIPTION:Regular Friday confession.\nSource: Mary\, Queen of Angels fa
  mily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.c
@@ -332,11 +332,11 @@ DESCRIPTION:Regular Friday confession.\nSource: Mary\, Queen of Angels fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-con1fe339-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270102T091000
 DTEND;TZID=America/New_York:20270102T101000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, 231 Washington Ave\, Urbana\, OH 43078
 DESCRIPTION:First Saturday confession.\nSource: Mary\, Queen of Angels fa
  mily bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.c
@@ -346,11 +346,11 @@ DESCRIPTION:First Saturday confession.\nSource: Mary\, Queen of Angels fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-eveab3c01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Champions of the Rosary at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary Transept\, St. Mary\, 231 Washington Ave\, Urbana\, OH 
  43078
 DESCRIPTION:Prayer\, fellowship\, and education.\nEnd time not printed\, 
@@ -362,7 +362,7 @@ DESCRIPTION:Prayer\, fellowship\, and education.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-ado12f359-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:All Day Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261230T091500
 DTEND;TZID=America/New_York:20261230T200000
@@ -378,7 +378,7 @@ DESCRIPTION:Eucharistic Exposition all day with incense.\nListed on this
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-eve6dfc5a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Class at St. Mary
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -394,7 +394,7 @@ DESCRIPTION:OCIA class.\nListed on this weekday in more than one week\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-eveddb685-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Tuesday Morning Bible Study at St. Mary
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -411,7 +411,7 @@ DESCRIPTION:Weekly Tuesday morning Bible study.\nListed on this weekday i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-youebf824-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CCD Class at St. Mary
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T104500
@@ -427,7 +427,7 @@ DESCRIPTION:CCD class.\nListed on this weekday in more than one week\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-1-eve7303f7-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at St. Mary
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000

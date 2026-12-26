@@ -23,4 +23,171 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-30-lit2c7e9c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Lodi Worship Site\, Our Lady Help of Christians\, Our Lady Help 
+ of Christians\, Litchfield\, OH
+DESCRIPTION:Holiday Mass schedule\; regular Mass times do not apply.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Our Lady Help of Ch
+ ristians family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.dis
+ covermass.com/download.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnh
+ JCYa77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdg
+ NMk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-litc48ba9-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Litchfield Worship Site\, Our Lady Help of Christians\, Our Lady
+  Help of Christians\, Litchfield\, OH
+DESCRIPTION:Holiday Mass schedule\; Solemnity of Mary\, Mother of God.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Our Lady Help of 
+ Christians family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.d
+ iscovermass.com/download.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqj
+ nhJCYa77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8t
+ dgNMk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-eved38a83-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Saturday Rosary at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Litchfield Worship Site\, Our Lady Help of Christians\, Our Lady
+  Help of Christians\, Litchfield\, OH
+DESCRIPTION:Rosary at Litchfield site.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Our Lady Help of Christians family bulletin\, Dec
+  27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
+ letin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOiP7Ppin4HSXYUGPT
+ linuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-felceeca2-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Seville Social at Our Lady Help of Christians
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Seville Worship Site\, Our Lady Help of Christians\, Our Lady He
+ lp of Christians\, Litchfield\, OH
+DESCRIPTION:Donuts and coffee after 10:30AM Mass.\nNo time printed.\nSour
+ ce: Our Lady Help of Christians family bulletin\, Dec 27\, 2026\, page 3
+ . https://bulletins.discovermass.com/download.php?bulletin=SCte%2FkdhWyO
+ 2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fL
+ AF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-deaa63d81-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Harvester Newsletter Deadline at Our Lady Help of Christians
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:Parish Office\, Our Lady Help of Christians\, Our Lady Help of C
+ hristians\, Litchfield\, OH
+DESCRIPTION:Send to hshari821@gmail.com or parish office.\nNo time printe
+ d.\nSource: Our Lady Help of Christians family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=SCte%
+ 2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%
+ 2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-fel57ffc8-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OLHC Annual Chili Cook-Off at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270123T180000
+DTEND;TZID=America/New_York:20270123T190000
+LOCATION:Nova Worship Site\, Our Lady Help of Christians\, Our Lady Help 
+ of Christians\, Litchfield\, OH
+DESCRIPTION:Enter a chili\, or bring salad\, dessert or side dish.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: Our Lady Help of Chri
+ stians family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJC
+ Ya77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNM
+ k%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Retrouvaille Marriage Weekend Retreat
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:Our Lady Help of Christians Family of Parishes
+DESCRIPTION:Weekend retreat Jan 29-31\, 2027\; register at helpourmarriag
+ e.org/cle.\nNo time printed.\nSource: Our Lady Help of Christians family
+  bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOi
+ P7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-ado719ec4-20270205@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Adoration at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T190000
+LOCATION:Litchfield Worship Site\, Our Lady Help of Christians\, Our Lady
+  Help of Christians\, Litchfield\, OH
+DESCRIPTION:Mass follows at 7:00 PM\; none on Jan 1\, 2027.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: Our Lady Help of Christians 
+ family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass
+ .com/download.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psN
+ K5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-litf78dfc-20270205@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Mass at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270205T190000
+DTEND;TZID=America/New_York:20270205T200000
+LOCATION:Litchfield Worship Site\, Our Lady Help of Christians\, Our Lady
+  Help of Christians\, Litchfield\, OH
+DESCRIPTION:First Friday Mass following adoration.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: Our Lady Help of Christians family bu
+ lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
+ load.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOiP7P
+ pin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-eve692ed5-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Saturday Rosary at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
+LOCATION:Litchfield and Nova Worship Sites\, Our Lady Help of Christians\
+ , Our Lady Help of Christians\, Litchfield\, OH
+DESCRIPTION:Litchfield and Nova sites per page 1.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Our Lady Help of Christians family bul
+ letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwxSBqjnhJCYa77psNK5mwOiP7Pp
+ in4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0Jm8tdgNMk%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-30-eveaf4323-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Queen of the Holy Rosary Session at Our Lady Help of Christians
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+LOCATION:Seville Worship Site\, Our Lady Help of Christians\, Our Lady He
+ lp of Christians\, Litchfield\, OH
+DESCRIPTION:Second Saturday monthly session\; contact Eileen or Allen Sza
+ franski.\nListed on this weekday in more than one week\, so shown weekly
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady Help
+  of Christians family bulletin\, Dec 27\, 2026\, page 2. https://bulleti
+ ns.discovermass.com/download.php?bulletin=SCte%2FkdhWyO2hXv6eZITmQtEIvwx
+ SBqjnhJCYa77psNK5mwOiP7Ppin4HSXYUGPTlinuaYoIOn%2B7w14fLAF9CpaxlCRZo8fin0
+ Jm8tdgNMk%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

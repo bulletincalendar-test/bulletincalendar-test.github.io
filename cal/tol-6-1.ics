@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-6-lit93ec36-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at Divine Mercy - Payne
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -38,11 +38,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-6-con0256c6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Divine Mercy - Payne
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Divine Mercy - Payne
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Divine Mercy - Payne\, Divine Mercy - Payne\, Payne\, OH
 DESCRIPTION:Before Saturday Mass.\nStart time worked out from the Mass ti
  me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:

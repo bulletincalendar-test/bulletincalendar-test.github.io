@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-5-eve0e739b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hark the Angels Sing Bible Day
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
@@ -38,8 +38,8 @@ DESCRIPTION:Ages 4-10\, $10 per child\; registration required.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-litc4fd03-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Joseph\, St. Joseph\, Dyer\, OH
@@ -51,8 +51,8 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-lit6a83bc-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass Mary\, Mother of God at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Maria Goretti\, St. Maria Goretti\, Dyer\, OH
@@ -64,7 +64,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-felb0af93-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Halo Ladies
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T200000
@@ -77,7 +77,7 @@ DESCRIPTION:Women's Ministry\; doors open 6:00 pm.\nSource: St. Joseph fa
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-fel29cad9-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Book Club: The House of Special Purpose
 DTSTART;TZID=America/New_York:20270119T130000
 DTEND;TZID=America/New_York:20270119T143000
@@ -90,7 +90,7 @@ DESCRIPTION:Author John Boyne\; contact Stephanie White.\nSource: St. Jos
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-evec66d79-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Gospel Reflection at St. Joseph
 DTSTART;TZID=America/New_York:20261229T094500
 DTEND;TZID=America/New_York:20261229T104500
@@ -106,7 +106,7 @@ DESCRIPTION:Gospel reflection at St. Joseph.\nListed on this weekday in m
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-eve285570-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -121,8 +121,8 @@ DESCRIPTION:Alcoholics Anonymous meeting.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-con15eae9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261226T140000
 DTEND;TZID=America/New_York:20261226T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
@@ -136,7 +136,7 @@ DESCRIPTION:Penance service.\nListed on this weekday in more than one wee
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-5-fel7d1f53-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ash Wednesday Soup & Salad Supper
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T190000

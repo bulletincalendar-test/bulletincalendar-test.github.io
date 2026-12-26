@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-5-litdf864a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Denis
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: NWV f
- amily bulletin\, Dec 20\, 2026\, page 5. https://files.cdn-files-a.com/u
- ploads/10753125/normal_6b294a3970a94.pdf\nUnofficial. Check the bulletin
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-5-you323168-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Girls CYO vs. Russia at St. Denis
 DTSTART;TZID=America/New_York:20270103T133000
 DTEND;TZID=America/New_York:20270103T143000
@@ -50,7 +38,7 @@ DESCRIPTION:Home game\; free admission.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eveb294f0-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptismal Prep at St. Denis
 DTSTART;TZID=America/New_York:20270110T121500
 DTEND;TZID=America/New_York:20270110T131500
@@ -62,7 +50,7 @@ DESCRIPTION:Second Sunday\; every other month.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-eve2cd8dc-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Welcome Retreat at St. Denis
 DTSTART;TZID=America/New_York:20270206T080000
 DTEND;TZID=America/New_York:20270206T090000
@@ -75,11 +63,11 @@ DESCRIPTION:Through Feb 7 at 5:00 p.m.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con0afc85-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T104500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -87,11 +75,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con1599f0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi
@@ -99,11 +87,11 @@ DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-5-con03f9a7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Denis
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Denis
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Denis\, 14 E Wood St\, Versailles\, OH 45380
 DESCRIPTION:Source: NWV family bulletin\, Dec 20\, 2026\, page 5. https:/
  /files.cdn-files-a.com/uploads/10753125/normal_6b294a3970a94.pdf\nUnoffi

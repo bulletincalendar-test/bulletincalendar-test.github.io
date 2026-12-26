@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-17-lita2b062-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Family of Jesus\, Mary and Joseph Mass at St. Edward
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -37,7 +37,7 @@ DESCRIPTION:Intention: Dr. Tony Cordray (Mary Grable).\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-lit58a717-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Family of Jesus\, Mary and Joseph Mass at St. Edward
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
@@ -49,7 +49,7 @@ DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-dea079932-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Submissions Deadline at St. Edward
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T121500
@@ -61,7 +61,7 @@ DESCRIPTION:New bulletin format starts Jan 3\, 2027.\nSource: St. Edward
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-ado376698-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour at St. Edward
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -73,8 +73,8 @@ DESCRIPTION:No Holy Hour for December.\nNo time printed.\nSource: St. Edw
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-litc9405b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Edward
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
@@ -85,8 +85,8 @@ DESCRIPTION:Intention: In Memory of Mary Jo Gaffin.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-lit48edbf-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Edward
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
@@ -97,8 +97,8 @@ DESCRIPTION:Intention: The Healing of Nancy Zaletta.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-litf0b879-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Epiphany of the Lord Mass at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Edward
 DTSTART;TZID=America/New_York:20270102T173000
 DTEND;TZID=America/New_York:20270102T183000
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
@@ -110,8 +110,8 @@ DESCRIPTION:Intention: 70th Wedding Anniversary of Don & Delores Seaman.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-lit632f79-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Epiphany of the Lord Mass at St. Edward
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Edward
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
@@ -122,7 +122,7 @@ DESCRIPTION:Intention: Parishioners.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-eve2eaebf-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CCD Faith Formation at St. Edward
 DTSTART;TZID=America/New_York:20270103T084500
 DTEND;TZID=America/New_York:20270103T094500
@@ -135,7 +135,7 @@ DESCRIPTION:Parents and students\; resumes after Christmas break.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-eve70e16e-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Classes at St. Edward
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -147,11 +147,11 @@ DESCRIPTION:Resumes Jan 10 immediately after Mass.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-adoe76bdf-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Edward
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
 DESCRIPTION:No Friday Adoration until Jan 8\, 2027.\nNo time printed.\nSo
  urce: St. Edward family bulletin\, Dec 27\, 2026\, page 2. https://irp.c
@@ -160,11 +160,11 @@ DESCRIPTION:No Friday Adoration until Jan 8\, 2027.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-cone6d285-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
 DESCRIPTION:Source: St. Edward family bulletin\, Dec 27\, 2026\, page 1. 
  https://irp.cdn-website.com/913254ad/files/uploaded/December26and27Bulle
@@ -172,11 +172,11 @@ DESCRIPTION:Source: St. Edward family bulletin\, Dec 27\, 2026\, page 1.
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-17-conbe8c01-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Edward
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Edward\, St. Edward\, Cynthiana\, OH
 DESCRIPTION:Source: St. Edward family bulletin\, Dec 27\, 2026\, page 1. 
  https://irp.cdn-website.com/913254ad/files/uploaded/December26and27Bulle

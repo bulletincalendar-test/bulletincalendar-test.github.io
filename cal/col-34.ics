@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-34-lit0094c8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Edward the 
- Confessor
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
@@ -39,9 +38,8 @@ DESCRIPTION:Holy day vigil Mass\; Fr. Hayes.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-lit889063-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Edward the Confesso
- r
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
@@ -53,8 +51,8 @@ DESCRIPTION:Holy day of obligation\; Fr. Hayes.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-lit80de60-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Epiphany Mass at St. Edward the Confessor
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270103T081500
 DTEND;TZID=America/New_York:20270103T091500
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
@@ -66,8 +64,8 @@ DESCRIPTION:Fr. Hayes.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-lit72d9b6-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of the Epiphany Mass at St. Edward the Confessor
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270103T104500
 DTEND;TZID=America/New_York:20270103T114500
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
@@ -79,7 +77,7 @@ DESCRIPTION:Fr. Hayes.\nEnd time not printed\, so it is set to 1 hour.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-evec63a30-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Rosary Group at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -92,7 +90,7 @@ DESCRIPTION:Wednesday evening.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve1492c5-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Protecting God's Children Training at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T120000
@@ -105,7 +103,7 @@ DESCRIPTION:Register virtusonline.org\; limited to 25 people.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eveb7de76-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Protecting God's Children Training at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T210000
@@ -118,7 +116,7 @@ DESCRIPTION:Register virtusonline.org\; limited to 25 people.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -130,7 +128,7 @@ DESCRIPTION:Details coming soon.\nNo time printed.\nSource: St. Edward th
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-deadb4b36-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Deadline: When You Pray Sign-Up at St. Edward the Confessor
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -143,11 +141,11 @@ DESCRIPTION:Sign up after Masses from Jan 2.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-adob40415-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20270104T060000
 DTEND;TZID=America/New_York:20270104T220000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261228T060000
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
@@ -157,11 +155,11 @@ DESCRIPTION:No Adoration Dec 28.\nSource: St. Edward the Confessor family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-cond7af09-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Edward the Confessor
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
 DESCRIPTION:Regular Saturday confessions.\nSource: St. Edward the Confess
@@ -171,11 +169,11 @@ DESCRIPTION:Regular Saturday confessions.\nSource: St. Edward the Confess
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve5bc284-20270201@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:When You Pray Bible Study at St. Edward the Confessor
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
 DESCRIPTION:8 weeks\; begins Feb 1\, 2027.\nNo time printed.\nSource: St.
@@ -185,11 +183,11 @@ DESCRIPTION:8 weeks\; begins Feb 1\, 2027.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve00bd64-20270203@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:When You Pray Bible Study at St. Edward the Confessor
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:St. Edward the Confessor\, St. Edward the Confessor\, Granville\
  , OH
 DESCRIPTION:8 weeks\; begins Feb 3\, 2027.\nNo time printed.\nSource: St.
@@ -199,12 +197,12 @@ DESCRIPTION:8 weeks\; begins Feb 3\, 2027.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve3a3c2a-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church History: 2\,000 Years of History (Men) at St. Edward the C
  onfessor
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T203000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
  ranville\, OH
 DESCRIPTION:Designated for men\, starts January 6.\nSource: St. Edward th
@@ -214,12 +212,12 @@ DESCRIPTION:Designated for men\, starts January 6.\nSource: St. Edward th
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve6bdb72-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church History: 2\,000 Years of History at St. Edward the Confess
  or
 DTSTART;TZID=America/New_York:20270108T094500
 DTEND;TZID=America/New_York:20270108T111500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Lounge\, St. Edward the Confessor\, St. Edward the Confessor\, G
  ranville\, OH
 DESCRIPTION:Open to all\, starts January 8.\nSource: St. Edward the Confe
@@ -229,7 +227,7 @@ DESCRIPTION:Open to all\, starts January 8.\nSource: St. Edward the Confe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-fel0aa818-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Fellowship Breakfast at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261230T070000
 DTEND;TZID=America/New_York:20261230T080000
@@ -244,7 +242,7 @@ DESCRIPTION:Wednesday breakfast.\nListed on this weekday in more than one
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-fel8c860c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Fellowship at St. Edward the Confessor
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
@@ -259,7 +257,7 @@ DESCRIPTION:Saturday morning.\nListed on this weekday in more than one we
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve1b636d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Presence: The Mystery of the Eucharist at St. Edward the Confesso
  r
 DTSTART;TZID=America/New_York:20261229T100000
@@ -275,7 +273,7 @@ DESCRIPTION:Morning session\; also Jan 12 and 26.\nListed on this weekday
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-34-eve03f701-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Presence: The Mystery of the Eucharist at St. Edward the Confesso
  r
 DTSTART;TZID=America/New_York:20261229T180000

@@ -24,38 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-96-litbba5e8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (English) at St. Gabriel the Archangel
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
- olis\, OH
-DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Gabriel the Archangel family bulletin\, Dec 
- 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
- etin=LkrEZvjpNGDXLDKw7IMwXENIm%2B3hfzPOJjySr25DB0vuA11cl3A0MYwVyl27TANOk
- vGh%2FY6LDCKHOmynlw3ws7moovOcU9hp%2FJWX7%2B0BwCI%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-96-litcad6e1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Spanish) at St. Gabriel the Archangel
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
- olis\, OH
-DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Gabriel the Archangel family bulletin\, Dec 
- 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
- etin=LkrEZvjpNGDXLDKw7IMwXENIm%2B3hfzPOJjySr25DB0vuA11cl3A0MYwVyl27TANOk
- vGh%2FY6LDCKHOmynlw3ws7moovOcU9hp%2FJWX7%2B0BwCI%3D\nUnofficial. Check t
- he bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-96-you6b5640-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adult Meeting at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T170000
@@ -70,7 +40,7 @@ DESCRIPTION:Young adult meeting.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-lit043677-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -85,7 +55,7 @@ DESCRIPTION:Liturgical ministry schedule.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-dea1ec06d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Donations Deadline at St. Gabriel the Archangel
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -100,8 +70,8 @@ DESCRIPTION:Received or postmarked before Dec 31\, 2026.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-lit0d2e56-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass (English) at St. Gabriel the Archangel
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (English) at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
@@ -115,8 +85,8 @@ DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-litf9d51e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass (Spanish) at St. Gabriel the Archangel
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
@@ -130,7 +100,7 @@ DESCRIPTION:Collective mass intentions.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-evee631af-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marriage Preparation at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T180000
@@ -144,12 +114,12 @@ DESCRIPTION:Group class\; call office to register.\nEnd time not printed\
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-96-cond2306c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Gabriel the Archangel
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270324T045959Z
+UID:IND-96-cond2306c-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Gabriel the Archangel
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270325T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, OH
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
@@ -161,11 +131,11 @@ DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-con5cbc98-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Gabriel the Archangel
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T183000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270325T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, OH
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
@@ -177,11 +147,11 @@ DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-96-con672e0d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Gabriel the Archangel
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Gabriel the Archangel
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T183000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Gabriel the Archangel\, St. Gabriel the Archangel\, Indianap
  olis\, OH
 DESCRIPTION:Regular confession time\; may be canceled.\nEnd time not prin

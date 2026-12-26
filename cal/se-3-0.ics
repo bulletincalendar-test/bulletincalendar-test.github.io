@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-3-litb0e9c7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mary Mother of God Mass at St. Angela Merici
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
@@ -38,8 +38,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-litc53573-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mary Mother of God Mass at St. Angela Merici
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Angela Merici
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
@@ -51,7 +51,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:A Knight to Remember
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -65,7 +65,7 @@ DESCRIPTION:St. Michael School gala: dinner\, auction\, dancing.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve41367e-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fasching Dinner
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -78,11 +78,11 @@ DESCRIPTION:Save the date.\nNo time printed.\nSource: Sacred Heart family
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-eve16e504-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bingo at St. Angela Merici
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Daly Hall\, St. Angela Merici\, 130 Stone Alley\, Fa
  yetteville\, OH 45118
 DESCRIPTION:Weekly bingo.\nEnd time not printed\, so it is set to 1 hour.
@@ -93,11 +93,11 @@ DESCRIPTION:Weekly bingo.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-felb8e358-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AFG Meeting
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Martin Hall
 DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
  r.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3. https
@@ -107,11 +107,11 @@ DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-fel2ba025-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Brown Cty. Seniors
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Martin Hall
 DESCRIPTION:Weekly seniors group.\nEnd time not printed\, so it is set to
   1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3.
@@ -122,11 +122,11 @@ DESCRIPTION:Weekly seniors group.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con0716ea-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Angela Merici
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\
@@ -137,11 +137,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-3-con4ef544-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Angela Merici
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Angela Merici\, 130 Stone Alley\, Fayetteville\, OH 45118
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\

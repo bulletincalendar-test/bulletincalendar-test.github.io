@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-46-lit09cec9-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Martha
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Martha\, St. Martha\, Louisville\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- artha family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=DTl%2BNXwW8Lkm96Nf4DAKonMxcq4XgBFv5OsZp
- 3YgYb%2FWXpak23Ph2VQKEx%2Bs9bjDLFS4Gsvp80LZD0yvCyZQuXWTjH%2Fs74YJKd4qZnm
- rWfs%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-46-eve7fdd1f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Bible Study at St. Martha
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T090000
@@ -51,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-you3b808b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cub Scout Movie/Game Night at St. Martha
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T190000
@@ -64,7 +51,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-lit7e85d3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Martha
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -77,8 +64,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-lit50da27-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Martha
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Martha
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Martha\, St. Martha\, Louisville\, OH
@@ -90,11 +77,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-adodf9084-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Martha
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Martha
 DTSTART;TZID=America/New_York:20261229T133000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Martha\, St. Martha\, Louisville\, OH
 DESCRIPTION:Regular Tuesday adoration.\nSource: St. Martha family bulleti
  n\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.
@@ -104,11 +91,11 @@ DESCRIPTION:Regular Tuesday adoration.\nSource: St. Martha family bulleti
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-condccee1-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Martha
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Martha
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Martha\, St. Martha\, Louisville\, OH
 DESCRIPTION:Regular Tuesday confessions.\nSource: St. Martha family bulle
  tin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -118,11 +105,11 @@ DESCRIPTION:Regular Tuesday confessions.\nSource: St. Martha family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-46-con61b2cf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Martha
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Martha
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Martha\, St. Martha\, Louisville\, OH
 DESCRIPTION:Regular Saturday confessions.\nSource: St. Martha family bull
  etin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/downlo

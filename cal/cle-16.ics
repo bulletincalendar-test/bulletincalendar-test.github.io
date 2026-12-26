@@ -23,4 +23,233 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-16-fela05605-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bridge Group at Holy Spirit
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+LOCATION:Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No Bridge Group.\nNo time printed.\nSource: Holy Spirit\, Avo
+ n Lake family bulletin\, Dec 27\, 2026\, page 8. https://container.paris
+ hesonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-con4b3c51-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T093000
+LOCATION:St. Joseph Church\, Avon Lake
+DESCRIPTION:Only confessions this day.\nSource: Holy Spirit\, Avon Lake f
+ amily bulletin\, Dec 27\, 2026\, page 10. https://container.parishesonli
+ ne.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-eve9918bb-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult Choir at Holy Spirit
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+LOCATION:Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No Adult Choir.\nNo time printed.\nSource: Holy Spirit\, Avon
+  Lake family bulletin\, Dec 27\, 2026\, page 8. https://container.parish
+ esonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-lit2ead0c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Joseph Church\, Avon Lake
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Holy Spirit\, Avon Lake family bulletin\, Dec 27\, 2026
+ \, page 10. https://container.parishesonline.com/bulletins/14/0036/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-lit412baf-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Spirit\, Avon Lake family bulletin\, Dec 27\, 2
+ 026\, page 10. https://container.parishesonline.com/bulletins/14/0036/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-litf8e66d-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Spirit\, Avon Lake family bulletin\, Dec 27\, 2
+ 026\, page 10. https://container.parishesonline.com/bulletins/14/0036/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-fel86e3a3-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Fellowship Group Meeting at Holy Spirit
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No meeting this week.\nNo time printed.\nSource: Holy Spirit\
+ , Avon Lake family bulletin\, Dec 27\, 2026\, page 8. https://container.
+ parishesonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-deac84b2d-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Parishioner Registration Deadline at Holy Spirit
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+LOCATION:Realm or Parish Office\, Holy Spirit\, Holy Spirit\, Avon Lake\,
+  OH
+DESCRIPTION:Register by January 11.\nNo time printed.\nSource: Holy Spiri
+ t\, Avon Lake family bulletin\, Dec 27\, 2026\, page 10. https://contain
+ er.parishesonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:West Side Irish American Club\, Olmsted Township
+DESCRIPTION:Fr. Eric Garris\; $15\; register online.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Holy Spirit\, Avon Lake family bull
+ etin\, Dec 27\, 2026\, page 10. https://container.parishesonline.com/bul
+ letins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-eveaac292-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:5Th Annual Chili Cook-Off at Holy Spirit
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T190000
+LOCATION:Hall\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Tickets $15\; 12 and under free.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Holy Spirit\, Avon Lake family bulletin\, D
+ ec 27\, 2026\, page 10. https://container.parishesonline.com/bulletins/1
+ 4/0036/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-conb66ceb-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261229T180000
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No evening confessions Dec 29.\nSource: Holy Spirit\, Avon La
+ ke family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheso
+ nline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-conf4ecf7-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270214T045959Z
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Through Feb 13.\nSource: Holy Spirit\, Avon Lake family bulle
+ tin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulle
+ tins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-con4e01a4-20270220@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit
+DTSTART;TZID=America/New_York:20270220T091500
+DTEND;TZID=America/New_York:20270220T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Starting Feb 14.\nSource: Holy Spirit\, Avon Lake family bull
+ etin\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bull
+ etins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-adoe9e74d-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Holy Spirit
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Chapel\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:Source: Holy Spirit\, Avon Lake family bulletin\, Dec 27\, 20
+ 26\, page 1. https://container.parishesonline.com/bulletins/14/0036/2026
+ 1227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-evec4a7c3-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish School of Religion (Grades 1-8) at Holy Spirit
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T184500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261229T173000
+LOCATION:Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No PSR Dec 29.\nSource: Holy Spirit\, Avon Lake family bullet
+ in\, Dec 27\, 2026\, page 1. https://container.parishesonline.com/bullet
+ ins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-you7da1dd-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:sALt (Grades 9-12) at Holy Spirit
+DTSTART;TZID=America/New_York:20270110T181500
+DTEND;TZID=America/New_York:20270110T201500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T181500
+EXDATE;TZID=America/New_York:20270103T181500
+LOCATION:Church\, Holy Spirit\, Holy Spirit\, Avon Lake\, OH
+DESCRIPTION:No Youth Group Dec 27 and Jan 3.\nSource: Holy Spirit\, Avon 
+ Lake family bulletin\, Dec 27\, 2026\, page 1. https://container.parishe
+ sonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-you5a2259-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:sALt Lite (Grades 6-8)
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Joseph Church\, Avon Lake
+DESCRIPTION:Social Hall\; St. Joseph Church.\nSource: Holy Spirit\, Avon 
+ Lake family bulletin\, Dec 27\, 2026\, page 11. https://container.parish
+ esonline.com/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-16-eveb78b8b-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Genius of J.R.R. Tolkien at Holy Spirit
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T141500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Katherine Drexel Room (Parish Center)\, Holy Spirit\, Holy S
+ pirit\, Avon Lake\, OH
+DESCRIPTION:Jan 14 through Feb 11.\nSource: Holy Spirit\, Avon Lake famil
+ y bulletin\, Dec 27\, 2026\, page 9. https://container.parishesonline.co
+ m/bulletins/14/0036/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

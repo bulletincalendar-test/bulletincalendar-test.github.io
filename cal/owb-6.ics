@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:OWB-6-lit0c848d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Romuald
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. R
- omuald family bulletin\, Dec 20\, 2026\, page 4. https://container.paris
- hesonline.com/bulletins/01/1199/20261220B.pdf\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:OWB-6-con9fad87-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Romuald
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Romuald
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
 LOCATION:St. Romuald\, St. Romuald\, Hardinsburg\, OH
@@ -49,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-6-eve77648d-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fourth Grade Parent Meeting
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -61,7 +49,7 @@ DESCRIPTION:Monday\, January 4.\nNo time printed.\nSource: St. Romuald fa
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-6-dea56b29e-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bourbon Raffle Ticket Sales End
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131

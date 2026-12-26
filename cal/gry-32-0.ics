@@ -25,53 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-32-litfd47d2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
- tyrs\, South Campus\, Merrillville\, OH
-DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
- 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
- uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
- Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-lit3fe93a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
- tyrs\, South Campus\, Merrillville\, OH
-DESCRIPTION:Christmas Memorials.\nEnd time not printed\, so it is set to 
- 1 hour.\nSource: Our Lady Queen of Martyrs family bulletin\, Dec 20\, 20
- 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=1l
- uPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3ZvugmdKdnEhervzSZF6ABjE2Cf
- Tw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial. Check the bulletin b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-32-lit38e51f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Our Lady Queen of Martyrs\, South Campus
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T123000
-LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
- tyrs\, South Campus\, Merrillville\, OH
-DESCRIPTION:Ministers list says North Campus\; verify.\nEnd time not prin
- ted\, so it is set to 1 hour.\nSource: Our Lady Queen of Martyrs family 
- bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/do
- wnload.php?bulletin=1luPVWyqyBF8FWp4NYv0Bzs4q02fjdl7xq2pjEqUaTk7KsN3Zvug
- mdKdnEhervzSZF6ABjE2CfTw2L2FsPoJKw%2BiTYU4ZzItNDLerwTUi70%3D\nUnofficial
- . Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-32-dea9f4646-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study Registration Deadline at Our Lady Queen of Martyrs\, 
  South Campus
 DTSTART;TZID=America/New_York:20270106T120000
@@ -86,11 +41,11 @@ DESCRIPTION:Return form with payment to parish office.\nSource: Our Lady
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-fel62da55-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Prayer Group at Our Lady Queen of Martyrs\, South Campus
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T190000
-RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20270325T045959Z
 LOCATION:Vamos Hall\, Our Lady Queen of Martyrs\, South Campus\, Our Lady
   Queen of Martyrs\, South Campus\, Merrillville\, OH
 DESCRIPTION:Prayer\, faith formation\, fellowship\; RSVP Duane Forbes.\nE
@@ -102,11 +57,11 @@ DESCRIPTION:Prayer\, faith formation\, fellowship\; RSVP Duane Forbes.\nE
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-con901f78-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Our Lady Queen of Martyrs\, South Campus
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady Queen of Martyrs\, South Campus\, Our Lady Queen of Mar
  tyrs\, South Campus\, Merrillville\, OH
 DESCRIPTION:Also available by appointment.\nSource: Our Lady Queen of Mar
@@ -117,11 +72,11 @@ DESCRIPTION:Also available by appointment.\nSource: Our Lady Queen of Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-32-ado9cf10b-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Our Lady Queen of Martyrs\, South Campus
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady Queen of Martyrs\, South Campus
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:South Campus Chapel\, Our Lady Queen of Martyrs\, South Campus\,
   Our Lady Queen of Martyrs\, South Campus\, Merrillville\, OH
 DESCRIPTION:All are welcome to pray.\nSource: Our Lady Queen of Martyrs f

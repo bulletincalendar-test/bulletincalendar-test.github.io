@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-59-litfcaff1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Rita
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Rita\, St. Rita\, Louisville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 2026\, 
- page 2. https://bulletins.discovermass.com/download.php?bulletin=28y%2BE
- uAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg0jN4SwTyrmLS
- OK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the bulletin befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-59-evee3c870-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Charities Annual Collection at St. Rita
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -53,7 +39,7 @@ DESCRIPTION:Annual parish collection for Catholic Charities.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-lit39312e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Rita
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -67,7 +53,7 @@ DESCRIPTION:English Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-litfb6e66-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God (Spanish) at St. Rita
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -81,7 +67,7 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-dea132666-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RSVP Deadline for Baptism Preparation Class at St. Rita
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -94,7 +80,7 @@ DESCRIPTION:Call 502/969-4579 to register.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-evef086ae-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Rita
 DTSTART;TZID=America/New_York:20270120T100000
 DTEND;TZID=America/New_York:20270120T150000
@@ -107,7 +93,7 @@ DESCRIPTION:Register at redcrossblood.org with code stritalouky.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-lita18552-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism (Spanish)
 DTSTART;TZID=America/New_York:20270123T140000
 DTEND;TZID=America/New_York:20270123T150000
@@ -121,7 +107,7 @@ DESCRIPTION:Spanish baptisms.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve16293a-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:El Sabor de St. Rita at St. Rita
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T230000
@@ -135,11 +121,11 @@ DESCRIPTION:Adults-only food and drink fundraiser\; tickets coming soon.\
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-ado112c62-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Chapel Open for Prayer at St. Rita
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T160000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261224T090000
 EXDATE;TZID=America/New_York:20261225T090000
 EXDATE;TZID=America/New_York:20261226T090000
@@ -158,11 +144,11 @@ DESCRIPTION:Closed Dec 24 through Jan 1.\nSource: St. Rita and St. Luke f
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-con68e66c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Rita
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Rita
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Saturday confessions.\nSource: St. Rita and St. Luke family b
  ulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/dow
@@ -172,11 +158,11 @@ DESCRIPTION:Saturday confessions.\nSource: St. Rita and St. Luke family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-cond38bc5-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Rita
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Rita
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:After 1:00 pm Spanish Mass.\nNo time printed.\nSource: St. Ri
  ta and St. Luke family bulletin\, Dec 20\, 2026\, page 6. https://bullet
@@ -186,11 +172,11 @@ DESCRIPTION:After 1:00 pm Spanish Mass.\nNo time printed.\nSource: St. Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-ado0f019a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition of the Blessed Sacrament at St. Rita
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Rita
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T210000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:First Friday exposition.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 20
@@ -201,11 +187,11 @@ DESCRIPTION:First Friday exposition.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve9e0f70-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary and Prayer Group at St. Rita
 DTSTART;TZID=America/New_York:20261226T193000
 DTEND;TZID=America/New_York:20261226T203000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,3SA,4SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,3SA,4SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Rosary in the church.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 2026\
@@ -216,11 +202,11 @@ DESCRIPTION:Rosary in the church.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve6e928b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Bible Study at St. Rita
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Centro Santa Rita\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Weekly men's Bible study.\nSource: St. Rita and St. Luke fami
  ly bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discovermass.com
@@ -230,11 +216,11 @@ DESCRIPTION:Weekly men's Bible study.\nSource: St. Rita and St. Luke fami
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eveef1578-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Bible Study at St. Rita
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Centro Santa Rita\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is 
  set to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\,
@@ -245,11 +231,11 @@ DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-you29dc35-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group at St. Rita
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Gym\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Last Wednesday parents stay for meeting.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Rita and St. Luke family bullet
@@ -259,12 +245,12 @@ DESCRIPTION:Last Wednesday parents stay for meeting.\nEnd time not printe
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-59-you70b331-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:LOU-59-you70b331-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Armada Blanca at St. Rita
-DTSTART;TZID=America/New_York:20261225T190000
-DTEND;TZID=America/New_York:20261225T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Trailer\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Ages 4-12 learn the Rosary\; parents attend.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Rita and St. Luke family bu
@@ -275,11 +261,11 @@ DESCRIPTION:Ages 4-12 learn the Rosary\; parents attend.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve83e6ad-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Virgen Peregrina Rosary at St. Rita
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Rosary at family homes\; call to request visit.\nEnd time not
   printed\, so it is set to 1 hour.\nSource: St. Rita and St. Luke family
@@ -289,12 +275,12 @@ DESCRIPTION:Rosary at family homes\; call to request visit.\nEnd time not
  ial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-59-eved1c94c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:LOU-59-eved1c94c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Al-Anon at St. Rita
-DTSTART;TZID=America/New_York:20261225T200000
-DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Casper Center\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
  r.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 2026\, page
@@ -305,11 +291,11 @@ DESCRIPTION:Weekly meeting.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve8aa2d6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Quilting Circle at St. Rita
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T100000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:Weekly quilting circle.\nEnd time not printed\, so it is set 
  to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 20\, 202
@@ -320,11 +306,11 @@ DESCRIPTION:Weekly quilting circle.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eveda075f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Rosary at St. Rita
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Casper Center\, St. Rita\, St. Rita\, Louisville\, OH
 DESCRIPTION:After 9:30 am Mass.\nNo time printed.\nSource: St. Rita and S
  t. Luke family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.disc
@@ -333,12 +319,12 @@ DESCRIPTION:After 9:30 am Mass.\nNo time printed.\nSource: St. Rita and S
  XE%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-59-eveb89634-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Alcoholics Anonymous
-DTSTART;TZID=America/New_York:20261225T200000
-DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR,SA,SU;UNTIL=20270324T045959Z
+UID:LOU-59-eveb89634-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR,SA,SU;UNTIL=20270325T045959Z
 LOCATION:6501 Shepherdsville Rd\, Suite 127
 DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
  ot printed\, so it is set to 1 hour.\nSource: St. Rita and St. Luke fami
@@ -349,7 +335,7 @@ DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve285570-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Preparation Class (Spanish)
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000

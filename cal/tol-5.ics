@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-5-lit91cee5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Corpus Christi
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Corpus Christi
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Corpus Christi\, Corpus Christi\, Toledo\, OH
@@ -39,7 +39,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God (New Year's Day).\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-5-dea67d899-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Winter Warmers Collection Donations Due at Corpus Christi
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117

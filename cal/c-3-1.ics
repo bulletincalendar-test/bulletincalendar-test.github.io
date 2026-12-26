@@ -24,199 +24,242 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:C-3-lit96b521-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
+UID:C-3-lit385a64-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T160000
 LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.olohpa
- rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 27\, 2026\, page
+  4. https://bulletins.discovermass.com/download.php?bulletin=S0LCB2Rbbff
+ WmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9
+ sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check the bulletin before y
+ ou go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-dead67841-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Little Miami Food Pantry Donation Deadline at St. Philip the Apos
- tle
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
- 152
-DESCRIPTION:Non-perishable food drop-off.\nNo time printed.\nSource: Our 
- Lady of Hope family bulletin\, Dec 13\, 2026\, page 10. https://www.oloh
- parishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/f
- ile\nUnofficial. Check the bulletin before you go.
+UID:C-3-lit849bda-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 27\, 2026\, p
+ age 4. https://bulletins.discovermass.com/download.php?bulletin=S0LCB2Rb
+ bffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6
+ iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check the bulletin befor
+ e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-eve147f5c-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:OLOH Silent Retreat
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270208
-LOCATION:Maria Stein
-DESCRIPTION:With Fr. Jesus Salinas.\nNo time printed.\nSource: Our Lady o
- f Hope family bulletin\, Dec 13\, 2026\, page 11. https://www.olohparish
- family.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/file\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-conb70896-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261229T173000
-DTEND;TZID=America/New_York:20261229T180000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
- ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
- /file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-con69bb86-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:C-3-cone643c3-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T100000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261224T093000
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:No confessions on Christmas Eve.\nEnd time not printed\, so i
- t is set to 30 minutes.\nSource: Our Lady of Hope family bulletin\, Dec 
- 13\, 2026\, page 3. https://www.olohparishfamily.org/about/bulletins/300
- -2026-12-13-third-sunday-of-advent/file\nUnofficial. Check the bulletin 
- before you go.
+DESCRIPTION:Confessions this week\; none evening at St. Francis.\nEnd tim
+ e not printed\, so it is set to 30 minutes.\nSource: Our Lady of Hope fa
+ mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
+ om/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpm
+ u6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUno
+ fficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-conbfc5cb-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:C-3-cond76578-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261226T140000
-DTEND;TZID=America/New_York:20261226T143000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T103000
 LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
 DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
- ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
- /file\nUnofficial. Check the bulletin before you go.
+ ur Lady of Hope family bulletin\, Dec 27\, 2026\, page 5. https://bullet
+ ins.discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv
+ 46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W
+ 46sWdSD9pM%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-con9b8ff2-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
- ur Lady of Hope family bulletin\, Dec 13\, 2026\, page 3. https://www.ol
- ohparishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent
- /file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-adof5e7aa-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261229T100000
-DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
- ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-ado59f240-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:24-Hour Eucharistic Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20261231T100000
-DTEND;TZID=America/New_York:20261231T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Ends 8:30 a.m. Friday.\nEnd time not printed\, so it is set t
- o 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
- ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-ado7ad517-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:First Friday Adoration at St. Philip the Apostle
-DTSTART;TZID=America/New_York:20270101T100000
-DTEND;TZID=America/New_York:20270101T150000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
-LOCATION:Church\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
-DESCRIPTION:Source: Our Lady of Hope family bulletin\, Dec 13\, 2026\, pa
- ge 4. https://www.olohparishfamily.org/about/bulletins/300-2026-12-13-th
- ird-sunday-of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-lit48db1b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Rosary (Spanish)
-DTSTART;TZID=America/New_York:20261230T191500
-DTEND;TZID=America/New_York:20261230T201500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
-LOCATION:St. Mark Room\, Pastoral Center
-DESCRIPTION:Santo Rosario.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. h
- ttps://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sun
- day-of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-evedd789d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Lectio Divina (Spanish)
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:St. John Room\, Pastoral Center
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 12. https://www.olohp
- arishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fi
- le\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-eve0a28ef-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Encuentro Matrimonial (Spanish)
-DTSTART;TZID=America/New_York:20270102T180000
-DTEND;TZID=America/New_York:20270102T190000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
-LOCATION:De Sales Room\, Pastoral Center
-DESCRIPTION:For couples.\nEnd time not printed\, so it is set to 1 hour.\
- nSource: Our Lady of Hope family bulletin\, Dec 13\, 2026\, page 12. htt
- ps://www.olohparishfamily.org/about/bulletins/300-2026-12-13-third-sunda
- y-of-advent/file\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:C-3-youcbbd3f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:C-3-you6ffc72-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Faith Formation at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
- rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No YFF classes Dec 27 or Jan 3.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 27\, 
+ 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
+ S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEw
+ IQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check the bullet
+ in before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:C-3-youabe466-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:C-3-you0e156a-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:High School Youth Ministry at St. Philip the Apostle
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T193000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Undercroft/St. Carlo\, St. Philip the Apostle\, 944 US-22\, Morr
+ ow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.
+ discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46Os
+ X9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sW
+ dSD9pM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-youcc1639-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:High School Youth Ministry at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20270102T183000
+DTEND;TZID=America/New_York:20270102T193000
+LOCATION:Undercroft/St. Carlo\, St. Philip the Apostle\, 944 US-22\, Morr
+ ow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Hope family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.
+ discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46Os
+ X9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sW
+ dSD9pM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-fel50c45d-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OLOH Seniors Luncheon at St. Philip the Apostle
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Narthex Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow
+ \, OH 45152
+DESCRIPTION:No time printed.\nSource: Our Lady of Hope family bulletin\, 
+ Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/download.php?
+ bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJ
+ rr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve5c0d50-20270205@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OLOH Silent Retreat
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+LOCATION:Maria Stein\, OH
+DESCRIPTION:Through Feb 7\; $250 single\, $350 couple.\nNo time printed.\
+ nSource: Our Lady of Hope family bulletin\, Dec 27\, 2026\, page 11. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLD
+ BGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%
+ 2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-eve1dfa53-20270211@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OLOH Annual Valentine Date Night
+DTSTART;TZID=America/New_York:20270211T180000
+DTEND;TZID=America/New_York:20270211T190000
+LOCATION:Warren County Fairgrounds
+DESCRIPTION:Speaker Paul Kim\; $70 per couple.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Our Lady of Hope family bulletin\, Dec 27
+ \, 2026\, page 11. https://bulletins.discovermass.com/download.php?bulle
+ tin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZG
+ otEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-dea370397-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:2026 End-of-Year Contribution Deadline
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T121500
+LOCATION:Our Lady of Hope Family of Parishes
+DESCRIPTION:Checks or cash by noon for 2026 credit.\nSource: Our Lady of 
+ Hope family bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discov
+ ermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8
+ c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-conbfc5cb-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
+ ur Lady of Hope family bulletin\, Dec 27\, 2026\, page 2. https://bullet
+ ins.discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv
+ 46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W
+ 46sWdSD9pM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-conb70896-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: O
+ ur Lady of Hope family bulletin\, Dec 27\, 2026\, page 2. https://bullet
+ ins.discovermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv
+ 46OsX9whV8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W
+ 46sWdSD9pM%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-con4e3794-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Philip the Apostle
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Following 9:00 am Mass.\nNo time printed.\nSource: Our Lady o
+ f Hope family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV
+ 8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9p
+ M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-cona89dba-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Philip the Apostle
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:Following 9:00 am Mass.\nNo time printed.\nSource: Our Lady o
+ f Hope family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.disco
+ vermass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV
+ 8c%2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9p
+ M%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-adof5e7aa-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Eucharistic Adoration (Exposition) at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261231T100000
+LOCATION:St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45152
+DESCRIPTION:No Thursday exposition Dec 31.\nSource: Our Lady of Hope fami
+ ly bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com
+ /download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c%2Fjhpmu6
+ eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%3D\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-3-youfbb292-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Middle School Youth Ministry at St. Philip the Apostle
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T140000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270110T045959Z
 LOCATION:Undercroft\, St. Philip the Apostle\, 944 US-22\, Morrow\, OH 45
  152
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
- ady of Hope family bulletin\, Dec 13\, 2026\, page 5. https://www.olohpa
- rishfamily.org/about/bulletins/300-2026-12-13-third-sunday-of-advent/fil
- e\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
+ y.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of 
+ Hope family bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discove
+ rmass.com/download.php?bulletin=S0LCB2RbbffWmlEnLDBGi01T75tJv46OsX9whV8c
+ %2Fjhpmu6eI88phPIzJobfJrr0ZGotEwIQwfLbX6iL9sRCknZ%2BDt9vBng6W46sWdSD9pM%
+ 3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 END:VCALENDAR

@@ -23,4 +23,239 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-25-lit9cff4c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Solemnity of Mary\, Mother of God: New Year's Eve Vigil Mass at S
+ s. Peter and Paul
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Holy-day Mass replaces normal daily Mass.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin
+ \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
+ hp?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BT
+ wyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-litae3fbf-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Solemnity of Mary\, Mother of God: New Year's Day Mass at Ss. Pet
+ er and Paul
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Holy-day Mass replaces normal daily Mass.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin
+ \, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.p
+ hp?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BT
+ wyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve85ba56-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Spanish Bible Study at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T123000
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Sunday Spanish Bible study.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Ss. Peter and Paul family bulletin\, Dec 27\, 20
+ 26\, page 7. https://bulletins.discovermass.com/download.php?bulletin=2x
+ 62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZ
+ u8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve8e5bc5-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prison Ministry
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T140000
+LOCATION:North Point
+DESCRIPTION:Prison ministry at North Point.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin\, Dec 27\
+ , 2026\, page 7. https://bulletins.discovermass.com/download.php?bulleti
+ n=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZy
+ mvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-you46d5f1-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Scouts Meeting: Cub/Boy/Female at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+LOCATION:Catholic Center\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danv
+ ille\, OH
+DESCRIPTION:Scouts meeting.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\, page 7.
+  https://bulletins.discovermass.com/download.php?bulletin=2x62QpZPnC%2Fo
+ K5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUF
+ xLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eveaa2ea2-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Homeless Outreach Meals at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T110000
+LOCATION:Kitchen Below\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danvil
+ le\, OH
+DESCRIPTION:Homeless outreach meals.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\
+ , page 7. https://bulletins.discovermass.com/download.php?bulletin=2x62Q
+ pZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8y
+ HT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve3c78ea-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prison Ministry
+DTSTART;TZID=America/New_York:20261231T130000
+DTEND;TZID=America/New_York:20261231T140000
+LOCATION:North Point
+DESCRIPTION:Prison ministry at North Point.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin\, Dec 27\
+ , 2026\, page 7. https://bulletins.discovermass.com/download.php?bulleti
+ n=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZy
+ mvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve0f4e75-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Soups-On-Us at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20270123T070000
+DTEND;TZID=America/New_York:20270123T110000
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Come any time\; no sign-up needed.\nSource: Ss. Peter and Pau
+ l family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discoverma
+ ss.com/download.php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQU
+ y1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-litd23a57-20270210@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ash Wednesday at Ss. Peter and Paul
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Times not printed.\nNo time printed.\nSource: Ss. Peter and P
+ aul family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discover
+ mass.com/download.php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LX
+ QUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6
+ PQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve95dd24-20270212@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Fish Fry and Kitchen Grand Opening at Ss. Peter and Paul
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Parish Kitchen\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danvi
+ lle\, OH
+DESCRIPTION:Kitchen remodel target completion Feb 5.\nNo time printed.\nS
+ ource: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\, page 4. http
+ s://bulletins.discovermass.com/download.php?bulletin=2x62QpZPnC%2FoK5%2F
+ fygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnD
+ VNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-conf8aeb1-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Or by appointment.\nSource: Ss. Peter and Paul family bulleti
+ n\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/download.
+ php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2B
+ TwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eve4417b9-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Faith: Sharing & Scripture at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261229T103000
+DTEND;TZID=America/New_York:20261229T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Catholic Center Room 201\, Ss. Peter and Paul\, Ss. Peter and Pa
+ ul\, Danville\, OH
+DESCRIPTION:Studying Wild Goose with Fr. Dave Piconka.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Ss. Peter and Paul family bulleti
+ n\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/download.
+ php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2B
+ TwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-youffed57-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Young Adult Group at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T123000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;UNTIL=20270325T045959Z
+LOCATION:Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\, OH
+DESCRIPTION:Open Wednesday through Saturday\; connect via Flock Note.\nSo
+ urce: Ss. Peter and Paul family bulletin\, Dec 27\, 2026\, page 7. https
+ ://bulletins.discovermass.com/download.php?bulletin=2x62QpZPnC%2FoK5%2Ff
+ ygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDV
+ NgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eved162e9-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Order of Christian Initiation of Adults (OCIA) at Ss. Peter and P
+ aul
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T110000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Grotto\, Catholic Center\, Ss. Peter and Paul\, Ss. Peter and Pa
+ ul\, Danville\, OH
+DESCRIPTION:Contact Deacon Jeremy Watson.\nSource: Ss. Peter and Paul fam
+ ily bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.co
+ m/download.php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT
+ 0sXcOxFk%2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-eveff1505-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Soup Kitchen & Homeless Outreach Ministry at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270325T045959Z
+LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
+ , OH
+DESCRIPTION:Contact Cliff Dunne.\nSource: Ss. Peter and Paul family bulle
+ tin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%
+ 2BTwyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-25-evede0bfe-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Prayer Shawl Ministry at Ss. Peter and Paul
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T140000
+RRULE:FREQ=MONTHLY;BYDAY=-1WE;UNTIL=20270325T045959Z
+LOCATION:Undercroft\, Ss. Peter and Paul\, Ss. Peter and Paul\, Danville\
+ , OH
+DESCRIPTION:Next meeting Wed 27 Jan\; yarn available.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Ss. Peter and Paul family bulletin
+ \, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/download.p
+ hp?bulletin=2x62QpZPnC%2FoK5%2Ffygpsz21dl0qSnmHe0j3LXQUy1wLT0sXcOxFk%2BT
+ wyLUj%2BZymvbZu8yHT3VjzgUFxLhnDVNgsPiwbH7v87iKaeiWIG6PQ%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

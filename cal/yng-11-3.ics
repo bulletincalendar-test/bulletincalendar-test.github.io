@@ -25,24 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-11-lit0bee68-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Christ the Good Shepherd (St. John the Bapt
- ist Church)
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Christ the Good Shepherd Parish\, Campbell\, Christ the Good She
- pherd (St. John the Baptist Church)\, Christ the Good Shepherd (St. John
-  the Baptist Church)\, Campbell\, OH
-DESCRIPTION:Held at another parish.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: Christ Our Savior Parish (Struthers) with Holy Rosar
- y (Lowellville) and Christ the Good Shepherd (Campbell) family bulletin\
- , Dec 20\, 2026\, page 7. https://files.ecatholic.com/16896/bulletins/20
- 261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-11-litb1ec1a-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Christ the Good Shepherd (St. John the Bap
  tist Church)
 DTSTART;TZID=America/New_York:20270101T100000
@@ -58,7 +42,7 @@ DESCRIPTION:Held at another parish.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-11-eve77648d-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Soccer and Spirituality: My Journey to Priesthood
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105

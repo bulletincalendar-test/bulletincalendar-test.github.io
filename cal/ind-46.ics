@@ -24,40 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-46-lit3814ad-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Eve Mass (12 MN) at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
-DESCRIPTION:Mass intention: Jennifer Billings Barnes.\nEnd time not print
- ed\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bullet
- in\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download
- .php?bulletin=d623TeChzngRAaq81ex1VISW33NVhdNs6JGBZ6xa02M5fNuVYz28ShPHYy
- leil3gPYy3aiwyBSp8kfksCSgUio6Wp3Szmi%2BnuPUOxAPgDBQ%3D\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-46-lit8c4f6a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
-DESCRIPTION:Mass intention: Iris Laughlin.\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Charles Borromeo family bulletin\, Dec 20
- \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
- in=d623TeChzngRAaq81ex1VISW33NVhdNs6JGBZ6xa02M5fNuVYz28ShPHYyleil3gPYy3a
- iwyBSp8kfksCSgUio6Wp3Szmi%2BnuPUOxAPgDBQ%3D\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-46-ado5422e2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-46-ado5422e2-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Public Holy Hour at St. Charles Borromeo
-DTSTART;TZID=America/New_York:20261225T150000
-DTEND;TZID=America/New_York:20261225T160000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Public adoration Tuesday through Friday.\nEnd time not printe
  d\, so it is set to 1 hour.\nSource: St. Charles Borromeo family bulleti
@@ -68,11 +40,11 @@ DESCRIPTION:Public adoration Tuesday through Friday.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-condeafc1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Charles Borro
  meo family bulletin\, Dec 20\, 2026\, page 3. https://bulletins.discover
@@ -82,11 +54,11 @@ DESCRIPTION:Also 30 minutes before every Mass.\nSource: St. Charles Borro
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-eve8988e4-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Wednesday Morning Bible Study at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
  omeo family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discove
@@ -96,11 +68,11 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-46-eve13db4a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Wednesday Evening Bible Study at St. Charles Borromeo
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:St. Charles Borromeo\, St. Charles Borromeo\, Bloomington\, OH
 DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Charles Borr
  omeo family bulletin\, Dec 20\, 2026\, page 7. https://bulletins.discove

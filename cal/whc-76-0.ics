@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:WHC-76-litd4d4dd-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Thomas
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Thomas\, St. Thomas\, Gassaway\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Thomas family bulletin\, Dec 20\, 2026\, page 2. htt
- ps://stthomasgassaway.org/download/12-20-2026/?wpdmdl=780&refresh=6b29ac
- 05bd2c11797893125\nUnofficial. Check the bulletin before you go.
-END:VEVENT
 END:VCALENDAR

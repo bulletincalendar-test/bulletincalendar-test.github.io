@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-6-lit0cebc4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Thomas More\, 800 Ohio Pike\, Cincinnati\, OH 45245
@@ -37,8 +37,8 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-litaa5b2e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Thomas More\, 800 Ohio Pike\, Cincinnati\, OH 45245
@@ -49,7 +49,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-evee76aff-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Annual Prayer Vigil for the Unborn at St. Thomas More
 DTSTART;TZID=America/New_York:20270117T160000
 DTEND;TZID=America/New_York:20270117T170000
@@ -61,7 +61,7 @@ DESCRIPTION:Annual prayer vigil for the unborn.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-lit1684b8-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Surrender Initiative: Mass by Candlelight at St. Thomas More
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T200000
@@ -73,8 +73,8 @@ DESCRIPTION:Reconciliation 6pm\, candlelight Mass 7pm\, reception 8pm.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-deacfa5fb-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Materials Due
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 LOCATION:Stella Maris Family of Parishes
@@ -85,22 +85,22 @@ DESCRIPTION:Submit articles to rwilliams@stellamarisfamily.org.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-6-con5ca747-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Thomas More
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Thomas More\, 800 Ohio Pike\, Cincinnati\, OH 45245
 DESCRIPTION:Also available by appointment.\nSource: Stella Maris family b
  ulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/30362/bull
  etins/20261227.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-6-ado8ccbed-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Thomas More
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T153000
+UID:SE-6-ado8ccbed-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Thomas More
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T153000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270105T045959Z
 LOCATION:St. Thomas More\, 800 Ohio Pike\, Cincinnati\, OH 45245
 DESCRIPTION:Holiday break through Jan 4\, 2027.\nSource: Stella Maris fam

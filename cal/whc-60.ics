@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-60-lit03ee12-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Holy Mother of God Mass at Our Lady of the Hi
- lls
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
@@ -39,11 +38,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-60-concca2ee-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Our Lady of the Hills
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
 DESCRIPTION:Weekly confession\, Tuesdays.\nSource: Our Lady of the Hills 
  family bulletin\, Dec 27\, 2026\, page 1. https://ourladyofthehills.com/
@@ -52,11 +51,11 @@ DESCRIPTION:Weekly confession\, Tuesdays.\nSource: Our Lady of the Hills
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-60-adoaf26b5-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Our Lady of the Hills
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of the Hills
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T173000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Hills\, Our Lady of the Hills\, Elkview\, OH
 DESCRIPTION:First Tuesday of each month.\nSource: Our Lady of the Hills f
  amily bulletin\, Dec 27\, 2026\, page 1. https://ourladyofthehills.com/d

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-2-you6e91ac-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:No PSR Classes at Our Lady of Sorrows
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -37,8 +37,8 @@ DESCRIPTION:Resume Jan 3.\nNo time printed.\nSource: Our Lady of Peace fa
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-litce9f4e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at Our Lady of Sorrows
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
 LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
@@ -49,8 +49,8 @@ DESCRIPTION:Vigil Mass\, Mary Mother of God.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-lit7f3a99-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Our Lady of Sorrows
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
@@ -61,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-you6d1618-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pray N Play at Our Lady of Sorrows
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -73,7 +73,7 @@ DESCRIPTION:Next session.\nNo time printed.\nSource: Our Lady of Peace fa
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve60a772-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Early Enrollment for Parishioners
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -85,7 +85,7 @@ DESCRIPTION:St. John XXIII\; enroll one week before public opening.\nNo t
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-dea272db2-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:365 Lotto Final Turn-In Date
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -97,11 +97,11 @@ DESCRIPTION:$20 per ticket\; mail to St. John XXIII School.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-con36ff5c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confessions) at Our Lady of Sorrows
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, Our Lady of Sorrows\, 330 Lebanon St\, M
  onroe\, OH 45050
 DESCRIPTION:Saturdays before 4:00 PM Mass.\nSource: Our Lady of Peace fam
@@ -111,11 +111,11 @@ DESCRIPTION:Saturdays before 4:00 PM Mass.\nSource: Our Lady of Peace fam
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-cond0bff2-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confessions) at Our Lady of Sorrows
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH 45050
 DESCRIPTION:Next dates Jan 6 and Jan 20.\nSource: Our Lady of Peace famil
  y bulletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/24e52ca
@@ -124,11 +124,11 @@ DESCRIPTION:Next dates Jan 6 and Jan 20.\nSource: Our Lady of Peace famil
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve680122-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Indoor Rosary at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Daily Mass Chapel\, Our Lady of Sorrows\, 330 Lebanon St\, Monro
  e\, OH 45050
 DESCRIPTION:Come join us.\nEnd time not printed\, so it is set to 1 hour.
@@ -138,11 +138,11 @@ DESCRIPTION:Come join us.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eveebf81e-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible and the Church Fathers at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T203000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Parish Hall\, Our Lady of Sorrows\, 330 Lebanon St\, Monroe\, OH
   45050
 DESCRIPTION:Starts Jan 7\; 11 Thursdays through Thursday before Palm Sund
@@ -152,11 +152,11 @@ DESCRIPTION:Starts Jan 7\; 11 Thursdays through Thursday before Palm Sund
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-fel1a2702-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Group
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270324
 LOCATION:Our Lady of Peace Family of Parishes
 DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo 
  time printed.\nSource: Our Lady of Peace family bulletin\, Dec 27\, 2026
@@ -165,11 +165,11 @@ DESCRIPTION:Meetings 2nd & 4th Mondays\; Men's Retreat planned 2027.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-eve175389-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Middletown Interfaith Clothes Closet Drop-Off
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T100000
 LOCATION:Our Lady of Peace Family of Parishes
 DESCRIPTION:Closed Dec 29\; reopens Jan 5.\nSource: Our Lady of Peace fam
@@ -179,8 +179,8 @@ DESCRIPTION:Closed Dec 29\; reopens Jan 5.\nSource: Our Lady of Peace fam
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-ado0c2732-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition & Benediction at Our Lady of Sorrows
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
@@ -193,7 +193,7 @@ DESCRIPTION:Monday only\; Rosary follows Tuesdays.\nListed on this weekda
 END:VEVENT
 BEGIN:VEVENT
 UID:C-2-fel6f6258-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Leisure Group at Our Lady of Sorrows
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000

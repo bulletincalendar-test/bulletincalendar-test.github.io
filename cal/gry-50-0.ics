@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-50-litdce1ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Holy Spirit
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
@@ -39,7 +39,7 @@ DESCRIPTION:Intention for Sue Ellen Dalton.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-dea78b627-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RSVP Deadline\, Ladies Night Out
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -52,11 +52,11 @@ DESCRIPTION:RSVP by Flocknotes or email.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-con63ae36-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Spirit
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20261231T074500
 DTEND;TZID=America/New_York:20261231T081500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Before Thursday 8:30 am Mass.\nStart time worked out from the
   Mass time printed.\nSource: Holy Spirit family bulletin\, Dec 27\, 2026
@@ -67,11 +67,11 @@ DESCRIPTION:Before Thursday 8:30 am Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-conad0e87-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T081500
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Family of Parishes
 DESCRIPTION:Before 9 am Mass\; also by appointment.\nStart time worked ou
  t from the Mass time printed.\nSource: Holy Spirit family bulletin\, Dec
@@ -82,11 +82,11 @@ DESCRIPTION:Before 9 am Mass\; also by appointment.\nStart time worked ou
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-ado42a328-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Holy Spirit
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Holy Spirit
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T082500
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Rosary 8:00 am\, Mass 8:30 am.\nSource: Holy Spirit family bu
  lletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/down
@@ -96,11 +96,11 @@ DESCRIPTION:Rosary 8:00 am\, Mass 8:30 am.\nSource: Holy Spirit family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-adoc6b136-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour at Holy Spirit
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU,4TU;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit\, Holy Spirit\, Winfield\, OH
 DESCRIPTION:Holy Hour on 2nd and 4th Tuesdays.\nEnd time not printed\, so
   it is set to 1 hour.\nSource: Holy Spirit family bulletin\, Dec 27\, 20
@@ -111,7 +111,7 @@ DESCRIPTION:Holy Hour on 2nd and 4th Tuesdays.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve610d29-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adult Choir at Holy Spirit
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000
@@ -126,7 +126,7 @@ DESCRIPTION:Adult Choir.\nListed on this weekday in more than one week\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-50-eve981cdb-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Explore Your Faith – OCIA Inquiry Session
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000

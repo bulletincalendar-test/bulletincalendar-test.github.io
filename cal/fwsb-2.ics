@@ -23,4 +23,191 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-2-litdfe15d-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil Mass\, Holy Day at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
+ late Conception\, Fort Wayne\, OH
+DESCRIPTION:Vigil for Jan 1 Holy Day\; For The Parish.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: Cathedral of the Immaculate Conce
+ ption family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discov
+ ermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpMlmUzgPA2ceARH
+ T%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2lWowkN5Yo9j%2F
+ DQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-lit2a8387-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
+ late Conception\, Fort Wayne\, OH
+DESCRIPTION:Holy Day of Obligation\; Martha & Manuel Martinez intention.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: Cathedral of th
+ e Immaculate Conception family bulletin\, Dec 27\, 2026\, page 2. https:
+ //bulletins.discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO
+ 8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh
+ 0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-lit657bb1-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261231T120500
+DTEND;TZID=America/New_York:20261231T130500
+LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
+ late Conception\, Fort Wayne\, OH
+DESCRIPTION:Holy Day of Obligation\; Aluksandra Schownir intention.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: Cathedral of the Imm
+ aculate Conception family bulletin\, Dec 27\, 2026\, page 2. https://bul
+ letins.discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpM
+ lmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2l
+ WowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-lit7aa02c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
+ late Conception\, Fort Wayne\, OH
+DESCRIPTION:Holy Day of Obligation\; Bishop Rhoades intention.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Cathedral of the Immacula
+ te Conception family bulletin\, Dec 27\, 2026\, page 2. https://bulletin
+ s.discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpMlmUzg
+ PA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2lWowkN
+ 5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-lit655be6-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T233000
+DTEND;TZID=America/New_York:20270102T003000
+LOCATION:Cathedral of the Immaculate Conception\, Cathedral of the Immacu
+ late Conception\, Fort Wayne\, OH
+DESCRIPTION:Holy Day of Obligation\; Fr. Shoemaker intention.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Cathedral of the Immaculat
+ e Conception family bulletin\, Dec 27\, 2026\, page 2. https://bulletins
+ .discovermass.com/download.php?bulletin=pzoAaNFhukflOu3c9YCkO8GlpMlmUzgP
+ A2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba8%2BD22SIclGh0gL2lWowkN5
+ Yo9j%2FDQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-con6c8b43-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261228T073000
+DTEND;TZID=America/New_York:20261228T075500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-conc03b12-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261228T113000
+DTEND;TZID=America/New_York:20261228T115500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-con855bf7-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T165500
+RRULE:FREQ=WEEKLY;BYDAY=MO,FR;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-adob167be-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20270101T123000
+DTEND;TZID=America/New_York:20270101T170000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:Benediction begins 4:55 p.m.\; none on holy days.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-conb688d3-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261226T073000
+DTEND;TZID=America/New_York:20261226T075500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-cone206c5-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T090000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-2-cone66333-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Cathedral of the Immaculate Conception
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Mother Theodore Guerin Chapel\, Cathedral of the Immaculate Conc
+ eption\, Cathedral of the Immaculate Conception\, Fort Wayne\, OH
+DESCRIPTION:No confessions on Holy Days or national holidays.\nSource: Ca
+ thedral of the Immaculate Conception family bulletin\, Dec 27\, 2026\, p
+ age 7. https://bulletins.discovermass.com/download.php?bulletin=pzoAaNFh
+ ukflOu3c9YCkO8GlpMlmUzgPA2ceARHT%2BQwpeLQjFDwPIvExm8VJ9XjGguZsJRtNCttmba
+ 8%2BD22SIclGh0gL2lWowkN5Yo9j%2FDQ%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
 END:VCALENDAR

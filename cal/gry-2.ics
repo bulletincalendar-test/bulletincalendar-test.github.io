@@ -24,34 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-2-lit2af65c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Patrick\, St. Patrick\, Chesterton\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 4. 
- https://bulletins.discovermass.com/download.php?bulletin=1Ow23vWmnF5A5Ot
- uoPnLRdHvNr6DleMkSTYlNWePlVIMVNyPrNn2y7Qr8OIjL6Q77NbXV77P%2FwAk742K5eWSI
- Bjq2u2tW6fpZJ9KNJmmZDg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-2-lit0f1385-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Patrick\, St. Patrick\, Chesterton\, OH
-DESCRIPTION:Nativity of the Lord.\nEnd time not printed\, so it is set to
-  1 hour.\nSource: St. Patrick family bulletin\, Dec 20\, 2026\, page 4. 
- https://bulletins.discovermass.com/download.php?bulletin=1Ow23vWmnF5A5Ot
- uoPnLRdHvNr6DleMkSTYlNWePlVIMVNyPrNn2y7Qr8OIjL6Q77NbXV77P%2FwAk742K5eWSI
- Bjq2u2tW6fpZJ9KNJmmZDg%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-2-lit35c508-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass (Solemnity of Mary) at St. Patrick
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -65,7 +39,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-lit6ad1ac-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass (Solemnity of Mary) at St. Ann of the Dunes
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -80,7 +54,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-lite0a737-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary) at St. Patrick
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -94,7 +68,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-litd3d3f7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass (Solemnity of Mary) at St. Patrick
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -108,7 +82,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-evefbeb02-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:March for Life Washington D.C. Bus Trip
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -122,7 +96,7 @@ DESCRIPTION:Indiana Knights of Columbus\; Jan 20-23\; $381/person.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-eveef7b5b-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:March for Life Indianapolis Bus Trip
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -136,11 +110,11 @@ DESCRIPTION:Diocese of Gary coach\; Mass\, rally\, box lunch\; register o
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-felf7d383-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Table of Plenty
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T170000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261225T160000
 EXDATE;TZID=America/New_York:20270101T160000
 LOCATION:St. Patrick Family of Parishes
@@ -153,11 +127,11 @@ DESCRIPTION:Free meals\; none Dec 25 or Jan 1\; resumes Jan 8.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-2-con1f1e8b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Family of Parishes
 DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\, 
  Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/download.php?
@@ -166,12 +140,12 @@ DESCRIPTION:Saturday confessions.\nSource: St. Patrick family bulletin\,
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:GRY-2-ado8ed9af-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270323
+UID:GRY-2-ado8ed9af-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324
 LOCATION:Our Lady of Guadalupe/Divine Mercy Chapel
 DESCRIPTION:Daily\; times not printed.\nNo time printed.\nSource: St. Pat
  rick family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discove

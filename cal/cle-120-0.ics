@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-120-litb08d54-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Julie Billiart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
@@ -38,7 +38,7 @@ DESCRIPTION:Solemnity of Mary Mass.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Offices Close Early
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -51,7 +51,7 @@ DESCRIPTION:Offices reopen Mon Jan 4.\nNo time printed.\nSource: St. Juli
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Contribution Cutoff for 2026
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -64,8 +64,8 @@ DESCRIPTION:Postmarked on or before Dec 31 counts for 2026.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lite53b61-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Julie Billiart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
@@ -77,7 +77,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-fel5cf231-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T100000
@@ -89,7 +89,7 @@ DESCRIPTION:Talk by Fr. Bob on St. Carlo Acutis\; RSVP by Jan 4.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-lita9ac9c-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Charismatic Healing Mass at St. Julie Billiart
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -102,11 +102,11 @@ DESCRIPTION:Praise 7:00pm\, liturgy 7:30pm\, healing prayer after.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-adoaee4e5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at St. Julie Billiart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Julie Billiart\, St. Julie Billiart\, North Ridgeville\, OH
 DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
   St. Peter\, North Ridgeville family bulletin\, Dec 27\, 2026\, page 3. 
@@ -115,11 +115,11 @@ DESCRIPTION:Evening Prayer begins 4:45pm.\nSource: St. Julie Billiart and
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-con071f67-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confession) at St. Julie Billiart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Library (by the PSR Office)\, St. Julie Billiart\, St. Julie Bil
  liart\, North Ridgeville\, OH
 DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
@@ -128,7 +128,7 @@ DESCRIPTION:Source: St. Julie Billiart and St. Peter\, North Ridgeville f
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-120-felc9788a-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Fellowship Breakfast at St. Julie Billiart
 DTSTART;TZID=America/New_York:20261226T082000
 DTEND;TZID=America/New_York:20261226T094500

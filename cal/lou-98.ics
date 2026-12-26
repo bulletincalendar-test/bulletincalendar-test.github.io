@@ -25,52 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-98-litf9db72-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T080000
-LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
-  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
- hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
- CM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-98-lit168aa7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at St. Catherine of Alexandria
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Catherine of Alexandria\, St. Catherine of Alexandria\, New 
- Haven\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
-  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
- hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
- CM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-98-litf6a3f8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at St. Vincent de Paul
-DTSTART;TZID=America/New_York:20261225T203000
-DTEND;TZID=America/New_York:20261225T213000
-LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, New Hope\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
-  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
- hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
- CM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-98-litee6493-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:Immaculate Conception\, St. Catherine and St. Vincent de Paul Fa
@@ -84,8 +41,8 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-lit9454e6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
@@ -98,9 +55,8 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-litba6797-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Catherine of Alexan
- dria
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Catherine of Alexandria
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Catherine of Alexandria\, St. Catherine of Alexandria\, New 
@@ -114,7 +70,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-lit51dfad-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Saturday Devotions at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
@@ -128,8 +84,8 @@ DESCRIPTION:Saturday devotions.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-ado676ffc-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Catherine of Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Catherine of Alexandria
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T193000
 LOCATION:St. Catherine of Alexandria\, St. Catherine of Alexandria\, New 
@@ -143,11 +99,11 @@ DESCRIPTION:Office hours resume the same day.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-con290b97-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:8191 New Haven Rd.\, Culvertown\, Immaculate Conception\, Immacu
  late Conception\, New Haven\, OH
 DESCRIPTION:After 8:45am Mass.\nNo time printed.\nSource: Immaculate Conc
@@ -159,11 +115,11 @@ DESCRIPTION:After 8:45am Mass.\nNo time printed.\nSource: Immaculate Conc
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-conad64be-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Vincent de Paul
 DTSTART;TZID=America/New_York:20261227T081000
 DTEND;TZID=America/New_York:20261227T082500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Vincent de Paul\, St. Vincent de Paul\, New Hope\, OH
 DESCRIPTION:Weekly confession.\nSource: Immaculate Conception\, St. Cathe
  rine and St. Vincent de Paul family bulletin\, Dec 20\, 2026\, page 7. h
@@ -174,11 +130,11 @@ DESCRIPTION:Weekly confession.\nSource: Immaculate Conception\, St. Cathe
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-con6432fe-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confession with Adoration at St. Catherine of Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Catherine of Alexandria
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Catherine of Alexandria\, St. Catherine of Alexandria\, New 
  Haven\, OH
 DESCRIPTION:Saturday with Adoration.\nSource: Immaculate Conception\, St.
@@ -190,11 +146,11 @@ DESCRIPTION:Saturday with Adoration.\nSource: Immaculate Conception\, St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-cona52237-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Catherine of Alexandria
 DTSTART;TZID=America/New_York:20261227T094000
 DTEND;TZID=America/New_York:20261227T095500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Catherine of Alexandria\, St. Catherine of Alexandria\, New 
  Haven\, OH
 DESCRIPTION:Weekly confession.\nSource: Immaculate Conception\, St. Cathe

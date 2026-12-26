@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-51-lit89370a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Vigil of Solemnity of Mary at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:Intention: Jean LeFevre.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-lit8e0eeb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
@@ -49,8 +49,8 @@ DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-lit4db634-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadsworth\, OH
@@ -61,7 +61,7 @@ DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-evee01810-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Public Pro-Life Rosary at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270109T103000
 DTEND;TZID=America/New_York:20270109T113000
@@ -75,7 +75,7 @@ DESCRIPTION:Second Saturday of the month\; all welcome.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eve5fae39-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sacred Heart School Science Fair
 DTSTART;TZID=America/New_York:20270129T123000
 DTEND;TZID=America/New_York:20270129T150000
@@ -87,7 +87,7 @@ DESCRIPTION:Seeking volunteer judges\; call school or email.\nSource: Sac
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eve231c1d-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:ITE Project Holy Habits Half-Day Retreat
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T220000
@@ -99,7 +99,7 @@ DESCRIPTION:Free\; registration ends Jan 13.\nSource: Sacred Heart of Jes
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-evedfade3-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Theology on the Rocks: Vocations in Our Diocese
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -112,7 +112,7 @@ DESCRIPTION:Adults 40 and over\; $15\; doors 6:30pm.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eve897bab-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Undecorating the Church at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270110T183000
 DTEND;TZID=America/New_York:20270110T193000
@@ -125,7 +125,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-you3c98ff-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Jr. Legion of Mary Children's Rosary at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -139,7 +139,7 @@ DESCRIPTION:Refreshments afterward in Labak Room.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-fele36bce-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Group at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270102T070000
 DTEND;TZID=America/New_York:20270102T080000
@@ -152,7 +152,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eve6d9e99-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SVDP Food Pantry at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -165,7 +165,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eve5ebb82-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SVDP Food Pantry at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
@@ -178,7 +178,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-fel63f1aa-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Gathered in Grace at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -191,8 +191,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-fel3f1b6d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:AA at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
 LOCATION:Andes Room\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wad
@@ -204,7 +204,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-evedb541a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Latin Rosary for Priests at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T203000
@@ -217,7 +217,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eveb9c362-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pilgrimage to Spain & Rome Information Meeting
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T150000
@@ -230,11 +230,11 @@ DESCRIPTION:Pilgrimage June 14-25\, 2027\; led by Fr. Lindholm.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-con27d297-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Penance at Sacred Heart of Jesus
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T120000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
  th\, OH
 DESCRIPTION:Or by appointment.\nSource: Sacred Heart of Jesus\, Wadsworth
@@ -244,11 +244,11 @@ DESCRIPTION:Or by appointment.\nSource: Sacred Heart of Jesus\, Wadsworth
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eveaf106e-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Patriotic Rosary & Divine Mercy Chaplet at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20270103T181500
 DTEND;TZID=America/New_York:20270103T191500
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart of Jesus\, Sacred Heart of Jesus\, Wadswor
  th\, OH
 DESCRIPTION:Rosary for consecration of our nation.\nSource: Sacred Heart 
@@ -258,7 +258,7 @@ DESCRIPTION:Rosary for consecration of our nation.\nSource: Sacred Heart
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-evee3a3a0-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Total Consecration Series at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T164500
@@ -273,7 +273,7 @@ DESCRIPTION:Sundays Jan 3-31\; book available $10.\nListed on this weekda
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-51-eveaf2b25-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at Sacred Heart of Jesus
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000

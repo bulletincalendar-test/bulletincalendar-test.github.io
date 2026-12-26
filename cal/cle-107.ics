@@ -23,4 +23,136 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-107-litb585bc-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joan of Arc
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
+DESCRIPTION:Holy Day of Obligation Mass\; New Year's Eve.\nEnd time not p
+ rinted\, so it is set to 1 hour.\nSource: St. Joan of Arc family bulleti
+ n\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulleti
+ ns/14/0216/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-lit630b43-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
+DESCRIPTION:Holy Day of Obligation\; intention list says 12pm.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Joan of Arc family bu
+ lletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bu
+ lletins/14/0216/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-eve2e2324-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Christmas Praise and Worship
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T203000
+LOCATION:St. Joan of Arc Family of Parishes
+DESCRIPTION:Eucharistic Adoration\, worship\, individual prayer.\nSource:
+  St. Joan of Arc family bulletin\, Dec 27\, 2026\, page 10. https://cont
+ ainer.parishesonline.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-con246507-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joan of Arc
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
+DESCRIPTION:Or by appointment.\nSource: St. Joan of Arc family bulletin\,
+  Dec 27\, 2026\, page 1. https://container.parishesonline.com/bulletins/
+ 14/0216/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-eve9a2d53-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Daily Rosary at St. Joan of Arc
+DTSTART;TZID=America/New_York:20261228T083000
+DTEND;TZID=America/New_York:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
+DESCRIPTION:Before the 9am Mass.\nStart time worked out from the Mass tim
+ e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
+ Joan of Arc family bulletin\, Dec 27\, 2026\, page 1. https://container.
+ parishesonline.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-adod41219-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joan of Arc
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
+LOCATION:St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\, OH
+DESCRIPTION:Begins after the 9am Mass.\nNo time printed.\nSource: St. Joa
+ n of Arc family bulletin\, Dec 27\, 2026\, page 1. https://container.par
+ ishesonline.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-ado797620-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Perpetual Adoration at St. Joan of Arc
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324
+LOCATION:Adoration Chapel\, St. Joan of Arc\, St. Joan of Arc\, Chagrin F
+ alls\, OH
+DESCRIPTION:Open 24 hours\, 7 days a week.\nNo time printed.\nSource: St.
+  Joan of Arc family bulletin\, Dec 27\, 2026\, page 4. https://container
+ .parishesonline.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-evebe69a0-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Angels in Scripture and Our World Bible Study at St. Joan of Arc
+DTSTART;TZID=America/New_York:20270106T083000
+DTEND;TZID=America/New_York:20270106T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Church Hall\, St. Joan of Arc\, St. Joan of Arc\, Chagrin Falls\
+ , OH
+DESCRIPTION:Starting Jan 6\, approx. 15 weeks.\nSource: St. Joan of Arc f
+ amily bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonlin
+ e.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-eveda971c-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary in the Garden at St. Joan of Arc
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T110000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Garden for Life\, St. Joan of Arc\, St. Joan of Arc\, Chagrin Fa
+ lls\, OH
+DESCRIPTION:Rain or shine.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Joan of Arc family bulletin\, Dec 27\, 2026\, page 7. htt
+ ps://container.parishesonline.com/bulletins/14/0216/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-107-you785300-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Little Crusaders Club
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270220T045959Z
+LOCATION:St. Joan of Arc Family of Parishes
+DESCRIPTION:Ages 2-4 with an adult\; register online.\nListed on this wee
+ kday in more than one week\, so shown weekly.\nSource: St. Joan of Arc f
+ amily bulletin\, Dec 27\, 2026\, page 10. https://container.parishesonli
+ ne.com/bulletins/14/0216/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
 END:VCALENDAR

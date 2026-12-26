@@ -24,44 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CLE-118-lite591ec-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
-DESCRIPTION:Cantors.\nEnd time not printed\, so it is set to 1 hour.\nSou
- rce: St. Joseph\, Strongsville family bulletin\, Dec 27\, 2026\, page 3.
-  https://container.parishesonline.com/bulletins/14/0116/20261227B.pdf\nU
- nofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-118-lit7ce939-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
-DESCRIPTION:Men's chant choir.\nEnd time not printed\, so it is set to 1 
- hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 27\, 2026
- \, page 3. https://container.parishesonline.com/bulletins/14/0116/202612
- 27B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:CLE-118-eve13f9df-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Prelude Concert at St. Joseph
-DTSTART;TZID=America/New_York:20261225T223000
-DTEND;TZID=America/New_York:20261225T233000
-LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
-DESCRIPTION:Listed under Christmas Day.\nEnd time not printed\, so it is 
- set to 1 hour.\nSource: St. Joseph\, Strongsville family bulletin\, Dec 
- 27\, 2026\, page 6. https://container.parishesonline.com/bulletins/14/01
- 16/20261227B.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:CLE-118-evea8ede9-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary for Peace at St. Joseph
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T100000
@@ -73,7 +37,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-evef8180b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CLOW Children's Liturgy of the Word at St. Joseph
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
@@ -86,7 +50,7 @@ DESCRIPTION:Ages 3-7\; drop-in\, no registration.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve2f8cb4-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T120000
@@ -99,7 +63,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve6a5aff-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary for Life at St. Joseph
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -111,7 +75,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-evec49f77-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Shawl Ministry at St. Joseph
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -123,7 +87,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-litb525e3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Communion Service
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
@@ -135,8 +99,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-con088258-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
@@ -147,7 +111,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-litd81f74-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -159,8 +123,8 @@ DESCRIPTION:Intention: Julia Spaeth.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-lit5eb5c9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
@@ -171,7 +135,7 @@ DESCRIPTION:No 8:05 am Mass on this day.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-fel01453e-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Joseph Men's Fellowship at St. Joseph
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T090000
@@ -185,7 +149,7 @@ DESCRIPTION:Men 18+\; Mass first\, then refreshments and sharing.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eved9b88c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Praying with Sacred Art at St. Joseph
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -198,7 +162,7 @@ DESCRIPTION:OCIA-sponsored\; after 8:00 am Mass\; all welcome.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve2ec2d2-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Something's Cooking at St. Joe's at St. Joseph
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -210,7 +174,7 @@ DESCRIPTION:Save the date.\nNo time printed.\nSource: St. Joseph\, Strong
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve71b182-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mother Angelica Multi-Media Live Drama at St. Joseph
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T200000
@@ -222,7 +186,7 @@ DESCRIPTION:Adult faith formation\; all welcome.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-con9a0f9c-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Reconciliation at St. Joseph
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T103000
@@ -234,7 +198,7 @@ DESCRIPTION:Sacramental date.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-con45e326-20270204@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Reconciliation Before First Saturday at St. Joseph
 DTSTART;TZID=America/New_York:20270204T183000
 DTEND;TZID=America/New_York:20270204T200000
@@ -246,11 +210,11 @@ DESCRIPTION:Thursday before First Saturday.\nSource: St. Joseph\, Strongs
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve4146c7-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monday Morning Bible Study at St. Joseph
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Zoom\, St. Joseph\, St. Joseph\, Strongsville\, OH
 DESCRIPTION:Series "The Search" from Augustine Institute.\nEnd time not p
  rinted\, so it is set to 1 hour.\nSource: St. Joseph\, Strongsville fami
@@ -260,11 +224,11 @@ DESCRIPTION:Series "The Search" from Augustine Institute.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-eve49fe14-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish School of Religion (PSR)\, Grades 1-8 at St. Joseph
 DTSTART;TZID=America/New_York:20270106T184500
 DTEND;TZID=America/New_York:20270106T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261230T184500
 LOCATION:Sts. Joseph and John School\, St. Joseph\, St. Joseph\, Strongsv
  ille\, OH
@@ -275,11 +239,11 @@ DESCRIPTION:No PSR Dec 30\; meets through April.\nSource: St. Joseph\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-118-conb4fb53-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Joseph\, St. Joseph\, Strongsville\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Joseph\, Strongsville famil
  y bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.co

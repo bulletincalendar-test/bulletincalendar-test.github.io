@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-31-dea9fb7b2-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Donation Deadline at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -38,7 +38,7 @@ DESCRIPTION:Submit 2026 tax donations before Jan 6.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve845917-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Martha Prayer Group at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
@@ -51,7 +51,7 @@ DESCRIPTION:Mary\, Martha Prayer Group.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evedea9c0-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Library Staff at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T110000
@@ -64,7 +64,7 @@ DESCRIPTION:Library staff meeting.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-youf390e3-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:World Youth Day Pilgrim Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -77,7 +77,7 @@ DESCRIPTION:World Youth Day pilgrim meeting.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit8fd7d7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -90,7 +90,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-liteb0034-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -103,7 +103,7 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-litb501fd-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T063000
 DTEND;TZID=America/New_York:20270101T073000
@@ -116,7 +116,7 @@ DESCRIPTION:Mass intention listed for Pro Populo.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit5cf5bd-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T081500
 DTEND;TZID=America/New_York:20270101T091500
@@ -129,7 +129,7 @@ DESCRIPTION:Mass intention listed for Joseph Doust Sr.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-litca5e72-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -142,7 +142,7 @@ DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-lit9fe9ba-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
@@ -155,7 +155,7 @@ DESCRIPTION:Mary\, Mother of God Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Boy Scouts Troop 300 Ski Trip
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -167,7 +167,7 @@ DESCRIPTION:Ski trip Jan 1 through Jan 3.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evebd2614-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Server Training at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
@@ -180,7 +180,7 @@ DESCRIPTION:Server training.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evee564ec-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Discernment Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T133000
@@ -193,7 +193,7 @@ DESCRIPTION:Men's welcome discernment meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evecee064-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Discernment Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T133000
@@ -206,7 +206,7 @@ DESCRIPTION:Men's welcome discernment meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-felcb9f9b-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Templars Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -219,7 +219,7 @@ DESCRIPTION:Templars meeting.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-litd51da6-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T094500
 DTEND;TZID=America/New_York:20270103T104500
@@ -232,7 +232,7 @@ DESCRIPTION:Children's Liturgy of the Word.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evef52ae0-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Discernment Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T133000
@@ -245,7 +245,7 @@ DESCRIPTION:Men's welcome discernment meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve5dda72-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Welcome Discernment Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T133000
@@ -258,7 +258,7 @@ DESCRIPTION:Men's welcome discernment meeting.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve9ab479-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA-Youth at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T144500
 DTEND;TZID=America/New_York:20270103T154500
@@ -271,7 +271,7 @@ DESCRIPTION:OCIA-Youth.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve733e47-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA-Youth at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T144500
 DTEND;TZID=America/New_York:20270103T154500
@@ -284,7 +284,7 @@ DESCRIPTION:OCIA-Youth.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-you0837aa-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grade 7-8 Youth Formation at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T170000
@@ -297,7 +297,7 @@ DESCRIPTION:Grade 7-8 youth formation.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-youfcceba-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grade 1-6 Youth Formation\, Parent/Student Meeting at St. Elizabe
  th Ann Seton
 DTSTART;TZID=America/New_York:20270103T160000
@@ -311,7 +311,7 @@ DESCRIPTION:Grade 1-6 youth formation.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-you366e2e-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Magnify90 Meeting at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T200000
@@ -323,12 +323,12 @@ DESCRIPTION:Magnify90 meeting.\nEnd time not printed\, so it is set to 1
  icial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-31-cond1ef27-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-31-cond1ef27-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:After Mass\, most weekdays.\nNo time printed.\nSource: St. El
@@ -338,11 +338,11 @@ DESCRIPTION:After Mass\, most weekdays.\nNo time printed.\nSource: St. El
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-con412adf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:After the 8:00 am Mass.\nNo time printed.\nSource: St. Elizab
@@ -352,11 +352,11 @@ DESCRIPTION:After the 8:00 am Mass.\nNo time printed.\nSource: St. Elizab
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-ado446ef2-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Elizabeth Ann Seton
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261229T060000
 DTEND;TZID=America/New_York:20261229T200000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, For
  t Wayne\, OH
 DESCRIPTION:Tuesday adoration.\nSource: St. Elizabeth Ann Seton family bu
@@ -365,11 +365,11 @@ DESCRIPTION:Tuesday adoration.\nSource: St. Elizabeth Ann Seton family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-adof2bcda-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Elizabeth Ann Seton
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261230T060000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, For
  t Wayne\, OH
 DESCRIPTION:Wednesday and Thursday adoration.\nSource: St. Elizabeth Ann 
@@ -379,11 +379,11 @@ DESCRIPTION:Wednesday and Thursday adoration.\nSource: St. Elizabeth Ann
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve71d7c2-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:Begins Jan 5\; register at seasfw.org/bible-study.\nEnd time 
@@ -393,11 +393,11 @@ DESCRIPTION:Begins Jan 5\; register at seasfw.org/bible-study.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-evea29df0-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Elizabeth Ann Seton\, St. Elizabeth Ann Seton\, Fort Wayne\,
   OH
 DESCRIPTION:Begins Jan 5\; register at seasfw.org/bible-study.\nEnd time 
@@ -407,7 +407,7 @@ DESCRIPTION:Begins Jan 5\; register at seasfw.org/bible-study.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eve58a35a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Holy Hour at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
@@ -422,7 +422,7 @@ DESCRIPTION:Children's Holy Hour.\nListed on this weekday in more than on
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-feld48eb2-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Group at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261230T063000
 DTEND;TZID=America/New_York:20261230T073000
@@ -437,7 +437,7 @@ DESCRIPTION:Men's Group.\nListed on this weekday in more than one week\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eveaf6242-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Expansion Team at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261230T121500
 DTEND;TZID=America/New_York:20261230T131500
@@ -452,7 +452,7 @@ DESCRIPTION:Adoration Expansion Team meeting.\nListed on this weekday in
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-eved096a3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Into the Breach at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -467,7 +467,7 @@ DESCRIPTION:Into the Breach.\nListed on this weekday in more than one wee
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-31-fel0f76c8-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Augustine Men's Group at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T103000

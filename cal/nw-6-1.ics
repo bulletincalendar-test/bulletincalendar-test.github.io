@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-6-lit66eec8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
-DESCRIPTION:Fr. Eric Bowman.\nEnd time not printed\, so it is set to 1 ho
- ur.\nSource: Our Lady of Fatima family bulletin\, Dec 27\, 2026\, page 5
- . https://files.ecatholic.com/2912/bulletins/20261227.pdf\nUnofficial. C
- heck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NW-6-lit1909f0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary\, 528 Broadway\, Piqua\, OH 45356
@@ -49,7 +37,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-6-dea332c9f-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Deadline: St. Mary Festival Coordinator at St. Mary
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201

@@ -23,4 +23,46 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-6-eve350b16-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Cupertino Classic Basketball
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+LOCATION:Saint Joseph High School\, South Bend
+DESCRIPTION:Fort Wayne vs. South Bend\; priests and seminarians play toge
+ ther.\nNo time printed.\nSource: Holy Family family bulletin\, Dec 27\, 
+ 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
+ 8%2FHu1SQhScxRzUhLXDwtaMidpZyKd2xnojR%2FAi%2FGJeB5CGg%2Frr33OR0CirIy%2Bx
+ femrERvq3sMTDqV%2Fb%2BtFHJrrE6PN8FXjSUItxPXPzrENo%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-6-litd65742-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Pray for Vocations Holy Hour
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T160000
+LOCATION:St. Francis Convent\, Mishawaka
+DESCRIPTION:Holy Hour at 3 p.m.\, Mass at 4 p.m.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Holy Family family bulletin\, Dec 27\, 
+ 2026\, page 5. https://bulletins.discovermass.com/download.php?bulletin=
+ 8%2FHu1SQhScxRzUhLXDwtaMidpZyKd2xnojR%2FAi%2FGJeB5CGg%2Frr33OR0CirIy%2Bx
+ femrERvq3sMTDqV%2Fb%2BtFHJrrE6PN8FXjSUItxPXPzrENo%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-6-adof52215-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:No Adoration or First Friday Calls at Holy Family
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Holy Family\, Holy Family\, South Bend\, OH
+DESCRIPTION:No adoration or First Friday calls on this date.\nNo time pri
+ nted.\nSource: Holy Family family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=8%2FHu1SQhScxRzUhL
+ XDwtaMidpZyKd2xnojR%2FAi%2FGJeB5CGg%2Frr33OR0CirIy%2BxfemrERvq3sMTDqV%2F
+ b%2BtFHJrrE6PN8FXjSUItxPXPzrENo%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
 END:VCALENDAR

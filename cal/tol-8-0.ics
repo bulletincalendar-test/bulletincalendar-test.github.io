@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-8-litd8b39a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Gesu
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:Gesu\, Gesu\, Toledo\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\, 2026\, pa
- ge 3. https://bulletins.discovermass.com/download.php?bulletin=uj7v4KwDh
- sGZjkJA547pqHEiV8gNlpULkLRLnHHJRtTF2OMz3EplKUQIrUDKBPd%2BSmlBBMqchRW3pyM
- 6EfIWS5jRdDw5LRWFJ7MAxLCC4G8%3D\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-8-lita4fdd8-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Gesu
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -53,7 +39,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-8-ado4b5af4-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Second Friday Eucharistic Adoration at Gesu
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -66,11 +52,11 @@ DESCRIPTION:Second Friday adoration.\nNo time printed.\nSource: Gesu and
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-8-con2e03d2-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Gesu
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Gesu\, Gesu\, Toledo\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
  et to 30 minutes.\nSource: Gesu and St. Pius X family bulletin\, Dec 20\

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-20-litae77c3-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Innocents Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -37,8 +37,8 @@ DESCRIPTION:Intention for families who lost a child.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lit560be4-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Vigil Mass at St. Bernadette
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
@@ -49,8 +49,8 @@ DESCRIPTION:Vigil of Solemnity of Mary\, holy day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-lite363d6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Bernadette
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
@@ -61,11 +61,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-ado50ca1b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Bernadette
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Bernadette
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T140000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Exposition 9 AM\; Benediction 2 PM.\nSource: St. Bernadette f
  amily bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com/118
@@ -73,11 +73,11 @@ DESCRIPTION:Exposition 9 AM\; Benediction 2 PM.\nSource: St. Bernadette f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-ado5a1226-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Bernadette
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Bernadette
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261231T180000
 EXDATE;TZID=America/New_York:20270101T180000
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
@@ -89,11 +89,11 @@ DESCRIPTION:Overnight to Fri 8 AM\; none Dec 31 or Jan 1\; Runs past midn
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con2e86a0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261226T081500
 DTEND;TZID=America/New_York:20261226T084500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Saturday morning confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 27\, 
@@ -102,11 +102,11 @@ DESCRIPTION:Saturday morning confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con90d9db-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Saturday afternoon confessions.\nEnd time not printed\, so it
   is set to 30 minutes.\nSource: St. Bernadette family bulletin\, Dec 27\
@@ -115,11 +115,11 @@ DESCRIPTION:Saturday afternoon confessions.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-20-con86cc34-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T173000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Lancaster\, OH
 DESCRIPTION:Thursday confessions.\nEnd time not printed\, so it is set to
   30 minutes.\nSource: St. Bernadette family bulletin\, Dec 27\, 2026\, p

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-41-lit70390d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass of the Solemnity of Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
@@ -38,8 +38,8 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-lita384af-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of the Solemnity of Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
@@ -51,8 +51,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-lit7cc5ae-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of the Solemnity of Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
@@ -64,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-eve14cafd-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christmas Parish Trivia Night at St. Joseph
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -76,7 +76,7 @@ DESCRIPTION:Held after 6 PM Mass.\nNo time printed.\nSource: St. Joseph\,
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-lite14099-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270107T080000
 DTEND;TZID=America/New_York:20270107T090000
@@ -89,7 +89,7 @@ DESCRIPTION:Thursday morning Mass.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-eved7b1c6-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Discover Catholicism at St. Joseph
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T200000
@@ -101,7 +101,7 @@ DESCRIPTION:Source: St. Joseph\, Bluffton family bulletin\, Dec 27\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-litad6a0f-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T093000
@@ -114,11 +114,11 @@ DESCRIPTION:Friday morning Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con1e7e06-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20270112T083000
 DTEND;TZID=America/New_York:20270112T090000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T083000
 EXDATE;TZID=America/New_York:20270105T083000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
@@ -129,11 +129,11 @@ DESCRIPTION:No confession Dec 29 and Jan 5.\nSource: St. Joseph\, Bluffto
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-adoa425d6-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270112T070000
 DTEND;TZID=America/New_York:20270112T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T070000
 EXDATE;TZID=America/New_York:20270105T070000
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
@@ -144,11 +144,11 @@ DESCRIPTION:No adoration Dec 29 and Jan 5.\nSource: St. Joseph\, Bluffton
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con0d26be-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T184500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Bluffton fam
  ily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluffto
@@ -157,11 +157,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Joseph\, Bluffton fam
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-adocd45f5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
 DESCRIPTION:Regular weekly adoration.\nSource: St. Joseph\, Bluffton fami
  ly bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluffton
@@ -170,11 +170,11 @@ DESCRIPTION:Regular weekly adoration.\nSource: St. Joseph\, Bluffton fami
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con85d9ef-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T090000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Bluffton f
  amily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluff
@@ -183,11 +183,11 @@ DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Bluffton f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-41-con52d73d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Bluffton\, OH
 DESCRIPTION:Regular Saturday confession.\nSource: St. Joseph\, Bluffton f
  amily bulletin\, Dec 27\, 2026\, page 1. https://www.stjosephchurchbluff

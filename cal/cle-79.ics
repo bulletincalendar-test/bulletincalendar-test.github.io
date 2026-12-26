@@ -23,4 +23,372 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-79-eve189cbe-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Miraculous Medal Novena at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261228T082500
+DTEND;TZID=America/New_York:20261228T092500
+LOCATION:CH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Weekday novena.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/0241/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-evefe1fab-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary for Respect Life at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+LOCATION:CH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Weekday rosary.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/0241/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve9da13f-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Gamblers' Anonymous at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+LOCATION:M2\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Meeting.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://container.parishesonline.com/bulletins/14/0241/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-fel738484-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Seniors New Year's Eve-Eve Lunch at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T140000
+LOCATION:PH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Seniors lunch.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page
+  3. https://container.parishesonline.com/bulletins/14/0241/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-evef9016d-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rosary for Vocations at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T100000
+LOCATION:CH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Weekday rosary.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pag
+ e 3. https://container.parishesonline.com/bulletins/14/0241/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lit492caa-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vigil Mass at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:CH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:New Year's Eve\; intention All Souls.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: St. Bridget of Kildare family bulletin
+ \, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletin
+ s/14/0241/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lita41c20-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:CH\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, 
+ Dec 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/1
+ 4/0241/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve342416-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ridgewood Women AA Group at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+LOCATION:M2\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, O
+ H
+DESCRIPTION:Meeting.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 3. ht
+ tps://container.parishesonline.com/bulletins/14/0241/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve415300-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Good Samaritan Ministry Collection at St. Bridget of Kildare
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Bridget of Kildare\, St. Bridget of Kildare\, Parma\, OH
+DESCRIPTION:Collection after all Masses Jan 2/3.\nNo time printed.\nSourc
+ e: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 4. http
+ s://container.parishesonline.com/bulletins/14/0241/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve509bfa-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Good Samaritan Ministry Meeting at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270111T091500
+DTEND;TZID=America/New_York:20270111T101500
+LOCATION:School Meeting Room #1\, St. Bridget of Kildare\, St. Bridget of
+  Kildare\, Parma\, OH
+DESCRIPTION:Members meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pa
+ ge 4. https://container.parishesonline.com/bulletins/14/0241/20261227B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve357d98-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women of Faith & Prayer at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T193000
+LOCATION:School Meeting Room #1\, St. Bridget of Kildare\, St. Bridget of
+  Kildare\, Parma\, OH
+DESCRIPTION:Book discussion: The Rocking Chair Prophet.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Bridget of Kildare family bu
+ lletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bu
+ lletins/14/0241/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve13cd06-20270117@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Cemeteries Grief Support Group
+DTSTART;TZID=America/New_York:20270117T150000
+DTEND;TZID=America/New_York:20270117T160000
+LOCATION:St. Bridget of Kildare Family of Parishes
+DESCRIPTION:In-person meeting.\nEnd time not printed\, so it is set to 1 
+ hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, 
+ page 4. https://container.parishesonline.com/bulletins/14/0241/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve025b8a-20270117@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Cemeteries Grief Support Group
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T180000
+LOCATION:St. Bridget of Kildare Family of Parishes
+DESCRIPTION:Virtual meeting.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pa
+ ge 4. https://container.parishesonline.com/bulletins/14/0241/20261227B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eved17d34-20270129@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Retrouvaille Marriage Program
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+LOCATION:St. Bridget of Kildare Family of Parishes
+DESCRIPTION:Weekend Jan 29-31\; six follow-up sessions.\nNo time printed.
+ \nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 
+ 4. https://container.parishesonline.com/bulletins/14/0241/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve1464b5-20270130@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Spirituality Group at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270130T103000
+DTEND;TZID=America/New_York:20270130T113000
+LOCATION:School Commons\, St. Bridget of Kildare\, St. Bridget of Kildare
+ \, Parma\, OH
+DESCRIPTION:Peacemakers session.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\
+ , page 2. https://container.parishesonline.com/bulletins/14/0241/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-dea275e84-20270204@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Baptism Session Registration Deadline at St. Bridget of Kildare
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+LOCATION:Catechetical Office\, St. Bridget of Kildare\, St. Bridget of Ki
+ ldare\, Parma\, OH
+DESCRIPTION:Contact Dana Steimle by this date.\nNo time printed.\nSource:
+  St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 3. https:
+ //container.parishesonline.com/bulletins/14/0241/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve7748e4-20270207@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Baptism Information & Faith Enrichment Session at St. Bridget of 
+ Kildare
+DTSTART;TZID=America/New_York:20270207T130000
+DTEND;TZID=America/New_York:20270207T143000
+LOCATION:School Meeting Room #1\, St. Bridget of Kildare\, St. Bridget of
+  Kildare\, Parma\, OH
+DESCRIPTION:Follows 12:00 Noon Mass\; registration required.\nSource: St.
+  Bridget of Kildare family bulletin\, Dec 27\, 2026\, page 3. https://co
+ ntainer.parishesonline.com/bulletins/14/0241/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-con0f9b5f-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma
+ \, OH
+DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 202
+ 6\, page 1. https://container.parishesonline.com/bulletins/14/0241/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lit902de2-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270114T083000
+DTEND;TZID=America/New_York:20270114T093000
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Bridget of Kildare\, St. Bridget of Kildare\, Parma
+ \, OH
+DESCRIPTION:Next Jan 14\; or by appointment.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, De
+ c 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/
+ 0241/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve055c4c-20270113@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Spiritual Fraternity at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE;UNTIL=20270325T045959Z
+LOCATION:School Meeting Room #1\, St. Bridget of Kildare\, St. Bridget of
+  Kildare\, Parma\, OH
+DESCRIPTION:Next meeting Jan 13\; all men welcome.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Bridget of Kildare family bulleti
+ n\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulleti
+ ns/14/0241/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve81526d-20270128@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Chosen Season 6 Screening at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T140000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:School Meeting Room #1\, St. Bridget of Kildare\, St. Bridget of
+  Kildare\, Parma\, OH
+DESCRIPTION:Starting Jan 28.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\, 2026\, pa
+ ge 3. https://container.parishesonline.com/bulletins/14/0241/20261227B.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lit90a1fd-20270104@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
+LOCATION:St. Charles
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-litbed9b6-20270119@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270119T073000
+DTEND;TZID=America/New_York:20270119T083000
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20270325T045959Z
+LOCATION:St. John Bosco
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lit7b4196-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270121T070000
+DTEND;TZID=America/New_York:20270121T080000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270325T045959Z
+LOCATION:St. Columbkille
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lita43091-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270121T081500
+DTEND;TZID=America/New_York:20270121T091500
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270325T045959Z
+LOCATION:St. Columbkille
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-lit42abeb-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
+LOCATION:St. Anthony of Padua
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-litc6cac8-20270122@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Anointing of the Sick
+DTSTART;TZID=America/New_York:20270122T083000
+DTEND;TZID=America/New_York:20270122T093000
+RRULE:FREQ=MONTHLY;BYDAY=4FR;UNTIL=20270325T045959Z
+LOCATION:Holy Family
+DESCRIPTION:Neighboring parish schedule.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27
+ \, 2026\, page 3. https://container.parishesonline.com/bulletins/14/0241
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-79-eve6078e7-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Women's Spirituality Group at St. Bridget of Kildare
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270209T045959Z
+LOCATION:School Commons\, St. Bridget of Kildare\, St. Bridget of Kildare
+ \, Parma\, OH
+DESCRIPTION:Book study: Eight Promises of God.\nListed on this weekday in
+  more than one week\, so shown weekly.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: St. Bridget of Kildare family bulletin\, Dec 27\
+ , 2026\, page 2. https://container.parishesonline.com/bulletins/14/0241/
+ 20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

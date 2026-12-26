@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-54-lit30deba-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Gabriel
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, OH
-DESCRIPTION:Lessons and Carols begin 11:30pm.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 202
- 6\, page 4. https://bulletins.discovermass.com/download.php?bulletin=GB%
- 2BfZuYFreLFaQ5EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTS
- kTsQ9S9bS7FY%2Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-54-litcbdc3d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Gabriel
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Gabriel\, St. Gabriel\, Connersville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 4. ht
- tps://bulletins.discovermass.com/download.php?bulletin=GB%2BfZuYFreLFaQ5
- EXdOjdvhOYWrdZactWcvLiooNZDSZWmrHo%2BI1GaNezkm9%2B4EdPTiTSkTsQ9S9bS7FY%2
- Fv3vRtL6gN0Dx63q%2Btk%2B6hrJyE%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-54-lit015fa3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Gabriel
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -67,7 +39,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-you2c032d-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group Meeting at St. Gabriel
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T193000
@@ -82,7 +54,7 @@ DESCRIPTION:Monthly youth meeting.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-deaf84d66-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Share the Light Early Ticket Deadline at St. Gabriel
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -97,7 +69,7 @@ DESCRIPTION:$50 tickets through Jan 23\; $55 Jan 24-29.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Legacy Gala
 DTSTART;TZID=America/New_York:20270205T173000
 DTEND;TZID=America/New_York:20270205T183000

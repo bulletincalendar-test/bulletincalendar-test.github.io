@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-54-litca7fd3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Mary Mother of God at St. Bridget
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Bridget
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Bridget\, St. Bridget\, St. Bridget\, Liberty\, OH
@@ -39,7 +39,7 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eve88a0c7-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Legacy Gala
 DTSTART;TZID=America/New_York:20270205T173000
 DTEND;TZID=America/New_York:20270205T183000
@@ -53,11 +53,11 @@ DESCRIPTION:Archdiocesan fundraiser\; register online.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-54-eved86113-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Group at St. Bridget
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T080000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Bridget\, St. Bridget\, St. Bridget\, Liberty\, OH
 DESCRIPTION:Weekly prayer group.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Bridget family bulletin\, Dec 20\, 2026\, page 7. h

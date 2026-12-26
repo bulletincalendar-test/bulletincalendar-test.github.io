@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-6-eve19c878-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Program & Lunch
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
@@ -38,7 +38,7 @@ DESCRIPTION:Sponsored by Brookhaven\; reservations required.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study of St. Paul: Philippians
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
@@ -51,22 +51,9 @@ DESCRIPTION:Free\; register via Flocknote or St. Paul office.\nEnd time n
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-6-lit3d8233-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Emmanuel
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
- own Dayton Bulletin\, Dec 20\, page 9. https://bulletins.discovermass.co
- m/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2FKxB0wBOV4QmBBIMTekqPn0oh
- ce15ZPhpYV3fl%2F%2FP1H0hRpM%2BEQ7ONmgH4gfMf4zcQ95sOF6qizLvwsEMqsYUI%3D\n
- Unofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:NE-6-litc205e4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Emmanuel
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Emmanuel
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
@@ -78,7 +65,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Downt
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel0857c3-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday and Potluck at Emmanuel
 DTSTART;TZID=America/New_York:20270117T100000
 DTEND;TZID=America/New_York:20270117T102000
@@ -93,7 +80,7 @@ DESCRIPTION:After the 10:30 AM Mass\; drop off food 10:00 to 10:20 AM\; f
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-fel1fd0a5-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Fundraiser Dinner and Cash Raffle at Emmanuel
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -106,11 +93,11 @@ DESCRIPTION:13th annual\; dinner tickets limited to 300.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-6-con205edf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Emmanuel
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Emmanuel\, 149 Franklin St\, Dayton\, OH 45402
 DESCRIPTION:Source: Downtown Dayton Bulletin\, Dec 20\, page 2. https://b
  ulletins.discovermass.com/download.php?bulletin=92SW95QONkPIVmKDqGFLX%2F

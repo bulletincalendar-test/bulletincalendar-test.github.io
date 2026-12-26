@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-34-dea80f3df-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CSA 2026 Donations Due to Diocese at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -38,7 +38,7 @@ DESCRIPTION:Goal $45\,903.00\; $28\,965.33 received so far.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eve7383d6-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Annual Cabin Fever Raffle Night at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -51,11 +51,11 @@ DESCRIPTION:Annual parish raffle night.\nNo time printed.\nSource: St. St
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eved3bc4b-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bingo at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
  OH
 DESCRIPTION:Doors open 4:00pm.\nEnd time not printed\, so it is set to 1 
@@ -65,11 +65,11 @@ DESCRIPTION:Doors open 4:00pm.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eve6c9638-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Instructional Room\, School Building\, St. Stanislaus Kostka\, S
  t. Stanislaus Kostka\, Michigan City\, OH
 DESCRIPTION:With Father Rakoczy.\nEnd time not printed\, so it is set to 
@@ -79,11 +79,11 @@ DESCRIPTION:With Father Rakoczy.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-eve68b577-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights Meeting at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T190000
-RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20270325T045959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
  OH
 DESCRIPTION:Every 3rd Thursday of the month.\nEnd time not printed\, so i
@@ -93,11 +93,11 @@ DESCRIPTION:Every 3rd Thursday of the month.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-34-evefae30c-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Polish Class at St. Stanislaus Kostka
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, Michigan City\, 
  OH
 DESCRIPTION:Every second Wednesday of the month.\nNo time printed.\nSourc

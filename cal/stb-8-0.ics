@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-8-litfbaacf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:BECI Mass
-DTSTART;TZID=America/New_York:20261225T133000
-DTEND;TZID=America/New_York:20261225T143000
-LOCATION:St. Mary Church St. Clairsville with St. Frances Cabrini Colerai
- n Family of Parishes
-DESCRIPTION:Location not printed in bulletin.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Mary Church St. Clairsville with St. F
- rances Cabrini Colerain family bulletin\, Dec 20\, 2026\, page 2. https:
- //files.ecatholic.com/25518/bulletins/20261220.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-8-eve167954-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Belmont County District Library Bookmobile at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20261229T104500
 DTEND;TZID=America/New_York:20261229T114500
@@ -52,7 +38,7 @@ DESCRIPTION:Community bookmobile visit.\nSource: St. Mary Church St. Clai
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-litd7e7c9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass (Solemnity of Mary) at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -66,7 +52,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-eve618b65-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Snow Day Getaway at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T140000
@@ -80,8 +66,8 @@ DESCRIPTION:Parish event.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:STB-8-con913005-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Frances Cabrini
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Frances Cabrini
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T183000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z

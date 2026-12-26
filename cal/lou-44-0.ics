@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-59-lite199e8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Luke
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Luke\, St. Luke\, Louisville\, OH
-DESCRIPTION:Christmas Day Mass at St. Luke.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Rita and St. Luke family bulletin\, Dec 
- 20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bull
- etin=28y%2BEuAUThIlqGSM7C9UZMlAJ2inDzntoEsRsWFaw4TLwvxfmTMH%2FRUfzXwVrwg
- 0jN4SwTyrmLSOK1qxDxVZDPD5jkeF8WuBzMjJvZLHDXE%3D\nUnofficial. Check the b
- ulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-59-evefc1048-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Preparation Class at St. Luke
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -53,7 +39,7 @@ DESCRIPTION:Required for parents\; RSVP by January 2.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-lit8ce0df-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:English Baptism at St. Luke
 DTSTART;TZID=America/New_York:20270110T120000
 DTEND;TZID=America/New_York:20270110T130000
@@ -67,7 +53,7 @@ DESCRIPTION:Arrive 15 minutes early.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve102112-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chicken Dinner at St. Luke
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T140000
@@ -80,7 +66,7 @@ DESCRIPTION:St. Luke chicken dinner.\nSource: St. Rita and St. Luke famil
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-lita18552-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism (Spanish)
 DTSTART;TZID=America/New_York:20270123T140000
 DTEND;TZID=America/New_York:20270123T150000
@@ -93,12 +79,12 @@ DESCRIPTION:Spanish baptisms.\nEnd time not printed\, so it is set to 1 h
   you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-59-eveb89634-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Alcoholics Anonymous
-DTSTART;TZID=America/New_York:20261225T200000
-DTEND;TZID=America/New_York:20261225T210000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR,SA,SU;UNTIL=20270324T045959Z
+UID:LOU-59-eveb89634-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,FR,SA,SU;UNTIL=20270325T045959Z
 LOCATION:6501 Shepherdsville Rd\, Suite 127
 DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
  ot printed\, so it is set to 1 hour.\nSource: St. Rita and St. Luke fami
@@ -109,7 +95,7 @@ DESCRIPTION:No meeting on Thursdays\; more info 502-457-2643.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-59-eve285570-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Preparation Class (Spanish)
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000

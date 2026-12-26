@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-32-lit5a0861-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary in Church at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261227T082500
 DTEND;TZID=America/New_York:20261227T092500
@@ -39,7 +39,7 @@ DESCRIPTION:Before 9:00 Mass.\nStart time worked out from the Mass time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit85a6c7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary in Church at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261227T102500
 DTEND;TZID=America/New_York:20261227T112500
@@ -53,7 +53,7 @@ DESCRIPTION:Before 11:00 Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lite80e2a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261227T121500
 DTEND;TZID=America/New_York:20261227T131500
@@ -66,7 +66,7 @@ DESCRIPTION:Romanysk family baptism.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit8a8f4f-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Group at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T103000
@@ -79,8 +79,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-litd0997f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Mary Mother of God at Church of the Resurrection
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
@@ -92,7 +92,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-dea3f8820-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith in Motion Matching Gift Deadline at Church of the Resurrect
  ion
 DTSTART;VALUE=DATE:20261231
@@ -106,9 +106,8 @@ DESCRIPTION:Need eligible new gifts received by Dec 31.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit6b698c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Church of the Resurrect
- ion
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
@@ -120,7 +119,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit50cdea-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Mass at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -133,7 +132,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-evee7bdfa-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Faith in the Forest at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270102T094500
 DTEND;TZID=America/New_York:20270102T104500
@@ -146,7 +145,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lit9df2b0-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Group at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270102T094500
 DTEND;TZID=America/New_York:20270102T104500
@@ -159,7 +158,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-lite311fb-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary in Church at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T081500
 DTEND;TZID=America/New_York:20270103T091500
@@ -173,7 +172,7 @@ DESCRIPTION:Before 9:00 Mass.\nStart time worked out from the Mass time p
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve932739-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
@@ -186,7 +185,7 @@ DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-you3de6cc-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ignite Leader Meeting at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T160000
@@ -199,7 +198,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-you08ca1e-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ignite Dinner at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T190000
@@ -212,7 +211,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve42b154-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RISE at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T190000
@@ -225,7 +224,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-you46b737-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ignite Formation at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T200000
@@ -238,7 +237,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Churc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-fel6a350b-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Donut Sunday at Church of the Resurrection
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -251,7 +250,7 @@ DESCRIPTION:Following 9:00 and 11:00 Masses.\nNo time printed.\nSource: C
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-fel08ee88-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Breakfast at Church of the Resurrection
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -264,7 +263,7 @@ DESCRIPTION:Moved from Jan 1\; bring a breakfast item.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-dead4f0af-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline for Jan 10 Issue at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T121500
@@ -277,7 +276,7 @@ DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-dea6c637f-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline for Jan 17 Issue at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T121500
@@ -290,7 +289,7 @@ DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-dea2ab66a-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Deadline for Jan 24 Issue at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270113T120000
 DTEND;TZID=America/New_York:20270113T121500
@@ -303,7 +302,7 @@ DESCRIPTION:Submit to bulletin@cotrna.org.\nSource: Church of the Resurre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve64878e-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Q&A at Church of the Resurrection
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -316,11 +315,11 @@ DESCRIPTION:Submit questions via website or QR code.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-con31706c-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Church of the Resurrection
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Church of the Resurrection
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
 DESCRIPTION:Following the 7:00 pm Mass.\nNo time printed.\nSource: Church
@@ -330,11 +329,11 @@ DESCRIPTION:Following the 7:00 pm Mass.\nNo time printed.\nSource: Church
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-con76365e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Church of the Resurrection
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
 DESCRIPTION:Source: Church of the Resurrection family bulletin\, Dec 27\,
@@ -343,11 +342,11 @@ DESCRIPTION:Source: Church of the Resurrection family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-evef3ee63-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Minister Training at Church of the Resurrection
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Church of the Resurrection\, Church of the Resurrection\, New Al
  bany\, OH
 DESCRIPTION:Held following the 9:00 Mass.\nNo time printed.\nSource: Chur
@@ -356,12 +355,12 @@ DESCRIPTION:Held following the 9:00 Mass.\nNo time printed.\nSource: Chur
   bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-32-eve462338-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-32-eve462338-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Shawl Ministry at Church of the Resurrection
-DTSTART;TZID=America/New_York:20261225T130000
-DTEND;TZID=America/New_York:20261225T140000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T140000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Ministry Center\, Church of the Resurrection\, Church of the Res
  urrection\, New Albany\, OH
 DESCRIPTION:Knitting and crocheting\; all welcome.\nEnd time not printed\
@@ -371,11 +370,11 @@ DESCRIPTION:Knitting and crocheting\; all welcome.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve9e1842-20270128@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Care for Creation Ministry at Church of the Resurrection
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T200000
-RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4TH;UNTIL=20270325T045959Z
 LOCATION:Ministry Center\, Church of the Resurrection\, Church of the Res
  urrection\, New Albany\, OH
 DESCRIPTION:Monthly planning and action meeting.\nEnd time not printed\, 
@@ -385,11 +384,11 @@ DESCRIPTION:Monthly planning and action meeting.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-32-eve18a92b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baptism Parent Preparation Session at Church of the Resurrection
 DTSTART;TZID=America/New_York:20261227T123000
 DTEND;TZID=America/New_York:20261227T140000
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270325T045959Z
 LOCATION:Our Lady of the Resurrection Chapel\, Church of the Resurrection
  \, Church of the Resurrection\, New Albany\, OH
 DESCRIPTION:Register on parish website\; 90 minutes.\nSource: Church of t

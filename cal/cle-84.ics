@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-84-litc6a2ce-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass – Solemnity of Mary at St. Clare
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Clare
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:CK\, St. Clare\, St. Clare\, Lyndhurst\, OH
@@ -37,8 +37,8 @@ DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-lit10d6cc-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass – Solemnity of Mary at St. Clare
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Clare
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:SN\, St. Clare\, St. Clare\, Lyndhurst\, OH
@@ -49,8 +49,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-lit0b136e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass – Solemnity of Mary at St. Clare
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Clare
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:CK\, St. Clare\, St. Clare\, Lyndhurst\, OH
@@ -61,7 +61,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-dea541fed-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Offertory and Donation Envelopes Deadline at St. Clare
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T160000
@@ -72,7 +72,7 @@ DESCRIPTION:Final day to accept envelopes.\nSource: St. Clare family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-deaf17b1a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Offertory and Donation Envelopes Deadline at St. Clare
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T120000
@@ -83,7 +83,7 @@ DESCRIPTION:Final day to accept envelopes.\nSource: St. Clare family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve3dc1e8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Calendar Raffle Final Drawing at St. Clare
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -95,7 +95,7 @@ DESCRIPTION:Calendar Raffle concludes this day.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve50d6c1-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cleveland Blessed Fulton Sheen Guild Conference
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -107,7 +107,7 @@ DESCRIPTION:Dr. Mary Keen Kirchoff\; CME credits available.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eveaf2992-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Early Bird Prize Drawing
 DTSTART;TZID=America/New_York:20270207T140000
 DTEND;TZID=America/New_York:20270207T150000
@@ -118,12 +118,12 @@ DESCRIPTION:Cash prizes\; second prize $1\,000.\nEnd time not printed\, s
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-84-lita2b66c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:CLE-84-lita2b66c-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Pray the Rosary & Divine Mercy Chaplet at St. Clare
-DTSTART;TZID=America/New_York:20261225T075000
-DTEND;TZID=America/New_York:20261225T085000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261226T075000
+DTEND;TZID=America/New_York:20261226T085000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
 LOCATION:St. Clare\, St. Clare\, Lyndhurst\, OH
 DESCRIPTION:Daily\; come join us.\nEnd time not printed\, so it is set to
   1 hour.\nSource: St. Clare family bulletin\, Dec 27\, 2026\, page 2. ht
@@ -132,11 +132,11 @@ DESCRIPTION:Daily\; come join us.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-con297471-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Clare
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Clare\, St. Clare\, Lyndhurst\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Clare family bulletin
  \, Dec 27\, 2026\, page 1. https://files.ecatholic.com/40750/bulletins/2
@@ -144,11 +144,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Clare family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-cone59bba-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Clare
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Clare\, St. Clare\, Lyndhurst\, OH
 DESCRIPTION:During Adoration\, or by appointment.\nSource: St. Clare fami
  ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/40750/
@@ -156,7 +156,7 @@ DESCRIPTION:During Adoration\, or by appointment.\nSource: St. Clare fami
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-eve68e446-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cenacle at St. Clare
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T100000
@@ -169,7 +169,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-84-ado3781d3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Clare
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T130000

@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-3-litfe8250-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
-DESCRIPTION:Adult choir and string quartet\; music 11:30pm.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: St. Albert the Great family 
- bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.com/do
- wnload.php?bulletin=oCjKCNTInRvf1nBvUHkNBxVHLvSVyCLlyFWItmpmnyC%2FWl76SH
- be0PVliT%2F1xATrVeNMRDCxXkfPebDc%2F1kGa9iGi0gQsiMdFsiIuivHKGA%3D\nUnoffi
- cial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LOU-3-lit178b5c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:The Nativity of the Lord (Christmas) Mass at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
-DESCRIPTION:Flute and violin.\nEnd time not printed\, so it is set to 1 h
- our.\nSource: St. Albert the Great family bulletin\, Dec 20\, 2026\, pag
- e 6. https://bulletins.discovermass.com/download.php?bulletin=oCjKCNTInR
- vf1nBvUHkNBxVHLvSVyCLlyFWItmpmnyC%2FWl76SHbe0PVliT%2F1xATrVeNMRDCxXkfPeb
- Dc%2F1kGa9iGi0gQsiMdFsiIuivHKGA%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-3-dea2a9f64-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Tax-Deductible Gift Deadline at St. Albert the Great
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -67,7 +39,7 @@ DESCRIPTION:Charitable gifts made before December 31.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-lit88ed62-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Daily Mass (New Year's Eve) at St. Albert the Great
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T130000
@@ -81,8 +53,8 @@ DESCRIPTION:Regular noon Mass continues on New Year's Eve.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-lit5dc1b6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Albert the Great
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
@@ -95,8 +67,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-lit7ef22e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Albert the Great
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
@@ -109,7 +81,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-dea24ea7d-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Check Donation Deadline at St. Albert the Great
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -124,7 +96,7 @@ DESCRIPTION:Mail or bring checks to parish office by January 8.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-eved918e0-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. John Center Poncho Sale at St. Albert the Great
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -138,7 +110,7 @@ DESCRIPTION:$10 donation for SOL ponchos.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-eveeac9c1-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. John Center Poncho Sale at St. Albert the Great
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -152,7 +124,7 @@ DESCRIPTION:$10 donation for SOL ponchos.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-evecb15e1-20270128@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Albert Book Club at St. Albert the Great
 DTSTART;TZID=America/New_York:20270128T100000
 DTEND;TZID=America/New_York:20270128T110000
@@ -167,11 +139,11 @@ DESCRIPTION:Reading A Father Who Keeps His Promises\; no cost.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-eve67475e-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hope & Healing Group at St. Albert the Great
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T200000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart Center\, St. Albert the Great\, St. Albert the Grea
  t\, Louisville\, OH
 DESCRIPTION:Support for those who lost loved ones to substance use.\nSour
@@ -182,11 +154,11 @@ DESCRIPTION:Support for those who lost loved ones to substance use.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-evecfb4ee-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:NAMI Family Support Group at St. Albert the Great
 DTSTART;TZID=America/New_York:20270117T190000
 DTEND;TZID=America/New_York:20270117T200000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270325T045959Z
 LOCATION:PLC\, St. Albert the Great\, St. Albert the Great\, Louisville\,
   OH
 DESCRIPTION:Family and friends of people with mental health conditions.\n
@@ -198,11 +170,11 @@ DESCRIPTION:Family and friends of people with mental health conditions.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-con2872d9-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Albert the Great
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T130000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;UNTIL=20270325T045959Z
 LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
 DESCRIPTION:Offered weekly or by appointment.\nEnd time not printed\, so 
  it is set to 30 minutes.\nSource: St. Albert the Great family bulletin\,
@@ -212,12 +184,12 @@ DESCRIPTION:Offered weekly or by appointment.\nEnd time not printed\, so
  k the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-3-con595f14-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Albert the Great
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T093000
-RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270324T045959Z
+UID:LOU-3-con595f14-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Albert the Great
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;UNTIL=20270325T045959Z
 LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
 DESCRIPTION:Offered weekly\; Saturday includes adoration.\nEnd time not p
  rinted\, so it is set to 30 minutes.\nSource: St. Albert the Great famil
@@ -228,11 +200,11 @@ DESCRIPTION:Offered weekly\; Saturday includes adoration.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-3-conf49241-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Albert the Great
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261226T144500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Albert the Great\, St. Albert the Great\, Louisville\, OH
 DESCRIPTION:Offered weekly.\nSource: St. Albert the Great family bulletin
  \, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/download.p

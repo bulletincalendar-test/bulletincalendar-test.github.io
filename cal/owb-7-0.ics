@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:OWB-7-lit9f2458-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -39,11 +39,11 @@ DESCRIPTION:Fr. Mike Williams celebrant\; Mary the Mother of God.\nEnd ti
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con3951a1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20261226T171500
 DTEND;TZID=America/New_York:20261226T174500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:Saturday confession at St. Anthony.\nSource: St. Anthony fami
@@ -52,11 +52,11 @@ DESCRIPTION:Saturday confession at St. Anthony.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-con6648ce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony the Abbot\, St. Anthony
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:After 8AM Mass at St. Anthony.\nStart time worked out from th
@@ -66,11 +66,11 @@ DESCRIPTION:After 8AM Mass at St. Anthony.\nStart time worked out from th
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-ado4a3ebb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Anthony the Abbot\, St. Anthony
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Anthony the Abbot\, St. Anthony
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
 LOCATION:St. Anthony the Abbot\, St. Anthony\, St. Anthony the Abbot\, St
  . Anthony\, Hardinsburg\, OH
 DESCRIPTION:Follows 8AM Mass.\nNo time printed.\nSource: St. Anthony fami
@@ -79,7 +79,7 @@ DESCRIPTION:Follows 8AM Mass.\nNo time printed.\nSource: St. Anthony fami
 END:VEVENT
 BEGIN:VEVENT
 UID:OWB-7-youe258cc-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PREP Class
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T190000

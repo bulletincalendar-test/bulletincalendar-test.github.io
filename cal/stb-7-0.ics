@@ -24,22 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:STB-7-lit0d1345-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Francis of Assisi
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Francis of Assisi\, St. Francis of Assisi\, Toronto\, OH
-DESCRIPTION:Christmas Day Mass schedule.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: Toronto Roman Catholic Parishes family bulletin
- \, Dec 20\, 2026\, page 1. https://www.sfsjtoronto.com/wp-content/upload
- s/2026/12/December-20-2026-Fourth-Sunday-of-Advent-.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:STB-7-con8ac357-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:No Confessions
+DTSTAMP:20261226T173044Z
+SUMMARY:No Confession
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 LOCATION:Toronto Roman Catholic Parishes Family of Parishes

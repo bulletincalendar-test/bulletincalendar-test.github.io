@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-15-lit888c45-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Alphonsus Liguori
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Church\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
- lle\, OH
-DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
- to 1 hour.\nSource: St. Alphonsus Liguori family bulletin\, Dec 20\, 202
- 6\, page 2. https://files.ecatholic.com/1503/bulletins/20261220.pdf\nUno
- fficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-15-litb9aed3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -51,7 +38,7 @@ DESCRIPTION:Holy Day Vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-litbcfeb4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -64,7 +51,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-lit62cf20-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -77,7 +64,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-evedfb8ed-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Master Plan Town Hall at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
@@ -90,7 +77,7 @@ DESCRIPTION:Learn about plans\; ask questions\; share feedback.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-lite56f23-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T113000
@@ -103,7 +90,7 @@ DESCRIPTION:Children's Liturgy at 10:30am Mass.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-you86cc6d-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Day of Reflection at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T140000
@@ -116,7 +103,7 @@ DESCRIPTION:Life Teen confirmation reflection day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-you5295f3-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Life Teen (High School) at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T190000
@@ -129,7 +116,7 @@ DESCRIPTION:Regular meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-you92a31f-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rooted & Edge (Middle School) at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T190000
@@ -142,7 +129,7 @@ DESCRIPTION:Regular meeting.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-you29da8f-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:NET Retreat at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20270131T143000
 DTEND;TZID=America/New_York:20270131T153000
@@ -155,11 +142,11 @@ DESCRIPTION:Edge middle school retreat.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-eve048b98-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monday Evening Bible Study at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Parish\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
  lle\, OH
 DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
@@ -169,11 +156,11 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-evec90dbd-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SANCTUS Prayer\, Penance\, Pub at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Parish\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
  lle\, OH
 DESCRIPTION:Weekly prayer and fellowship.\nEnd time not printed\, so it i
@@ -183,11 +170,11 @@ DESCRIPTION:Weekly prayer and fellowship.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-con237167-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
  lle\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -197,11 +184,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-con02cd34-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261226T093000
 DTEND;TZID=America/New_York:20261226T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
  lle\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -211,11 +198,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-con619121-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Alphonsus Liguori\, St. Alphonsus Liguori\, Zionsvi
  lle\, OH
 DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
@@ -225,11 +212,11 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-adof57f22-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T190000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori 
@@ -238,11 +225,11 @@ DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-ado76f379-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261227T010000
 DTEND;TZID=America/New_York:20261227T030000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori 
@@ -251,11 +238,11 @@ DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-ado8218c1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -265,11 +252,11 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-ado89a3a6-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T120000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -279,11 +266,11 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-ado7d29c1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261227T140000
 DTEND;TZID=America/New_York:20261227T170000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori 
@@ -292,11 +279,11 @@ DESCRIPTION:Empty hours\; sign up online.\nSource: St. Alphonsus Liguori
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-ado26d544-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261228T020000
 DTEND;TZID=America/New_York:20261228T030000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -306,11 +293,11 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-15-adof519b9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -319,12 +306,12 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-15-ado9ce689-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
-DTSTART;TZID=America/New_York:20261225T020000
-DTEND;TZID=America/New_York:20261225T030000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:LAF-15-ado9ce689-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
+DTSTART;TZID=America/New_York:20270101T020000
+DTEND;TZID=America/New_York:20270101T030000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -333,12 +320,12 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-15-ado6d5013-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
-DTSTART;TZID=America/New_York:20261225T190000
-DTEND;TZID=America/New_York:20261225T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:LAF-15-ado6d5013-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
@@ -347,12 +334,12 @@ DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-15-ado70f1ab-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Alphonsus Liguori
-DTSTART;TZID=America/New_York:20261225T210000
-DTEND;TZID=America/New_York:20261225T220000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:LAF-15-ado70f1ab-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Alphonsus Liguori
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270101T220000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Alphonsus Liguori\, St. Alphonsus Liguori
  \, Zionsville\, OH
 DESCRIPTION:Empty hours\; sign up online.\nEnd time not printed\, so it i

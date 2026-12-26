@@ -24,24 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-35-lit3ed776-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:The Nativity of the Lord (Christmas Day) Mass at St. Alphonsus Li
- guori
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Alphonsus Liguori\, St. Alphonsus Liguori\, Peru (Norwalk)\,
-  OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Alphonsus Liguori and St. Joseph family bulletin\, D
- ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=mbOEiFCU14H1Dzfx3gpR5zatyh8HTR1kY8JTUhi8JTTPq1fmWA5BeeI%2BUKnqQm
- 2bGszVZ4WGXMCyH86HdYeSWLyrwI9pRgiHbF%2FsULpUaCE%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-35-eve3387de-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pastoral Council Meeting
 DTSTART;TZID=America/New_York:20270127T183000
 DTEND;TZID=America/New_York:20270127T193000

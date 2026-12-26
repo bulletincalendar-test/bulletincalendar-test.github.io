@@ -24,48 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-66-lit6cfea8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Collective Mass at St. Pius X
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- ius X family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discov
- ermass.com/download.php?bulletin=BDf5YfO2SHzJYY5urTmznT%2BrjetnEY7A9oWyz
- ttH4fb0g4cdB49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXIsi3BNmBQ0W%2FDwPRYGheO17
- 5BFc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-66-lit503f2a-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Burmese Christmas Mass at St. Pius X
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T123000
-LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- ius X family bulletin\, Dec 20\, 2026\, page 4. https://bulletins.discov
- ermass.com/download.php?bulletin=BDf5YfO2SHzJYY5urTmznT%2BrjetnEY7A9oWyz
- ttH4fb0g4cdB49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXIsi3BNmBQ0W%2FDwPRYGheO17
- 5BFc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-66-evecf9408-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Handbell Choir Concert and Carols at St. Pius X
-DTSTART;TZID=America/New_York:20261225T091500
-DTEND;TZID=America/New_York:20261225T101500
-LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
-DESCRIPTION:Before 9:30 AM Mass.\nStart time worked out from the Mass tim
- e printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
- Pius X family bulletin\, Dec 20\, 2026\, page 6. https://bulletins.disco
- vermass.com/download.php?bulletin=BDf5YfO2SHzJYY5urTmznT%2BrjetnEY7A9oWy
- zttH4fb0g4cdB49bd7%2F4vvRjNSuNkybzS%2Fcd4pVD0QgXIsi3BNmBQ0W%2FDwPRYGheO1
- 75BFc%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-66-eve9f50b3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T153000
@@ -79,7 +39,7 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nSource: St. Pius X f
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-felda07fa-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SPX Senior Fellowship: Online Security and Community Safety at St
  . Pius X
 DTSTART;VALUE=DATE:20270112
@@ -94,7 +54,7 @@ DESCRIPTION:Mass 11:15am\; $17 lunch\; presentation follows.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-dea2457a8-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Senior Fellowship Registration Deadline at St. Pius X
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -107,12 +67,12 @@ DESCRIPTION:Return form with check or cash\; no reservations after.\nNo t
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-66-con7b8cd4-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Pius X
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T085500
-RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270324T045959Z
+UID:IND-66-con7b8cd4-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Pius X
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T085500
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR;UNTIL=20270325T045959Z
 LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
 DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
  letin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downl
@@ -122,11 +82,11 @@ DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-con53363f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Pius X
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Pius X
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Pius X\, St. Pius X\, Indianapolis\, OH
 DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
  letin\, Dec 20\, 2026\, page 4. https://bulletins.discovermass.com/downl
@@ -136,7 +96,7 @@ DESCRIPTION:Also available by appointment.\nSource: St. Pius X family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eved34e2c-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T193000
@@ -152,7 +112,7 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nListed on this weekd
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-evefbd960-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T193000
@@ -168,7 +128,7 @@ DESCRIPTION:Book at ucdir.com\; church code IN2105.\nListed on this weekd
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-66-eve6c6619-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church Directory Photo Sessions at St. Pius X
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T193000

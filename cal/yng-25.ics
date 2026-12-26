@@ -24,80 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:YNG-25-lit5047cf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Patrick Parish\, St. Patrick Parish\, Youngstown\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-25-lite01a84-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Angela Merici
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-25-lit1a8d47-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Edward
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-25-litf4905b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Patrick Parish
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Patrick Parish\, St. Patrick Parish\, Youngstown\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-25-lit868278-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:St. Columba Cathedral
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:YNG-25-litcfa4e5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T121000
-DTEND;TZID=America/New_York:20261225T131000
-LOCATION:St. Columba Cathedral
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- atrick Parish family bulletin\, Dec 13\, 2026\, page 3. https://www.stpa
- tsyoungstown.com/_files/ugd/c02944_1ad9d414aa4a42cdab2045d500c191a5.pdf\
- nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:YNG-25-evee45648-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ugly Sweater Christmas Party at St. Patrick Parish
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -110,11 +38,11 @@ DESCRIPTION:Tickets $10\; children 10 and under $5\; ham\, eggs\, waffles
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-25-con93dd7b-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T133000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:St. Columba
 DESCRIPTION:Weekly confessions at St. Columba.\nEnd time not printed\, so
   it is set to 30 minutes.\nSource: St. Patrick Parish family bulletin\, 
@@ -124,11 +52,11 @@ DESCRIPTION:Weekly confessions at St. Columba.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-25-con36abcf-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T091500
 DTEND;TZID=America/New_York:20261226T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Columba
 DESCRIPTION:Saturday morning confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: St. Patrick Parish family bulletin\, Dec 1
@@ -138,11 +66,11 @@ DESCRIPTION:Saturday morning confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-25-con9b482c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH,SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH,SA;UNTIL=20270325T045959Z
 LOCATION:St. Edward
 DESCRIPTION:Confessions before Mass.\nEnd time not printed\, so it is set
   to 30 minutes.\nSource: St. Patrick Parish family bulletin\, Dec 13\, 2

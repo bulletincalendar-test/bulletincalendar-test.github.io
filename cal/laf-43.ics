@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-43-litd094d7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Maria Goret
- ti
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
@@ -38,8 +37,8 @@ DESCRIPTION:Holy Day of Obligation\; Mass with incense.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-lit7a61c8-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
@@ -50,8 +49,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-lit69093f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary\, Mother of God at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Maria Goretti\, St. Maria Goretti\, Westfield\, OH
@@ -62,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation\; Mass with incense.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve5fa5ff-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Office Closed at St. Maria Goretti
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -74,7 +73,7 @@ DESCRIPTION:Office reopens Mon Jan 4 at 8 AM.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-dea30d7b1-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Come Build God's Kingdom Commitment Cards Due at St. Maria Gorett
  i
 DTSTART;VALUE=DATE:20270103
@@ -87,7 +86,7 @@ DESCRIPTION:Mail\, bring to Mass\, or submit online.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve2f83bc-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Meeting at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T200000
@@ -99,7 +98,7 @@ DESCRIPTION:Topic: The New Testament.\nSource: St. Maria Goretti family b
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-you9b2ec1-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Ministry Gatherings Resume at St. Maria Goretti
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -111,7 +110,7 @@ DESCRIPTION:Resume after holiday break.\nNo time printed.\nSource: St. Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-evee58a3b-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Early Saints Ministry Meeting at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
@@ -125,7 +124,7 @@ DESCRIPTION:Support for families after miscarriage\, stillbirth\, or infa
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-ado740fe2-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Family Friendly Adoration Hour at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270109T150000
 DTEND;TZID=America/New_York:20270109T160000
@@ -136,7 +135,7 @@ DESCRIPTION:Held second Saturday each month.\nSource: St. Maria Goretti f
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eveda32d1-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:It's Still Christmas Concert at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T200000
@@ -148,7 +147,7 @@ DESCRIPTION:Parish concert celebrating the Christmas season.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve812d96-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Luciana Marie Baby Shower at St. Maria Goretti
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -160,7 +159,7 @@ DESCRIPTION:After 8 AM and 10 AM Masses\; details coming.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-deaa0e2db-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:CYO Boys Wrestling Registration Closes at St. Maria Goretti
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
@@ -172,7 +171,7 @@ DESCRIPTION:Season early January to March 14.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-dea52e1ea-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:In-House Boys and Girls Basketball (Grades 1-3) Registration Clos
  es at St. Maria Goretti
 DTSTART;VALUE=DATE:20270118
@@ -185,7 +184,7 @@ DESCRIPTION:Season February to late March.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-deaed82b0-20270125@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:In-House Little Angels Coed Basketball Registration Closes at St.
   Maria Goretti
 DTSTART;VALUE=DATE:20270125
@@ -198,11 +197,11 @@ DESCRIPTION:Grades PK\, JK\, K\; season February to late March.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-you034885-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Bible Study at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T203000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Parish Office Lobby (Door #6)\, St. Maria Goretti\, St. Maria Go
  retti\, Westfield\, OH
 DESCRIPTION:Next gathering Jan 5.\nSource: St. Maria Goretti family bulle
@@ -211,11 +210,11 @@ DESCRIPTION:Next gathering Jan 5.\nSource: St. Maria Goretti family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-evec90769-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Faith Formation at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270105T060000
 DTEND;TZID=America/New_York:20270105T070000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Parish Narthex (Door #5)\, St. Maria Goretti\, St. Maria Goretti
  \, Westfield\, OH
 DESCRIPTION:Starts Jan 5\; runs weekly through most of 2027.\nSource: St.
@@ -225,11 +224,11 @@ DESCRIPTION:Starts Jan 5\; runs weekly through most of 2027.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve8a97a2-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Faith Formation at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. John Henry Newman Room (Door #6)\, St. Maria Goretti\, St. M
  aria Goretti\, Westfield\, OH
 DESCRIPTION:Starts Jan 7\; same content as Tuesday group.\nSource: St. Ma
@@ -239,11 +238,11 @@ DESCRIPTION:Starts Jan 7\; same content as Tuesday group.\nSource: St. Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve342042-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Monica Prayer Ministry Devotion at St. Maria Goretti
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
 LOCATION:Main Church\, St. Maria Goretti\, St. Maria Goretti\, Westfield\
  , OH
 DESCRIPTION:Follows Thursday 5:30 PM Masses\; next Jan 7.\nNo time printe
@@ -252,12 +251,12 @@ DESCRIPTION:Follows Thursday 5:30 PM Masses\; next Jan 7.\nNo time printe
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-43-ado2fa7dd-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Maria Goretti
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+UID:LAF-43-ado2fa7dd-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Maria Goretti
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Holy Spirit Chapel\, St. Maria Goretti\, St. Maria Goretti\, Wes
  tfield\, OH
 DESCRIPTION:Key card not needed\; Blessed Sacrament moves Dec 31 to Jan 4
@@ -267,11 +266,11 @@ DESCRIPTION:Key card not needed\; Blessed Sacrament moves Dec 31 to Jan 4
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-con7b3f0a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
  Westfield\, OH
 DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
@@ -280,11 +279,11 @@ DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-con722e4d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261226T083000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
  Westfield\, OH
 DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
@@ -293,11 +292,11 @@ DESCRIPTION:Confessions after Mass.\nSource: St. Maria Goretti family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-con91892c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Maria Goretti
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Chapel\, St. Maria Goretti\, St. Maria Goretti\, 
  Westfield\, OH
 DESCRIPTION:Extra weekly confession time.\nSource: St. Maria Goretti fami
@@ -306,11 +305,11 @@ DESCRIPTION:Extra weekly confession time.\nSource: St. Maria Goretti fami
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-fela8a4c5-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessed Among Women at St. Maria Goretti
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T143000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261230T130000
 LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
  ti\, Westfield\, OH
@@ -320,11 +319,11 @@ DESCRIPTION:No meeting Dec 30.\nSource: St. Maria Goretti family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-felbaa592-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parents Play Group at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church Nursery (Quaker Park in Warmer Months)\, St. Maria Gorett
  i\, St. Maria Goretti\, Westfield\, OH
 DESCRIPTION:Snacks and drinks provided.\nEnd time not printed\, so it is 
@@ -334,11 +333,11 @@ DESCRIPTION:Snacks and drinks provided.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-fel1316d6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SoulCore at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261226T084500
 DTEND;TZID=America/New_York:20261226T094500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270102T084500
 LOCATION:Church Nursery\, St. Maria Goretti\, St. Maria Goretti\, Westfie
  ld\, OH
@@ -348,12 +347,12 @@ DESCRIPTION:No SoulCore Jan 2.\nEnd time not printed\, so it is set to 1
  . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LAF-43-fel251728-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:LAF-43-fel251728-20270129@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Silver Angels at St. Maria Goretti
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=MONTHLY;BYDAY=-1FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+RRULE:FREQ=MONTHLY;BYDAY=-1FR;UNTIL=20270324
 LOCATION:St. John Henry Newman Room\, St. Maria Goretti\, St. Maria Goret
  ti\, Westfield\, OH
 DESCRIPTION:55+ gathering after 8 AM school Mass.\nNo time printed.\nSour
@@ -363,7 +362,7 @@ DESCRIPTION:55+ gathering after 8 AM school Mass.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-43-eve29b3bd-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Back to the (Bible) Basics at St. Maria Goretti
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T093000

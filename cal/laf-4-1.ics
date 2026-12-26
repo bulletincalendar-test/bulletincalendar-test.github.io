@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LAF-4-lit2dfeb8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit
@@ -38,8 +38,8 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-4-con93093c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T084500
 LOCATION:St. John the Evangelist\, St. John the Evangelist\, Hartford Cit

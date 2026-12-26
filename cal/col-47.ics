@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-47-adodf59ab-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Holy Hour at St. Christopher
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
@@ -37,9 +37,8 @@ DESCRIPTION:Christmas break weekday holy hour.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-lit51ff99-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass for Solemnity of Mary\, Mother of God at St. Christoph
- er
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Christopher
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
@@ -50,7 +49,7 @@ DESCRIPTION:No additional adoration or confession.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-lit7801f7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass\, Holy Day of Obligation at St. Christopher
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -62,7 +61,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God\; office closed.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-deace1ca2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2026 Year-End Giving Deadline at St. Christopher
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -74,8 +73,8 @@ DESCRIPTION:Donations must be received for 2026 tax year.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-ado5897be-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Christopher
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Christopher
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T190000
 LOCATION:St. Christopher\, St. Christopher\, Columbus (Grandview)\, OH
@@ -85,7 +84,7 @@ DESCRIPTION:Source: St. Christopher family bulletin\, Dec 27\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-concb6fd1-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Christopher
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T190000
@@ -96,7 +95,7 @@ DESCRIPTION:Source: St. Christopher family bulletin\, Dec 27\, 2026\, pag
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-deace73fd-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rescue Project Sign-Up Deadline at St. Christopher
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -108,7 +107,7 @@ DESCRIPTION:Spots are limited.\nNo time printed.\nSource: St. Christopher
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-eve9de48b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rescue Project at St. Christopher
 DTSTART;TZID=America/New_York:20261227T191500
 DTEND;TZID=America/New_York:20261227T213000
@@ -121,7 +120,7 @@ DESCRIPTION:Jan 24 through Mar 14\; catered dinner\, video\, discussion.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-ado921c51-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Holy Hour at St. Christopher
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T160000
@@ -135,7 +134,7 @@ DESCRIPTION:Christmas break weekday holy hour.\nListed on this weekday in
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-ado28c92a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Holy Hour at St. Christopher
 DTSTART;TZID=America/New_York:20261229T150000
 DTEND;TZID=America/New_York:20261229T160000
@@ -149,7 +148,7 @@ DESCRIPTION:Christmas break weekday holy hour.\nListed on this weekday in
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-47-ado1b40db-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Holy Hour at St. Christopher
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T160000

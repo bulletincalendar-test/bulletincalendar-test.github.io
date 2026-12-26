@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-7-lit9aa598-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Bernard\, 735 Derby Ave\, Cincinnati\, OH 45232
-DESCRIPTION:Celebrant Fr. Bob T.\, SJ.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: Our Lady of Divine Providence family bulletin\, D
- ec 20\, 2026\, page 5. https://bulletins.discovermass.com/download.php?b
- ulletin=3C4jgmC24CRx6A4qHhq%2B32DwRd76dyl6nbt4gmt79AAlKIDh46qVe%2BfVV508
- ib2WTuLOZQUOj%2FtgV3nQrg7WM8FAebgVZkwbpfJG4k%2BJUTc%3D\nUnofficial. Chec
- k the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-7-dead8313f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Interest Deadline
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -53,7 +39,7 @@ DESCRIPTION:Contact Ben Hom: 513-267-0716.\nNo time printed.\nSource: Our
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve58e35a-20270201@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spiritual Book Club: A Faith Interrupted
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -67,7 +53,7 @@ DESCRIPTION:Alice L. Camille & Joel Schorn book.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve062ecd-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T123000
@@ -84,7 +70,7 @@ DESCRIPTION:Watch and discuss The Chosen\, Season 6.\nListed on this week
 END:VEVENT
 BEGIN:VEVENT
 UID:S-7-eve6eade3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen Season 6\, Episode 3 at St. Bernard
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000

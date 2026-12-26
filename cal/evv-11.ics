@@ -24,24 +24,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-11-lit90e102-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary\, Sts. Mary and John Parish
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
- John Parish\, Evansville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Sts. Mary and John family bulletin\, Dec 27\, 2026\, pag
- e 2. https://stsmaryandjohnparish.org/sites/maryjohn/files/uploads/bulle
- tins/bulletindec27-2026-jan3-2027_20261223093940.pdf\nUnofficial. Check 
- the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-11-litb6cdcb-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at St. Mary\, Sts. Mary and John Par
- ish
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary\, Sts. Mary and John 
+ Parish
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
@@ -54,7 +40,7 @@ DESCRIPTION:Holy Day Vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-dea8d92d1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Online Giving Deadline at St. Mary\, Sts. Mary and John 
  Parish
 DTSTART;TZID=America/New_York:20261231T235900
@@ -69,8 +55,8 @@ DESCRIPTION:Online gifts by 11:59 pm CST\; checks postmarked by Dec 31.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-lit3559d7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Mary\, Sts. Mary and John Parish
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
@@ -83,7 +69,7 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-evee9870e-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Souper Supper Potluck at St. Mary\, Sts. Mary and John Parish
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -97,7 +83,7 @@ DESCRIPTION:After 4:00 pm Mass\; bring a pot of soup.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-eve7176a5-20270209@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mardi Gras Tuesday at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/New_York:20270209T180000
 DTEND;TZID=America/New_York:20270209T190000
@@ -111,11 +97,11 @@ DESCRIPTION:Ministry information also offered.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-con8e40eb-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
  John Parish\, Evansville\, OH
 DESCRIPTION:Before 10:00 am Mass.\nStart time worked out from the Mass ti
@@ -126,11 +112,11 @@ DESCRIPTION:Before 10:00 am Mass.\nStart time worked out from the Mass ti
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-condb9445-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
  John Parish\, Evansville\, OH
 DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
@@ -140,12 +126,12 @@ DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
  eck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-11-adoaa71a7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:EVV-11-adoaa71a7-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Mary\, Sts. Mary and John Parish
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T120000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
  John Parish\, Evansville\, OH
 DESCRIPTION:Weekday adoration\; no mass during holiday week.\nEnd time no
@@ -155,12 +141,13 @@ DESCRIPTION:Weekday adoration\; no mass during holiday week.\nEnd time no
  93940.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:EVV-11-con3c059f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:EVV-11-con3c059f-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Sts. Mary and John Parish
-DTSTART;TZID=America/New_York:20261225T113000
-DTEND;TZID=America/New_York:20261225T115500
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T113000
+DTEND;TZID=America/New_York:20261228T115500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20270101T113000
 LOCATION:St. Mary\, Sts. Mary and John Parish\, St. Mary\, Sts. Mary and 
  John Parish\, Evansville\, OH
 DESCRIPTION:Weekday confession before 12:05 pm Mass.\nSource: Sts. Mary a
@@ -170,7 +157,7 @@ DESCRIPTION:Weekday confession before 12:05 pm Mass.\nSource: Sts. Mary a
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-11-eve8a5d4e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Candles and Carols Cantata at St. Mary\, Sts. Mary and John Paris
  h
 DTSTART;TZID=America/New_York:20261227T093000

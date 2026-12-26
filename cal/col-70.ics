@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-70-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Man of the Year Nominations Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -37,8 +37,8 @@ DESCRIPTION:Nominations accepted through December 31\, 2026.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-lite6d701-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Holy Spirit
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Holy Spirit
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:Church\, Holy Spirit\, Holy Spirit\, Whitehall\, OH
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation\; parish office closed.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-dea886de2-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RSVP Deadline: 50+ Fellowship Lunch at Holy Spirit
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -62,7 +62,7 @@ DESCRIPTION:RSVP by Sunday\, January 17.\nNo time printed.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-fel5fcf1d-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:50+ Fellowship Lunch
 DTSTART;TZID=America/New_York:20270121T113000
 DTEND;TZID=America/New_York:20270121T123000
@@ -74,7 +74,7 @@ DESCRIPTION:Everyone purchases own meal\; RSVP required.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve5c0d50-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2027 Catholic Man of the Year Luncheon
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -86,11 +86,11 @@ DESCRIPTION:Bishop Earl Fernandes presents award.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve216708-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Serra Club Meeting
 DTSTART;TZID=America/New_York:20270105T113000
 DTEND;TZID=America/New_York:20270105T123000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:Jessing Center\, Pontifical College Josephinum
 DESCRIPTION:Rosary\, catered lunch\, Catholic speakers.\nEnd time not pri
  nted\, so it is set to 1 hour.\nSource: Holy Spirit family bulletin\, De
@@ -99,7 +99,7 @@ DESCRIPTION:Rosary\, catered lunch\, Catholic speakers.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-eve290ee7-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SVDP Food Pantry at Holy Spirit
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T120000
@@ -112,8 +112,8 @@ DESCRIPTION:Saint Vincent de Paul food pantry hours.\nListed on this week
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-70-con80a134-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Holy Spirit
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Spirit
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z

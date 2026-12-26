@@ -23,16 +23,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:NE-7-litd78e33-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Holy Angels
-DTSTART;TZID=America/New_York:20261225T104500
-DTEND;TZID=America/New_York:20261225T114500
-LOCATION:Holy Angels\, 1322 Brown St\, Dayton\, OH 45409
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bread
-  of Life / Pan de Vida family bulletin\, Dec 20\, 2026\, page 2. https:/
- /stmarydayton.org/bulletins/2026/2026-12-20-EN.pdf\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
 END:VCALENDAR

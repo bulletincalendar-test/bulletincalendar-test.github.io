@@ -23,4 +23,216 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:FWSB-23-lit861346-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261228T081500
+DTEND;TZID=America/New_York:20261228T091500
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:The Holy Innocents\, Martyrs\; intention Aidan Kelly.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: St. Anthony de Padua f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLp
+ M7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-evebb4ae6-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Legion of Mary at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T110000
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Weekly schedule listing.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: St. Anthony de Padua family bulletin\, Dec 27\, 202
+ 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=BEG
+ ZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYz
+ ylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lit3e294b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Fifth Day within Octave of Nativity\; intention Theresa Grock
+ i.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Anthony 
+ de Padua family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.dis
+ covermass.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95
+ jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsg
+ MA%2B0Xug%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lita1cb69-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261230T081500
+DTEND;TZID=America/New_York:20261230T091500
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Sixth Day within Octave of Nativity\; intention Patty Ebel.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Anthony de P
+ adua family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discove
+ rmass.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%
+ 2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2
+ B0Xug%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-litd64c30-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:New Year's Eve\; Seventh Day within Octave\; intention Charle
+ s Sullivan.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  Anthony de Padua family bulletin\, Dec 27\, 2026\, page 3. https://bull
+ etins.discovermass.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcL
+ h4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEw
+ TTPuboHsgMA%2B0Xug%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-ado363872-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Anthony de Padua
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:New Year's Eve\; adoration until 11pm.\nNo time printed.\nSou
+ rce: St. Anthony de Padua family bulletin\, Dec 27\, 2026\, page 3. http
+ s://bulletins.discovermass.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%
+ 2BwgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2
+ BlCFcWEwTTPuboHsgMA%2B0Xug%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lite50484-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270101T081500
+DTEND;TZID=America/New_York:20270101T091500
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; intention Jay West.\nEnd 
+ time not printed\, so it is set to 1 hour.\nSource: St. Anthony de Padua
+  family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermas
+ s.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNg
+ LpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xu
+ g%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lit965aba-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T183000
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Solemnity of Mary\, Mother of God\; for the parish.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: St. Anthony de Padua fam
+ ily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.co
+ m/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7
+ D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lit15f567-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270103T081500
+DTEND;TZID=America/New_York:20270103T091500
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:The Epiphany of the Lord\; for the parish.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Anthony de Padua family bulle
+ tin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downloa
+ d.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50e
+ ITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\nUnoffic
+ ial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-lita19814-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:The Epiphany of the Lord\; intention Jennifer Deane.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Anthony de Padua fa
+ mily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.c
+ om/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM
+ 7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3
+ D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-evedb50f2-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Vincent de Paul Society Monthly Meeting at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T193000
+LOCATION:Church Meeting Room\, St. Anthony de Padua\, St. Anthony de Padu
+ a\, South Bend\, OH
+DESCRIPTION:All are welcome.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: St. Anthony de Padua family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=BEGZkLeJMBt
+ V4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTio
+ CqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-dea272db2-20270131@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Be the Light Women's Retreat Early Bird Sign-Up Deadline
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Holland\, MI
+DESCRIPTION:Retreat March 5-7\, 2027\; theme "Loved First\, Chosen Always
+ ".\nNo time printed.\nSource: St. Anthony de Padua family bulletin\, Dec
+  27\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bul
+ letin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2
+ oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-ado9df8a3-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men of the Parish Holy Hour at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Adoration\, then social time at a local establishment.\nSourc
+ e: St. Anthony de Padua family bulletin\, Dec 27\, 2026\, page 3. https:
+ //bulletins.discovermass.com/download.php?bulletin=BEGZkLeJMBtV4tq%2B%2B
+ wgRRcLh4SBnLa95jwW%2FNgLpM7D9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2Bl
+ CFcWEwTTPuboHsgMA%2B0Xug%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-con2fe018-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Or anytime by appointment.\nSource: St. Anthony de Padua fami
+ ly bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com
+ /download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D
+ 9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:FWSB-23-conc90560-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Anthony de Padua
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Anthony de Padua\, St. Anthony de Padua\, South Bend\, OH
+DESCRIPTION:Or anytime by appointment.\nSource: St. Anthony de Padua fami
+ ly bulletin\, Dec 27\, 2026\, page 5. https://bulletins.discovermass.com
+ /download.php?bulletin=BEGZkLeJMBtV4tq%2B%2BwgRRcLh4SBnLa95jwW%2FNgLpM7D
+ 9qsNk50eITaqkC3n2oDaLkkPYzylgoXTioCqV5Et%2BlCFcWEwTTPuboHsgMA%2B0Xug%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

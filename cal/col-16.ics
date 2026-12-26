@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-16-lit64e8db-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rite of Acceptance & Welcoming at St. Peter
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
@@ -39,7 +39,7 @@ DESCRIPTION:OCIA candidates welcomed during 9:30am Mass.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-dea118f75-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Offertory Envelopes and Donations Deadline at St. Peter
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -52,7 +52,7 @@ DESCRIPTION:Turn in for 2026 tax year statement.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-adoaf43c5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Peter
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -65,8 +65,8 @@ DESCRIPTION:Follows 9am Mass until 12:30pm.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-lit527d6e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Peter
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
@@ -79,8 +79,8 @@ DESCRIPTION:Special intention for peace in our world.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary\, Mother of God
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:Sacred Heart Coshocton
@@ -93,7 +93,7 @@ DESCRIPTION:Vigil Mass at Sacred Heart.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Emmaus Road Scholarship Donation Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -106,8 +106,8 @@ DESCRIPTION:Donate for Ohio tax credit by this date.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-liteb9ed0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
@@ -119,8 +119,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Sacred Heart Coshocton
@@ -133,7 +133,7 @@ DESCRIPTION:Holy day Mass at Sacred Heart.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-ado9e5edb-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Peter
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -146,11 +146,11 @@ DESCRIPTION:Follows 9am Mass until 12:30pm.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-conbe7ece-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
 DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
  etin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downlo
@@ -160,11 +160,11 @@ DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-con7695aa-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Peter
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T171500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Peter\, St. Peter\, Millersburg\, OH
 DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
  etin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downlo
@@ -174,11 +174,11 @@ DESCRIPTION:Also available by appointment.\nSource: St. Peter family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-16-ado1d6d79-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Peter
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T123000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, St. Peter\, Millersburg\, OH
 DESCRIPTION:Wednesday adoration.\nSource: St. Peter family bulletin\, Dec
   27\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul

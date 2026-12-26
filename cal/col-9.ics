@@ -24,57 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-9-lit8b89b5-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Peter\, St. Peter\, Columbus\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 4. https://s
- psjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-ENGLI
- SH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-lit61a9c1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 4. https://s
- psjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-ENGLI
- SH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-litb3ccdc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T120000
-LOCATION:St. Peter\, St. Peter\, Columbus\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 4. https://s
- psjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-ENGLI
- SH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:COL-9-lit31bce6-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass (Spanish) at St. Peter
-DTSTART;TZID=America/New_York:20261225T130000
-DTEND;TZID=America/New_York:20261225T140000
-LOCATION:St. Peter\, St. Peter\, Columbus\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
- eter St. Joan of Arc family bulletin\, Dec 20\, 2026\, page 4. https://s
- psjoa.org/wp-content/uploads/2026/12/St-Peter-St-Joan-of-Arc-12-20-ENGLI
- SH.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-9-lit413fe3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joan of Arc
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joan of Arc
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
@@ -85,8 +37,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litbe7d0e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Peter
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Peter\, St. Peter\, Columbus\, OH
@@ -97,8 +49,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-lit76bd53-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass (Spanish) at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Peter\, St. Peter\, Columbus\, OH
@@ -109,8 +61,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litf716d0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Joan of Arc
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
@@ -121,8 +73,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litb93234-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Peter
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:St. Peter\, St. Peter\, Columbus\, OH
@@ -133,8 +85,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-litf27e8d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass (Spanish) at St. Peter
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass (Spanish) at St. Peter
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T140000
 LOCATION:St. Peter\, St. Peter\, Columbus\, OH
@@ -145,7 +97,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evef19802-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Want to Learn More? Catholic Faith Sessions at St. Peter
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
@@ -157,7 +109,7 @@ DESCRIPTION:First session\; dinner included.\nSource: St. Peter St. Joan
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-eveeae028-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Gifts of Warmth Collection
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -169,7 +121,7 @@ DESCRIPTION:Through Jan 9\; bins in gathering space.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T170000
@@ -181,7 +133,7 @@ DESCRIPTION:Diocesan event\; theme "Abide in Me and I in You".\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women's Conference $5 Savings Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -192,12 +144,12 @@ DESCRIPTION:Register before Jan 1 to save $5.\nNo time printed.\nSource:
  ENGLISH.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-9-confffbd2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-9-confffbd2-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joan of Arc
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T093000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA;UNTIL=20270325T045959Z
 LOCATION:St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
 DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\
@@ -206,12 +158,12 @@ DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to
  you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-9-cond67fcb-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-9-cond67fcb-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Peter
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, St. Peter\, Columbus\, OH
 DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to 
  30 minutes.\nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\
@@ -221,11 +173,11 @@ DESCRIPTION:Until all are heard.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-evea3e810-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Surviving Divorce at St. Joan of Arc
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Rooms 11 & 12\, St. Joan of Arc\, St. Joan of Arc\, Powell\, OH
 DESCRIPTION:Starts Jan 7\, 12 weeks\; email survivingdivorce@spsjoa.org.\
  nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\, 2026\, pag
@@ -234,11 +186,11 @@ DESCRIPTION:Starts Jan 7\, 12 weeks\; email survivingdivorce@spsjoa.org.\
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-9-eve43800e-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monthly Collection for the Poor
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270324
 LOCATION:Vestibule
 DESCRIPTION:Ushers in vestibule after Mass\; also donate online.\nNo time
   printed.\nSource: St. Peter St. Joan of Arc family bulletin\, Dec 20\, 

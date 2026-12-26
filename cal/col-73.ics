@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-73-lit83cb11-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass for the Solemnity of Mary at St. Catharine of Siena
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day vigil Mass for Solemnity of Mary.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-liteae127-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Mass John E. Prunte at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -53,7 +53,7 @@ DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-lit0e6ffe-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Mass: Solemnity of Mary at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -67,7 +67,7 @@ DESCRIPTION:Solemnity of Mary\, The Holy Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-fel8442e3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Light Social and Night Prayer
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -80,7 +80,7 @@ DESCRIPTION:Sisters invite all to social and night prayer.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-con95f29c-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confessional Closed at St. Catharine of Siena
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -93,7 +93,7 @@ DESCRIPTION:Confessional closed Saturday\, January 2.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-adoe76839-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Adoration Chapel Closed at St. Catharine of Siena
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -106,7 +106,7 @@ DESCRIPTION:Adoration Chapel closed Saturday\, January 2.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve7aa3f8-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Drive at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T180000
@@ -119,7 +119,7 @@ DESCRIPTION:American Red Cross\; schedule appointment online.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-fel360a21-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Christina Ann Allwein Catholic Retreat Fund Dinner at St. Cat
  harine of Siena
 DTSTART;TZID=America/New_York:20270117T180000
@@ -134,7 +134,7 @@ DESCRIPTION:Food\, reflection\; reservations at stcatharine.com/allwein-d
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Columbus Catholic Women's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -145,12 +145,12 @@ DESCRIPTION:Register at columbuscatholicwomen.com.\nNo time printed.\nSou
  e1.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-73-ado68ee46-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-73-ado68ee46-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Adoration Chapel at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261225T060000
-DTEND;TZID=America/New_York:20261225T070000
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261227T060000
+DTEND;TZID=America/New_York:20261227T070000
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
 DESCRIPTION:Sign up for a visit online\; Runs past midnight\, until 00:00
@@ -161,11 +161,11 @@ DESCRIPTION:Sign up for a visit online\; Runs past midnight\, until 00:00
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado3a34dd-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Adoration Chapel at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261226T060000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270102T060000
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
@@ -176,11 +176,11 @@ DESCRIPTION:Saturday hours\; closed Jan 2.\nSource: St. Catharine family
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-con2c6d9a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
  ey)\, OH
 DESCRIPTION:Also by appointment: info@stcatharine.com.\nEnd time not prin
@@ -191,11 +191,11 @@ DESCRIPTION:Also by appointment: info@stcatharine.com.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-con9ecc82-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270102T090000
 LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
  ey)\, OH
@@ -207,11 +207,11 @@ DESCRIPTION:Closed Jan 2\; by appointment at info@stcatharine.com.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-adoa589ce-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Respect Life Holy Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261230T160000
 DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
 DESCRIPTION:Weekly holy hour.\nEnd time not printed\, so it is set to 1 h
@@ -220,12 +220,12 @@ DESCRIPTION:Weekly holy hour.\nEnd time not printed\, so it is set to 1 h
  a629a01ce1.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-73-lit5967bd-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-73-lit5967bd-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Chaplet of Divine Mercy at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261225T150000
-DTEND;TZID=America/New_York:20261225T160000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T160000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
 DESCRIPTION:Weekly devotion.\nEnd time not printed\, so it is set to 1 ho
@@ -235,11 +235,11 @@ DESCRIPTION:Weekly devotion.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado968ec7-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Holy Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
 DESCRIPTION:Weekly children's holy hour.\nEnd time not printed\, so it is
@@ -249,11 +249,11 @@ DESCRIPTION:Weekly children's holy hour.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-ado4236de-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:ADORE Night at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261230T183000
 DTEND;TZID=America/New_York:20261230T193000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Adoration Chapel\, St. Catharine of Siena\, St. Catharine of Sie
  na\, Columbus (Bexley)\, OH
 DESCRIPTION:Candle-lit adoration with confession\, praise\, prayers.\nEnd
@@ -264,11 +264,11 @@ DESCRIPTION:Candle-lit adoration with confession\, praise\, prayers.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-73-eve2e3818-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Infant Baptism Prep at St. Catharine of Siena
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20270324
 LOCATION:St. Catharine of Siena\, St. Catharine of Siena\, Columbus (Bexl
  ey)\, OH
 DESCRIPTION:Two sessions after 8:30 am Mass each month.\nNo time printed.

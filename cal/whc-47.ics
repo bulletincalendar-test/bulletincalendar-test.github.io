@@ -24,23 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-47-lit57a8e4-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Luke the Evangelist
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Luke the Evangelist\, St. Luke the Evangelist\, Morgantown\,
-  OH
-DESCRIPTION:Christmas Day\; for parishioners.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Luke the Evangelist family bulletin\, 
- Dec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?
- bulletin=rYVRSWPnnvrvNJxAz9L3BVJOcsN5%2FPhTKcsDFYVW0WeZqSg%2B9i9qDbcUPk1
- PbFwm%2F3E%2FoJm9Fqbbd%2Fg6enWGVm%2FfAhpFPmLNk5p81TXBJX0%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-47-fel3a5aae-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Group at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T080000
@@ -55,7 +40,7 @@ DESCRIPTION:Saturday men's group.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-47-lit277a59-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20261226T170000
 DTEND;TZID=America/New_York:20261226T180000
@@ -70,8 +55,8 @@ DESCRIPTION:Saturday rosary before Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-47-ado7ae52c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Luke the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Luke the Evangelist\, St. Luke the Evangelist\, Morgantown\,
@@ -85,7 +70,7 @@ DESCRIPTION:New Year's Eve adoration.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-47-litfce2f2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -100,7 +85,7 @@ DESCRIPTION:Holy Day of Obligation\; Solemnity of Mary.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-47-lita2fed1-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -114,12 +99,12 @@ DESCRIPTION:New Year's Day Holy Day of Obligation.\nEnd time not printed\
  cial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-47-ado79f98b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Luke the Evangelist
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:WHC-47-ado79f98b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Luke the Evangelist
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Luke the Evangelist\, St. Luke the Evangelist\, Morgantown\,
   OH
 DESCRIPTION:Weekly adoration.\nEnd time not printed\, so it is set to 1 h
@@ -131,11 +116,11 @@ DESCRIPTION:Weekly adoration.\nEnd time not printed\, so it is set to 1 h
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-47-condbddc9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Luke the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Luke the Evangelist
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Luke the Evangelist\, St. Luke the Evangelist\, Morgantown\,
   OH
 DESCRIPTION:Saturday\; also by appointment.\nEnd time not printed\, so it

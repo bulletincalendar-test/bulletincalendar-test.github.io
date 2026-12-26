@@ -23,4 +23,229 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:LEX-18-dea1403ef-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Post Deadline for Jan 10 Bulletin at Pax Christi
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T121500
+LOCATION:Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Submit via website\; must be received by noon.\nSource: Pax C
+ hristi family bulletin\, Dec 27\, 2026\, page 7. https://bulletins.disco
+ vermass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJb
+ g9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKb
+ D7fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-litc25cf9-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Pax Christi
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Pax Christi family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=SnLN44g180XU3
+ WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAx
+ mmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-lit80eebd-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Pax Christi
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Pax Christi family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=SnLN44g180XU3
+ WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAx
+ mmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-litd5cc86-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Pax Christi
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Pax Christi family bulletin\, Dec 27\, 2026\, page 2
+ . https://bulletins.discovermass.com/download.php?bulletin=SnLN44g180XU3
+ WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAx
+ mmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve150b83-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Social Life Committee Meeting at Pax Christi
+DTSTART;TZID=America/New_York:20270110T121500
+DTEND;TZID=America/New_York:20270110T131500
+LOCATION:Parish Hall Room 14\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Discuss upcoming events such as Mardi Gras.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Pax Christi family bulletin\, De
+ c 27\, 2026\, page 4. https://bulletins.discovermass.com/download.php?bu
+ lletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%
+ 2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-conf9ba4b-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Pax Christi
+DTSTART;TZID=America/New_York:20261226T160000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Chapel\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Also held at 4 p.m. until Mass.\nSource: Pax Christi family b
+ ulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/dow
+ nload.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%
+ 2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-ado4198aa-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Pax Christi
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
+LOCATION:Chapel\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:After Noon Mass\; Benediction 8 p.m.\nNo time printed.\nSourc
+ e: Pax Christi family bulletin\, Dec 27\, 2026\, page 1. https://bulleti
+ ns.discovermass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%
+ 2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEI
+ H0afINKbD7fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-dea7614b0-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at Pax Christi
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T121500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:Paxchristilex.org/bulletin-Submission\, Pax Christi\, Pax Christ
+ i\, Lexington\, OH
+DESCRIPTION:For following weekend\, not current weekend.\nSource: Pax Chr
+ isti family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discove
+ rmass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9
+ j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7
+ fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve6bf6b7-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult FaithWalk at Pax Christi
+DTSTART;TZID=America/New_York:20270103T094500
+DTEND;TZID=America/New_York:20270103T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261227T094500
+LOCATION:Room 15\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Catholic Church History\; no Faith Walk Dec 27.\nSource: Pax 
+ Christi family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJ
+ bg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINK
+ bD7fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve5148a2-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Children's FaithWalk at Pax Christi
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Parish Classrooms\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Register online\; contact Mark Davila.\nSource: Pax Christi f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F8
+ 9mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brN
+ LtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve9864f6-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OCIA at Pax Christi
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Room 11\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:For non-Catholics exploring the Catholic faith.\nSource: Pax 
+ Christi family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJ
+ bg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINK
+ bD7fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-you12f286-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:High School Bible Study at Pax Christi
+DTSTART;TZID=America/New_York:20261227T094500
+DTEND;TZID=America/New_York:20261227T104500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Room 7\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Register online.\nSource: Pax Christi family bulletin\, Dec 2
+ 7\, 2026\, page 3. https://bulletins.discovermass.com/download.php?bulle
+ tin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BF
+ t9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve05f0ec-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult Old Testament Bible Study at Pax Christi
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Room 5\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Genesis\; study guides provided.\nSource: Pax Christi family 
+ bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mtagf
+ %2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve3a3877-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult New Testament Bible Study at Pax Christi
+DTSTART;TZID=America/New_York:20261231T101500
+DTEND;TZID=America/New_York:20261231T114500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Room 11\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Letters of Peter and Gospel of John\; guides provided.\nSourc
+ e: Pax Christi family bulletin\, Dec 27\, 2026\, page 3. https://bulleti
+ ns.discovermass.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%
+ 2B0DAGJbg9j8%2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEI
+ H0afINKbD7fb5brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve96aff0-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Adult New Testament Bible Study at Pax Christi
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Room 5\, Pax Christi\, Pax Christi\, Lexington\, OH
+DESCRIPTION:Mirrors Adult NT study\; all men welcome.\nSource: Pax Christ
+ i family bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discoverma
+ ss.com/download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%
+ 2F89mtagf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5
+ brNLtQ%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:LEX-18-eve804296-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Way Bible Study
+DTSTART;TZID=America/New_York:20270107T084500
+DTEND;TZID=America/New_York:20270107T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:Christ the King's Hehman Hall
+DESCRIPTION:Starting Jan 7\; Gospel of Matthew.\nSource: Pax Christi fami
+ ly bulletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com
+ /download.php?bulletin=SnLN44g180XU3WFNfNaCMplTStixz%2B0DAGJbg9j8%2F89mt
+ agf%2BLO3%2BtKN%2BFt9i%2FSbzFJx%2FAxmmt348FC1vVMQBsEIH0afINKbD7fb5brNLtQ
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

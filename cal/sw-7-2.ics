@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-7-felae0599-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Church Hospitality Ministry Social Hour at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T130000
@@ -37,8 +37,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-cond42140-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Catharine of Siena
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T090000
 LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
@@ -48,8 +48,8 @@ DESCRIPTION:Source: Most Holy Eucharist family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-lit3613ba-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Catharine of Siena
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T193000
 LOCATION:St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\, OH 45211
@@ -60,7 +60,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Most
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-fel20f2b9-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Tender Mercies Dinner
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -72,7 +72,7 @@ DESCRIPTION:Captained by Lou and JoAnn Schapker family.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-eve80e4d0-20270211@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Reboot with Chris Stefanick
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T200000
@@ -84,7 +84,7 @@ DESCRIPTION:Two-hour event\; tickets on sale now.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-you01b12b-20270212@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Westside Catholic Youth Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -96,7 +96,7 @@ DESCRIPTION:Registration open\; Feb 12-14 high school retreat.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-deaa1b1be-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Giving Deadline
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -107,12 +107,12 @@ DESCRIPTION:Donations must be received by Dec 31 for 2026.\nNo time print
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-eve76cb78-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:SW-7-eve76cb78-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Catharine of Siena
-DTSTART;TZID=America/New_York:20261225T073000
-DTEND;TZID=America/New_York:20261225T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T073000
+DTEND;TZID=America/New_York:20270101T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\,
   OH 45211
 DESCRIPTION:Before 8:00 a.m. Mass.\nStart time worked out from the Mass t
@@ -122,12 +122,12 @@ DESCRIPTION:Before 8:00 a.m. Mass.\nStart time worked out from the Mass t
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SW-7-evea97638-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:SW-7-evea97638-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Chaplet at St. Catharine of Siena
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
 LOCATION:Church\, St. Catharine of Siena\, 2848 Fischer Pl\, Cincinnati\,
   OH 45211
 DESCRIPTION:After 8:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
@@ -137,7 +137,7 @@ DESCRIPTION:After 8:00 a.m. Mass.\nNo time printed.\nSource: Most Holy Eu
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-7-evef76318-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Monday Morning Bible Study at St. Catharine of Siena
 DTSTART;TZID=America/New_York:20261228T100000
 DTEND;TZID=America/New_York:20261228T113000

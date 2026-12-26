@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-18-litf1f99d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fel09d269-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bring a Friend Sunday at Holy Trinity
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -50,7 +50,7 @@ DESCRIPTION:Host already scheduled.\nNo time printed.\nSource: Christ the
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fel9e2bc4-20270214@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bring a Friend Sunday at Holy Trinity
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -62,11 +62,11 @@ DESCRIPTION:Host needed\; please consider hosting.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-con837f35-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Nitro\, OH
 DESCRIPTION:Every Saturday.\nEnd time not printed\, so it is set to 30 mi
  nutes.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, page 2

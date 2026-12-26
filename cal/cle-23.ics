@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-23-eveff0002-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Caring and Sharing Session for Separation or Divorce at Immaculat
  e Heart of Mary
 DTSTART;TZID=America/New_York:20261228T190000
@@ -41,7 +41,7 @@ DESCRIPTION:Open to all faiths\, no charge\; contact Marlene 330-607-6284
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-lit8889e9-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -56,7 +56,7 @@ DESCRIPTION:Holy day Mass\; intention for Steve Taylor.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-dea064578-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Club Luncheon Reservations Deadline
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -70,7 +70,7 @@ DESCRIPTION:Reservations by check\, phone\, or Eventbrite.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-eve769f7c-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Club Luncheon: Sr. Susan Durkin\, OSU
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T120000
@@ -86,7 +86,7 @@ DESCRIPTION:$25\; program noon to 1:00 PM\; reservations by Jan 5.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-dea6a0e19-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:ITE Project Holy Habits Retreat Registration Deadline
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -100,7 +100,7 @@ DESCRIPTION:Registration ends January 13th.\nNo time printed.\nSource: Im
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-eve231c1d-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:ITE Project Holy Habits Half-Day Retreat
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T220000
@@ -114,7 +114,7 @@ DESCRIPTION:Free\; home-cooked dinner\, Adoration\, Holy Mass.\nSource: I
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-lita9b3db-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Installation of Fifth Pastor\, Rev. Kevin P. Elbert at Immaculate
   Heart of Mary
 DTSTART;TZID=America/New_York:20270207T100000
@@ -131,11 +131,11 @@ DESCRIPTION:Bishop Edward Malesic presiding\; reception in Community Cent
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-adocbdaed-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at Immaculate Heart of Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T170000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
  alls\, OH
 DESCRIPTION:Source: Immaculate Heart of Mary\, Cuyahoga Falls family bull
@@ -146,11 +146,11 @@ DESCRIPTION:Source: Immaculate Heart of Mary\, Cuyahoga Falls family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-23-cona8a594-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confession) at Immaculate Heart of Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Heart of Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Immaculate Heart of Mary\, Immaculate Heart of Mary\, Cuyahoga F
  alls\, OH
 DESCRIPTION:Regular Saturday confession time.\nSource: Immaculate Heart o

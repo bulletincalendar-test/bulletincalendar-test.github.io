@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-14-litcc5e69-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mother of God Mass at St. Anthony of Padua
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Youngstown\, OH
@@ -38,7 +38,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-deac3961c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:YSU Scholarship Application Deadline
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -52,7 +52,7 @@ DESCRIPTION:Knights family preference\; minimum 3.0 GPA.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eve7da4e4-20270216@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
@@ -65,7 +65,7 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eveeee550-20270217@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -78,7 +78,7 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Mission
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -91,11 +91,11 @@ DESCRIPTION:Dates as printed\; times not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-con756e2b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Anthony of Padua
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270325T045959Z
 LOCATION:St. Anthony of Padua\, St. Anthony of Padua\, Youngstown\, OH
 DESCRIPTION:Or call parish office to book.\nSource: Our Lady of Mount Car
  mel and St. Anthony of Padua Parish family bulletin\, Dec 27\, 2026\, pa
@@ -104,7 +104,7 @@ DESCRIPTION:Or call parish office to book.\nSource: Our Lady of Mount Car
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-14-eve700e37-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Spaghetti Dinner Volunteers
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T160000

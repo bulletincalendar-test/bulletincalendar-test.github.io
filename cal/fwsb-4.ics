@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-4-lit8a6c96-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at Dawn at Corpus Christi
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
-DESCRIPTION:Christmas Day Mass\; deceased priests and religious.\nEnd tim
- e not printed\, so it is set to 1 hour.\nSource: Corpus Christi family b
- ulletin\, Dec 20\, 2026\, page 2. https://bulletins.discovermass.com/dow
- nload.php?bulletin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5Nm
- ACrZSRrXaynoOhmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial.
-  Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-4-lit23bbcc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass During the Day at Corpus Christi
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
-DESCRIPTION:Christmas Day Mass\; special intention.\nEnd time not printed
- \, so it is set to 1 hour.\nSource: Corpus Christi family bulletin\, Dec
-  20\, 2026\, page 2. https://bulletins.discovermass.com/download.php?bul
- letin=yFgZy5oH5A2grK5AkItzjPuOzTpAfnQwfQUe5bo8z7jzaL1JDi5NmACrZSRrXaynoO
- hmZNav56Y4AbHNKyiTkp2VH3uIHl9tAj1Oz%2Fqnyu0%3D\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-4-lit5b9f88-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Families at Corpus Christi
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -66,7 +38,7 @@ DESCRIPTION:During Vigil Mass for Feast of Holy Family.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-lit6dc2fb-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blessing of Families at Corpus Christi
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -79,7 +51,7 @@ DESCRIPTION:During both Masses for Feast of Holy Family.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-deae5bc0e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2026 Contribution Deadline at Corpus Christi
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -92,11 +64,11 @@ DESCRIPTION:Last day for contributions recorded for 2026.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-adob8c317-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Chapel Adoration at Corpus Christi
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261225T080000
 LOCATION:Eucharistic Chapel\, Corpus Christi\, Corpus Christi\, South Ben
  d\, OH
@@ -108,11 +80,11 @@ DESCRIPTION:Closed Christmas Day\; regular hours resume Saturday.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-cond37e40-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Corpus Christi
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
 DESCRIPTION:Regular confessions\; others by request.\nEnd time not printe
  d\, so it is set to 30 minutes.\nSource: Corpus Christi family bulletin\
@@ -123,11 +95,11 @@ DESCRIPTION:Regular confessions\; others by request.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-con9e5b2d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Corpus Christi
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 
@@ -138,11 +110,11 @@ DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-conf3a4b6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Corpus Christi
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Corpus Christi
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
 DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
  s set to 30 minutes.\nSource: Corpus Christi family bulletin\, Dec 20\, 
@@ -153,11 +125,11 @@ DESCRIPTION:Regular Saturday confessions.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-lit1365a4-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Saint Anthony Novena at Corpus Christi
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
 DESCRIPTION:Held after Tuesday Mass.\nNo time printed.\nSource: Corpus Ch
  risti family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discov
@@ -167,11 +139,11 @@ DESCRIPTION:Held after Tuesday Mass.\nNo time printed.\nSource: Corpus Ch
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-4-eve2d5288-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Sessions at Corpus Christi
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Corpus Christi\, Corpus Christi\, South Bend\, OH
 DESCRIPTION:Resume Jan 7 for those learning about the faith.\nEnd time no
  t printed\, so it is set to 1 hour.\nSource: Corpus Christi family bulle

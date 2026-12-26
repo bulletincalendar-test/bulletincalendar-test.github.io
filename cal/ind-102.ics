@@ -24,32 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-102-lit1f68fd-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Thomas More
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
-DESCRIPTION:Incense used.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 2. http
- s://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-102-litb95baf-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Thomas More
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
-DESCRIPTION:Incense used.\nEnd time not printed\, so it is set to 1 hour.
- \nSource: St. Thomas More family bulletin\, Dec 20\, 2026\, page 1. http
- s://www.stm-church.org/uploads/1/5/0/0/150063966/2026-12-20-bulletin.pdf
- \nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-102-you07f350-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith Formation and Youth Group Not Meeting at St. Thomas More
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -61,7 +37,7 @@ DESCRIPTION:No meetings Dec 27 or Jan 3\; resumes Jan 10.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-dea613f81-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Giving Deadline: Parish Collection and Office Deliveries
   at St. Thomas More
 DTSTART;VALUE=DATE:20261227
@@ -75,7 +51,7 @@ DESCRIPTION:Received by Dec 27 for 2026 credit.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-dea5e6992-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:IRA Qualified Charitable Distribution Deadline at St. Thomas More
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -87,7 +63,7 @@ DESCRIPTION:Contact financial institution early\; allow processing time.\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-dea5f0297-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Giving Deadline: Mailed and Online Contributions at St. 
  Thomas More
 DTSTART;VALUE=DATE:20261231
@@ -100,7 +76,7 @@ DESCRIPTION:Postmarked or submitted by Dec 31 for 2026 credit.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-evec30b83-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:12Th Annual Catholic Men's Conference
 DTSTART;TZID=America/New_York:20270220T080000
 DTEND;TZID=America/New_York:20270220T153000
@@ -111,11 +87,11 @@ DESCRIPTION:Ages 13 and up\; new location.\nSource: St. Thomas More famil
  n before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:IND-102-con26032b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:IND-102-con26032b-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Thomas More
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T092500
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T092500
 RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20270104T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Mooresville\, OH
 DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
@@ -125,7 +101,7 @@ DESCRIPTION:Regular weekly time\; office closed until Jan 3.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-102-con15db22-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Thomas More
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T172000

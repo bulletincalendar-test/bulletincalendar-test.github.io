@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SW-4-ado777d89-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour of the Dying at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T083000
@@ -40,7 +40,7 @@ DESCRIPTION:Follows 7 AM Mass on Tuesday.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel96c3a7-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Teresa Bingo at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000
@@ -53,7 +53,7 @@ DESCRIPTION:Bingo.\nEnd time not printed\, so it is set to 1 hour.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lit80f91b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Candlelight Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -67,8 +67,8 @@ DESCRIPTION:Christmas season Mass\, new time.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litd445b3-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. William
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. William
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. William\, 4108 W 8th St\, Cincinnati\, OH 45205
@@ -81,8 +81,8 @@ DESCRIPTION:Solemnity Mass.\nEnd time not printed\, so it is set to 1 hou
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-lite8c50d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Teresa of Avila
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
@@ -95,8 +95,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-litbf5b90-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Lawrence
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Lawrence
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
@@ -109,7 +109,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve0fa3d7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Friday Prayer Group at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270101T060000
 DTEND;TZID=America/New_York:20270101T070000
@@ -123,7 +123,7 @@ DESCRIPTION:Men's prayer group.\nSource: St. John Bosco family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-youacd970-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group Meeting
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -136,7 +136,7 @@ DESCRIPTION:2027 youth group meeting.\nNo time printed.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-dea0ff3aa-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RSVP Deadline: Catholic Date Night
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -150,7 +150,7 @@ DESCRIPTION:Call 513-921-9200 ext 151 or email gyuellig@wscatholic.org.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-evead20ff-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Date Night at St. William
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T210000
@@ -164,7 +164,7 @@ DESCRIPTION:Marriage talk with Fr. Zachary Cecil\, ages 21+.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-eve268242-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Open House for New Families at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20270131T100000
 DTEND;TZID=America/New_York:20270131T120000
@@ -178,7 +178,7 @@ DESCRIPTION:PK-8 open house for new families.\nSource: St. John Bosco fam
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-you0f910c-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth Group Meeting
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -191,11 +191,11 @@ DESCRIPTION:2027 youth group meeting.\nNo time printed.\nSource: St. John
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con9f8e11-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261228T073000
 DTEND;TZID=America/New_York:20261228T080000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Weekly confession time.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. John Bosco family bulletin\, Dec 27\, 2026\,
@@ -206,11 +206,11 @@ DESCRIPTION:Weekly confession time.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con3ac6ea-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T130000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Weekly confession time.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. John Bosco family bulletin\, Dec 27\, 2026\,
@@ -221,11 +221,11 @@ DESCRIPTION:Weekly confession time.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-adof6d2e7-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. William
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. William
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. William\, 4108 W 8th St\, Cincinnati\, OH 45205
 DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
  ec 27\, 2026\, page 14. https://bulletins.discovermass.com/download.php?
@@ -235,11 +235,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-adoe3b7ea-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Lawrence
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Lawrence
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T170000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
  ec 27\, 2026\, page 14. https://bulletins.discovermass.com/download.php?
@@ -249,11 +249,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con212692-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T160000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
  in\, Dec 27\, 2026\, page 14. https://bulletins.discovermass.com/downloa
@@ -263,11 +263,11 @@ DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-ado106b6d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Teresa of Avila
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
  ec 27\, 2026\, page 14. https://bulletins.discovermass.com/download.php?
@@ -277,11 +277,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. John Bosco family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-con863419-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261226T141500
 DTEND;TZID=America/New_York:20261226T151500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Teresa of Avila\, 1175 Overlook Ave\, Cincinnati\, OH 45238
 DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
  in\, Dec 27\, 2026\, page 14. https://bulletins.discovermass.com/downloa
@@ -291,11 +291,11 @@ DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-cone63bbc-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Lawrence
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Lawrence\, 3680 Warsaw Ave\, Cincinnati\, OH 45205
 DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
  in\, Dec 27\, 2026\, page 14. https://bulletins.discovermass.com/downloa
@@ -305,7 +305,7 @@ DESCRIPTION:Weekly confession time.\nSource: St. John Bosco family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel74a007-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Lawrence Bingo at St. Lawrence
 DTSTART;TZID=America/New_York:20261227T133000
 DTEND;TZID=America/New_York:20261227T143000
@@ -321,7 +321,7 @@ DESCRIPTION:Bingo in St. Lawrence hall.\nListed on this weekday in more t
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fel91cce4-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Lawrence Bingo at St. Lawrence
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -337,8 +337,8 @@ DESCRIPTION:Bingo in St. Lawrence hall.\nListed on this weekday in more t
 END:VEVENT
 BEGIN:VEVENT
 UID:SW-4-fela7fde1-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:AA at St. Teresa of Avila
+DTSTAMP:20261226T173044Z
+SUMMARY:AA Meeting at St. Teresa of Avila
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-27-ado56a9c9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. William
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -38,7 +38,7 @@ DESCRIPTION:Before New Year's Eve Mass.\nStart time worked out from the M
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-litb35995-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. William
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -50,7 +50,7 @@ DESCRIPTION:New Year's Eve Mass\; intention: Parishioners.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-eve33b197-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil Potluck at St. William
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -62,7 +62,7 @@ DESCRIPTION:Roast beef and ham provided\; sign up on kiosk.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-lit4df432-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. Ann
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T180000
@@ -74,7 +74,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-adof2b944-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. William
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
@@ -86,7 +86,7 @@ DESCRIPTION:First Friday adoration before 7:00 pm Mass.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-lit47484c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at St. William
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -98,7 +98,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-ado8a64a4-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Overnight Eucharistic Adoration at St. William
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -110,11 +110,11 @@ DESCRIPTION:Ends after 10:45 am Mass Jan 10\; signup sheet on kiosk.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-ado96464b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. William
 DTSTART;TZID=America/New_York:20261227T164500
 DTEND;TZID=America/New_York:20261227T174500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. William\, St. William\, London\, OH
 DESCRIPTION:Before 6:00 pm Spanish Mass.\nStart time worked out from the 
  Mass time printed.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, pa
@@ -123,11 +123,11 @@ DESCRIPTION:Before 6:00 pm Spanish Mass.\nStart time worked out from the
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-fel0b1586-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fellowship at St. William
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T093000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Cecilia Room\, St. William\, St. William\, London\, OH
 DESCRIPTION:Before Scripture Study.\nStart time worked out from the Mass 
  time printed.\nSource: St. Ann family bulletin\, Dec 27\, 2026\, page 4.
@@ -136,11 +136,11 @@ DESCRIPTION:Before Scripture Study.\nStart time worked out from the Mass
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-eve0f6781-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adult Bible Study at St. William
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Cecilia Room\, St. William\, St. William\, London\, OH
 DESCRIPTION:Scripture study.\nSource: St. Ann family bulletin\, Dec 27\, 
  2026\, page 4. https://files.ecatholic.com/24661/bulletins/20261227.pdf\
@@ -148,7 +148,7 @@ DESCRIPTION:Scripture study.\nSource: St. Ann family bulletin\, Dec 27\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-27-adoa929a0-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. William
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T183000

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-2-litbeac08-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass Canceled at St. Raphael
 DTSTART;TZID=America/New_York:20261231T121000
 DTEND;TZID=America/New_York:20261231T131000
@@ -37,8 +37,8 @@ DESCRIPTION:Vigil Mass canceled.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-lit445df4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Raphael
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
@@ -49,8 +49,8 @@ DESCRIPTION:Holy Day Mass\; holy-day box says 10:30 p.m.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con78b925-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Raphael
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T174500
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270101T045959Z
@@ -61,8 +61,8 @@ DESCRIPTION:Weekly confession\; through Dec 31.\nSource: St. Rose family
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con8021db-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Raphael
 DTSTART;TZID=America/New_York:20261230T113000
 DTEND;TZID=America/New_York:20261230T120000
 RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270101T045959Z
@@ -73,8 +73,8 @@ DESCRIPTION:Weekly confession\; through Dec 31.\nSource: St. Rose family
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-ado3ed9a8-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T180000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270101T045959Z
@@ -85,11 +85,12 @@ DESCRIPTION:Weekly adoration\; through Dec 31.\nSource: St. Rose family b
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-con343e3a-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Raphael
 DTSTART;TZID=America/New_York:20270107T113000
 DTEND;TZID=America/New_York:20270107T120000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20261231T113000
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:Before 12:10 PM Mass\; starting Jan 1.\nStart time worked out
   from the Mass time printed.\nEnd time not printed\, so it is set to 30 
@@ -98,12 +99,13 @@ DESCRIPTION:Before 12:10 PM Mass\; starting Jan 1.\nStart time worked out
   the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NE-2-conea70ec-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Raphael
-DTSTART;TZID=America/New_York:20270101T113000
-DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:NE-2-conea70ec-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Raphael
+DTSTART;TZID=America/New_York:20270108T113000
+DTEND;TZID=America/New_York:20270108T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+EXDATE;TZID=America/New_York:20270101T113000
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:Before 12:10 PM Mass\; starting Jan 1.\nStart time worked out
   from the Mass time printed.\nEnd time not printed\, so it is set to 30 
@@ -113,11 +115,11 @@ DESCRIPTION:Before 12:10 PM Mass\; starting Jan 1.\nStart time worked out
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-2-adoc8ed22-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Raphael\, 225 E High St\, Springfield\, OH 45505
 DESCRIPTION:First Friday adoration.\nSource: St. Rose family bulletin\, D
  ec 27\, 2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261

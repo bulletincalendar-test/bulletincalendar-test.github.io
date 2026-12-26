@@ -23,4 +23,186 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-99-lit428bae-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Francis De Sales
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:For the People of the Parish.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Francis De Sales\, Parma family bulletin\,
+  Dec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/
+ 14/0523/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-eve04b3f2-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Parish Office Closes at St. Francis De Sales
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:Parish office closes early for New Year's Eve.\nNo time print
+ ed.\nSource: St. Francis De Sales\, Parma family bulletin\, Dec 27\, 202
+ 6\, page 2. https://container.parishesonline.com/bulletins/14/0523/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-lita5c54c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Francis De Sales
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:Holy Day of Obligation\; Hadar and Handlovic families.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Francis De Sales\
+ , Parma family bulletin\, Dec 27\, 2026\, page 2. https://container.pari
+ shesonline.com/bulletins/14/0523/20261227B.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Anthony of Padua
+DESCRIPTION:Holy Day vigil Mass at St. Anthony.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Francis De Sales\, Parma family bull
+ etin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/bull
+ etins/14/0523/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-lit50bfc0-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Anthony of Padua
+DESCRIPTION:Holy Day of Obligation at St. Anthony.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Francis De Sales\, Parma family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/14/0523/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-lit9718b7-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Day Mass
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:St. Anthony of Padua
+DESCRIPTION:Holy Day of Obligation at St. Anthony.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Francis De Sales\, Parma family b
+ ulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.com/b
+ ulletins/14/0523/20261227B.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-evedc47a7-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Fishing for Faith at St. Francis De Sales
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+LOCATION:DeSales Room\, St. Francis De Sales\, St. Francis De Sales\, Par
+ ma\, OH
+DESCRIPTION:Deacon Jerry on Jesus walking on water.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Francis De Sales\, Parma family 
+ bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/
+ bulletins/14/0523/20261227B.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-feldcc777-20270107@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Book Club Books Pickup at St. Francis De Sales
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+LOCATION:Parish Office\, St. Francis De Sales\, St. Francis De Sales\, Pa
+ rma\, OH
+DESCRIPTION:Pick up January Book Club books.\nNo time printed.\nSource: S
+ t. Francis De Sales\, Parma family bulletin\, Dec 27\, 2026\, page 4. ht
+ tps://container.parishesonline.com/bulletins/14/0523/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:Westside Irish American Club\, 8559 Jennings Rd\, Olmsted Twp
+DESCRIPTION:Vocations talk by Fr. Eric Garris\; $15\, register ahead.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Francis De Sal
+ es\, Parma family bulletin\, Dec 27\, 2026\, page 6. https://container.p
+ arishesonline.com/bulletins/14/0523/20261227B.pdf\nUnofficial. Check the
+  bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-felbf7265-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Book Club Meeting at St. Francis De Sales
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:First Book Club meeting of 2027.\nNo time printed.\nSource: S
+ t. Francis De Sales\, Parma family bulletin\, Dec 27\, 2026\, page 4. ht
+ tps://container.parishesonline.com/bulletins/14/0523/20261227B.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-fel034151-20270124@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:PALS Chili\, Bingo & Games at St. Francis De Sales
+DTSTART;TZID=America/New_York:20270124T140000
+DTEND;TZID=America/New_York:20270124T160000
+LOCATION:DeSales Room\, St. Francis De Sales\, St. Francis De Sales\, Par
+ ma\, OH
+DESCRIPTION:Watch bulletin for more details.\nSource: St. Francis De Sale
+ s\, Parma family bulletin\, Dec 27\, 2026\, page 4. https://container.pa
+ rishesonline.com/bulletins/14/0523/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-con730708-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis De Sales
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH;UNTIL=20270325T045959Z
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:Regular weekly schedule.\nSource: St. Francis De Sales\, Parm
+ a family bulletin\, Dec 27\, 2026\, page 1. https://container.parisheson
+ line.com/bulletins/14/0523/20261227B.pdf\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-fel513661-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Seniors Club Meeting at St. Francis De Sales
+DTSTART;TZID=America/New_York:20270114T130000
+DTEND;TZID=America/New_York:20270114T143000
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH;UNTIL=20270325T045959Z
+LOCATION:St. Francis De Sales\, St. Francis De Sales\, Parma\, OH
+DESCRIPTION:Ages 55+\; $5 yearly dues\; first 2027 meeting Jan 14.\nSourc
+ e: St. Francis De Sales\, Parma family bulletin\, Dec 27\, 2026\, page 4
+ . https://container.parishesonline.com/bulletins/14/0523/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-99-eve654e05-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bible Study: Noah\, Abraham\, Moses
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270204T045959Z
+LOCATION:St. Anthony of Padua Hospitality Room
+DESCRIPTION:Old Testament giants Bible study\; series through Feb 3.\nLis
+ ted on this weekday in more than one week\, so shown weekly.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: St. Francis De Sales\, Par
+ ma family bulletin\, Dec 27\, 2026\, page 5. https://container.parisheso
+ nline.com/bulletins/14/0523/20261227B.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
 END:VCALENDAR

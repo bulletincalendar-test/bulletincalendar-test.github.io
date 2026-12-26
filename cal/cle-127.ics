@@ -23,4 +23,176 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-127-eve7d061b-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Prayer Group at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Adoration Chapel\, St. Martin of Tours\, St. Martin of Tours\, V
+ alley City\, OH
+DESCRIPTION:Men's prayer group.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: St. Martin of Tours\, Valley City family bulletin\, Dec 
+ 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/15
+ 84/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-eveb7316d-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knitting Ministry at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261229T143000
+DTEND;TZID=America/New_York:20261229T163000
+LOCATION:PH Mtg. Room\, St. Martin of Tours\, St. Martin of Tours\, Valle
+ y City\, OH
+DESCRIPTION:Knitting ministry.\nSource: St. Martin of Tours\, Valley City
+  family bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonl
+ ine.com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-dea9fe84c-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Charitable Contribution Deadline at St. Martin of Tours
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Parish Office\, St. Martin of Tours\, St. Martin of Tours\, Vall
+ ey City\, OH
+DESCRIPTION:2026 contributions due in office.\nNo time printed.\nSource: 
+ St. Martin of Tours\, Valley City family bulletin\, Dec 27\, 2026\, page
+  4. https://container.parishesonline.com/bulletins/14/1584/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-lit09876d-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Parish office closed Dec 31 and Jan 1.\nEnd time not printed\
+ , so it is set to 1 hour.\nSource: St. Martin of Tours\, Valley City fam
+ ily bulletin\, Dec 27\, 2026\, page 2. https://container.parishesonline.
+ com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-lit3686b4-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Mary\, the Holy Mother of God.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: St. Martin of Tours\, Valley City family bull
+ etin\, Dec 27\, 2026\, page 2. https://container.parishesonline.com/bull
+ etins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-evedfade3-20270111@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Theology on the Rocks West
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:West Side Irish American Club\, 8559 Jennings Rd.\, Olmsted Twp.
+DESCRIPTION:Adults 40+\; $15\; register in advance.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Martin of Tours\, Valley City fa
+ mily bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline
+ .com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-lit252acf-20270115@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Traveling Charismatic Healing Mass
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T200000
+LOCATION:St. Julie Billiart Parish\, 5500 Lear Nagel Rd.\, North Ridgevil
+ le
+DESCRIPTION:Praise at 7:00\; Fr. Bob Franco\; social after.\nEnd time not
+  printed\, so it is set to 1 hour.\nSource: St. Martin of Tours\, Valley
+  City family bulletin\, Dec 27\, 2026\, page 4. https://container.parish
+ esonline.com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-ado4e9f38-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;UNTIL=20270325T045959Z
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City 
+ family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonli
+ ne.com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-adoec480e-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261226T070000
+DTEND;TZID=America/New_York:20261226T190000
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270325T045959Z
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Regular schedule.\nSource: St. Martin of Tours\, Valley City 
+ family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonli
+ ne.com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-cone9dc96-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Martin of Tours
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Or by appointment.\nSource: St. Martin of Tours\, Valley City
+  family bulletin\, Dec 27\, 2026\, page 1. https://container.parishesonl
+ ine.com/bulletins/14/1584/20261227B.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-eve4d5e9a-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult Faith Formation (Afternoon) at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270105T123000
+DTEND;TZID=America/New_York:20270105T140000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Parish Meeting Room\, St. Martin of Tours\, St. Martin of Tours\
+ , Valley City\, OH
+DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
+  Martin of Tours\, Valley City family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/14/1584/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-evebebd1a-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adult Faith Formation (Evening) at St. Martin of Tours
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Parish Meeting Room\, St. Martin of Tours\, St. Martin of Tours\
+ , Valley City\, OH
+DESCRIPTION:Starting Jan 5\; watching The Chosen\, season 6.\nSource: St.
+  Martin of Tours\, Valley City family bulletin\, Dec 27\, 2026\, page 3.
+  https://container.parishesonline.com/bulletins/14/1584/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-127-eve8d5506-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bereavement Ministry at St. Martin of Tours
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324
+LOCATION:St. Martin of Tours\, St. Martin of Tours\, Valley City\, OH
+DESCRIPTION:Starting Jan 10\, 2027\; second Sunday\, not third.\nNo time 
+ printed.\nSource: St. Martin of Tours\, Valley City family bulletin\, De
+ c 27\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/
+ 1584/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

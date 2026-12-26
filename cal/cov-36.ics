@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-36-evecf451a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Legion of Mary Christmas Caroling at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T190000
@@ -39,7 +39,7 @@ DESCRIPTION:Meet in parking lot at 5:45pm.\nSource: Our Lady of Lourdes f
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-lit8c0a95-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Octave Day Mass
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
@@ -52,7 +52,7 @@ DESCRIPTION:Holy Day of Obligation at Holy Family Oratory.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-lita05edf-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Octave Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
@@ -65,7 +65,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-lit569a3e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Octave Day Mass at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T123000
@@ -78,7 +78,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-eve3227cc-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Party-Play-Potluck at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T150000
@@ -91,11 +91,11 @@ DESCRIPTION:Bring a dish to share\; children's play at 2pm.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-adoba2a07-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at Our Lady of Lourdes
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T183000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:Adoration of Bl. Sacrament.\nSource: Our Lady of Lourdes fami
  ly bulletin\, Dec 27\, 2026\, page 1. https://www.ololparish.org/wp-cont
@@ -104,11 +104,11 @@ DESCRIPTION:Adoration of Bl. Sacrament.\nSource: Our Lady of Lourdes fami
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-evede8979-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Legion of Mary Meeting at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T203000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\,
   page 1. https://www.ololparish.org/wp-content/uploads/go-x/u/f766350f-2
@@ -116,12 +116,12 @@ DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\,
  official. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-36-youe64056-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COV-36-youe64056-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Junior Legion of Mary at Our Lady of Lourdes
-DTSTART;TZID=America/New_York:20261225T133000
-DTEND;TZID=America/New_York:20261225T150000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20270101T133000
+DTEND;TZID=America/New_York:20270101T150000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\,
   page 1. https://www.ololparish.org/wp-content/uploads/go-x/u/f766350f-2
@@ -130,11 +130,11 @@ DESCRIPTION:Source: Our Lady of Lourdes family bulletin\, Dec 27\, 2026\,
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-36-you712f33-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:League of the Tarcisians at Our Lady of Lourdes
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  ady of Lourdes family bulletin\, Dec 27\, 2026\, page 1. https://www.olo
@@ -143,12 +143,12 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
  etin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COV-36-conc03ca0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Our Lady of Lourdes
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270323
+UID:COV-36-conc03ca0-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Our Lady of Lourdes
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324
 LOCATION:Our Lady of Lourdes\, Our Lady of Lourdes\, Park Hills\, OH
 DESCRIPTION:30 minutes before Masses.\nNo time printed.\nSource: Our Lady
   of Lourdes family bulletin\, Dec 27\, 2026\, page 1. https://www.ololpa

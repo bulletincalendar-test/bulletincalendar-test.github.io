@@ -24,25 +24,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:COL-39-eve1988ce-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Stowe Mission Community Kitchen Lunch Volunteers
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:888 Parsons Avenue\, Stowe Mission
-DESCRIPTION:Arrive 9:30 a.m.\; serves about 300 meals.\nSource: St. Mary 
- family bulletin\, Dec 13\, 2026\, page 4. https://files.tilmaplatform.co
- m/system/resources/W1siZiIsIjIwMjYvMTIvMTEveHhudGczYnVrX01hcnlfR2VybWFuX
- 1ZpbGxhZ2VfMTJfMTMucGRmIl1d/Mary%20German%20Village%2012-13.pdf\nUnoffic
- ial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:COL-39-ado479283-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration and Confession at St. Mary
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:From Dec 1\; Mass at 6:30 pm follows.\nSource: St. Mary famil
  y bulletin\, Dec 13\, 2026\, page 5. https://files.tilmaplatform.com/sys
@@ -52,11 +39,11 @@ DESCRIPTION:From Dec 1\; Mass at 6:30 pm follows.\nSource: St. Mary famil
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-con7858f3-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
  13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
@@ -66,11 +53,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-con103f12-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T081500
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
  13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
@@ -80,11 +67,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-confc676a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec 
  13\, 2026\, page 3. https://files.tilmaplatform.com/system/resources/W1s
@@ -94,11 +81,11 @@ DESCRIPTION:Also by appointment.\nSource: St. Mary family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-con2eafbc-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confesión (en Español) at St. Mary
 DTSTART;TZID=America/New_York:20261227T120000
 DTEND;TZID=America/New_York:20261227T122000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:Spanish confession\; also by appointment.\nSource: St. Mary f
  amily bulletin\, Dec 13\, 2026\, page 3. https://files.tilmaplatform.com
@@ -108,11 +95,11 @@ DESCRIPTION:Spanish confession\; also by appointment.\nSource: St. Mary f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-ado8d39c6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Exposition and Benediction at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at St. Mary
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324
 LOCATION:St. Mary\, St. Mary\, Columbus (German Village)\, OH
 DESCRIPTION:Follows 8:30 a.m. Mass.\nNo time printed.\nSource: St. Mary f
  amily bulletin\, Dec 13\, 2026\, page 3. https://files.tilmaplatform.com
@@ -122,7 +109,7 @@ DESCRIPTION:Follows 8:30 a.m. Mass.\nNo time printed.\nSource: St. Mary f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-39-evebb51fe-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Stowe Mission Community Kitchen Lunch Volunteers
 DTSTART;TZID=America/New_York:20261231T093000
 DTEND;TZID=America/New_York:20261231T130000

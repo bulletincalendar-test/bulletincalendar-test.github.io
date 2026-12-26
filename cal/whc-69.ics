@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-69-eve3f20c0-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Divine Mercy Cenacle Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T103000
@@ -38,8 +38,8 @@ DESCRIPTION:Divine Mercy Cenacle meeting.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit3d45d1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
@@ -51,8 +51,8 @@ DESCRIPTION:Holy Day of Obligation\, New Year's Eve.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Immaculate Conception
@@ -64,8 +64,8 @@ DESCRIPTION:Holy Day of Obligation Mass\, other parish.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit25b0e3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T120000
 LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
@@ -77,8 +77,8 @@ DESCRIPTION:Holy Day of Obligation\, New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Immaculate Conception
@@ -90,7 +90,7 @@ DESCRIPTION:Holy Day of Obligation Mass\, other parish.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-eve632669-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council Meeting at Sacred Heart
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T193000
@@ -103,11 +103,11 @@ DESCRIPTION:Parish council meeting.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-conc79c70-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Chester\, OH
 DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
  c 27\, 2026\, page 1. https://sacredheartchester.org/download/bulletin-1
@@ -116,11 +116,11 @@ DESCRIPTION:Or by appointment.\nSource: Sacred Heart family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-lit0d1eb9-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Communion Distribution
 DTSTART;TZID=America/New_York:20261227T121500
 DTEND;TZID=America/New_York:20261227T131500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Fox Nursing Home
 DESCRIPTION:Communion distribution at nursing home.\nEnd time not printed
  \, so it is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 2
@@ -130,7 +130,7 @@ DESCRIPTION:Communion distribution at nursing home.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-69-evea813b8-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus-90 Men's Renewal at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000

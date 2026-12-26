@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-27-litd89180-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Midnight Mass.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 1. https:/
- /bulletins.discovermass.com/download.php?bulletin=mOVHi8EVn%2B6yV8%2Bnu2
- Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQeYXXX
- kAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-27-adoc2d387-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration at St. Bernard
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Adoration before Christmas Day Mass.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 
- 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
- mOVHi8EVn%2B6yV8%2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4
- %2F4ixyNy97vPi2vQeYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:FWSB-27-lit1dafbd-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Bernard
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, page 1. ht
- tps://bulletins.discovermass.com/download.php?bulletin=mOVHi8EVn%2B6yV8%
- 2Bnu2Wuns%2BXL3LG2AVs5KzEx7YrBxJt3Z%2F%2B2R9iS8q5AL28K4%2F4ixyNy97vPi2vQ
- eYXXXkAgnsd5arDj7xQ9uKmir9SpYs%3D\nUnofficial. Check the bulletin before
-  you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-27-ado0566fe-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration and Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
@@ -80,7 +38,7 @@ DESCRIPTION:Adoration and confession until 4:45pm.\nSource: St. Bernard f
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-youc9da48-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Class at St. Bernard
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T113000
@@ -94,7 +52,7 @@ DESCRIPTION:Confirmation class.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-youb5a678-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:MS/HS Ministry at St. Bernard
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T190000
@@ -108,7 +66,7 @@ DESCRIPTION:Middle and high school ministry.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit998dfc-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at St. Bernard
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -122,7 +80,7 @@ DESCRIPTION:Holy Mary Mother of God Mass.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-lit7f787f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at St. Bernard
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -136,11 +94,11 @@ DESCRIPTION:Holy Day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-conf4ae5b-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261228T164500
 DTEND;TZID=America/New_York:20261228T171500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Weekly confession before Monday Mass.\nSource: St. Bernard fa
  mily bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.c
@@ -150,11 +108,11 @@ DESCRIPTION:Weekly confession before Monday Mass.\nSource: St. Bernard fa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-con89e27e-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
  in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
@@ -164,11 +122,11 @@ DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-con5df0ea-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T140000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
  in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
@@ -178,11 +136,11 @@ DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-con45e03f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261229T150000
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
  in\, Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download
@@ -192,11 +150,11 @@ DESCRIPTION:Weekly Tuesday confession.\nSource: St. Bernard family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-conb9ac12-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernard
 DTSTART;TZID=America/New_York:20261230T164500
 DTEND;TZID=America/New_York:20261230T171500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Weekly confession before Wednesday Mass.\nSource: St. Bernard
   family bulletin\, Dec 20\, 2026\, page 1. https://bulletins.discovermas
@@ -206,11 +164,11 @@ DESCRIPTION:Weekly confession before Wednesday Mass.\nSource: St. Bernard
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-27-adoe81324-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Bernard
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T090000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Bernard\, St. Bernard\, Wabash\, OH
 DESCRIPTION:Adoration before 9:00am Mass.\nEnd time not printed\, so it i
  s set to 1 hour.\nSource: St. Bernard family bulletin\, Dec 20\, 2026\, 

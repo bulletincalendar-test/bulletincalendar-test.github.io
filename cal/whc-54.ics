@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-54-cone0f781-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation (Confession) at St. Michael
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Michael\, St. Michael\, Vienna\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Michael family bulletin\, Dec
   6\, 2026\, page 6. https://stmichaelvienna.com/wp-content/uploads/2026/
@@ -38,11 +38,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Michael family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-54-you1f301b-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish School of Religion (PSR)\, K-8 at St. Michael
 DTSTART;TZID=America/New_York:20261227T101500
 DTEND;TZID=America/New_York:20261227T111000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Michael\, St. Michael\, Vienna\, OH
 DESCRIPTION:September to May. Classes resumed Dec 6.\nSource: St. Michael
   family bulletin\, Dec 6\, 2026\, page 1. https://stmichaelvienna.com/wp
@@ -51,11 +51,11 @@ DESCRIPTION:September to May. Classes resumed Dec 6.\nSource: St. Michael
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-54-felf223de-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic in Recovery
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Wood Co Library\, Conference Room\, Lower Level\, 3100 Emerson A
  venue\, Parkersburg
 DESCRIPTION:Contact 681-229-7220.\nSource: St. Michael family bulletin\, 

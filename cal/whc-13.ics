@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-13-litcc5adc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Bernadette
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
-DESCRIPTION:Intention for Mike Ridley (+).\nEnd time not printed\, so it 
- is set to 1 hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 202
- 6\, page 3. https://stbernadettewv.org/download/december-20-2026/?wpdmdl
- =1115&refresh=6b255781298a11797609345\nUnofficial. Check the bulletin be
- fore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-13-cond95cc8-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confessions Canceled at St. Bernadette
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -50,7 +37,7 @@ DESCRIPTION:Use Wednesday or Saturday confession instead.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-lit0e2ad2-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Bernadette
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -63,7 +50,7 @@ DESCRIPTION:New Year's Day Masses.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-con746624-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confessions Canceled at St. Bernadette
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -75,7 +62,7 @@ DESCRIPTION:Use Wednesday or Saturday confession instead.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-eve691908-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Come and See Dinner at St. Bernadette
 DTSTART;TZID=America/New_York:20270114T180000
 DTEND;TZID=America/New_York:20270114T190000
@@ -88,11 +75,11 @@ DESCRIPTION:For those thinking of becoming Catholic.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-con34c791-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T174500
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
  letin\, Dec 20\, 2026\, page 4. https://stbernadettewv.org/download/dece
@@ -101,11 +88,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-conaf5bf0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
  letin\, Dec 20\, 2026\, page 4. https://stbernadettewv.org/download/dece
@@ -114,11 +101,11 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-cona0208d-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Bernadette
 DTSTART;TZID=America/New_York:20261227T081500
 DTEND;TZID=America/New_York:20261227T084000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
 DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
  letin\, Dec 20\, 2026\, page 1. https://stbernadettewv.org/download/dece
@@ -126,12 +113,12 @@ DESCRIPTION:Regular weekly confession.\nSource: St. Bernadette family bul
  heck the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-13-ado1fb4ac-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:WHC-13-ado1fb4ac-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Eucharistic Adoration with Benediction at St. Bernadette
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
 LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
 DESCRIPTION:Begins after 9 AM Mass.\nNo time printed.\nSource: St. Bernad
  ette family bulletin\, Dec 20\, 2026\, page 1. https://stbernadettewv.or
@@ -140,11 +127,11 @@ DESCRIPTION:Begins after 9 AM Mass.\nNo time printed.\nSource: St. Bernad
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-13-lit4b83c7-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Mass and Rosary at St. Bernadette
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:St. Bernadette\, St. Bernadette\, Hedgesville\, OH
 DESCRIPTION:Rosary follows Mass.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Bernadette family bulletin\, Dec 20\, 2026\, page 1
@@ -153,11 +140,11 @@ DESCRIPTION:Rosary follows Mass.\nEnd time not printed\, so it is set to
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:WHC-13-adoe3854b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:WHC-13-adoe3854b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration Chapel Open for Personal Adoration at St. Bernadette
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T180000
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T180000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270103T045959Z
 LOCATION:Adoration Chapel\, St. Bernadette\, St. Bernadette\, Hedgesville
  \, OH

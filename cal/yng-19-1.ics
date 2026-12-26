@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:YNG-19-lit47fde1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Vigil Mass at Regina Coeli
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Regina Coeli
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-felfd531a-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pasta Dinner and Magic Show at Regina Coeli
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -54,7 +54,7 @@ DESCRIPTION:Supports Catholic Community School.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-felfddd24-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chili Cook-Off at Regina Coeli
 DTSTART;TZID=America/New_York:20270130T180000
 DTEND;TZID=America/New_York:20270130T190000
@@ -69,7 +69,7 @@ DESCRIPTION:Annual chili cook-off\; recipes needed.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-dea33ef56-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pastoral Council Member Sign-Up Deadline at Regina Coeli
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -84,7 +84,7 @@ DESCRIPTION:Four council members needed\; contact parish office.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-youe22393-20270123@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Youth & Young Adult Gathering at Regina Coeli
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T160000
@@ -99,7 +99,7 @@ DESCRIPTION:Lunch provided\; Mass at 4:00 pm.\nSource: Catholic Community
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eveb6c261-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Euchre Resumes at Regina Coeli
 DTSTART;TZID=America/New_York:20270129T163000
 DTEND;TZID=America/New_York:20270129T173000
@@ -114,11 +114,11 @@ DESCRIPTION:Doors open at 4:30.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-ado177368-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Regina Coeli
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Regina Coeli
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T100000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270325T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
 DESCRIPTION:Monday 9:00 am through Thursday midnight\; Runs past midnight
  \, until 00:00 the next day.\nEnd time not printed\, so it is set to 1 h
@@ -130,11 +130,11 @@ DESCRIPTION:Monday 9:00 am through Thursday midnight\; Runs past midnight
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-ado4d1cf5-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Regina Coeli
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Regina Coeli
 DTSTART;TZID=America/New_York:20261229T073000
 DTEND;TZID=America/New_York:20261229T163000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
 DESCRIPTION:Tuesday adoration at St. Louis.\nSource: Catholic Community S
  erving Alliance\, Maximo and Sebring family bulletin\, Dec 20\, 2026\, p
@@ -145,11 +145,11 @@ DESCRIPTION:Tuesday adoration at St. Louis.\nSource: Catholic Community S
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-eve7c4755-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study Group at Regina Coeli
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Regina Coeli\, Regina Coeli\, Alliance\, OH
 DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: Catholic Community Serving Alliance\, Maximo an
@@ -160,7 +160,7 @@ DESCRIPTION:Come when you can\; no RSVP.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:YNG-19-felaa0c59-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:December Fellowship Wednesday at Regina Coeli
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T160000

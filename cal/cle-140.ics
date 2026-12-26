@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-140-you795ed9-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Scout Troop 310/7310 at St. Matthew
 DTSTART;TZID=America/New_York:20261228T184500
 DTEND;TZID=America/New_York:20261228T194500
@@ -38,7 +38,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit14ae43-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil Mass for the Solemnity at St. Matthew
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -52,8 +52,8 @@ DESCRIPTION:Holy day vigil for Mary\, Mother of God\; intention People of
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass for the Solemnity of Mary\, Mother of God
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:Our Lady of Victory
@@ -65,7 +65,7 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-you880086-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:PSR at St. Matthew
 DTSTART;TZID=America/New_York:20270103T090000
 DTEND;TZID=America/New_York:20270103T100000
@@ -79,7 +79,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-evea32cb4-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Matthew
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T180000
@@ -92,7 +92,7 @@ DESCRIPTION:No reservations needed.\nSource: St. Matthew family bulletin\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-dea1d2b1e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Tax-Deductible Donation Deadline at St. Matthew
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -106,11 +106,11 @@ DESCRIPTION:Gifts must be received by Dec 31\; mailed gifts postmarked by
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-eveafa129-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen Study Group at St. Matthew
 DTSTART;TZID=America/New_York:20270119T100000
 DTEND;TZID=America/New_York:20270119T110000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Conference Room\, St. Matthew\, St. Matthew\, Akron\, OH
 DESCRIPTION:Begins Tuesday\, January 19.\nEnd time not printed\, so it is
   set to 1 hour.\nSource: St. Matthew family bulletin\, Dec 27\, 2026\, p
@@ -121,11 +121,11 @@ DESCRIPTION:Begins Tuesday\, January 19.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-con2781ef-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Matthew
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Matthew
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T093000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270325T045959Z
 LOCATION:St. Matthew\, St. Matthew\, Akron\, OH
 DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
  mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
@@ -135,11 +135,11 @@ DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-con5d2d07-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T093000
-RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270325T045959Z
 LOCATION:Our Lady of Victory
 DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
  mily bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.c
@@ -149,7 +149,7 @@ DESCRIPTION:Other times by calling Parish Office.\nSource: St. Matthew fa
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-140-felcc5f45-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Coffee and Donuts at St. Matthew
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T123000

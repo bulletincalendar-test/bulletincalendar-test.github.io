@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:FWSB-75-litb898e7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Stanislaus Kostka
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, New Carlisle\, O
- H
-DESCRIPTION:Holy Day. Intention: John and Shirley Hardman. Lector: Justin
-  Jeffress.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. 
- Stanislaus Kostka family bulletin\, Dec 20\, 2026\, page 2. https://irp.
- cdn-website.com/b22a4ea4/files/uploaded/4th+Sunday+of+Advent+-+December+
- 20-+2026.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:FWSB-75-lit1c42cf-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -53,7 +39,7 @@ DESCRIPTION:Holy Day\, Mother of God (Jan 1).\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-75-lit05c5e7-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -67,11 +53,11 @@ DESCRIPTION:Holy Day\, Mother of God.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-75-conc2869e-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Stanislaus Kostka
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, New Carlisle\, O
  H
 DESCRIPTION:Source: St. Stanislaus Kostka family bulletin\, Dec 20\, 2026
@@ -81,11 +67,11 @@ DESCRIPTION:Source: St. Stanislaus Kostka family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-75-ado5f4bd3-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, New Carlisle\, O
  H
 DESCRIPTION:Source: St. Stanislaus Kostka family bulletin\, Dec 20\, 2026
@@ -95,11 +81,11 @@ DESCRIPTION:Source: St. Stanislaus Kostka family bulletin\, Dec 20\, 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-75-con743c8e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Stanislaus Kostka
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Stanislaus Kostka
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Stanislaus Kostka\, St. Stanislaus Kostka\, New Carlisle\, O
  H
 DESCRIPTION:Source: St. Stanislaus Kostka family bulletin\, Dec 20\, 2026

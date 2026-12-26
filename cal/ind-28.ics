@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-28-lite57904-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Annunciation
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Annunciation\, Annunciation\, Brazil\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Annunciation family bulletin\, Dec 27\, 2026\, page 3. h
- ttps://bulletins.discovermass.com/download.php?bulletin=VQnBc57dc3F34T63
- 3tl%2FUnNhPiMrxDfmbZi3b6SUk%2BIuCXiZukf16LkSpxQ3lZL7c8eO4l34tMGCLLPtJkw3
- VbLi%2BKlK8V1XC9LpBOHZOzU%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-28-fel9b0558-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at Annunciation
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -52,8 +38,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Annun
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-litdd0d92-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of Solemnity of Mary\, Mother of God at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Annunciation
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
@@ -65,8 +51,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-litbe3ee0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of Solemnity of Mary\, Mother of God at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Annunciation
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
@@ -78,7 +64,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-litff123f-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Mass at Annunciation
 DTSTART;TZID=America/New_York:20270102T160000
 DTEND;TZID=America/New_York:20270102T170000
@@ -92,7 +78,7 @@ DESCRIPTION:Rosary after Mass.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-fel52db2f-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Meal at Annunciation
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -105,11 +91,11 @@ DESCRIPTION:Pizza and salad.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-con2338af-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Annunciation
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T084500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
 DESCRIPTION:Weekly Sunday confessions.\nSource: Annunciation family bulle
  tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -119,11 +105,11 @@ DESCRIPTION:Weekly Sunday confessions.\nSource: Annunciation family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-eve95ffc3-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent de Paul Food Pantry at Annunciation
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T140000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
 DESCRIPTION:Food pantry open Tuesdays.\nSource: Annunciation family bulle
  tin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downloa
@@ -133,11 +119,11 @@ DESCRIPTION:Food pantry open Tuesdays.\nSource: Annunciation family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-ado27a75e-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Annunciation
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T173000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
 DESCRIPTION:Every Tuesday.\nSource: Annunciation family bulletin\, Dec 27
  \, 2026\, page 1. https://bulletins.discovermass.com/download.php?bullet
@@ -147,11 +133,11 @@ DESCRIPTION:Every Tuesday.\nSource: Annunciation family bulletin\, Dec 27
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-conca0d90-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Annunciation
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Annunciation\, Annunciation\, Brazil\, OH
 DESCRIPTION:Weekly Saturday confessions.\nSource: Annunciation family bul
  letin\, Dec 27\, 2026\, page 1. https://bulletins.discovermass.com/downl
@@ -161,8 +147,8 @@ DESCRIPTION:Weekly Saturday confessions.\nSource: Annunciation family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-ado7c014f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration and Benediction at Annunciation
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Benediction at Annunciation
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T110000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270201T045959Z
@@ -176,7 +162,7 @@ DESCRIPTION:Last Sunday of the month.\nListed on this weekday in more tha
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-fel584fd5-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at Annunciation
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T200000
@@ -191,7 +177,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-eve7676d9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Meeting at Annunciation
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
@@ -206,7 +192,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-eve6b9e5f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Legion of Mary Meeting at Annunciation
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T193000
@@ -221,7 +207,7 @@ DESCRIPTION:Listed on this weekday in more than one week\, so shown weekl
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-28-fele9de82-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AA Meeting at Annunciation
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000

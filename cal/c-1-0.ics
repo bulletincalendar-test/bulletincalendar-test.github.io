@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-fel0fb66d-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Community Dinner at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T173000
@@ -37,8 +37,8 @@ DESCRIPTION:Free monthly dinner\; no Visitation dinner in December.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-lit6a26a5-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass (Anticipatory) at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
@@ -49,7 +49,7 @@ DESCRIPTION:Anticipatory Mass\; Jan 1 is Holy Day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-fel6166b7-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:COR Men's Program: Eucharist Discussion and Adoration at St. John
   the Evangelist
 DTSTART;TZID=America/New_York:20270114T182000
@@ -62,11 +62,11 @@ DESCRIPTION:Doors open 6:20 PM\; refreshments\, then adoration.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-evee51e80-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Patriotic Rosary at St. John the Evangelist
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
 DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
  ur.\nSource: St. Francis of Assisi family bulletin\, Dec 27\, 2026\, pag
@@ -75,11 +75,11 @@ DESCRIPTION:Every Wednesday.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-con811a22-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Francis of Assisi Family of Parishes
 DESCRIPTION:During Thursday adoration\; location not printed.\nSource: St
  . Francis of Assisi family bulletin\, Dec 27\, 2026\, page 4. https://fi
@@ -88,11 +88,11 @@ DESCRIPTION:During Thursday adoration\; location not printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado9d1b58-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. John the Evangelist
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T200000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270325T045959Z
 LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
 DESCRIPTION:Family friendly.\nSource: St. Francis of Assisi family bullet
  in\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:IND-93-eve7ce1f7-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Matthew Bible Study at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T193000
@@ -37,7 +37,7 @@ DESCRIPTION:Monday Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-you19f885-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Middle School Youth Group at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T200000
@@ -49,7 +49,7 @@ DESCRIPTION:Wednesday middle school youth group.\nSource: Mary\, Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-eved5965b-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Meeting at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -62,7 +62,7 @@ DESCRIPTION:Wednesday Knights of Columbus meeting.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-evea71d28-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Alpha (St. Susanna's)
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T200000
@@ -74,8 +74,8 @@ DESCRIPTION:Runs Jan 7 through Mar 18.\nSource: Mary\, Queen of Peace fam
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-deaf08ac8-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Due Date at Mary\, Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at Mary\, Queen of Peace
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
@@ -86,7 +86,7 @@ DESCRIPTION:Due for January 17 bulletin.\nNo time printed.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-eveaaed85-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council Meeting at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20270114T183000
 DTEND;TZID=America/New_York:20270114T193000
@@ -99,8 +99,8 @@ DESCRIPTION:Thursday parish council meeting.\nEnd time not printed\, so i
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-dea76eaa6-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Due Date at Mary\, Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at Mary\, Queen of Peace
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
@@ -111,7 +111,7 @@ DESCRIPTION:Due for January 24 bulletin.\nNo time printed.\nSource: Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-dea8c79b9-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chili/Gumbo Entry Form Due at Mary\, Queen of Peace
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -123,7 +123,7 @@ DESCRIPTION:Mail check to Knights of Columbus.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-felc789a4-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Chili/Gumbo Smackdown at Mary\, Queen of Peac
  e
 DTSTART;TZID=America/New_York:20270206T180000
@@ -137,12 +137,50 @@ DESCRIPTION:Golden Ladle awarded 7:30pm.\nEnd time not printed\, so it is
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:IND-93-eve1c34b4-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Choir Practice at Mary\, Queen of Peace
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
+DESCRIPTION:Choir practice.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Mary\, Queen of Peace family bulletin\, Dec 27\, 2026\, page
+  2. https://www.mqpdanville.org/wp-content/uploads//2026/12/December-27-
+ 2026-Bulletin.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-93-lit246480-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at Mary\, Queen of Peace
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
+DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Mary\, Queen of Peace family bulleti
+ n\, Dec 27\, 2026\, page 2. https://www.mqpdanville.org/wp-content/uploa
+ ds//2026/12/December-27-2026-Bulletin.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:IND-93-lit554413-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at Mary\, Queen of Peace
+DTSTART;TZID=America/New_York:20270101T083000
+DTEND;TZID=America/New_York:20270101T093000
+LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
+DESCRIPTION:Solemnity of Mary\, Holy Mother of God.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Mary\, Queen of Peace family bulleti
+ n\, Dec 27\, 2026\, page 2. https://www.mqpdanville.org/wp-content/uploa
+ ds//2026/12/December-27-2026-Bulletin.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:IND-93-ado5b3388-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
 DESCRIPTION:Wednesdays 9:00am to noon.\nSource: Mary\, Queen of Peace fam
  ily bulletin\, Jan 3\, 2027\, page 1. https://www.mqpdanville.org/wp-con
@@ -151,11 +189,11 @@ DESCRIPTION:Wednesdays 9:00am to noon.\nSource: Mary\, Queen of Peace fam
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-adobe9def-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:1St Friday Adoration at Mary\, Queen of Peace
+DTSTAMP:20261226T173044Z
+SUMMARY:First Friday Adoration at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20270101T074500
 DTEND;TZID=America/New_York:20270101T081500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
 DESCRIPTION:First Friday adoration.\nSource: Mary\, Queen of Peace family
   bulletin\, Jan 3\, 2027\, page 1. https://www.mqpdanville.org/wp-conten
@@ -164,11 +202,11 @@ DESCRIPTION:First Friday adoration.\nSource: Mary\, Queen of Peace family
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-con0d552c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
 DESCRIPTION:Saturday confession.\nSource: Mary\, Queen of Peace family bu
  lletin\, Jan 3\, 2027\, page 1. https://www.mqpdanville.org/wp-content/u
@@ -177,11 +215,11 @@ DESCRIPTION:Saturday confession.\nSource: Mary\, Queen of Peace family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-con44d9b1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T103000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Susanna
 DESCRIPTION:Saturday confession at St. Susanna.\nSource: Mary\, Queen of 
  Peace family bulletin\, Jan 3\, 2027\, page 1. https://www.mqpdanville.o
@@ -190,11 +228,11 @@ DESCRIPTION:Saturday confession at St. Susanna.\nSource: Mary\, Queen of
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-evec17e6a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20261227T091500
 DTEND;TZID=America/New_York:20261227T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
 DESCRIPTION:Sunday religious education.\nSource: Mary\, Queen of Peace fa
  mily bulletin\, Jan 3\, 2027\, page 2. https://www.mqpdanville.org/wp-co
@@ -203,11 +241,11 @@ DESCRIPTION:Sunday religious education.\nSource: Mary\, Queen of Peace fa
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-youe899d1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:High School Youth Group - Axios at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T200000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Mary\, Queen of Peace\, Mary\, Queen of Peace\, Danville\, OH
 DESCRIPTION:Sunday high school youth group.\nSource: Mary\, Queen of Peac
  e family bulletin\, Jan 3\, 2027\, page 2. https://www.mqpdanville.org/w
@@ -216,7 +254,7 @@ DESCRIPTION:Sunday high school youth group.\nSource: Mary\, Queen of Peac
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-93-eve6ffde1-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at Mary\, Queen of Peace
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000

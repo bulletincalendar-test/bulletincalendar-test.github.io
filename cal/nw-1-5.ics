@@ -24,160 +24,121 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:NW-1-lite45bea-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-lite484ee-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:NW-1-dea396b03-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Submissions Due
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T081500
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:For Jan 10 bulletin\; email bulletin.holycrossfop@gmail.com.\
+ nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 6. https://fi
+ les.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial
+ . Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-lit0afd98-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Mass at Mary Help of Christians
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Mary Help of Christians
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
   45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+DESCRIPTION:Vigil of Solemnity of Mary.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, pag
+ e 6. https://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.
+ pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-litb1be1f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at Mary Help of Christians
-DTSTART;TZID=America/New_York:20270101T090000
-DTEND;TZID=America/New_York:20270101T100000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
- Cross family bulletin\, Dec 20\, 2026\, page 7. https://files.cdn-files-
- a.com/uploads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bu
- lletin before you go.
+UID:NW-1-lit4c8069-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Andre Bessette Relic Mass
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Maria Stein Shrine
+DESCRIPTION:Relic veneration of St. Andre Bessette.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 27\
+ , 2026\, page 13. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-eve89ab24-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Priest Roundtable at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
 LOCATION:Undercroft\, Mary Help of Christians\, 403 Sharpsburg Rd\, Fort 
  Recovery\, OH 45846
-DESCRIPTION:Social 6:30 pm\; submit questions by Jan 8.\nEnd time not pri
- nted\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec
-  20\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/norma
- l_6b2459576f876.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:Social 6:30 pm\; questions due Jan 8\; RSVP Sarah.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: Holy Cross family bulleti
+ n\, Dec 27\, 2026\, page 7. https://files.cdn-files-a.com/uploads/670387
+ 4/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go
+ .
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youb010cb-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:High School Lunches (9Th-12th)
-DTSTART;TZID=America/New_York:20270111T111800
-DTEND;TZID=America/New_York:20270111T114500
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261221T111800
-EXDATE;TZID=America/New_York:20261228T111800
-EXDATE;TZID=America/New_York:20270104T111800
-LOCATION:The Fr. Yauss
-DESCRIPTION:No lunches Dec 21\, Dec 28\, Jan 4.\nSource: Holy Cross famil
- y bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/uplo
- ads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin bef
- ore you go.
+UID:NW-1-youf5f4af-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Holy Cross Youth Christmas Party at Mary Help of Christians
+DTSTART;TZID=America/New_York:20270116T180000
+DTEND;TZID=America/New_York:20270116T200000
+LOCATION:Undercroft\, Mary Help of Christians\, 403 Sharpsburg Rd\, Fort 
+ Recovery\, OH 45846
+DESCRIPTION:Ugly sweater contest\, pizza\, zero-dollar gift exchange.\nSo
+ urce: Holy Cross family bulletin\, Dec 27\, 2026\, page 12. https://file
+ s.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. 
+ Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:NW-1-youa6f96f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christ & Coffee (7Th-12th)
-DTSTART;TZID=America/New_York:20261229T071500
-DTEND;TZID=America/New_York:20261229T080000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
-LOCATION:Rooster Joe
-DESCRIPTION:No Christ & Coffee Dec 22 or Dec 29.\nSource: Holy Cross fami
- ly bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upl
- oads/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin be
- fore you go.
+UID:NW-1-eve145ae5-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Second Grade Retreat
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T120000
+LOCATION:Holy Cross Family of Parishes
+DESCRIPTION:Coldwater High School\; parents encouraged.\nSource: Holy Cro
+ ss family bulletin\, Dec 27\, 2026\, page 11. https://files.cdn-files-a.
+ com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-litfb6711-20270124@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confirmation Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T140000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Sunday\, Jan 24.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Holy Cross family bulletin\, Dec 27\, 2026\, page 11. https
+ ://files.cdn-files-a.com/uploads/6703874/normal_6b2d52ee19b2f.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-adocd6891-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Mary Help of Christians
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Sign-up optional.\nSource: Holy Cross family bulletin\, Dec 2
+ 7\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_
+ 6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-1-youab70fd-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:To the Heights (6Th-8th) at Mary Help of Christians
+DTSTAMP:20261226T173044Z
+SUMMARY:To the Heights (6Th-8th Grade) at Mary Help of Christians
 DTSTART;TZID=America/New_York:20270112T153000
 DTEND;TZID=America/New_York:20270112T163000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261229T153000
 EXDATE;TZID=America/New_York:20270105T153000
 LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
   45846
-DESCRIPTION:No meeting Dec 29 or Jan 5.\nSource: Holy Cross family bullet
- in\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/uploads/6703
- 874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-you639f7c-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Ladies Youth Group (9Th-12th) at Mary Help of Christians
-DTSTART;TZID=America/New_York:20270113T210000
-DTEND;TZID=America/New_York:20270113T220000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261223T210000
-EXDATE;TZID=America/New_York:20261230T210000
-EXDATE;TZID=America/New_York:20270106T210000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:No group Dec 23\, Dec 30\, Jan 6.\nSource: Holy Cross family 
- bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upload
- s/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-you326a7e-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Men's Youth Group (7Th-12th) at Mary Help of Christians
-DTSTART;TZID=America/New_York:20270113T210000
-DTEND;TZID=America/New_York:20270113T220000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
-EXDATE;TZID=America/New_York:20261223T210000
-EXDATE;TZID=America/New_York:20261230T210000
-EXDATE;TZID=America/New_York:20270106T210000
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:No group Dec 23\, Dec 30\, Jan 6.\nSource: Holy Cross family 
- bulletin\, Dec 20\, 2026\, page 12. https://files.cdn-files-a.com/upload
- s/6703874/normal_6b2459576f876.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:NW-1-adocd6891-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration at Mary Help of Christians
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T114500
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
-LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
-  45846
-DESCRIPTION:Regular weekly adoration.\nSource: Holy Cross family bulletin
- \, Dec 20\, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874
- /normal_6b2459576f876.pdf\nUnofficial. Check the bulletin before you go.
+DESCRIPTION:No meeting Dec 29 and Jan 5.\nSource: Holy Cross family bulle
+ tin\, Dec 27\, 2026\, page 12. https://files.cdn-files-a.com/uploads/670
+ 3874/normal_6b2d52ee19b2f.pdf\nUnofficial. Check the bulletin before you
+  go.
 END:VEVENT
 END:VCALENDAR

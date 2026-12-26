@@ -24,23 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-98-litf9db72-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Nativity of the Lord Mass at Immaculate Conception
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T080000
-LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: Immaculate Conception\, St. Catherine and St. Vincent de
-  Paul family bulletin\, Dec 20\, 2026\, page 2. https://bulletins.discov
- ermass.com/download.php?bulletin=9ZsX58zUKCPUhNhn%2BL2vTwzvgt4JyEyFVPs4c
- hptYQnAZsEVuKf1RDJY%2BrgsE9a%2FpfwXak34UFQRAsqHTypvVs7vG55NBO5pW7BVybasP
- CM%3D\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-98-litee6493-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:Immaculate Conception\, St. Catherine and St. Vincent de Paul Fa
@@ -54,8 +40,8 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-lit9454e6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Immaculate Conception
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T080000
 LOCATION:Immaculate Conception\, Immaculate Conception\, New Haven\, OH
@@ -68,11 +54,11 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-98-con290b97-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Immaculate Conception
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:8191 New Haven Rd.\, Culvertown\, Immaculate Conception\, Immacu
  late Conception\, New Haven\, OH
 DESCRIPTION:After 8:45am Mass.\nNo time printed.\nSource: Immaculate Conc

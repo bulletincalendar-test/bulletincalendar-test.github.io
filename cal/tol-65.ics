@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-65-lit015b9d-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass
-DTSTART;TZID=America/New_York:20261225T083000
-DTEND;TZID=America/New_York:20261225T093000
-LOCATION:St. Patrick
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Louis family bulletin\, Dec 20\, 2026\, page 4. http
- s://www.stlouisparishcustar.com/uploads/4/6/4/6/46465821/2026-12-20_colo
- r__1_.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-65-lit1fe9f7-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at St. Louis
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
@@ -49,7 +37,7 @@ DESCRIPTION:Volunteer signup sheet in Narthex.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-lit0e644b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
@@ -61,7 +49,7 @@ DESCRIPTION:Mass at St. Patrick.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-ado4d46a4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Adoration at St. Louis
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T200000
@@ -73,7 +61,7 @@ DESCRIPTION:First Friday of January adoration.\nSource: St. Louis family
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-you2f7195-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Mass & Classes at St. Louis
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -85,7 +73,7 @@ DESCRIPTION:Children's Mass\; RE classes\; time not printed.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-youa9ef7d-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Classes at St. Louis
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -97,7 +85,7 @@ DESCRIPTION:Classes on Jan 10.\nNo time printed.\nSource: St. Louis famil
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-eve5d3384-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Night of Healing
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T203000
@@ -109,7 +97,7 @@ DESCRIPTION:Night of Healing at St. Joseph.\nSource: St. Louis family bul
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-you98c6fe-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Classes at St. Louis
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -121,7 +109,7 @@ DESCRIPTION:Classes Jan 24\; no class Jan 17.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-youa8b5a1-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Classes at St. Louis
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -133,7 +121,7 @@ DESCRIPTION:Classes on Jan 31.\nNo time printed.\nSource: St. Louis famil
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-65-lit212510-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Special Mass for School Fund Donors at St. Louis
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201

@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-63-lit82b240-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass\, Solemnity of Mary\, Mother of God at St. Pa
  trick-St. Hedwig
 DTSTART;TZID=America/New_York:20261231T173000
@@ -40,8 +40,8 @@ DESCRIPTION:Holy day Mass\; parish offices closed Dec 31 and Jan 1.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-litc1dbce-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Patrick-St. Hedwig
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
@@ -53,8 +53,8 @@ DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-litbe5b92-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Patrick-St. Hedwig
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
@@ -67,7 +67,7 @@ DESCRIPTION:Holy day of obligation\; no 5:30 pm Mass.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-lit2dc09e-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Saturday Mass at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T120000
@@ -81,7 +81,7 @@ DESCRIPTION:Intentions of the celebrant\; first Saturday.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-you03c589-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Young Adult Meeting at St. Patrick-St. Hedwig
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
@@ -94,7 +94,7 @@ DESCRIPTION:No Young Adult meeting Dec 29.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-dea690899-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Hat and Mitten Tree Donations Deadline at St. Patrick-St. Hedwig
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -107,7 +107,7 @@ DESCRIPTION:Donations to Catholic Charities until Epiphany.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-eveac8390-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blest Art Religious Items Sale at St. Patrick-St. Hedwig
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -120,7 +120,7 @@ DESCRIPTION:Holy Land religious items\; after all Masses.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-eve51575a-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blest Art Religious Items Sale at St. Patrick-St. Hedwig
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -133,7 +133,7 @@ DESCRIPTION:Holy Land religious items\; after all Masses.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-eve7aa523-20270216@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choral Evensong at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20270216T190000
 DTEND;TZID=America/New_York:20270216T200000
@@ -146,12 +146,12 @@ DESCRIPTION:Free evening prayer\, choral music\; book launch for Andrew G
   Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:FWSB-63-conf24f68-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:FWSB-63-conf24f68-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Patrick-St. Hedwig
-DTSTART;TZID=America/New_York:20261225T114500
-DTEND;TZID=America/New_York:20261225T121000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261229T114500
+DTEND;TZID=America/New_York:20261229T121000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
  dwig\, South Bend\, OH
 DESCRIPTION:Tuesday-Friday.\nSource: St. Patrick-St. Hedwig family bullet
@@ -161,11 +161,11 @@ DESCRIPTION:Tuesday-Friday.\nSource: St. Patrick-St. Hedwig family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-con492ff2-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T155000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
  wig\, South Bend\, OH
 DESCRIPTION:Saturday.\nSource: St. Patrick-St. Hedwig family bulletin\, D
@@ -174,11 +174,11 @@ DESCRIPTION:Saturday.\nSource: St. Patrick-St. Hedwig family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-conb42ee1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20261227T083000
 DTEND;TZID=America/New_York:20261227T085000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Hedwig Church\, St. Patrick-St. Hedwig\, St. Patrick-St. Hed
  wig\, South Bend\, OH
 DESCRIPTION:Sunday.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec
@@ -187,11 +187,11 @@ DESCRIPTION:Sunday.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-conf72477-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Patrick-St. Hedwig
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
  dwig\, South Bend\, OH
 DESCRIPTION:After 10:30 am Mass.\nNo time printed.\nSource: St. Patrick-S
@@ -201,11 +201,11 @@ DESCRIPTION:After 10:30 am Mass.\nNo time printed.\nSource: St. Patrick-S
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-63-conba59c8-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Patrick-St. Hedwig
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T172000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:St. Patrick Church\, St. Patrick-St. Hedwig\, St. Patrick-St. He
  dwig\, South Bend\, OH
 DESCRIPTION:Sunday.\nSource: St. Patrick-St. Hedwig family bulletin\, Dec

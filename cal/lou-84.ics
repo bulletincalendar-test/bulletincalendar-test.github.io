@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LOU-84-lit7b6ed8-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Mount Washington\, OH
-DESCRIPTION:Nativity of the Lord Mass.\nEnd time not printed\, so it is s
- et to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 202
- 6\, page 8. https://bulletins.discovermass.com/download.php?bulletin=Url
- CA346n%2BeY26Zeqv3T%2FtEA%2F6YG4GhujNTF0nN0pq6VbkZP%2FXaS75XPDBu4U%2FRfz
- AfMSgWcx1yH1zaQwnwsnku9feOThYSMZi0tz7jK4MA%3D\nUnofficial. Check the bul
- letin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LOU-84-evedb9899-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Yogalates at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
@@ -54,8 +40,8 @@ DESCRIPTION:Yogalates class.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-84-lit10650c-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Feast of Mary\, Mother of God Mass at St. Francis Xavier
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Francis Xavier
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Mount Washington\, OH
@@ -67,7 +53,7 @@ DESCRIPTION:Holy day Mass\; time not legible.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-84-eved2170d-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Father Jeff's Adult Formation Presentation at St. Francis Xavier
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
@@ -80,7 +66,7 @@ DESCRIPTION:Adult formation presentation.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-84-eve7ded42-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at St. Francis Xavier
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -92,12 +78,12 @@ DESCRIPTION:Red Cross blood drive.\nNo time printed.\nSource: St. Francis
  tz7jK4MA%3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LOU-84-adoc053e7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T120000
-RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270324T045959Z
+UID:LOU-84-adoc053e7-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Francis Xavier
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Francis Xavier\, St. Francis Xavier\, Mount Washing
  ton\, OH
 DESCRIPTION:Follows 8:30AM Mass on Tuesday and Friday.\nSource: St. Franc
@@ -108,11 +94,11 @@ DESCRIPTION:Follows 8:30AM Mass on Tuesday and Friday.\nSource: St. Franc
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-84-con6695b1-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Francis Xavier
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T093000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Mount Washington\, OH
 DESCRIPTION:First Tuesday of the month.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Francis Xavier family bulletin\, Dec 20\
@@ -123,11 +109,11 @@ DESCRIPTION:First Tuesday of the month.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LOU-84-con9acb65-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Francis Xavier
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
-RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1WE;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Mount Washington\, OH
 DESCRIPTION:First Wednesday of the month.\nSource: St. Francis Xavier fam
  ily bulletin\, Dec 20\, 2026\, page 6. https://bulletins.discovermass.co

@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-70-lit4bc51e-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Vigil Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Mary Family of Parishes
@@ -37,8 +37,8 @@ DESCRIPTION:Vigil Mass.\nEnd time not printed\, so it is set to 1 hour.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-lit50bfc0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Holy Day Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary Family of Parishes
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-dea25096e-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marian Ball Registration Deadline
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -61,7 +61,7 @@ DESCRIPTION:Register for Marian Ball by this date.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-you604d6d-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Marian Ball
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T200000
@@ -73,7 +73,7 @@ DESCRIPTION:Free\; register by Jan 4\, 2027\; hosted by St. Isidore Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-feleaefed-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Soup Ministry Deliveries
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -85,7 +85,7 @@ DESCRIPTION:Confirmation candidates deliver soup\; call Sue Smethurst.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-70-eve735c73-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Lenten Women's Retreat
 DTSTART;TZID=America/New_York:20270213T083000
 DTEND;TZID=America/New_York:20270213T153000

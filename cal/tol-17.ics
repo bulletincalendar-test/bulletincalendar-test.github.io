@@ -25,11 +25,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-17-conf2f1d0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
 DESCRIPTION:Regular Saturday penance.\nEnd time not printed\, so it is se
  t to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27
@@ -40,11 +40,11 @@ DESCRIPTION:Regular Saturday penance.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-con3e1ca7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261227T093000
 DTEND;TZID=America/New_York:20261227T100000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Historic St. Patrick
 DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\,
@@ -55,11 +55,11 @@ DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-17-con3bd8db-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at Immaculate Conception
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Immaculate Conception
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T110000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Immaculate Conception\, Immaculate Conception\, Toledo\, OH
 DESCRIPTION:Regular Sunday penance.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: Immaculate Conception family bulletin\, Dec 27\,

@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-14-lit784235-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass of the Vigil of the Lord
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Cathedral of Saint Joseph
-DESCRIPTION:Bishop Menjivar-Ayala celebrant\; livestreamed.\nEnd time not
-  printed\, so it is set to 1 hour.\nSource: Blessed Sacrament family bul
- letin\, Dec 27\, 2026\, page 7. https://blessedsacramentwv.org/download/
- 12-27-2026/?wpdmdl=3269&refresh=6b2d76941f7a21798141588\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-14-litccc95d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Solemnity of Mary\, Mother of God at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
@@ -51,7 +38,7 @@ DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-lit7a193a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Misa en Español at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20261231T230000
@@ -64,7 +51,7 @@ DESCRIPTION:Solemnity of Mary\, Mother of God.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-lit7f759c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -77,7 +64,7 @@ DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-youe9c919-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Play Rehearsal at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
@@ -89,7 +76,7 @@ DESCRIPTION:Full rehearsal with drama and music.\nSource: Blessed Sacrame
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-you6e9fd6-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Play Dress Rehearsal at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270105T175000
 DTEND;TZID=America/New_York:20270105T181500
@@ -101,7 +88,7 @@ DESCRIPTION:Final run-through with lighting and sound.\nSource: Blessed S
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve824bf2-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Concert Rehearsal at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T190000
@@ -113,7 +100,7 @@ DESCRIPTION:Rehearsal for Epiphany Concert.\nSource: Blessed Sacrament fa
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-evede34cf-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Concert at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -126,7 +113,7 @@ DESCRIPTION:Cookiepalooza afterward.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-evec378e1-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Red Cross Blood Drive at Blessed Sacrament
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -138,7 +125,7 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: Blessed Sacramen
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve616d2e-20270214@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pancakes and More! Breakfast at Blessed Sacrament
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -150,7 +137,7 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: Blessed Sacramen
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve4f6103-20270212@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:2027 Men's Discernment Retreat
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -163,11 +150,11 @@ DESCRIPTION:Men 18-35 discerning priesthood\; through Feb 14\; register w
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-evebba52b-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Triumph of Christianity at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270110T101000
 DTEND;TZID=America/New_York:20270110T111500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Parish Hall\, Blessed Sacrament\, Blessed Sacrament\, South Char
  leston\, OH
 DESCRIPTION:Starts Jan 10\, 2027\; Bart Ehrman video series.\nSource: Ble
@@ -177,7 +164,7 @@ DESCRIPTION:Starts Jan 10\, 2027\; Bart Ehrman video series.\nSource: Ble
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-youa5ab1f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Christmas Play Practice at Blessed Sacrament
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -190,7 +177,7 @@ DESCRIPTION:After 9am Mass\; through Jan 3.\nNo time printed.\nSource: Bl
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve21204c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Bible Sharing at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -205,8 +192,8 @@ DESCRIPTION:Men's Bible sharing.\nListed on this weekday in more than one
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-con6ee480-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Blessed Sacrament
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
@@ -220,7 +207,7 @@ DESCRIPTION:Before 4:00 pm Mass.\nStart time worked out from the Mass tim
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve15fb4c-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Music Between the Masses at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T101300
@@ -234,7 +221,7 @@ DESCRIPTION:Between Masses.\nListed on this weekday in more than one week
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eveba3095-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith Formation for Adults: History of the Church at Blessed Sacr
  ament
 DTSTART;TZID=America/New_York:20261227T101500
@@ -250,7 +237,7 @@ DESCRIPTION:Adult faith formation.\nListed on this weekday in more than o
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-14-eve787b89-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parkinson's Support Group at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T200000

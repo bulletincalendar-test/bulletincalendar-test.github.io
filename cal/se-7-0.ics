@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SE-7-lit32f55f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Elizabeth Ann Seton
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
@@ -37,8 +37,8 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-lit407449-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Elizabeth Ann Seton
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
@@ -49,7 +49,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-eveaac683-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Join Us for Our Reflect Synod Event at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T153000
@@ -62,7 +62,7 @@ DESCRIPTION:Have a voice in parish future\; register by scanning.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-you888201-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Contest at St. Elizabeth Ann Seton
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -75,7 +75,7 @@ DESCRIPTION:Week of Jan 4\; ages 9-14\; during gym class.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-youbd56a9-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Contest at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270110T153000
 DTEND;TZID=America/New_York:20270110T163000
@@ -88,7 +88,7 @@ DESCRIPTION:Other contestants\, ages 9-14.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-eve967c0c-20270220@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:E6 Catholic Men's Conference
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -100,11 +100,11 @@ DESCRIPTION:With Mary as our guide\; new location.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-con733225-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
 DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is 
  set to 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 27\
@@ -112,12 +112,12 @@ DESCRIPTION:Other times by appointment.\nEnd time not printed\, so it is
  f\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:SE-7-ado07b6ba-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Elizabeth Ann Seton
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+UID:SE-7-ado07b6ba-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Elizabeth Ann Seton
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
 DESCRIPTION:After 8:00 a.m. Mass until 1:00 p.m.\nNo time printed.\nSourc
  e: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 3. https://
@@ -126,11 +126,11 @@ DESCRIPTION:After 8:00 a.m. Mass until 1:00 p.m.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-7-ado42f0e4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at St. Elizabeth Ann Seton
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Elizabeth Ann Seton
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Elizabeth Ann Seton\, 5890 Buckwheat Rd\, Milford\, OH 45150
 DESCRIPTION:First Friday 6:00 p.m. to midnight\; Runs past midnight\, unt
  il 00:00 the next day.\nEnd time not printed\, so it is set to 1 hour.\n

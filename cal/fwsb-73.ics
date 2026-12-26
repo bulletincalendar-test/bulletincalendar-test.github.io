@@ -25,9 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-73-lit813be9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of Solemnity of Mary\, Mother of God Mass at St. Rose of Li
- ma
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
@@ -38,8 +37,8 @@ DESCRIPTION:Holy Day of Obligation vigil Mass.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-conbc2250-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions and Adoration at St. Rose of Lima
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration and Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T195500
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
@@ -49,7 +48,7 @@ DESCRIPTION:Benediction at 7:55 pm.\nSource: St. Rose of Lima family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eve4ef252-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary Walk at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T210000
@@ -61,8 +60,8 @@ DESCRIPTION:Follows Benediction.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-lit613c7c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Rose of Lima
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
@@ -73,7 +72,7 @@ DESCRIPTION:Holy Day of Obligation Mass.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-evebc3392-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Meeting at St. Rose of Lima
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -85,7 +84,7 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Rose of Lima
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-ado48df78-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Adoration at St. Rose of Lima
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T180000
@@ -97,7 +96,7 @@ DESCRIPTION:Rescheduled from First Friday\; time as usual.\nSource: St. R
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eved1bf4c-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baby Bottle Fundraiser at St. Rose of Lima
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -109,7 +108,7 @@ DESCRIPTION:Bottles distributed after all Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-evea6fce6-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Baby Bottle Fundraiser at St. Rose of Lima
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -121,7 +120,7 @@ DESCRIPTION:Bottles distributed after all Masses.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-eve30dbb5-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:State of the Parish Meeting at St. Rose of Lima
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
@@ -133,11 +132,11 @@ DESCRIPTION:Details coming soon.\nNo time printed.\nSource: St. Rose of L
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-con3d0883-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
 DESCRIPTION:Weekly confession time.\nSource: St. Rose of Lima family bull
  etin\, Dec 27\, 2026\, page 1. https://irp.cdn-website.com/55b063a2/file
@@ -145,11 +144,11 @@ DESCRIPTION:Weekly confession time.\nSource: St. Rose of Lima family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-con584127-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
 DESCRIPTION:Weekly confession time.\nSource: St. Rose of Lima family bull
  etin\, Dec 27\, 2026\, page 1. https://irp.cdn-website.com/55b063a2/file
@@ -157,11 +156,11 @@ DESCRIPTION:Weekly confession time.\nSource: St. Rose of Lima family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-73-adoca200d-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at St. Rose of Lima
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Rose of Lima
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Rose of Lima\, St. Rose of Lima\, Monroeville\, OH
 DESCRIPTION:Weekly adoration.\nSource: St. Rose of Lima family bulletin\,
   Dec 27\, 2026\, page 1. https://irp.cdn-website.com/55b063a2/files/uplo

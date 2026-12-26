@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NW-4-lit885a11-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass: Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Joseph
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
@@ -38,8 +38,8 @@ DESCRIPTION:Holy Day vigil\; Koenig & Murray families.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con1bf8cc-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261231T084000
 DTEND;TZID=America/New_York:20261231T091000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
@@ -50,7 +50,7 @@ DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve2d9899-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Face Devotion/Prayers at St. Joseph
 DTSTART;TZID=America/New_York:20261229T084000
 DTEND;TZID=America/New_York:20261229T094000
@@ -62,7 +62,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-litcc3415-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Devotion at St. Joseph
 DTSTART;TZID=America/New_York:20270101T073000
 DTEND;TZID=America/New_York:20270101T083000
@@ -74,8 +74,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-lit7fb229-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass: Mary\, Mother of God at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
@@ -87,7 +87,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evea15be3-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Chelsea Lukey Memorial Blood Drive
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T183000
@@ -99,7 +99,7 @@ DESCRIPTION:Appointments preferred\; walk-ins as space allows.\nSource: H
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve4aef68-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Trivia Night (Ages 35+) at St. Joseph
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T200000
@@ -113,7 +113,7 @@ DESCRIPTION:Ages 35+\; $10/person\; space limited to 160.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve0bd507-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Christ Renews His Parish Men's Retreat at St. Joseph
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -126,7 +126,7 @@ DESCRIPTION:Through Jan 17\; men 21+\; sign up at churches.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evef6a371-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pregnancy Loss and Infertility Small Group
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -138,7 +138,7 @@ DESCRIPTION:First meeting\; contact Christen and Sydney.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evef899bd-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Couples' Night at St. Joseph
 DTSTART;TZID=America/New_York:20270213T163000
 DTEND;TZID=America/New_York:20270213T173000
@@ -152,7 +152,7 @@ DESCRIPTION:Mass then dinner\; $65/couple\; limit 80 couples.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve8b2ac2-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:A Date with Fr. Nate: A Celebration of Marriage
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T193000
@@ -165,7 +165,7 @@ DESCRIPTION:$85/couple\; doors open 6:30pm.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-evec378d9-20270219@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Worldwide Marriage Encounter Weekend
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -177,11 +177,11 @@ DESCRIPTION:Feb 19–21\; apply early\, weekends fill quickly.\nNo time pri
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con7e5f0d-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T180000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
 DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
   family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
@@ -190,11 +190,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-con2fe3c9-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
 DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
   family bulletin\, Dec 27\, 2026\, page 3. https://holyfaceparish.org/wp
@@ -203,11 +203,11 @@ DESCRIPTION:Regular weekly confession.\nSource: Holy Face of Jesus Parish
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-ado23f607-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261225T180000
 LOCATION:St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 45895
 DESCRIPTION:Chapels closed Christmas\; reopens Mon Jan 4.\nSource: Holy F
@@ -217,7 +217,7 @@ DESCRIPTION:Chapels closed Christmas\; reopens Mon Jan 4.\nSource: Holy F
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve074325-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic 101 at St. Joseph
 DTSTART;TZID=America/New_York:20261231T184500
 DTEND;TZID=America/New_York:20261231T203000
@@ -232,11 +232,11 @@ DESCRIPTION:No class Jan 7\; topics through Jan 21.\nSource: Holy Face of
 END:VEVENT
 BEGIN:VEVENT
 UID:NW-4-eve2727f3-20270201@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Alpha at St. Joseph
 DTSTART;TZID=America/New_York:20270201T183000
 DTEND;TZID=America/New_York:20270201T193000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Joseph Hall\, St. Joseph\, 101 W Pearl St\, Wapakoneta\, OH 
  45895
 DESCRIPTION:Begins Feb 1\; dinner 6:30pm\; register online.\nEnd time not

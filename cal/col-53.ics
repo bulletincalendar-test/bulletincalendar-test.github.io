@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COL-53-evef457e5-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Super Bowl Football Pool Sales Begin at St. John the Baptist (Ita
  lian)
 DTSTART;VALUE=DATE:20261227
@@ -39,7 +39,7 @@ DESCRIPTION:Sales begin after 9:30 a.m. Mass\; contact Gary Bosco.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-evef5c7cc-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -52,7 +52,7 @@ DESCRIPTION:Weekly OCIA session on this date.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-evee6da36-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000
@@ -65,8 +65,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-lita50c45-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:Sacred Heart\, Sacred Heart\, Columbus\, OH
@@ -77,9 +77,8 @@ DESCRIPTION:New Year's Eve solemnity Mass.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-lit609beb-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. John the Baptist (I
- talian)
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20270101T083000
 DTEND;TZID=America/New_York:20270101T093000
 LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
@@ -91,7 +90,7 @@ DESCRIPTION:No evening Adoration\, Confession or Mass.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-eve39693f-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:SEEK Diocese of Cleveland Luncheon at St. John the Baptist (Itali
  an)
 DTSTART;TZID=America/New_York:20270102T110000
@@ -105,8 +104,8 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Sacre
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-ado515a75-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T190000
 LOCATION:Side Chapel Left of Mary's Altar\, Sacred Heart\, Sacred Heart\,
@@ -118,7 +117,7 @@ DESCRIPTION:January First Friday moved here\; closes with 7:00 p.m. Mass.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-fela2e7a7-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sacred Heart Little Christmas Pot-Luck at Sacred Heart
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -130,7 +129,7 @@ DESCRIPTION:After 11:30 a.m. Mass\; RSVP sheets to follow.\nNo time print
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-deab08c28-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Football Pool Payment Deadline at St. John the Baptist (Italian)
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -143,12 +142,12 @@ DESCRIPTION:After Mass\; unpaid squares resold\; payment may be deferred.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-lit9428eb-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass for the Blessed Virgin Mary at St. John the Baptist (Italian
  )
 DTSTART;TZID=America/New_York:20270102T083000
 DTEND;TZID=America/New_York:20270102T093000
-RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20270325T045959Z
 LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
  , Columbus\, OH
 DESCRIPTION:First Saturday of each month.\nEnd time not printed\, so it i
@@ -158,11 +157,11 @@ DESCRIPTION:First Saturday of each month.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-eve1878ea-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20261227T084500
 DTEND;TZID=America/New_York:20261227T094500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 LOCATION:Library\, St. John the Baptist (Italian)\, St. John the Baptist 
  (Italian)\, Columbus\, OH
 DESCRIPTION:Every Sunday.\nEnd time not printed\, so it is set to 1 hour.
@@ -172,11 +171,11 @@ DESCRIPTION:Every Sunday.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-fel618f7a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Coffee and Donuts at St. John the Baptist (Italian)
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Sala Hall\, St. John the Baptist (Italian)\, St. John the Baptis
  t (Italian)\, Columbus\, OH
 DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
@@ -186,11 +185,11 @@ DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-fel5b477f-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Coffee and Donuts at Sacred Heart
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Ryan Hall\, Sacred Heart\, Sacred Heart\, Columbus\, OH
 DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
  acred Heart family bulletin\, Dec 27\, 2026\, page 4. https://files.ecat
@@ -199,11 +198,11 @@ DESCRIPTION:After Sunday Mass\, all welcome.\nNo time printed.\nSource: S
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-evec48887-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Altar Guild Meeting at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20270110T104500
 DTEND;TZID=America/New_York:20270110T133000
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270325T045959Z
 LOCATION:Marrapese Hall\, St. John the Baptist (Italian)\, St. John the B
  aptist (Italian)\, Columbus\, OH
 DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3
@@ -212,11 +211,11 @@ DESCRIPTION:Source: Sacred Heart family bulletin\, Dec 27\, 2026\, page 3
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-evee64ee7-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Social Activity Council Meeting at St. John the Baptist (Italian)
 DTSTART;TZID=America/New_York:20261227T104500
 DTEND;TZID=America/New_York:20261227T124500
-RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=4SU;UNTIL=20270325T045959Z
 LOCATION:Library\, St. John the Baptist (Italian)\, St. John the Baptist 
  (Italian)\, Columbus\, OH
 DESCRIPTION:No meeting in June\, July\, December.\nSource: Sacred Heart f
@@ -225,11 +224,11 @@ DESCRIPTION:No meeting in June\, July\, December.\nSource: Sacred Heart f
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-fel63b34a-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Le Donne Group at St. John the Baptist (Italian)
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=-1SU;UNTIL=20270324
 LOCATION:Marrapese Hall\, St. John the Baptist (Italian)\, St. John the B
  aptist (Italian)\, Columbus\, OH
 DESCRIPTION:After Mass\; no meeting June\, July\, December.\nNo time prin
@@ -239,11 +238,11 @@ DESCRIPTION:After Mass\; no meeting June\, July\, December.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-lit4234f2-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Syro-Malabar Masses at Sacred Heart
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Columbus\, OH
 DESCRIPTION:First Monday of each month.\nSource: Sacred Heart family bull
  etin\, Dec 27\, 2026\, page 4. https://files.ecatholic.com/39977/bulleti
@@ -251,11 +250,11 @@ DESCRIPTION:First Monday of each month.\nSource: Sacred Heart family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-adof01e2c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Adoration of the Blessed Sacrament at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T190000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Side Chapel Left of Mary's Altar\, Sacred Heart\, Sacred Heart\,
   Columbus\, OH
 DESCRIPTION:First Friday\; closes with 7:00 p.m. Mass.\nSource: Sacred He
@@ -265,12 +264,12 @@ DESCRIPTION:First Friday\; closes with 7:00 p.m. Mass.\nSource: Sacred He
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-ado12cefa-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration/Benediction/Confession at St. John the Baptist (Italian
  )
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE;UNTIL=20270325T045959Z
 LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
  , Columbus\, OH
 DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
@@ -279,12 +278,12 @@ DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
  al. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:COL-53-adoa5b3e7-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:COL-53-adoa5b3e7-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration/Benediction/Confession at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T180000
-DTEND;TZID=America/New_York:20261225T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Columbus\, OH
 DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
  et to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, pa
@@ -293,11 +292,11 @@ DESCRIPTION:Mass at 7:00 p.m. follows.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-conf49e50-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. John the Baptist (Italian)
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:St. John the Baptist (Italian)\, St. John the Baptist (Italian)\
  , Columbus\, OH
 DESCRIPTION:45 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
@@ -307,11 +306,11 @@ DESCRIPTION:45 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
 END:VEVENT
 BEGIN:VEVENT
 UID:COL-53-con1fe388-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at Sacred Heart
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU;UNTIL=20270324
 LOCATION:Sacred Heart\, Sacred Heart\, Columbus\, OH
 DESCRIPTION:45 minutes before Mass.\nNo time printed.\nSource: Sacred Hea
  rt family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com

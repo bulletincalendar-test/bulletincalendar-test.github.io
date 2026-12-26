@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-97-litc8faf6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:New Year's Eve Vigil Mass at St. Frances Xavier Cabrini
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
@@ -41,7 +41,7 @@ DESCRIPTION:Vigil Mass\, Solemnity of Mary Mother of God.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-eve1ca8b8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Epiphany Kits Available
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -56,7 +56,7 @@ DESCRIPTION:Pick up in church vestibules through Jan 12.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-deafb0182-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Living Angel Award Nominations Due
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -71,7 +71,7 @@ DESCRIPTION:Digital or mailed nominations due by this date.\nNo time prin
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-dea7a55bf-20270210@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgical Minister Policy Forms Due
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -86,11 +86,11 @@ DESCRIPTION:Signed forms returned to sacristies.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-97-cone86812-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Frances Xavier Cabrini
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Frances Xavier Cabrini\, St. Frances Xavier Cabrini\, Lorain
  \, OH
 DESCRIPTION:Before Saturday 4 PM Mass.\nStart time worked out from the Ma

@@ -23,4 +23,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-86-lit9b33f4-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. James
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T113000
+LOCATION:St. James\, St. James\, Lakewood\, OH
+DESCRIPTION:New Year's Day\; Solemnity of Mary\, Mother of God.\nEnd time
+  not printed\, so it is set to 1 hour.\nSource: Lakewood Catholic Parish
+ es (St. Clement\, St. James\, St. Luke) family bulletin\, Dec 27\, 2026\
+ , page 2. https://container.parishesonline.com/bulletins/14/1855/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

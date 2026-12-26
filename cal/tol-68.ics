@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-68-litb78fee-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Church\, St. Mary\, St. Mary\, Clyde\, OH
-DESCRIPTION:Christmas Mass.\nEnd time not printed\, so it is set to 1 hou
- r.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 5. https://b
- ulletins.discovermass.com/download.php?bulletin=3rXRHUFZuLrXasFLHglAu6qd
- %2B9Wf4H%2BHl5mVeNO65d3Fg9gt%2F%2BSPFXbRPU0WWW6%2FZmkssuxGzYLP3a2W2XUye8
- XPcTsw%2Fsd3wjSuWRs%2BS5g%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-68-lit345c98-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -53,7 +39,7 @@ DESCRIPTION:New Year Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-eve1fe624-20270124@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Let God Inspire You Through Robert Rogers' Story
 DTSTART;TZID=America/New_York:20270124T183000
 DTEND;TZID=America/New_York:20270124T193000
@@ -67,11 +53,11 @@ DESCRIPTION:One-night event by Robert Rogers\, Mighty in the Land Ministr
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-68-con744f64-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Mary\, St. Mary\, Clyde\, OH
 DESCRIPTION:Also any time when requested.\nSource: St. Mary family bullet
  in\, Dec 20\, 2026\, page 5. https://bulletins.discovermass.com/download

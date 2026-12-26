@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-131-ado62ea60-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T190000
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
@@ -36,7 +36,7 @@ DESCRIPTION:Benediction at 6:45 p.m.\nSource: St. Mary\, Chardon family b
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-con000fea-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confessions at Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T183000
@@ -48,7 +48,7 @@ DESCRIPTION:During Wednesday adoration.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit88e4f2-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Benediction at St. Mary
 DTSTART;TZID=America/New_York:20261230T184500
 DTEND;TZID=America/New_York:20261230T194500
@@ -60,8 +60,8 @@ DESCRIPTION:Ends Wednesday adoration.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit9fbc01-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Patrick's
@@ -72,8 +72,8 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit2d3953-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
@@ -84,8 +84,8 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit52b8ed-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, St. Mary\, Chardon\, OH
@@ -96,8 +96,8 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-lit6b880d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T103000
 LOCATION:St. Patrick's
@@ -108,7 +108,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-evedaa6e4-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:COR Men's Prayer Group at St. Mary
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T083000
@@ -120,7 +120,7 @@ DESCRIPTION:No session Dec 26\; next session Jan 2.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-eve5a5443-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:WOW Women's Prayer Group at St. Mary
 DTSTART;TZID=America/New_York:20270102T091500
 DTEND;TZID=America/New_York:20270102T101500
@@ -133,7 +133,7 @@ DESCRIPTION:After First Saturday Mass\; RSVP "WOW Jan" to wow@stmarychard
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-feld9607e-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pastries with Parishioners at St. Mary
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -145,7 +145,7 @@ DESCRIPTION:After 8:00 and 10:00 a.m. Masses.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-eve2c3c1a-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Shawl Ministry at St. Mary
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T140000
@@ -157,7 +157,7 @@ DESCRIPTION:Listed on January 3 schedule.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-evec722e1-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Friends of Jesus Meetings Resume at St. Mary
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -169,7 +169,7 @@ DESCRIPTION:Adaptive ministry group\; all welcome.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-dea9b7958-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:RSVP Deadline\, Empty Nesters Breakfast at St. Mary
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -181,7 +181,7 @@ DESCRIPTION:Call Beth or Linda to RSVP.\nNo time printed.\nSource: St. Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-felc42fbe-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Empty Nesters Annual Breakfast Meeting at St. Mary
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -193,7 +193,7 @@ DESCRIPTION:After 8:00 a.m. Mass\; bring a dish.\nNo time printed.\nSourc
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-eve696635-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Viking Quest 2027 at St. Mary
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -205,7 +205,7 @@ DESCRIPTION:Fund-A-Need for school gym\; tickets on sale Jan 1.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-eve95a937-20270213@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's One-Day Retreat at St. Mary
 DTSTART;TZID=America/New_York:20270213T080000
 DTEND;TZID=America/New_York:20270213T143000
@@ -217,7 +217,7 @@ DESCRIPTION:Freewill offering $15\; register by email.\nSource: St. Mary\
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-deaa34cfd-20270219@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pre-Cana Registration Deadline at St. Mary
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -229,8 +229,8 @@ DESCRIPTION:Pre-Cana event March 6\; space limited.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-con220104-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270103T045959Z
@@ -244,7 +244,7 @@ DESCRIPTION:Before 4:30 p.m. Mass.\nStart time worked out from the Mass t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-131-eve425172-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:What Would Monica Do Book Study at St. Mary
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T201500

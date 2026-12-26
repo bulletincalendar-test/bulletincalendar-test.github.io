@@ -23,4 +23,133 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:EVV-40-lit4bc51e-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Eve Mass
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T190000
+LOCATION:Holy Name\, Bloomfield
+DESCRIPTION:Holy day vigil Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=F4c60kmgTQPHb%2Fsv
+ LnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1qLHioESMq
+ Ys2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-lit9be421-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Year's Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Peter\, St. Peter\, Linton\, OH
+DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=F4c60kmgTQPHb%2
+ FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1qLHioE
+ SMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-lit274450-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:First Saturday Mass at St. Peter
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:St. Peter\, St. Peter\, Linton\, OH
+DESCRIPTION:First Saturday Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 2. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=F4c60kmgTQPHb%2Fsv
+ LnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1qLHioESMq
+ Ys2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-fel1bb553-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Bingo
+DTSTART;TZID=America/New_York:20270103T160000
+DTEND;TZID=America/New_York:20270103T170000
+LOCATION:St. Peter Family of Parishes
+DESCRIPTION:Knights of Columbus event.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, page 
+ 3. https://bulletins.discovermass.com/download.php?bulletin=F4c60kmgTQPH
+ b%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1qLH
+ ioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-concf2516-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Peter
+DTSTART;TZID=America/New_York:20261226T161500
+DTEND;TZID=America/New_York:20261226T164500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Peter\, St. Peter\, Linton\, OH
+DESCRIPTION:Listed for Dec 26-Jan 3 only.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: St. Peter family bulletin\, Dec 27\, 2026\
+ , page 2. https://bulletins.discovermass.com/download.php?bulletin=F4c60
+ kmgTQPHb%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJ
+ OLI1qLHioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-conad0e87-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
+DTSTART;TZID=America/New_York:20261227T081500
+DTEND;TZID=America/New_York:20261227T084500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:Holy Name\, Bloomfield
+DESCRIPTION:Listed for Dec 26-Jan 3 only.\nEnd time not printed\, so it i
+ s set to 30 minutes.\nSource: St. Peter family bulletin\, Dec 27\, 2026\
+ , page 2. https://bulletins.discovermass.com/download.php?bulletin=F4c60
+ kmgTQPHb%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJ
+ OLI1qLHioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-ado5f1829-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:Holy Name\, Bloomfield
+DESCRIPTION:Listed for Dec 26-Jan 3 only.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=F4c60kmgT
+ QPHb%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1
+ qLHioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-ado444811-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Peter
+DTSTART;TZID=America/New_York:20261231T070000
+DTEND;TZID=America/New_York:20261231T080000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Peter\, St. Peter\, Linton\, OH
+DESCRIPTION:Listed for Dec 26-Jan 3 only.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=F4c60kmgT
+ QPHb%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1
+ qLHioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:EVV-40-ado0f5d09-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Peter
+DTSTART;TZID=America/New_York:20270101T070000
+DTEND;TZID=America/New_York:20270101T080000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. Peter\, St. Peter\, Linton\, OH
+DESCRIPTION:Listed for Dec 26-Jan 3 only.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Peter family bulletin\, Dec 27\, 2026\, pa
+ ge 2. https://bulletins.discovermass.com/download.php?bulletin=F4c60kmgT
+ QPHb%2FsvLnHPAUH7HIBfDjGxnjhBna8Sg0hj3D2PqhK7AoqSonoXEUKnr9wI8exLHKJOLI1
+ qLHioESMqYs2ZUO%2FRfxyuW9eAbcI%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
 END:VCALENDAR

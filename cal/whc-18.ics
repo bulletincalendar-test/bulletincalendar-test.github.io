@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-18-lit62af55-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at Christ the King
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
@@ -38,7 +38,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-lit4c3cfa-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Patrick Mission
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -51,7 +51,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-litf1f99d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at Holy Trinity
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -64,7 +64,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-lit8bd84b-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary for World Peace at Christ the King
 DTSTART;TZID=America/New_York:20270103T103500
 DTEND;TZID=America/New_York:20270103T113500
@@ -77,7 +77,7 @@ DESCRIPTION:Led by Freddie White for world peace.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fele4bd5c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Sunday Social at Christ the King
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -89,7 +89,7 @@ DESCRIPTION:Continental breakfast\; bring a favorite.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-eveda9180-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Shampoo Drive for Food Pantry at Christ the King
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -101,7 +101,7 @@ DESCRIPTION:Bring shampoo for the Food Pantry.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fel09d269-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bring a Friend Sunday at Holy Trinity
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -113,7 +113,7 @@ DESCRIPTION:Host already scheduled.\nNo time printed.\nSource: Christ the
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-fel9e2bc4-20270214@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bring a Friend Sunday at Holy Trinity
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -125,11 +125,11 @@ DESCRIPTION:Host needed\; please consider hosting.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-con837f35-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Holy Trinity
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Holy Trinity
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Holy Trinity\, Holy Trinity\, Nitro\, OH
 DESCRIPTION:Every Saturday.\nEnd time not printed\, so it is set to 30 mi
  nutes.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, page 2
@@ -139,11 +139,11 @@ DESCRIPTION:Every Saturday.\nEnd time not printed\, so it is set to 30 mi
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-18-eve4ae3f8-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Gabriel Project Walk-In Service at St. Patrick Mission
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2WE;UNTIL=20270324
 LOCATION:St. Patrick Mission\, St. Patrick Mission\, Bancroft\, OH
 DESCRIPTION:Free diapers\, wipes\, clothes\, baby essentials.\nNo time pr
  inted.\nSource: Christ the King family bulletin\, Dec 27\, 2026\, page 3

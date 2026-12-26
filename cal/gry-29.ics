@@ -24,50 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:GRY-29-litc7a088-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, OH
-DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 2026
- \, page 2. https://bulletins.discovermass.com/download.php?bulletin=Mma%
- 2BlEhmH99pZ2azUJxXGt6IZeQwDo7H0IB4Frn%2B32Pvk5pYns2GYk8o0eKurCGXtlA%2BqO
- qX9%2BAsEsn2fNypJ2KfqP66oByLfMJp4AMKe%2Fg%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-29-lit18df49-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, OH
-DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 2026
- \, page 2. https://bulletins.discovermass.com/download.php?bulletin=Mma%
- 2BlEhmH99pZ2azUJxXGt6IZeQwDo7H0IB4Frn%2B32Pvk5pYns2GYk8o0eKurCGXtlA%2BqO
- qX9%2BAsEsn2fNypJ2KfqP66oByLfMJp4AMKe%2Fg%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:GRY-29-lit57f678-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Misa (Spanish) at St. Francis Xavier
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, OH
-DESCRIPTION:The Nativity of the Lord.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 2026
- \, page 2. https://bulletins.discovermass.com/download.php?bulletin=Mma%
- 2BlEhmH99pZ2azUJxXGt6IZeQwDo7H0IB4Frn%2B32Pvk5pYns2GYk8o0eKurCGXtlA%2BqO
- qX9%2BAsEsn2fNypJ2KfqP66oByLfMJp4AMKe%2Fg%3D\nUnofficial. Check the bull
- etin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:GRY-29-deaa1ea39-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Memorial Requests Due at St. Francis Xavier
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -81,11 +39,11 @@ DESCRIPTION:For First Friday in February Mass.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-conc61caa-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Francis Xavier
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T183000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, OH
 DESCRIPTION:Weekly penance service.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 20
@@ -96,11 +54,11 @@ DESCRIPTION:Weekly penance service.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-29-con1f14b0-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at St. Francis Xavier
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Francis Xavier
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Francis Xavier\, St. Francis Xavier\, Lake Station\, OH
 DESCRIPTION:Weekly penance service.\nEnd time not printed\, so it is set 
  to 30 minutes.\nSource: St. Francis Xavier family bulletin\, Dec 20\, 20

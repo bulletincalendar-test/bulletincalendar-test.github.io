@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-44-lit46a93f-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary\, Alexandria
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 27\, 2026\, page 9. https://files
- .ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-44-lit343627-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of Mary\, Mother of God Mass at St. Mary\, Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
 LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
@@ -49,8 +37,8 @@ DESCRIPTION:Intention: +L. Bernard Barrett.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit5ad20c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary\, Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
@@ -61,8 +49,8 @@ DESCRIPTION:Intention: +Shirley Thurber.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit8c5eb8-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:The Epiphany of the Lord Mass at St. Mary\, Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270103T083000
 DTEND;TZID=America/New_York:20270103T093000
 LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
@@ -73,11 +61,11 @@ DESCRIPTION:Intention: People of the Pastorate.\nEnd time not printed\, s
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-con30b41f-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
 DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
  ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
@@ -85,11 +73,11 @@ DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-adof8312c-20270117@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary\, Alexandria
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary\, Alexandria
 DTSTART;TZID=America/New_York:20270117T093000
 DTEND;TZID=America/New_York:20270117T110000
-RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Alexandria\, St. Mary\, Alexandria\, Alexandria\, OH
 DESCRIPTION:Third Sunday of the month.\nSource: St. Mary\, Alexandria fam
  ily bulletin\, Dec 27\, 2026\, page 3. https://files.ecatholic.com/17092

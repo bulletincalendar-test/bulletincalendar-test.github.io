@@ -24,37 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-67-lit845726-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
-DESCRIPTION:Intention of Ellen Von Lehmden.\nEnd time not printed\, so it
-  is set to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, p
- age 3. https://bulletins.discovermass.com/download.php?bulletin=2ZMr9K92
- KsWdelqGL85H2yYxsdCF9ZmEZsB4T3oAca1JRlkm1AxS3l3hPc1AA4j4K5KAtQEDLX9kBn7%
- 2FpVbAxTnVQhD9j0d4f%2BJgXESRGjE%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:TOL-67-litf33ea2-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
-DESCRIPTION:Intention of Alvin Kiser.\nEnd time not printed\, so it is se
- t to 1 hour.\nSource: St. Mary family bulletin\, Dec 20\, 2026\, page 3.
-  https://bulletins.discovermass.com/download.php?bulletin=2ZMr9K92KsWdel
- qGL85H2yYxsdCF9ZmEZsB4T3oAca1JRlkm1AxS3l3hPc1AA4j4K5KAtQEDLX9kBn7%2FpVbA
- xTnVQhD9j0d4f%2BJgXESRGjE%3D\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-67-lit65e591-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
@@ -66,8 +38,8 @@ DESCRIPTION:Holy Day vigil Mass.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-lit208757-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Holy Day Mass\, Solemnity of Mary at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
@@ -80,11 +52,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-con25a857-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T102000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
 DESCRIPTION:Wednesday confessions.\nSource: St. Mary family bulletin\, De
  c 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bu
@@ -94,11 +66,11 @@ DESCRIPTION:Wednesday confessions.\nSource: St. Mary family bulletin\, De
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-ado2c06d4-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T103000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
 DESCRIPTION:Wednesday adoration.\nSource: St. Mary family bulletin\, Dec 
  20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
@@ -108,11 +80,11 @@ DESCRIPTION:Wednesday adoration.\nSource: St. Mary family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-cona26486-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
 DESCRIPTION:Saturday confessions.\nSource: St. Mary family bulletin\, Dec
   20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bul
@@ -122,11 +94,11 @@ DESCRIPTION:Saturday confessions.\nSource: St. Mary family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-adoc68764-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
 DESCRIPTION:First Friday adoration.\nSource: St. Mary family bulletin\, D
  ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
@@ -136,11 +108,11 @@ DESCRIPTION:First Friday adoration.\nSource: St. Mary family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-67-con50f130-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Confessions at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20270101T094500
 DTEND;TZID=America/New_York:20270101T114500
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, St. Mary\, Bluffton\, OH
 DESCRIPTION:First Friday confessions.\nSource: St. Mary family bulletin\,
   Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php

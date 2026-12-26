@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:LEX-36-litd742b6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mary Mother of God Mass at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Joseph
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
 LOCATION:Church\, St. Joseph\, St. Joseph\, Winchester\, OH
@@ -37,7 +37,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-fel4761c0-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Senior Potluck Lunch at St. Joseph
 DTSTART;TZID=America/New_York:20270104T113000
 DTEND;TZID=America/New_York:20270104T123000
@@ -49,7 +49,7 @@ DESCRIPTION:All are invited.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-eve8ffd51-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Vincent DePaul Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T200000
@@ -62,7 +62,7 @@ DESCRIPTION:Item of the month: canned meat.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-eve3c1769-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Women of St. Joseph Planning Social
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T190000
@@ -74,7 +74,7 @@ DESCRIPTION:Planning social at home.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-evee8524e-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Joseph Men's Group at St. Joseph
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T103000
@@ -88,7 +88,7 @@ DESCRIPTION:Contact Zach Carroll 859-230-4792.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-eve917fdc-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights of Columbus Meeting at St. Joseph
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
@@ -100,7 +100,7 @@ DESCRIPTION:Grand Knight Matt Goulet.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-dea8a9d31-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Knights Hockey Trip Sign-Up Deadline at St. Joseph
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -112,7 +112,7 @@ DESCRIPTION:Contact John Hall or Joe Prekopa.\nNo time printed.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-fel5fcf1d-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Senior Outing at Peppers
 DTSTART;TZID=America/New_York:20270121T113000
 DTEND;TZID=America/New_York:20270121T123000
@@ -125,7 +125,7 @@ DESCRIPTION:RSVP Tina Flinchum\; carpool meets church 11am.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-fel2ecc83-20270129@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Cincinnati Cyclones vs Kalamazoo Wings
 DTSTART;TZID=America/New_York:20270129T190500
 DTEND;TZID=America/New_York:20270129T200500
@@ -138,11 +138,11 @@ DESCRIPTION:Knights trip\; transport leaves church 4:45pm.\nEnd time not
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-con47de69-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Joseph
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
 DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
   minutes.\nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 1. 
@@ -151,11 +151,11 @@ DESCRIPTION:Or by appointment.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-ado91c7c8-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Joseph
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T200000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Joseph\, St. Joseph\, Winchester\, OH
 DESCRIPTION:Resumes Jan 8 on regular schedule.\nSource: St. Joseph family
   bulletin\, Dec 26\, 2026\, page 2. https://stjosephwinchester.com/wp-co
@@ -164,11 +164,11 @@ DESCRIPTION:Resumes Jan 8 on regular schedule.\nSource: St. Joseph family
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-eveb4b026-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at St. Joseph
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Joseph\, St. Joseph\, Winchester\, OH
 DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
  oseph family bulletin\, Dec 26\, 2026\, page 2. https://stjosephwinchest
@@ -177,11 +177,11 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-eveaf3fbd-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Order of Christian Initiation for Adults at St. Joseph
 DTSTART;TZID=America/New_York:20261227T094500
 DTEND;TZID=America/New_York:20261227T104500
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20270103T094500
 LOCATION:Church Office Building\, St. Joseph\, St. Joseph\, Winchester\, 
  OH
@@ -192,11 +192,11 @@ DESCRIPTION:No OCIA Jan 3.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-deab6bad1-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bulletin Announcement Deadline at St. Joseph
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T171500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:Stjoseph@cdlex.org\, St. Joseph\, St. Joseph\, Winchester\, OH
 DESCRIPTION:Email by Thursday 5pm.\nSource: St. Joseph family bulletin\, 
  Dec 26\, 2026\, page 3. https://stjosephwinchester.com/wp-content/upload
@@ -205,11 +205,11 @@ DESCRIPTION:Email by Thursday 5pm.\nSource: St. Joseph family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-feld16f41-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pancake Breakfast at St. Joseph
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324
 LOCATION:St. Joseph Hall\, St. Joseph\, St. Joseph\, Winchester\, OH
 DESCRIPTION:November through May.\nNo time printed.\nSource: St. Joseph f
  amily bulletin\, Dec 26\, 2026\, page 4. https://stjosephwinchester.com/
@@ -218,11 +218,11 @@ DESCRIPTION:November through May.\nNo time printed.\nSource: St. Joseph f
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-36-felf111f1-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Singles Second Saturday Coffee
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T120000
-RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20270325T045959Z
 LOCATION:DV8 Kitchen\, Lexington
 DESCRIPTION:Open to all.\nEnd time not printed\, so it is set to 1 hour.\
  nSource: St. Joseph family bulletin\, Dec 26\, 2026\, page 3. https://st

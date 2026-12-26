@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:COV-46-lit621a75-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Thomas
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -39,7 +39,7 @@ DESCRIPTION:No 8:15 AM Mass Dec 31.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-lit53da6d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -52,7 +52,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-eveb648fe-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Info Session at St. Thomas
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -65,7 +65,7 @@ DESCRIPTION:After 8:30 and 10:30 AM Masses.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-deae81df0-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Priority Registration Opens for Current School Families at St. Th
  omas
 DTSTART;VALUE=DATE:20270105
@@ -79,7 +79,7 @@ DESCRIPTION:Forms go home\; runs Jan 5 to Jan 22.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-lit433df9-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:8:15 AM Communion Service at St. Thomas
 DTSTART;TZID=America/New_York:20270105T081500
 DTEND;TZID=America/New_York:20270105T091500
@@ -93,7 +93,7 @@ DESCRIPTION:Pastor out of town Jan 1 to 10.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-lit5870c2-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:6:15 AM Communion Service at St. Thomas
 DTSTART;TZID=America/New_York:20270106T061500
 DTEND;TZID=America/New_York:20270106T071500
@@ -107,8 +107,8 @@ DESCRIPTION:Deacon Charlie leads communion service.\nEnd time not printed
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-litaead3d-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Epiphany of the Lord Mass at St. Thomas
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Thomas
 DTSTART;TZID=America/New_York:20270106T081500
 DTEND;TZID=America/New_York:20270106T091500
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
@@ -120,7 +120,7 @@ DESCRIPTION:Holy day Mass.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-eved0fc4a-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Pre-Launch Meeting at St. Thomas
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -134,7 +134,7 @@ DESCRIPTION:After 10:30 AM Mass\; program runs Jan 11 to Easter.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-dea08cd2b-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Priority Registration Ends at St. Thomas
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -147,7 +147,7 @@ DESCRIPTION:Forms and fees must both be turned in.\nNo time printed.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-dea134af8-20270205@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parishioner Registration Ends at St. Thomas
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -160,7 +160,7 @@ DESCRIPTION:Non-school parishioners register Jan 23 to Feb 5.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-eve78fea2-20270207@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Open House at St. Thomas
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -173,11 +173,11 @@ DESCRIPTION:For prospective families\; open registration.\nNo time printe
 END:VEVENT
 BEGIN:VEVENT
 UID:COV-46-cona625ae-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation (Confession) at St. Thomas
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Thomas
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324
 LOCATION:St. Thomas\, St. Thomas\, Fort Thomas\, OH
 DESCRIPTION:Tuesday evening\, following the 6:30 PM Mass.\nNo time printe
  d.\nSource: St. Thomas family bulletin\, Dec 27\, 2026\, page 2. https:/

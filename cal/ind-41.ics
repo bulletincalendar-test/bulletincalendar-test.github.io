@@ -24,49 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-41-litbb4f60-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Midnight Mass at Oratory of SS. Philomena and Cecilia
-DTSTART;TZID=America/New_York:20261225T000000
-DTEND;TZID=America/New_York:20261225T010000
-LOCATION:Oratory of SS. Philomena and Cecilia\, Oratory of SS. Philomena 
- and Cecilia\, Brookville\, OH
-DESCRIPTION:Sung Midnight Mass with carols before.\nEnd time not printed\
- , so it is set to 1 hour.\nSource: SS. Philomena and Cecilia family bull
- etin\, Dec 20\, 2026\, page 1. https://latinmassbrookville.org/bulletins
- /2026-12-20-4th Sunday of Advent.pdf\nUnofficial. Check the bulletin bef
- ore you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-41-lit795756-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Low Mass at Oratory of SS. Philomena and Cecilia
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:Oratory of SS. Philomena and Cecilia\, Oratory of SS. Philomena 
- and Cecilia\, Brookville\, OH
-DESCRIPTION:Pro Populo.\nEnd time not printed\, so it is set to 1 hour.\n
- Source: SS. Philomena and Cecilia family bulletin\, Dec 20\, 2026\, page
-  1. https://latinmassbrookville.org/bulletins/2026-12-20-4th Sunday of A
- dvent.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:IND-41-lita9ea67-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sung Mass at Oratory of SS. Philomena and Cecilia
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Oratory of SS. Philomena and Cecilia\, Oratory of SS. Philomena 
- and Cecilia\, Brookville\, OH
-DESCRIPTION:Children's Choir\; carols following.\nEnd time not printed\, 
- so it is set to 1 hour.\nSource: SS. Philomena and Cecilia family bullet
- in\, Dec 20\, 2026\, page 1. https://latinmassbrookville.org/bulletins/2
- 026-12-20-4th Sunday of Advent.pdf\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-41-lit195ad5-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at Oratory of SS. Philomena and Cecilia
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
@@ -80,7 +39,7 @@ DESCRIPTION:Holy Day\; Sunday schedule\, no evening Mass.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:IND-41-litd8d8c6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Day Mass at Oratory of SS. Philomena and Cecilia
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000

@@ -23,4 +23,268 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-102-lit6af5ed-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass - the Holy Innocents\, Martyrs at St. Gabriel
+DTSTART;TZID=America/New_York:20261228T093000
+DTEND;TZID=America/New_York:20261228T103000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: Antonio Cusmai - Spouse.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27\, 2
+ 026\, page 4. https://container.parishesonline.com/bulletins/14/1286/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-litb4576d-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Novena/Rosary at St. Gabriel
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+LOCATION:Chapel\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, page 4. https:
+ //container.parishesonline.com/bulletins/14/1286/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-lit6bde32-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass - Seventh Day Within Octave of Nativity at St. Gabriel
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: Lee Stitzel - Family.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026
+ \, page 4. https://container.parishesonline.com/bulletins/14/1286/202612
+ 27B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-litfdbefa-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270101T093000
+DTEND;TZID=America/New_York:20270101T103000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: all St. Gabriel parishioners for the coming year.\
+ nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gabriel fam
+ ily bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.
+ com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-fel927acc-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Gabriel's Messengers at St. Gabriel
+DTSTART;TZID=America/New_York:20270102T210000
+DTEND;TZID=America/New_York:20270102T220000
+LOCATION:Chapel\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 27\, 2026\, page 4. https://container.paris
+ hesonline.com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-felf1c2e1-20270102@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Catholic Men's Meeting at St. Gabriel
+DTSTART;TZID=America/New_York:20270102T211500
+DTEND;TZID=America/New_York:20270102T221500
+LOCATION:Raphael Room\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 27\, 2026\, page 4. https://container.paris
+ hesonline.com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-lit7a4c00-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T073000
+DTEND;TZID=America/New_York:20270103T083000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: Sharon Doran - Family.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27\, 202
+ 6\, page 4. https://container.parishesonline.com/bulletins/14/1286/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-lit3fb890-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: Robert E. Mullally - Family.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27
+ \, 2026\, page 4. https://container.parishesonline.com/bulletins/14/1286
+ /20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-lit9ecb46-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T113000
+DTEND;TZID=America/New_York:20270103T123000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Intention: health and well-being of parish family.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Gabriel family bullet
+ in\, Dec 27\, 2026\, page 4. https://container.parishesonline.com/bullet
+ ins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-eved66e28-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:OCIA at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T113000
+LOCATION:Community Room\, St. Gabriel\, St. Gabriel\, Concord Township\, 
+ OH
+DESCRIPTION:Order of Christian Initiation of Adults.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 2
+ 7\, 2026\, page 4. https://container.parishesonline.com/bulletins/14/128
+ 6/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-litb24d67-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Baptism at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T140000
+LOCATION:Church\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. G
+ abriel family bulletin\, Dec 27\, 2026\, page 4. https://container.paris
+ hesonline.com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-felb2756e-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Senior Social Club - Epiphany Rectory Blessing at St. Gabriel
+DTSTART;TZID=America/New_York:20270103T123000
+DTEND;TZID=America/New_York:20270103T160000
+LOCATION:Rectory\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Bring the whole family.\nSource: St. Gabriel family bulletin\
+ , Dec 27\, 2026\, page 13. https://container.parishesonline.com/bulletin
+ s/14/1286/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-fele4a116-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Dinner - Quiz\, Games\, Fun at St. Gabriel
+DTSTART;TZID=America/New_York:20270106T170000
+DTEND;TZID=America/New_York:20270106T180000
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:$15 per person\, pay cash\; RSVP by Jan 4.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec
+  27\, 2026\, page 13. https://container.parishesonline.com/bulletins/14/
+ 1286/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-evec0da37-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Learning Loft Preschool Open House at St. Gabriel
+DTSTART;TZID=America/New_York:20270110T103000
+DTEND;TZID=America/New_York:20270110T130000
+LOCATION:The Learning Loft\, St. Gabriel\, St. Gabriel\, Concord Township
+ \, OH
+DESCRIPTION:RSVP online\; enrolling for 2027-28.\nSource: St. Gabriel fam
+ ily bulletin\, Dec 27\, 2026\, page 11. https://container.parishesonline
+ .com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-you89cf69-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass & Bible Study - Righteous Routes (Proverbs) at St. Gabriel
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T203000
+LOCATION:Raphael Room\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Mass 7pm\; Bible study 7:30-8:30pm.\nSource: St. Gabriel fami
+ ly bulletin\, Dec 27\, 2026\, page 11. https://container.parishesonline.
+ com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-you9f2d16-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:R&R - Receive & Remain
+DTSTART;TZID=America/New_York:20270121T184500
+DTEND;TZID=America/New_York:20270121T194500
+LOCATION:CPL (Mary\, Mother of the Good Shepherd Chapel)
+DESCRIPTION:Adoration 6:45pm\; Mass 7:30pm\; families welcome.\nEnd time 
+ not printed\, so it is set to 1 hour.\nSource: St. Gabriel family bullet
+ in\, Dec 27\, 2026\, page 11. https://container.parishesonline.com/bulle
+ tins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-con40f889-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Gabriel
+DTSTART;TZID=America/New_York:20261226T154500
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:Church\, St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Also by appointment.\nSource: St. Gabriel family bulletin\, D
+ ec 27\, 2026\, page 2. https://container.parishesonline.com/bulletins/14
+ /1286/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-ado489e6a-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Gabriel
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324
+EXDATE;VALUE=DATE:20270101
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:No gathering at tabernacle Jan 1\; times not printed.\nNo tim
+ e printed.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, page 7
+ . https://container.parishesonline.com/bulletins/14/1286/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-eve30cbbb-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Chosen Seasons 1&2 Discussion at St. Gabriel
+DTSTART;TZID=America/New_York:20270105T193000
+DTEND;TZID=America/New_York:20270105T203000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:Community Room\, St. Gabriel\, St. Gabriel\, Concord Township\, 
+ OH
+DESCRIPTION:Starting Jan 5\; select Tuesdays\; all start at 7pm Mass.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Gabriel family
+  bulletin\, Dec 27\, 2026\, page 13. https://container.parishesonline.co
+ m/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-eveec83a1-20270113@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Rescue Project at St. Gabriel
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
+LOCATION:St. Gabriel\, St. Gabriel\, Concord Township\, OH
+DESCRIPTION:Starting Jan 13\; dinner\, talk\, table discussion\; register
+  online.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Ga
+ briel family bulletin\, Dec 27\, 2026\, page 7. https://container.parish
+ esonline.com/bulletins/14/1286/20261227B.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-102-you77d896-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Youth Night - Gather 'Round the Fire Social at St. Gabriel
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T193000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270201T045959Z
+LOCATION:Community Room\, St. Gabriel\, St. Gabriel\, Concord Township\, 
+ OH
+DESCRIPTION:Grades 9-12.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, 
+ page 11. https://container.parishesonline.com/bulletins/14/1286/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

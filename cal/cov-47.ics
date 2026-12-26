@@ -23,4 +23,356 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:COV-47-evecdddce-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary Rose Mission Dinner Volunteers
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T183000
+LOCATION:Mary Rose Mission
+DESCRIPTION:Prep 11-2\; serve 3:30-6:30\; sign up in gathering space.\nSo
+ urce: St. Timothy family bulletin\, Dec 27\, 2026\, page 8. https://bull
+ etins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5d
+ J2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a
+ 7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-lit50c549-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:NO MASS at St. Timothy
+DTSTART;TZID=America/New_York:20261231T080000
+DTEND;TZID=America/New_York:20261231T090000
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:No 8:00 am Mass on New Year's Eve.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 20
+ 26\, page 2. https://bulletins.discovermass.com/download.php?bulletin=5q
+ KI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawW
+ vuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-lit164601-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:NO MASS at St. Timothy
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T110000
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:No 10:00 am Mass on New Year's Eve.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 2
+ 026\, page 2. https://bulletins.discovermass.com/download.php?bulletin=5
+ qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2Fncveaw
+ WvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-litf718fe-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Timothy
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Intention: Dick Blank.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR
+ 5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb
+ %2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-lite5ab90-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:NO MASS at St. Timothy
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:New Year's Day\; no 8:00 am Mass.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 202
+ 6\, page 2. https://bulletins.discovermass.com/download.php?bulletin=5qK
+ I3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWv
+ uPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-lit4e6f19-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Timothy
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:New Year's Day\; intention Lee Pleiman.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Timothy family bulletin\, Dec 27
+ \, 2026\, page 2. https://bulletins.discovermass.com/download.php?bullet
+ in=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2Fnc
+ veawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-deac3961c-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Crusader Flag Football Registration $150 Deadline
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Crusader Youth League
+DESCRIPTION:Price rises to $160 by Feb 1.\nNo time printed.\nSource: St. 
+ Timothy family bulletin\, Dec 27\, 2026\, page 12. https://bulletins.dis
+ covermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB
+ 86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4
+ YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-dea186103-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:YISS Lunch Reservation Deadline at St. Timothy
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Call or text David Krenk 859-462-9311\; meal $16.\nNo time pr
+ inted.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, page 8. ht
+ tps://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SF
+ IA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2B
+ UXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-deac4960c-20270201@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Crusader Flag Football $160 Registration Deadline
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+LOCATION:Crusader Youth League
+DESCRIPTION:Price rises to $180 through Feb 28.\nNo time printed.\nSource
+ : St. Timothy family bulletin\, Dec 27\, 2026\, page 12. https://bulleti
+ ns.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2q
+ fploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CV
+ S1hdX4YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-felab3704-20270113@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Young in Spirit Meeting: Playing Card Bingo at St. Timothy
+DTSTART;TZID=America/New_York:20270113T110000
+DTEND;TZID=America/New_York:20270113T120000
+LOCATION:Brodnick Hall\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Bring quarters\; lunch reservation required.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Timothy family bulletin\, D
+ ec 27\, 2026\, page 8. https://bulletins.discovermass.com/download.php?b
+ ulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b
+ %2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eve0ee0a8-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:St. Francis Relic Pilgrimage
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270114T153000
+LOCATION:Bus from St. Timothy\; Mass 10:30 at St. Anthony\, Cincinnati
+DESCRIPTION:$33 per person\; lunch at diners' expense.\nSource: St. Timot
+ hy family bulletin\, Dec 27\, 2026\, page 6. https://bulletins.discoverm
+ ass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30
+ pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eve30d39f-20270120@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Blood Drive at St. Timothy
+DTSTART;TZID=America/New_York:20270120T110000
+DTEND;TZID=America/New_York:20270120T131500
+LOCATION:Brodnick Hall\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Hoxworth\; appointments encouraged\; call (513) 451-0910.\nSo
+ urce: St. Timothy family bulletin\, Dec 27\, 2026\, page 11. https://bul
+ letins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5
+ dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2
+ a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eve81c86a-20270120@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Blood Drive at St. Timothy
+DTSTART;TZID=America/New_York:20270120T143000
+DTEND;TZID=America/New_York:20270120T164500
+LOCATION:Brodnick Hall\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Hoxworth\; every donor receives a fleece.\nSource: St. Timoth
+ y family bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discoverm
+ ass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30
+ pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%
+ 3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-you80ecdf-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confirmation Retreat at St. Timothy
+DTSTART;TZID=America/New_York:20270123T110000
+DTEND;TZID=America/New_York:20270123T173000
+LOCATION:Brodnick Hall\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Source: St. Timothy family bulletin\, Dec 27\, 2026\, page 6.
+  https://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR
+ 5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb
+ %2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-you77ef7d-20270220@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Conference (Title Unclear in Scan)
+DTSTART;TZID=America/New_York:20270220T080000
+DTEND;TZID=America/New_York:20270220T153000
+LOCATION:91 Walnut St\, Lawrenceburg\, IN
+DESCRIPTION:Ages 13 and up\; minors need parent or guardian.\nSource: St.
+  Timothy family bulletin\, Dec 27\, 2026\, page 12. https://bulletins.di
+ scovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploa
+ B86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX
+ 4YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eve1de917-20270108@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Co-Feast (Title Unclear in Scan)
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+LOCATION:St. Timothy Family of Parishes
+DESCRIPTION:Flyer text partly unreadable\; no time printed.\nNo time prin
+ ted.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, page 10. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFI
+ A2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BU
+ XArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-conc7136e-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Timothy
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Or by appointment through Parish Office.\nSource: St. Timothy
+  family bulletin\, Dec 27\, 2026\, page 1. https://bulletins.discovermas
+ s.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pB
+ aOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-ado58ae6c-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Timothy
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Source: St. Timothy family bulletin\, Dec 27\, 2026\, page 5.
+  https://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR
+ 5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb
+ %2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-ado4e7455-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration for Vocations at St. Timothy
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Begins after 10 AM Mass\; ends 7 AM Saturday\; Runs past midn
+ ight\, until 07:00 the next day.\nEnd time not printed\, so it is set to
+  1 hour.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, page 5. 
+ https://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5
+ SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%
+ 2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-fel5fc158-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Men's Group at St. Timothy
+DTSTART;TZID=America/New_York:20261226T073000
+DTEND;TZID=America/New_York:20261226T083000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270325T045959Z
+LOCATION:Brodnick Hall\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Email details: Greg Egbers\, 859-240-6679.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. Timothy family bulletin\, Dec
+  27\, 2026\, page 9. https://bulletins.discovermass.com/download.php?bul
+ letin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2
+ FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-fel292ec7-20270112@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Council #15211 Business Meeting at St. Timoth
+ y
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T203000
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
+LOCATION:Brodnick Hall Room 1\, St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:All men of the parish invited.\nSource: St. Timothy family bu
+ lletin\, Dec 27\, 2026\, page 9. https://bulletins.discovermass.com/down
+ load.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCu
+ dbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-youcd5771-20261230@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Religious Education (PSR) Classes at St. Timothy
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=WEEKLY;BYDAY=SU,WE;UNTIL=20270324
+EXDATE;VALUE=DATE:20261227
+LOCATION:St. Timothy\, St. Timothy\, Union\, OH
+DESCRIPTION:Sun and Wed classes Jan 3\, 10\, 17\; none Dec 27 week or Jan
+  24.\nNo time printed.\nSource: St. Timothy family bulletin\, Dec 27\, 2
+ 026\, page 6. https://bulletins.discovermass.com/download.php?bulletin=5
+ qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2Fncveaw
+ WvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-youce6ae1-20270110@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:High School PSR: Igniting a Raging Fire (Catholic Apologetics) at
+  St. Timothy
+DTSTART;TZID=America/New_York:20270110T110000
+DTEND;TZID=America/New_York:20270110T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
+LOCATION:St. Timothy School Cafeteria\, St. Timothy\, St. Timothy\, Union
+ \, OH
+DESCRIPTION:Starting Jan 10\; 10 weeks\; free\; registration required.\nS
+ ource: St. Timothy family bulletin\, Dec 27\, 2026\, page 7. https://bul
+ letins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5
+ dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2
+ a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eved91ac9-20270121@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:New Beginnings (Separation and Divorce Support)
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270318
+LOCATION:Catholic Charities\, 3629 Church St\, Covington
+DESCRIPTION:Starting Jan 21\; through Mar 18\; register online.\nNo time 
+ printed.\nSource: St. Timothy family bulletin\, Dec 27\, 2026\, page 9. 
+ https://bulletins.discovermass.com/download.php?bulletin=5qKI3IHAilJAWR5
+ SFIA2KeHUa5dJ2qfploaB86cW30pBaOiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%
+ 2BUXArYHhz2a7CVS1hdX4YUrto%3D\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:COV-47-eve1f44f5-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Cursillo Restoration Retreat (Men)
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270207T045959Z
+LOCATION:St. Patrick Parish & Shrine\, Taylor Mill
+DESCRIPTION:Cost $65\; concludes with 4:30 PM Vigil Mass.\nListed on this
+  weekday in more than one week\, so shown weekly.\nSource: St. Timothy f
+ amily bulletin\, Dec 27\, 2026\, page 12. https://bulletins.discovermass
+ .com/download.php?bulletin=5qKI3IHAilJAWR5SFIA2KeHUa5dJ2qfploaB86cW30pBa
+ OiBko5OCudbyadvSV9b%2FncveawWvuPgzkMc%2Fb%2BUXArYHhz2a7CVS1hdX4YUrto%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

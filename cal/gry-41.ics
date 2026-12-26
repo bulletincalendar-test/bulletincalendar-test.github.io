@@ -23,4 +23,247 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:GRY-41-lita02f06-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:Main Church\, St. John the Evangelist\, St. John the Evangelist\
+ , St. John\, OH
+DESCRIPTION:Holy day Mass\, Thursday New Year's Eve.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: St. John the Evangelist family bull
+ etin\, Dec 27\, 2026\, page 6. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F
+ 6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-lit6713d5-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:Main Church\, St. John the Evangelist\, St. John the Evangelist\
+ , St. John\, OH
+DESCRIPTION:Holy day Mass\, New Year's Day.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: St. John the Evangelist family bulletin\, De
+ c 27\, 2026\, page 6. https://bulletins.discovermass.com/download.php?bu
+ lletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5
+ oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-deab7feaf-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CSA Pledge Contributions Due at St. John the Evangelist
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:Catholic Services Appeal pledges due by December 31.\nNo time
+  printed.\nSource: St. John the Evangelist family bulletin\, Dec 27\, 20
+ 26\, page 13. https://bulletins.discovermass.com/download.php?bulletin=f
+ AOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKT
+ k2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-adof0a90e-20270113@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Beloved Daughters: Women's Eucharistic Adoration\, Prayer and Ref
+ lection at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270113T193000
+DTEND;TZID=America/New_York:20270113T203000
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:Women's adoration\, prayer and reflection.\nEnd time not prin
+ ted\, so it is set to 1 hour.\nSource: St. John the Evangelist family bu
+ lletin\, Dec 27\, 2026\, page 7. https://bulletins.discovermass.com/down
+ load.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%
+ 2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-fel65fe8a-20270113@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Boomers & Beyond Movie Day at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270113T130000
+DTEND;TZID=America/New_York:20270113T150000
+LOCATION:Trinity Hall\, St. John the Evangelist\, St. John the Evangelist
+ \, St. John\, OH
+DESCRIPTION:$10/person includes movie\, popcorn\, water\, coffee.\nSource
+ : St. John the Evangelist family bulletin\, Dec 27\, 2026\, page 11. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqT
+ T5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFK
+ CZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-fel841ef1-20270114@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:SJE School Culver's Dinner Fundraiser
+DTSTART;TZID=America/New_York:20270114T150000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:St. John the Evangelist Family of Parishes
+DESCRIPTION:Mention "SJE"\; 20% of sales to SJE School.\nSource: St. John
+  the Evangelist family bulletin\, Dec 27\, 2026\, page 11. https://bulle
+ tins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdH
+ rujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD
+ 0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-you0a4f22-20270116@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Free Throw Contest
+DTSTART;TZID=America/New_York:20270116T073000
+DTEND;TZID=America/New_York:20270116T113000
+LOCATION:St. John the Evangelist Family of Parishes
+DESCRIPTION:Boys and girls ages 9-14\; 25 attempts\; contact Steve Backe.
+ \nSource: St. John the Evangelist family bulletin\, Dec 27\, 2026\, page
+  10. https://bulletins.discovermass.com/download.php?bulletin=fAOKz0%2FV
+ DqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9
+ vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-evec5df8d-20270131@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:SJE Preschool Preview
+DTSTART;TZID=America/New_York:20270131T110000
+DTEND;TZID=America/New_York:20270131T140000
+LOCATION:St. John the Evangelist Family of Parishes
+DESCRIPTION:Registration opens January at sjeschool.org/preschoolpreview2
+ 027.\nSource: St. John the Evangelist family bulletin\, Dec 27\, 2026\, 
+ page 11. https://bulletins.discovermass.com/download.php?bulletin=fAOKz0
+ %2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDx
+ xYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin
+  before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-felab1f7e-20270217@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Boomers & Beyond Soup/Chili Potluck and Bingo at St. John the Eva
+ ngelist
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+LOCATION:St. Francis Room\, St. John the Evangelist\, St. John the Evange
+ list\, St. John\, OH
+DESCRIPTION:Sign up\; bring soup\, chili\, salad or dessert\, or $15\; do
+ nate $10 prize.\nNo time printed.\nSource: St. John the Evangelist famil
+ y bulletin\, Dec 27\, 2026\, page 11. https://bulletins.discovermass.com
+ /download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ3WJ1KyZhPb8D
+ 1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0UqS7%2B4%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-con08712b-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261229T161500
+DTEND;TZID=America/New_York:20261229T164500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. John the Evangelist family bulletin\, Dec 27\, 2026\, page 13. https:
+ //bulletins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5x
+ TmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0
+ yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-cond8fc59-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261226T080000
+DTEND;TZID=America/New_York:20261226T083000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:End time not printed\, so it is set to 30 minutes.\nSource: S
+ t. John the Evangelist family bulletin\, Dec 27\, 2026\, page 13. https:
+ //bulletins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5x
+ TmBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0
+ yuGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-ado6fb5fc-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration\, Co-Adorer Needed at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T090000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:Urgent need for adorers\; call Jackie Krilich 219-793-4764.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. John the Eva
+ ngelist family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.disc
+ overmass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ
+ 3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0Uq
+ S7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-ado4c2957-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration\, Adorer Needed at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:Urgent need for adorers\; call Jackie Krilich 219-793-4764.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. John the Eva
+ ngelist family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.disc
+ overmass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ
+ 3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0Uq
+ S7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-ado22f030-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration\, Adorer Needed at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T150000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. John the Evangelist\, St. John the Evangelist\, St. John\, O
+ H
+DESCRIPTION:Urgent need for adorers\; call Jackie Krilich 219-793-4764.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. John the Eva
+ ngelist family bulletin\, Dec 27\, 2026\, page 8. https://bulletins.disc
+ overmass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmBUtdHrujnDgDGQ
+ 3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuGdQmD0pmsOY0Uq
+ S7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-evee5f126-20270106@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Rescue Project at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270106T181000
+DTEND;TZID=America/New_York:20270106T191000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270225T045959Z
+LOCATION:St. John the Evangelist Church\, St. John the Evangelist\, St. J
+ ohn the Evangelist\, St. John\, OH
+DESCRIPTION:Starting Jan 6\; through Feb 24\; catered dinner and childcar
+ e provided.\nEnd time not printed\, so it is set to 1 hour.\nSource: St.
+  John the Evangelist family bulletin\, Dec 27\, 2026\, page 7. https://b
+ ulletins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xTmB
+ UtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0yuG
+ dQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:GRY-41-eve5c85ad-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ten Virtues of Mary\, Season Two at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261228T181500
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270223T045959Z
+LOCATION:St. Francis Room\, St. John the Evangelist\, St. John the Evange
+ list\, St. John\, OH
+DESCRIPTION:Season Two\; Season One registrants need not re-register.\nLi
+ sted on this weekday in more than one week\, so shown weekly.\nSource: S
+ t. John the Evangelist family bulletin\, Dec 27\, 2026\, page 9. https:/
+ /bulletins.discovermass.com/download.php?bulletin=fAOKz0%2FVDqyRIpqTT5xT
+ mBUtdHrujnDgDGQ3WJ1KyZhPb8D1Eyy%2F6kFo%2BD5oL4LRhKTk2hDxxYq9vh6E5sFKCZ0y
+ uGdQmD0pmsOY0UqS7%2B4%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

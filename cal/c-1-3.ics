@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:C-1-lit5087e6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass (Anticipatory) at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
@@ -37,8 +37,8 @@ DESCRIPTION:Anticipatory Mass\; Jan 1 is Holy Day.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-litdd4ca1-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
@@ -49,11 +49,11 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-adoa436ac-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary/Holy Hour at St. Mary
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T150000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec 
  27\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins/20261227
@@ -61,11 +61,11 @@ DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado967bd3-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261229T080000
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec 
  27\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins/20261227
@@ -73,11 +73,11 @@ DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-ado159a2d-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T210000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec 
  27\, 2026\, page 4. https://files.ecatholic.com/22688/bulletins/20261227
@@ -85,11 +85,11 @@ DESCRIPTION:Weekly.\nSource: St. Francis of Assisi family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-cond35e8e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
 DESCRIPTION:Also 45 min before daily Masses.\nSource: St. Francis of Assi
  si family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com
@@ -98,11 +98,11 @@ DESCRIPTION:Also 45 min before daily Masses.\nSource: St. Francis of Assi
 END:VEVENT
 BEGIN:VEVENT
 UID:C-1-con811a22-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Francis of Assisi Family of Parishes
 DESCRIPTION:During Thursday adoration\; location not printed.\nSource: St
  . Francis of Assisi family bulletin\, Dec 27\, 2026\, page 4. https://fi

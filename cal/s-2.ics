@@ -24,35 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S-2-lit189d64-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Good Shepherd
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
- 9
-DESCRIPTION:Fr. Jim Bramlage\; cantors and instrumentalists.\nEnd time no
- t printed\, so it is set to 1 hour.\nSource: Good Shepherd family bullet
- in\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletins
- /20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:S-2-lit0bc07b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Mass at Good Shepherd
-DTSTART;TZID=America/New_York:20261225T103000
-DTEND;TZID=America/New_York:20261225T113000
-LOCATION:Church\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 4524
- 9
-DESCRIPTION:Bishop Joe Binzer\; cantors and instrumentalists.\nEnd time n
- ot printed\, so it is set to 1 hour.\nSource: Good Shepherd family bulle
- tin\, Dec 20\, 2026\, page 3. https://files.ecatholic.com/20220/bulletin
- s/20261220.pdf\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-2-con7cd8bf-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Good Shepherd
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T094500
 LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
@@ -62,8 +36,8 @@ DESCRIPTION:Replaces normal evening hour.\nSource: Good Shepherd family b
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-lit56db12-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass\, Solemnity of Mary at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
@@ -74,8 +48,8 @@ DESCRIPTION:Holy Day of Obligation\; Bishop Joe Binzer.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-lit2ae563-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass\, Solemnity of Mary at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Good Shepherd
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
@@ -86,7 +60,7 @@ DESCRIPTION:Holy Day of Obligation\; Fr. Jack Wehman.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-eve42921b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:January Coat Drive at Good Shepherd
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -99,7 +73,7 @@ DESCRIPTION:Runs January 1-24\; coats and personal care items.\nNo time p
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-eve4f29a2-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Load Catholic Charities Coat Drive Van at Good Shepherd
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T120000
@@ -111,7 +85,7 @@ DESCRIPTION:Volunteers needed\; also Jan 15\, 22\, 29.\nEnd time not prin
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-eve197f8f-20270113@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Day Grief Support at Good Shepherd
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T150000
@@ -122,21 +96,8 @@ DESCRIPTION:Nine consecutive Wednesdays through March 10\; register onlin
  the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:S-2-dead56864-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Online Donation Deadline for 2026 Statement at Good Shepherd
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-LOCATION:Parish Website\, Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\,
-  OH 45249
-DESCRIPTION:Donations must be completed online by this date.\nNo time pri
- nted.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 9. h
- ttps://files.ecatholic.com/20220/bulletins/20261220.pdf\nUnofficial. Che
- ck the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:S-2-dea738e92-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mailed and Drop-Off Donation Deadline at Good Shepherd
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -148,11 +109,11 @@ DESCRIPTION:Postmarked or dropped off by this date.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-ado2b87e6-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Exposition at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Good Shepherd
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324
 LOCATION:Good Shepherd\, 8815 E Kemper Rd\, Cincinnati\, OH 45249
 DESCRIPTION:Resumes Thursday\, January 7\; times not printed.\nNo time pr
  inted.\nSource: Good Shepherd family bulletin\, Dec 20\, 2026\, page 5. 
@@ -161,11 +122,11 @@ DESCRIPTION:Resumes Thursday\, January 7\; times not printed.\nNo time pr
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-cond09a4a-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Good Shepherd
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Good Shepherd
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T181500
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Reconciliation Room\, Good Shepherd\, 8815 E Kemper Rd\, Cincinn
  ati\, OH 45249
 DESCRIPTION:Regular weekly confession\; appointments available by phone.\
@@ -175,7 +136,7 @@ DESCRIPTION:Regular weekly confession\; appointments available by phone.\
 END:VEVENT
 BEGIN:VEVENT
 UID:S-2-feld4a9c3-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Fellowship Group at Good Shepherd
 DTSTART;TZID=America/New_York:20261226T081500
 DTEND;TZID=America/New_York:20261226T091500

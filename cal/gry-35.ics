@@ -25,8 +25,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:GRY-35-lit866d85-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of Mary\, Mother of God Mass at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
@@ -37,7 +37,7 @@ DESCRIPTION:Lois Strain by Susan Strain & Family.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lita47dcd-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -49,7 +49,7 @@ DESCRIPTION:Irene Renwald (Anniv.) by Family & Friends.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-lit602d74-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mary\, Mother of God Mass at St. Thomas More
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -62,7 +62,7 @@ DESCRIPTION:Holy day\; For Our Parish Family Living & Deceased.\nEnd time
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-deadc951f-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Five Gifts One Body Registration Deadline at St. Thomas More
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -74,7 +74,7 @@ DESCRIPTION:Register by January 4\, 2027.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-evec8d663-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:More in Motion Class - Tabata at St. Thomas More
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -86,7 +86,7 @@ DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Thomas More
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-fel7052d1-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Seniors New Year Gathering at St. Thomas More
 DTSTART;TZID=America/New_York:20270120T130000
 DTEND;TZID=America/New_York:20270120T140000
@@ -98,7 +98,7 @@ DESCRIPTION:Holiday stories and update\; all 55+ welcome.\nEnd time not p
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eved6e35c-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Movies at More Night at St. Thomas More
 DTSTART;TZID=America/New_York:20270121T183000
 DTEND;TZID=America/New_York:20270121T203000
@@ -110,7 +110,7 @@ DESCRIPTION:More information in future bulletins.\nSource: St. Thomas Mor
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve03b8a7-20270128@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Sip\, Paint & Flow at St. Thomas More
 DTSTART;TZID=America/New_York:20270128T180000
 DTEND;TZID=America/New_York:20270128T210000
@@ -122,7 +122,7 @@ DESCRIPTION:$30 per person\; supplies and snacks included.\nSource: St. T
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve03df4f-20270130@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Small Groups Information Session at St. Thomas More
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T110000
@@ -135,7 +135,7 @@ DESCRIPTION:Learn about the new Small-Groups Initiative.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-fel73178f-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ushers Club Pancake Breakfast at St. Thomas More
 DTSTART;TZID=America/New_York:20270131T073000
 DTEND;TZID=America/New_York:20270131T113000
@@ -148,7 +148,7 @@ DESCRIPTION:Donation\; sign up to usher at the breakfast.\nSource: St. Th
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve181fcd-20270202@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Dymphna Discussion Group at St. Thomas More
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T210000
@@ -160,11 +160,11 @@ DESCRIPTION:Topic: Resentment\; refreshments served.\nSource: St. Thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-adob073ee-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Thomas More
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Parish Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Weekly adoration.\nSource: St. Thomas More family bulletin\, 
  Dec 27\, 2026\, page 2. https://irp.cdn-website.com/7d79b069/files/uploa
@@ -172,11 +172,11 @@ DESCRIPTION:Weekly adoration.\nSource: St. Thomas More family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-ado59a53f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Thomas More
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T120000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Parish Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:First Friday of the month.\nSource: St. Thomas More family bu
  lletin\, Dec 27\, 2026\, page 2. https://irp.cdn-website.com/7d79b069/fi
@@ -185,11 +185,11 @@ DESCRIPTION:First Friday of the month.\nSource: St. Thomas More family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-con8e16d5-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at St. Thomas More
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Thomas More
 DTSTART;TZID=America/New_York:20261226T153000
 DTEND;TZID=America/New_York:20261226T163000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Also First Friday after 8:30 am Mass or by appointment.\nSour
  ce: St. Thomas More family bulletin\, Dec 27\, 2026\, page 2. https://ir
@@ -198,7 +198,7 @@ DESCRIPTION:Also First Friday after 8:30 am Mass or by appointment.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve1469d0-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Five Gifts One Body at St. Thomas More
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T190000
@@ -211,7 +211,7 @@ DESCRIPTION:Family dinner 5:30 PM\; starting Jan 6\; through Feb 3.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-evec29637-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Five Gifts One Body at St. Thomas More
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T103000
@@ -224,11 +224,11 @@ DESCRIPTION:Coffee 9:15 AM\; starting Jan 7\; through Feb 4.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-youe26102-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Rainbows Grief Support Group at St. Thomas More
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T190000
-RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20270325T045959Z
 LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:For elementary-aged children who have experienced loss.\nEnd 
  time not printed\, so it is set to 1 hour.\nSource: St. Thomas More fami
@@ -238,11 +238,11 @@ DESCRIPTION:For elementary-aged children who have experienced loss.\nEnd
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-fel8e2f3e-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Widow's Ministry at St. Thomas More
 DTSTART;TZID=America/New_York:20270114T130000
 DTEND;TZID=America/New_York:20270114T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270325T045959Z
 LOCATION:Weis Center\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Friendship and support for women\; meets 2nd Thursday.\nEnd t
  ime not printed\, so it is set to 1 hour.\nSource: St. Thomas More famil
@@ -252,11 +252,11 @@ DESCRIPTION:Friendship and support for women\; meets 2nd Thursday.\nEnd t
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve41da65-20270114@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Millions of Monicas at St. Thomas More
 DTSTART;TZID=America/New_York:20270114T090000
 DTEND;TZID=America/New_York:20270114T100000
-RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270325T045959Z
 LOCATION:Chapel\, St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Prayer and faith sharing after 8:30 AM Mass.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin
@@ -265,11 +265,11 @@ DESCRIPTION:Prayer and faith sharing after 8:30 AM Mass.\nEnd time not pr
 END:VEVENT
 BEGIN:VEVENT
 UID:GRY-35-eve900450-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pre-Baptism Class at St. Thomas More
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T190000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:St. Thomas More\, St. Thomas More\, Munster\, OH
 DESCRIPTION:Parents must call Parish Office to schedule.\nEnd time not pr
  inted\, so it is set to 1 hour.\nSource: St. Thomas More family bulletin

@@ -24,36 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LEX-52-litde339b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day English Mass at St. Paul
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-LOCATION:St. Paul\, St. Paul\, Lexington\, OH
-DESCRIPTION:Christmas Day Mass\, English.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, pag
- e 3. https://bulletins.discovermass.com/download.php?bulletin=FvPAj1DuQo
- PrsaqhUfIX6IVu0oGOxXslo9I%2BipjepDkymNtHkSTii5OUqf2T6Uf9QNO9Qfi5c%2BfPBe
- xvsrG08YM62n%2B4z2HHYLEgc0tQksE%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:LEX-52-litf92022-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Spanish Mass at St. Paul
-DTSTART;TZID=America/New_York:20261225T124500
-DTEND;TZID=America/New_York:20261225T134500
-LOCATION:St. Paul\, St. Paul\, Lexington\, OH
-DESCRIPTION:Christmas Day Mass\, Spanish.\nEnd time not printed\, so it i
- s set to 1 hour.\nSource: St. Paul family bulletin\, Dec 20\, 2026\, pag
- e 3. https://bulletins.discovermass.com/download.php?bulletin=FvPAj1DuQo
- PrsaqhUfIX6IVu0oGOxXslo9I%2BipjepDkymNtHkSTii5OUqf2T6Uf9QNO9Qfi5c%2BfPBe
- xvsrG08YM62n%2B4z2HHYLEgc0tQksE%3D\nUnofficial. Check the bulletin befor
- e you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LEX-52-you45e98c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Communion Prep (Spanish) at St. Paul
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T151500
@@ -66,7 +38,7 @@ DESCRIPTION:Spanish class for grades 2-5.\nSource: St. Paul family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-youfce7e7-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Prep (Spanish) at St. Paul
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T151500
@@ -79,7 +51,7 @@ DESCRIPTION:Spanish class for grades 7-12 and adults.\nSource: St. Paul f
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-youf2377a-20270109@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Communion Class at St. Paul
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -92,7 +64,7 @@ DESCRIPTION:After 4:00 PM Mass\; English class.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-youb78104-20270116@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Class at St. Paul
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -105,7 +77,7 @@ DESCRIPTION:After 4:00 PM Mass\; English class.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-fel32e6f1-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:LGBTQ Social at St. Paul
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T200000
@@ -118,7 +90,7 @@ DESCRIPTION:Potluck social\; bring food or drink to share.\nSource: St. P
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-fel2c123f-20270224@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:LGBTQ Social at St. Paul
 DTSTART;TZID=America/New_York:20270224T180000
 DTEND;TZID=America/New_York:20270224T200000
@@ -130,12 +102,12 @@ DESCRIPTION:Social\; bring spouse\, partner\, or friends.\nSource: St. Pa
  3D\nUnofficial. Check the bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:LEX-52-lit5cb66c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+UID:LEX-52-lit5cb66c-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
 SUMMARY:Rosary at St. Paul
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270324T045959Z
+DTSTART;TZID=America/New_York:20261229T093000
+DTEND;TZID=America/New_York:20261229T103000
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR;UNTIL=20270325T045959Z
 LOCATION:Church\, St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:Before daily Mass.\nStart time worked out from the Mass time 
  printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Pa
@@ -146,11 +118,11 @@ DESCRIPTION:Before daily Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-conc41739-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:Thursday confession.\nSource: St. Paul family bulletin\, Dec 
  20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
@@ -160,11 +132,11 @@ DESCRIPTION:Thursday confession.\nSource: St. Paul family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-con00ca30-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:Saturday confession.\nSource: St. Paul family bulletin\, Dec 
  20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bull
@@ -174,11 +146,11 @@ DESCRIPTION:Saturday confession.\nSource: St. Paul family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-ado5845de-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Paul
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:Thursday adoration.\nSource: St. Paul family bulletin\, Dec 2
  0\, 2026\, page 1. https://bulletins.discovermass.com/download.php?bulle
@@ -188,11 +160,11 @@ DESCRIPTION:Thursday adoration.\nSource: St. Paul family bulletin\, Dec 2
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-con1ef372-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Paul
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:First Friday confession.\nSource: St. Paul family bulletin\, 
  Dec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?
@@ -202,11 +174,11 @@ DESCRIPTION:First Friday confession.\nSource: St. Paul family bulletin\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-ado535c2e-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at St. Paul
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:St. Paul\, St. Paul\, Lexington\, OH
 DESCRIPTION:First Friday adoration.\nSource: St. Paul family bulletin\, D
  ec 20\, 2026\, page 1. https://bulletins.discovermass.com/download.php?b
@@ -216,7 +188,7 @@ DESCRIPTION:First Friday adoration.\nSource: St. Paul family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-eve6df377-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA Catechumen Class at St. Paul
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -232,7 +204,7 @@ DESCRIPTION:Anyone interested may attend.\nListed on this weekday in more
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-evefc4a7a-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Centering Prayer at St. Paul
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T180000
@@ -247,7 +219,7 @@ DESCRIPTION:All are welcome.\nListed on this weekday in more than one wee
 END:VEVENT
 BEGIN:VEVENT
 UID:LEX-52-eve0829c1-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Fortunate Families Discussion at St. Paul
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000

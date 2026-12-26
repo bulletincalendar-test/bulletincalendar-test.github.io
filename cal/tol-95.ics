@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:TOL-95-evec25b44-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education: No Class at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -40,8 +40,8 @@ DESCRIPTION:No class Dec 30\; classes resume Jan 6.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-lit43b317-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T200000
 LOCATION:St. Mary's\, Kirby
@@ -54,9 +54,8 @@ DESCRIPTION:Mass for Solemnity of Mary\, Mother of God.\nEnd time not pri
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-litc809d4-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at Transfiguration of the 
- Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T113000
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
@@ -70,7 +69,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-dea316a02-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:IRA QCD Gift Deadline at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -85,7 +84,7 @@ DESCRIPTION:Transfers must be processed before Dec 31\; start early.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-evea365a0-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Journey Through the Bible in 2027 Begins at Transfiguration of th
  e Lord
 DTSTART;VALUE=DATE:20270101
@@ -101,7 +100,7 @@ DESCRIPTION:Daily readings on parish Facebook page.\nNo time printed.\nSo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-lit5e8b94-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Children's Liturgy of the Word at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -115,7 +114,7 @@ DESCRIPTION:No time printed.\nSource: Transfiguration of the Lord family
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-you39dc6e-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:High School Youth Group at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -130,7 +129,7 @@ DESCRIPTION:Will not meet Jan 3\; next meeting Jan 17.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve22d4ac-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Marketing Committee at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270104T144500
 DTEND;TZID=America/New_York:20270104T154500
@@ -145,7 +144,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve26014c-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Love of Pete Drawing at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -160,8 +159,8 @@ DESCRIPTION:Next drawing\; tickets at parish office and school.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-ado0204bd-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Transfiguration of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
@@ -174,7 +173,7 @@ DESCRIPTION:Ends 6:00pm on this day.\nNo time printed.\nSource: Transfigu
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve56f640-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Advisory Council at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T180000
@@ -189,7 +188,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-fel8a5982-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Catholic Ladies of Columbia Meeting at Transfiguration of the Lor
  d
 DTSTART;TZID=America/New_York:20270106T193000
@@ -205,7 +204,7 @@ DESCRIPTION:All are invited.\nEnd time not printed\, so it is set to 1 ho
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-feld8e982-20270107@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Prayer Shawl at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T103000
@@ -220,7 +219,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-deace7231-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Discount Card Money Due at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -234,7 +233,7 @@ DESCRIPTION:Money due Jan 8.\nNo time printed.\nSource: Transfiguration o
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve83453a-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:School Endowment Board at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270115T093000
 DTEND;TZID=America/New_York:20270115T103000
@@ -249,7 +248,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-evefdcc2d-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confirmation Students Nursing Home Visit at Transfiguration of th
  e Lord
 DTSTART;TZID=America/New_York:20270118T133000
@@ -265,7 +264,7 @@ DESCRIPTION:Bingo and games with residents.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve9654db-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Grades 5-7 Community Service Day at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -279,8 +278,8 @@ DESCRIPTION:Information TBA.\nNo time printed.\nSource: Transfiguration o
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-ado7a9760-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Transfiguration of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
@@ -293,7 +292,7 @@ DESCRIPTION:Ends 6:00pm on this day.\nNo time printed.\nSource: Transfigu
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve1a6047-20270121@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270121T183000
 DTEND;TZID=America/New_York:20270121T193000
@@ -308,7 +307,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve94966d-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Finance Council at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T190000
@@ -323,7 +322,7 @@ DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Trans
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve4a2fa5-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Dragon Slayers Retreat at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -337,7 +336,7 @@ DESCRIPTION:All 2nd graders.\nNo time printed.\nSource: Transfiguration o
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-deab8ddd4-20270201@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Live Auction Items Due at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -352,7 +351,7 @@ DESCRIPTION:Mission Fair auction donations due Feb 1.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-eve3f0d9c-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Annual Mission Fair at Transfiguration of the Lord
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -367,11 +366,11 @@ DESCRIPTION:Live auction\; benefits Missionary Childhood Association.\nNo
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-conb862d9-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Mary's\, Kirby
 DESCRIPTION:Or contact Fr. Savio.\nEnd time not printed\, so it is set to
   30 minutes.\nSource: Transfiguration of the Lord family bulletin\, Dec 
@@ -382,11 +381,11 @@ DESCRIPTION:Or contact Fr. Savio.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-con4a3489-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Transfiguration of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20261226T151500
 DTEND;TZID=America/New_York:20261226T154500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
  figuration of the Lord\, Upper Sandusky\, OH
 DESCRIPTION:Or contact Fr. Savio.\nEnd time not printed\, so it is set to
@@ -398,11 +397,11 @@ DESCRIPTION:Or contact Fr. Savio.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-ado53e838-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T190000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Mary's\, Kirby
 DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
  , 2026\, page 1. https://bulletins.discovermass.com/download.php?bulleti
@@ -412,11 +411,11 @@ DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-adob7a76b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Transfiguration of the Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
  figuration of the Lord\, Upper Sandusky\, OH
 DESCRIPTION:Ends 6:00pm Jan 6 and Jan 20.\nSource: Transfiguration of the
@@ -427,11 +426,11 @@ DESCRIPTION:Ends 6:00pm Jan 6 and Jan 20.\nSource: Transfiguration of the
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-ado076b2a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T110000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary's\, Kirby
 DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
  , 2026\, page 1. https://bulletins.discovermass.com/download.php?bulleti
@@ -440,12 +439,12 @@ DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
  e bulletin before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:TOL-95-ado123e8b-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at Transfiguration of the Lord
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:TOL-95-ado123e8b-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at Transfiguration of the Lord
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:St. Peter\, Upper Sandusky\, Transfiguration of the Lord\, Trans
  figuration of the Lord\, Upper Sandusky\, OH
 DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
@@ -456,7 +455,7 @@ DESCRIPTION:Source: Transfiguration of the Lord family bulletin\, Dec 27\
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-95-you694076-20261227@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:High School Youth Group at Transfiguration of the Lord
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T200000

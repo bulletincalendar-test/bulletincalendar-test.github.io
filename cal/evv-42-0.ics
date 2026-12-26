@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:EVV-42-lit727172-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at St. Peter
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T103000
-LOCATION:St. Peter\, St. Peter\, Montgomery\, OH
-DESCRIPTION:Intention: Jim Wade/Jerry Walker.\nEnd time not printed\, so 
- it is set to 1 hour.\nSource: St. Peter family bulletin\, Dec 20\, 2026\
- , page 1. https://stpetermontgomery.org/wp-content/uploads/2026/12/Offic
- ial-Bulletin-Template-30.pdf\nUnofficial. Check the bulletin before you 
- go.
-END:VEVENT
-BEGIN:VEVENT
 UID:EVV-42-youc97658-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Religious Education Resumes
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -50,11 +37,11 @@ DESCRIPTION:Returns after semester break.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:EVV-42-fel77c404-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Soul Sisters' Women's Club
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270323
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324
 LOCATION:St. Peter Family of Parishes
 DESCRIPTION:2nd Tuesday of the month.\nNo time printed.\nSource: St. Pete
  r family bulletin\, Dec 20\, 2026\, page 3. https://stpetermontgomery.or

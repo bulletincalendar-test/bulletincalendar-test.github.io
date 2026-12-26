@@ -24,22 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:IND-23-lit243553-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mass at St. Pius V
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Pius V\, St. Pius V\, Troy\, OH
-DESCRIPTION:People of SS Pius & Michael.\nEnd time not printed\, so it is
-  set to 1 hour.\nSource: St. Mark family bulletin\, Dec 20\, 2026\, page
-  1. https://irp.cdn-website.com/a29c7199/files/uploaded/Decermber+20-+20
- 26+bulletin+pdf+for+website.pdf\nUnofficial. Check the bulletin before y
- ou go.
-END:VEVENT
-BEGIN:VEVENT
 UID:IND-23-lit970ef3-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary Mass at St. Pius V
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Pius V
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T090000
 LOCATION:St. Pius V\, St. Pius V\, Troy\, OH

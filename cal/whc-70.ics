@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-70-lit71fc8e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at Sacred Heart
-DTSTART;TZID=America/New_York:20261225T030000
-DTEND;TZID=America/New_York:20261225T040000
-LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, OH
-DESCRIPTION:Christmas Day.\nEnd time not printed\, so it is set to 1 hour
- .\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 6. https:
- //shcchwv.com/download/27-december-2026/?wpdmdl=1802&refresh=6b2d76c273d
- a31798141634\nUnofficial. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-70-lit01a933-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -50,11 +38,11 @@ DESCRIPTION:Celebrant's intentions\; New Year's Day.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-conf9b99c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Reconciliation at Sacred Heart
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Sacred Heart
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T164500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:Or anytime by appointment.\nSource: Sacred Heart family bulle
  tin\, Dec 27\, 2026\, page 1. https://shcchwv.com/download/27-december-2
@@ -63,11 +51,11 @@ DESCRIPTION:Or anytime by appointment.\nSource: Sacred Heart family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-ado8915d6-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T170000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:Mass follows at 5pm.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 1. 
@@ -76,11 +64,11 @@ DESCRIPTION:Mass follows at 5pm.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-adod5c15d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Benediction/Adoration at Sacred Heart
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
-RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270325T045959Z
 LOCATION:Church\, Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:After 8:30am Mass.\nStart time worked out from the Mass time 
  printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: Sacred
@@ -90,11 +78,11 @@ DESCRIPTION:After 8:30am Mass.\nStart time worked out from the Mass time
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-eve49fb6c-20270120@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Parish Council at Sacred Heart
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T190000
-RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3WE;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:Monthly parish council meeting.\nEnd time not printed\, so it
   is set to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026
@@ -104,11 +92,11 @@ DESCRIPTION:Monthly parish council meeting.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-fel798ca8-20270118@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Club at Sacred Heart
 DTSTART;TZID=America/New_York:20270118T180000
 DTEND;TZID=America/New_York:20270118T190000
-RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=3MO;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:September-June meetings.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page
@@ -117,11 +105,11 @@ DESCRIPTION:September-June meetings.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-felbbdd99-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Ann Circle at Sacred Heart
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T140000
-RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=2TU;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:Grupo de Santa Ana.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. h
@@ -130,11 +118,11 @@ DESCRIPTION:Grupo de Santa Ana.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-70-eve1598e9-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:OCIA/RCIA at Sacred Heart
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:Sacred Heart\, Sacred Heart\, Huntington\, OH
 DESCRIPTION:September-May only.\nEnd time not printed\, so it is set to 1
   hour.\nSource: Sacred Heart family bulletin\, Dec 27\, 2026\, page 2. h

@@ -23,4 +23,59 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:TOL-42-lit42e274-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Toledo\, OH
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=jRMBm
+ wybWI7qMEYv%2FEEGQx0B7Dq5M6EssiGjzJOKIVDNXHdic4viLRY65Wr8iVHLRCt9%2BdgAu
+ 3jwTBSTmzbVwPJE2TEFBIcgUCpAUVCsRu0%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-42-litd6f8e3-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mass at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Toledo\, OH
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: St. Catherine of Siena family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=jRMBm
+ wybWI7qMEYv%2FEEGQx0B7Dq5M6EssiGjzJOKIVDNXHdic4viLRY65Wr8iVHLRCt9%2BdgAu
+ 3jwTBSTmzbVwPJE2TEFBIcgUCpAUVCsRu0%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-42-fela743da-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Breakfast
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T130000
+LOCATION:St. Clement Gym
+DESCRIPTION:Freewill donation appreciated.\nSource: St. Catherine of Sien
+ a family bulletin\, Dec 27\, 2026\, page 2. https://bulletins.discoverma
+ ss.com/download.php?bulletin=jRMBmwybWI7qMEYv%2FEEGQx0B7Dq5M6EssiGjzJOKI
+ VDNXHdic4viLRY65Wr8iVHLRCt9%2BdgAu3jwTBSTmzbVwPJE2TEFBIcgUCpAUVCsRu0%3D\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:TOL-42-con9a6eb1-20261226@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at St. Catherine of Siena
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
+LOCATION:St. Catherine of Siena\, St. Catherine of Siena\, Toledo\, OH
+DESCRIPTION:Confessions heard.\nSource: St. Catherine of Siena family bul
+ letin\, Dec 27\, 2026\, page 2. https://bulletins.discovermass.com/downl
+ oad.php?bulletin=jRMBmwybWI7qMEYv%2FEEGQx0B7Dq5M6EssiGjzJOKIVDNXHdic4viL
+ RY65Wr8iVHLRCt9%2BdgAu3jwTBSTmzbVwPJE2TEFBIcgUCpAUVCsRu0%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
 END:VCALENDAR

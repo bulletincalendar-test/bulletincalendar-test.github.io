@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:TOL-35-litbcf513-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:The Nativity of the Lord (Christmas Day) Mass at St. Joseph
-DTSTART;TZID=America/New_York:20261225T080000
-DTEND;TZID=America/New_York:20261225T090000
-LOCATION:St. Joseph\, St. Joseph\, Monroeville\, OH
-DESCRIPTION:Christmas Day Mass.\nEnd time not printed\, so it is set to 1
-  hour.\nSource: St. Alphonsus Liguori and St. Joseph family bulletin\, D
- ec 20\, 2026\, page 3. https://bulletins.discovermass.com/download.php?b
- ulletin=mbOEiFCU14H1Dzfx3gpR5zatyh8HTR1kY8JTUhi8JTTPq1fmWA5BeeI%2BUKnqQm
- 2bGszVZ4WGXMCyH86HdYeSWLyrwI9pRgiHbF%2FsULpUaCE%3D\nUnofficial. Check th
- e bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:TOL-35-con93bb0c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Joseph
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T163000
@@ -53,7 +39,7 @@ DESCRIPTION:Saturday confession before 5:00 PM Mass.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-eve3387de-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Pastoral Council Meeting
 DTSTART;TZID=America/New_York:20270127T183000
 DTEND;TZID=America/New_York:20270127T193000
@@ -67,11 +53,11 @@ DESCRIPTION:Pastoral Council meeting.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:TOL-35-eveea126f-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Joseph
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
-RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270325T045959Z
 LOCATION:Social Hall\, St. Joseph\, St. Joseph\, Monroeville\, OH
 DESCRIPTION:Led by Pete Davenport\; free\; continues Christmas to New Yea
  r.\nSource: St. Alphonsus Liguori and St. Joseph family bulletin\, Dec 2

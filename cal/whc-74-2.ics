@@ -26,9 +26,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-74-lit01747a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil Mass for the Solemnity of the Blessed Virgin Mary at St. Ed
- ward the Confessor Mission
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Edward the Confessor Missi
+ on
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T170000
 LOCATION:St. Edward the Confessor Mission\, St. Edward the Confessor Miss
@@ -41,11 +41,11 @@ DESCRIPTION:New Year's Eve vigil Mass.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-74-adocf7f09-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Holy Hour/Rosary/Confession at St. Edward the Confessor Mission
 DTSTART;TZID=America/New_York:20270105T150000
 DTEND;TZID=America/New_York:20270105T160000
-RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270325T045959Z
 LOCATION:St. Edward the Confessor Mission\, St. Edward the Confessor Miss
  ion\, Terra Alta\, OH
 DESCRIPTION:First Tuesday holy hour\, rosary\, confession.\nEnd time not 

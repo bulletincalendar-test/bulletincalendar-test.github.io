@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:WHC-5-lit9775eb-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T173000
@@ -39,7 +39,7 @@ DESCRIPTION:Feast of St. Stephen\; Beverlin Family intention.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-lit8aab7b-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20261230T080000
 DTEND;TZID=America/New_York:20261230T090000
@@ -52,7 +52,7 @@ DESCRIPTION:No Mass.\nEnd time not printed\, so it is set to 1 hour.\nSou
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-youa2e1ea-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AOOL Young Adult Group at Annunciation of Our Lord
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -65,7 +65,7 @@ DESCRIPTION:Cancelled this week.\nNo time printed.\nSource: Annunciation
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-lite3185f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
@@ -79,7 +79,7 @@ DESCRIPTION:Holy Day of Obligation\; Scott Thibault healing.\nEnd time no
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-lit0ae205-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Vigil Mass at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T173000
@@ -93,11 +93,11 @@ DESCRIPTION:Sts Basil the Great & Gregory Nazianzen\; Chuck Smith healing
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-con7f84b1-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Sacrament of Reconciliation at Annunciation of Our Lord
+DTSTAMP:20261226T173044Z
+SUMMARY:Confession at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T161500
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:Annunciation of Our Lord\, Annunciation of Our Lord\, Fort Ashby
  \, OH
 DESCRIPTION:Or by appointment not printed\; Saturdays only.\nSource: Annu
@@ -107,7 +107,7 @@ DESCRIPTION:Or by appointment not printed\; Saturdays only.\nSource: Annu
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-5-evec6c556-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:AOOL Choir Practice at Annunciation of Our Lord
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T200000

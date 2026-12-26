@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:FWSB-1-lit62e341-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass at Blessed Sacrament
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T193000
@@ -38,7 +38,7 @@ DESCRIPTION:Intention: +Zach Ulrey.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-litfe99e2-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mass
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -51,7 +51,7 @@ DESCRIPTION:Mass at another parish.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-eve242430-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Blood Drive at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T173000
@@ -63,7 +63,7 @@ DESCRIPTION:Red Cross blood drive.\nSource: Blessed Sacrament family bull
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-youfb095e-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:HS/Confirmation Sponsor Night at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T200000
@@ -75,7 +75,7 @@ DESCRIPTION:HS evening class and confirmation sponsor night.\nSource: Ble
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-fel3782fc-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ecclesia Domestica Group at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T190000
@@ -88,7 +88,7 @@ DESCRIPTION:Group meeting at 6:00 pm.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-feldff6fe-20270131@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:5Th Sunday Breakfast at Blessed Sacrament
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -100,7 +100,7 @@ DESCRIPTION:Fifth Sunday breakfast.\nNo time printed.\nSource: Blessed Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-fel39ff56-20270206@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Steak Supper and Basket Auction at Blessed Sacrament
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -112,11 +112,11 @@ DESCRIPTION:Steak supper and basket auction.\nNo time printed.\nSource: B
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-you4f2fe7-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Faith Formation Classes at Blessed Sacrament
 DTSTART;TZID=America/New_York:20270110T091500
 DTEND;TZID=America/New_York:20270110T103000
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270325T045959Z
 EXDATE;TZID=America/New_York:20261227T091500
 EXDATE;TZID=America/New_York:20270103T091500
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Albion\, OH
@@ -127,11 +127,11 @@ DESCRIPTION:No class Dec 27 and Jan 3 (Christmas break).\nSource: Blessed
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-eveb92472-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The School of the Holy Spirit Bible Study at Blessed Sacrament
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Albion\, OH
 DESCRIPTION:Three-week study begins Jan 6 after Mass.\nNo time printed.\n
  Source: Blessed Sacrament family bulletin\, Dec 27\, 2026\, page 2. http
@@ -140,11 +140,11 @@ DESCRIPTION:Three-week study begins Jan 6 after Mass.\nNo time printed.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:FWSB-1-eve2b088a-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Adult Bible Study: Hebrews at Blessed Sacrament
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270323
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324
 LOCATION:Blessed Sacrament\, Blessed Sacrament\, Albion\, OH
 DESCRIPTION:Begins Jan 10\; no homework.\nNo time printed.\nSource: Bless
  ed Sacrament family bulletin\, Dec 27\, 2026\, page 2. https://www.bless

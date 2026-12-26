@@ -24,21 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:WHC-75-lit6e2854-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Stephen
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-LOCATION:St. Stephen\, St. Stephen\, Ona\, OH
-DESCRIPTION:Time not printed.\nNo time printed.\nSource: St. Stephen fami
- ly bulletin\, Dec 20\, 2026\, page 5. http://ststephens1.com/download/de
- cember-20-2026-bulletin/?wpdmdl=1099&refresh=6b2557b2b0a871797609394\nUn
- official. Check the bulletin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:WHC-75-litb726d2-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Mary\, Mother of God Holy Day Mass at St. Stephen
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Stephen
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 LOCATION:St. Stephen\, St. Stephen\, Ona\, OH
@@ -49,11 +37,11 @@ DESCRIPTION:Holy Day of Obligation\; time not printed.\nNo time printed.\
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-75-eveb358b7-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Stephen
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
-RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270325T045959Z
 LOCATION:St. Stephen\, St. Stephen\, Ona\, OH
 DESCRIPTION:After morning Mass\; contact Bobbi Carr.\nStart time worked o
  ut from the Mass time printed.\nEnd time not printed\, so it is set to 1
@@ -64,7 +52,7 @@ DESCRIPTION:After morning Mass\; contact Bobbi Carr.\nStart time worked o
 END:VEVENT
 BEGIN:VEVENT
 UID:WHC-75-eve82d538-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Choir Practice at St. Stephen
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T200000

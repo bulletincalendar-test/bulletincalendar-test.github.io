@@ -23,4 +23,240 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:CLE-128-litae36ff-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Holy Innocents\, Martyrs Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Intention: Lynn & Bob Jacobs.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 
+ 2026\, page 3. https://container.parishesonline.com/bulletins/14/1532/20
+ 261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-lit468f63-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Seventh Day Within Octave of Nativity Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Intention: Evelyn Ucic.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\,
+  page 3. https://container.parishesonline.com/bulletins/14/1532/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-evec0e4ce-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Food Pantry at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T113000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Food Pantry open New Year's Eve.\nSource: St. Mary Magdalene 
+ family bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonli
+ ne.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-litb3b36d-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Fr. Rich Evans celebrant\; intention Mark Juratovic.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene fami
+ ly bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline.c
+ om/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-lit997d15-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Intention: Dec'd Members of Skrjanc & Hlabse Families.\nEnd t
+ ime not printed\, so it is set to 1 hour.\nSource: St. Mary Magdalene fa
+ mily bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonline
+ .com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-lit6e24de-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20270103T080000
+DTEND;TZID=America/New_York:20270103T090000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Intention: Clarence & Vera Hudak.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 2
+ 7\, 2026\, page 3. https://container.parishesonline.com/bulletins/14/153
+ 2/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-litfb2b62-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T120000
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Intention: Jeff Slehta.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\,
+  page 3. https://container.parishesonline.com/bulletins/14/1532/20261227
+ B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-fel42d055-20261227@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:CAFE at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261227T092000
+DTEND;TZID=America/New_York:20261227T105000
+LOCATION:Rm. 104\, St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, 
+ OH
+DESCRIPTION:Source: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, 
+ page 4. https://container.parishesonline.com/bulletins/14/1532/20261227B
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve96d197-20270103@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Mega Raffle at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Kaminski Room (103)\, St. Mary Magdalene\, St. Mary Magdalene\, 
+ Willowick\, OH
+DESCRIPTION:Sunday after 8:00 am Mass\; $25 tickets.\nNo time printed.\nS
+ ource: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 6. http
+ s://container.parishesonline.com/bulletins/14/1532/20261227B.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve037202-20270109@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Lake/Geauga Divorced & Catholic Winter Zoom Support Group
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+LOCATION:Zoom
+DESCRIPTION:Starting Jan 9\; through Feb 27\; free.\nSource: St. Mary Mag
+ dalene family bulletin\, Dec 27\, 2026\, page 6. https://container.paris
+ hesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-dea965303-20270115@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Knights of Columbus Savers Drive Deadline at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+LOCATION:Hallway Outside Parish Office\, St. Mary Magdalene\, St. Mary Ma
+ gdalene\, Willowick\, OH
+DESCRIPTION:Clothing\, shoes\, linens in garbage bag.\nNo time printed.\n
+ Source: St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 5. htt
+ ps://container.parishesonline.com/bulletins/14/1532/20261227B.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve4a0045-20270123@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:78Th Anniversary Dinner at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Mega Raffle winning tickets drawn.\nNo time printed.\nSource:
+  St. Mary Magdalene family bulletin\, Dec 27\, 2026\, page 4. https://co
+ ntainer.parishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve3eb708-20270130@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Night at the Races at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:No time printed.\nSource: St. Mary Magdalene family bulletin\
+ , Dec 27\, 2026\, page 4. https://container.parishesonline.com/bulletins
+ /14/1532/20261227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-lit19f3b6-20270203@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Lourdes Novena at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Feb 3-11.\nNo time printed.\nSource: St. Mary Magdalene famil
+ y bulletin\, Dec 27\, 2026\, page 4. https://container.parishesonline.co
+ m/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-lit13a661-20270210@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Ash Wednesday at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Mass times not printed.\nNo time printed.\nSource: St. Mary M
+ agdalene family bulletin\, Dec 27\, 2026\, page 4. https://container.par
+ ishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve7c3e1e-20270105@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:The Prophets at St. Mary Magdalene
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270309
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Starting Jan 5\; through Mar 9.\nNo time printed.\nSource: St
+ . Mary Magdalene family bulletin\, Dec 27\, 2026\, page 4. https://conta
+ iner.parishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve9746f1-20261228@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Lunch Packing at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T100000
+RRULE:FREQ=MONTHLY;BYDAY=2MO,4MO;UNTIL=20270325T045959Z
+LOCATION:Multi-Purpose Room\, St. Mary Magdalene\, St. Mary Magdalene\, W
+ illowick\, OH
+DESCRIPTION:Makes sandwiches\; Zip Loc sandwich bags needed.\nSource: St.
+  Mary Magdalene family bulletin\, Dec 27\, 2026\, page 4. https://contai
+ ner.parishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve6da907-20261229@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Food Pantry at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Call SVdP 440-943-2133 ext. 6179 for help.\nSource: St. Mary 
+ Magdalene family bulletin\, Dec 27\, 2026\, page 4. https://container.pa
+ rishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:CLE-128-eve1c68c3-20261231@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Food Pantry at St. Mary Magdalene
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T113000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
+LOCATION:St. Mary Magdalene\, St. Mary Magdalene\, Willowick\, OH
+DESCRIPTION:Call SVdP 440-943-2133 ext. 6179 for help.\nSource: St. Mary 
+ Magdalene family bulletin\, Dec 27\, 2026\, page 4. https://container.pa
+ rishesonline.com/bulletins/14/1532/20261227B.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
 END:VCALENDAR

@@ -24,20 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:LAF-44-lit9233ba-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Christmas Day Mass at St. Mary\, Anderson
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
-DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
- ary\, Alexandria family bulletin\, Dec 27\, 2026\, page 9. https://files
- .ecatholic.com/17092/bulletins/20261227.pdf\nUnofficial. Check the bulle
- tin before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:LAF-44-lit0f2a36-20261228@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Feast of the Holy Innocents Mass at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T090000
@@ -49,9 +37,8 @@ DESCRIPTION:Intention: +Clarice & C. Michael Weis.\nEnd time not printed\
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit8dbc3f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Vigil of Mary\, Mother of God Mass (Spanish) at St. Mary\, Anders
- on
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Vigil Mass (Spanish) at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T190000
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
@@ -62,8 +49,8 @@ DESCRIPTION:Spanish Mass.\nEnd time not printed\, so it is set to 1 hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit382054-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Solemnity of Mary\, Mother of God Mass at St. Mary\, Anderson
+DTSTAMP:20261226T173044Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T100000
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
@@ -74,8 +61,8 @@ DESCRIPTION:Intention: All Souls' Day intentions.\nEnd time not printed\,
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-lit9de68c-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:The Epiphany of the Lord Mass at St. Mary\, Anderson
+DTSTAMP:20261226T173044Z
+SUMMARY:Epiphany Mass at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20270103T073000
 DTEND;TZID=America/New_York:20270103T083000
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
@@ -86,11 +73,11 @@ DESCRIPTION:Intention: +Dennis Williamson.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-con79f529-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
 DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
  ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
@@ -98,11 +85,11 @@ DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-conae69dd-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T153000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
 DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
  ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261
@@ -110,11 +97,11 @@ DESCRIPTION:Saturdays.\nSource: St. Mary\, Alexandria family bulletin\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:LAF-44-adob4a944-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Mary\, Anderson
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Mary\, Anderson
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T184500
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270325T045959Z
 LOCATION:St. Mary\, Anderson\, St. Mary\, Anderson\, Anderson\, OH
 DESCRIPTION:Thursdays.\nSource: St. Mary\, Alexandria family bulletin\, D
  ec 27\, 2026\, page 3. https://files.ecatholic.com/17092/bulletins/20261

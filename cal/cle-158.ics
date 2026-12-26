@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:CLE-158-lit5915e6-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Eve Mass at St. Raphael
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T173000
@@ -37,7 +37,7 @@ DESCRIPTION:Vigil for Solemnity of Mary.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-lit137b84-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Raphael
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -49,7 +49,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-lit3f99e6-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Mass at St. Raphael
 DTSTART;TZID=America/New_York:20270101T120000
 DTEND;TZID=America/New_York:20270101T130000
@@ -61,7 +61,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-adoe2285c-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:New Year's Day Adoration at St. Raphael
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T160000
@@ -73,8 +73,8 @@ DESCRIPTION:Ends Saturday Jan 2 at 4pm.\nSource: St. Raphael family bulle
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-deac9cb5f-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Bulletin Submission Deadline at St. Raphael
+DTSTAMP:20261226T173044Z
+SUMMARY:Bulletin Deadline at St. Raphael
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T121500
 LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
@@ -85,7 +85,7 @@ DESCRIPTION:Info for January 10 bulletin due.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-dea838f1f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Year-End Contribution Deadline at St. Raphael
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T121500
@@ -97,7 +97,7 @@ DESCRIPTION:Received at parish office by noon.\nSource: St. Raphael famil
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-dea6e8373-20261230@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Mitten Tree Donation Drop-Off Ends
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
@@ -109,7 +109,7 @@ DESCRIPTION:New items only\; socks welcome.\nNo time printed.\nSource: St
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-youe8bc01-20270103@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Insight Night at St. Raphael
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -121,7 +121,7 @@ DESCRIPTION:High school\; resumes after Christmas break.\nNo time printed
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-you218ea5-20270104@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Invite Night at St. Raphael
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -133,7 +133,7 @@ DESCRIPTION:Middle school\; New Year\, New You.\nNo time printed.\nSource
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-you835378-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ignite Night: Unleash Love at St. Raphael
 DTSTART;TZID=America/New_York:20270110T170000
 DTEND;TZID=America/New_York:20270110T183000
@@ -145,7 +145,7 @@ DESCRIPTION:Printed as 2026\; likely Jan 10\, 2027.\nSource: St. Raphael
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve1093f4-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Raphael
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -157,7 +157,7 @@ DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve7e4b08-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Raphael
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -169,7 +169,7 @@ DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve3b5577-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Raphael
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -181,7 +181,7 @@ DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve70364d-20270126@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Bible Study at St. Raphael
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
@@ -193,7 +193,7 @@ DESCRIPTION:Weekly January session.\nNo time printed.\nSource: St. Raphae
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve524ad7-20270111@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Trivia at St. Raphael
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
@@ -205,7 +205,7 @@ DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve43a5d6-20270112@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:What We Believe at St. Raphael
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -217,7 +217,7 @@ DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve3f0fd5-20270119@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Going Deeper: Jesus in Jewish Tradition at St. Raphael
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -229,7 +229,7 @@ DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve3d5923-20270125@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Evening Bible Study at St. Raphael
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
@@ -241,7 +241,7 @@ DESCRIPTION:January event.\nNo time printed.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eveea76fb-20270105@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Men's Huddle at St. Raphael
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -253,7 +253,7 @@ DESCRIPTION:Resumes after Christmas break.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve64a93d-20270101@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Challenge Begins at St. Raphael
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -265,7 +265,7 @@ DESCRIPTION:Informational meeting Jan 10.\nNo time printed.\nSource: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-evea827c5-20270110@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Exodus 90 Informational Meeting at St. Raphael
 DTSTART;TZID=America/New_York:20270110T070000
 DTEND;TZID=America/New_York:20270110T080000
@@ -277,7 +277,7 @@ DESCRIPTION:Challenge begins Jan 11.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve68ac3a-20270106@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen\, Season 6 at St. Raphael
 DTSTART;TZID=America/New_York:20270106T110000
 DTEND;TZID=America/New_York:20270106T143000
@@ -289,7 +289,7 @@ DESCRIPTION:Freewill offering\; RSVP Dave Volosin 440-871-9029.\nSource:
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve487754-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:The Chosen\, Part Three at St. Raphael
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -301,7 +301,7 @@ DESCRIPTION:Final part of series.\nNo time printed.\nSource: St. Raphael
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-evea9b7bd-20270108@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:First Friday Prayer Hour for Life at St. Raphael
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T200000
@@ -313,7 +313,7 @@ DESCRIPTION:Moved to second Friday.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve231c1d-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:ITE Project: Holy Habits Half-Day Retreat
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T220000
@@ -324,7 +324,7 @@ DESCRIPTION:Free\; register by Jan 13.\nSource: St. Raphael family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-lit252acf-20270115@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Traveling Charismatic Healing Mass
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T200000
@@ -336,7 +336,7 @@ DESCRIPTION:Liturgy starts 7:30pm.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve81c1db-20270122@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Marriage and Family Ministry Dance Night at St. Raphael
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T220000
@@ -348,7 +348,7 @@ DESCRIPTION:$20 admission\; register online.\nSource: St. Raphael family
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-evef27a63-20270127@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Kindergarten and New Family Open House at St. Raphael
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T200000
@@ -359,12 +359,12 @@ DESCRIPTION:Meet teachers\; explore the school.\nSource: St. Raphael fami
  e you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:CLE-158-adofe3fe1-20261225@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
-SUMMARY:Eucharistic Adoration at St. Raphael
-DTSTART;TZID=America/New_York:20261225T100000
-DTEND;TZID=America/New_York:20261225T110000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270324T045959Z
+UID:CLE-158-adofe3fe1-20270101@bulletin-to-calendar
+DTSTAMP:20261226T173044Z
+SUMMARY:Adoration at St. Raphael
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270325T045959Z
 LOCATION:Franciscan Chapel\, St. Raphael\, St. Raphael\, Bay Village\, OH
 DESCRIPTION:Runs until Saturday 4pm.\nEnd time not printed\, so it is set
   to 1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 
@@ -373,11 +373,11 @@ DESCRIPTION:Runs until Saturday 4pm.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-cona3e77c-20261226@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Confession at St. Raphael
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T045959Z
 LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
 DESCRIPTION:Or by appointment.\nSource: St. Raphael family bulletin\, Dec
   27\, 2026\, page 1. https://container.parishesonline.com/bulletins/14/1
@@ -385,11 +385,11 @@ DESCRIPTION:Or by appointment.\nSource: St. Raphael family bulletin\, Dec
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-fel8fbef4-20270102@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:St. Raphael Men's Fellowship at St. Raphael
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T090000
-RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270324T045959Z
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA;UNTIL=20270325T045959Z
 LOCATION:Community Room\, St. Raphael\, St. Raphael\, Bay Village\, OH
 DESCRIPTION:Coffee and donuts\; Scripture discussion.\nEnd time not print
  ed\, so it is set to 1 hour.\nSource: St. Raphael family bulletin\, Dec 
@@ -398,11 +398,11 @@ DESCRIPTION:Coffee and donuts\; Scripture discussion.\nEnd time not print
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-litb9bbef-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Liturgy of the Hours: Evening Prayer at St. Raphael
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T183000
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270325T045959Z
 LOCATION:St. Raphael\, St. Raphael\, Bay Village\, OH
 DESCRIPTION:Led by Deacon Larry.\nEnd time not printed\, so it is set to 
  1 hour.\nSource: St. Raphael family bulletin\, Dec 27\, 2026\, page 6. h
@@ -411,7 +411,7 @@ DESCRIPTION:Led by Deacon Larry.\nEnd time not printed\, so it is set to
 END:VEVENT
 BEGIN:VEVENT
 UID:CLE-158-eve04e8fe-20261229@bulletin-to-calendar
-DTSTAMP:20261225T022040Z
+DTSTAMP:20261226T173044Z
 SUMMARY:Ignatian Spiritual Exercises Retreat at St. Raphael
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T203000
